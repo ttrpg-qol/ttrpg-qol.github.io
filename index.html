@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
+    <script src="feature-flags.js"></script>
   </head>
   <body class="home-page">
     <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
@@ -22,7 +23,13 @@
       <nav class="compendium-menu" aria-label="Choose a game system">
         <a href="dnd.html"><span>D&D 5e</span><span aria-hidden="true">↗</span></a>
         <a href="pf2e.html"><span>Pathfinder 2e</span><span aria-hidden="true">↗</span></a>
+        <a href="character.html" data-feature-flag="characterSheet" hidden><span>PF2E Character Sheet</span><span aria-hidden="true">↗</span></a>
       </nav>
+      <script>
+        if (window.RELIC_FEATURE_FLAGS?.characterSheet) {
+          document.querySelector('[data-feature-flag="characterSheet"]')?.removeAttribute("hidden");
+        }
+      </script>
     </main>
     <footer><span>RELIC FIELD GUIDE</span><span>THE ARCHIVE IS ALWAYS GROWING <b>✦</b></span></footer>
   </body>

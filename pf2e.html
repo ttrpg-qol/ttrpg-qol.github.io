@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
+    <script src="feature-flags.js"></script>
     <script type="module" src="app.js?v=rarity-filter-2"></script>
   </head>
   <body class="pf2e-page">
@@ -16,7 +17,12 @@
     <header class="topbar">
       <a class="brand" href="index.html" aria-label="Relic home"><span class="brand-mark">✳</span><span>relic<span class="brand-period">.</span></span></a>
       <div class="topbar-note"><span class="status-dot"></span> THE FIELD GUIDE <span class="note-divider">/</span> PF2E ITEMS</div>
-      <nav class="system-nav" aria-label="Switch compendium"><a href="dnd.html">D&amp;D 5e</a><a href="pf2e.html" aria-current="page">Pathfinder 2e</a></nav>
+      <nav class="system-nav" aria-label="Switch compendium"><a href="dnd.html">D&amp;D 5e</a><a href="pf2e.html" aria-current="page">Pathfinder 2e</a><a href="character.html" data-feature-flag="characterSheet" hidden>Character sheet</a></nav>
+      <script>
+        if (window.RELIC_FEATURE_FLAGS?.characterSheet) {
+          document.querySelector('[data-feature-flag="characterSheet"]')?.removeAttribute("hidden");
+        }
+      </script>
     </header>
 
     <main>

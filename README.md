@@ -6,13 +6,17 @@ The home page is a neutral system chooser. The D&D 5e browser is available at `/
 
 ## Run locally
 
-Requires Node.js 18 or later. Start the local server with:
+Requires Node.js 22 or later. Filled Pathfinder character sheet PDFs can be imported locally; the app reads their form fields with `pypdf` (the bundled Codex Python runtime is detected automatically, or set `PYTHON_PATH` to a Python interpreter with `pypdf` installed). Pathbuilder URL import also remains available and requires Google Chrome or Microsoft Edge; the importer may open a browser window for Pathbuilder's verification check. Set `CHROME_PATH` if the browser executable is outside the default Windows locations. Start the local server with:
 
 ```sh
 node server.js
 ```
 
 Then open <http://127.0.0.1:4174>.
+
+## Feature flags
+
+The PF2E Character Sheet entry on the home page is hidden by default. To show it, set `characterSheet` to `true` in `feature-flags.js`.
 
 ## Tests
 
