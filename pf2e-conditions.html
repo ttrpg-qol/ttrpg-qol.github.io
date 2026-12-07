@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101714" />
+    <title>Pathfinder 2 conditions — Relic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="pf2e-actions.css" />
+    <script type="module" src="pf2e-conditions.js"></script>
+  </head>
+  <body class="actions-page rules-page">
+    <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Relic home"><span class="brand-mark">✳</span><span>relic<span class="brand-period">.</span></span></a>
+      <nav class="system-nav" aria-label="Pathfinder compendiums">
+        <a href="pf2e.html">Items</a><a href="pf2e-actions.html">Actions</a><a href="pf2e-rules.html">Rules</a><a href="pf2e-conditions.html" aria-current="page">Conditions</a>
+      </nav>
+    </header>
+    <main>
+      <p class="eyebrow"><span></span> PLAYER CORE · CONDITIONS APPENDIX</p>
+      <h1>Pathfinder 2 <em>conditions</em></h1>
+      <section class="actions-browser" aria-label="Conditions">
+        <div class="action-filters">
+          <div class="action-field">
+            <label for="condition-search">Search conditions</label>
+            <input id="condition-search" type="search" placeholder="Search names or condition text…" autocomplete="off" disabled />
+          </div>
+          <div class="action-field">
+            <label for="condition-group">Group</label>
+            <select id="condition-group" disabled><option value="">All groups</option></select>
+          </div>
+        </div>
+        <details id="condition-notes" class="condition-entry" hidden>
+          <summary class="action-entry"><span class="action-title">Using conditions</span><span class="action-cost">Appendix notes</span></summary>
+          <div id="condition-notes-content" class="action-rules"></div>
+        </details>
+        <p id="condition-status" class="result-count" role="status">Loading conditions…</p>
+        <div id="condition-results"></div>
+      </section>
+    </main>
+  </body>
+</html>

@@ -114,37 +114,144 @@
   grid-template-columns: minmax(0, 1fr) minmax(150px, 30%);
 }
 
-.rule-topic {
+.condition-entry {
   margin-bottom: 8px;
 }
 
-.rule-topic summary {
+.condition-entry summary {
   margin-bottom: 0;
   cursor: pointer;
   list-style: none;
 }
 
-.rule-topic summary::-webkit-details-marker {
+.condition-entry summary::-webkit-details-marker {
   display: none;
 }
 
-.rule-topic:not([open]) .action-cost::after {
+.condition-entry:not([open]) .action-cost::after {
   transform: rotate(45deg);
   margin-bottom: 3px;
 }
 
-.rule-topic[open] .action-cost::after {
+.condition-entry[open] .action-cost::after {
   transform: rotate(225deg);
   margin-top: 3px;
 }
 
-.rule-topic[open] summary {
+.condition-entry[open] summary {
   border-radius: 8px 8px 0 0;
 }
 
-.rule-topic .action-rules {
+.condition-entry .action-rules {
   border-top: 0;
   border-radius: 0 0 8px 8px;
+}
+
+.condition-sidebar {
+  margin: 15px 0;
+  padding: 14px 16px;
+  border: 1px solid #aa8d50;
+  border-radius: 6px;
+  background: #e8d6a4;
+  color: #242012;
+}
+
+.rules-page .condition-sidebar > :first-child {
+  margin-top: 0;
+}
+
+.rules-page .action-rules .condition-sidebar:target {
+  color: #242012;
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.condition-sidebar .action-source {
+  color: #514529;
+}
+
+.rule-source,
+.rule-heading-matches {
+  color: #b7c3b9;
+  font-size: 13px;
+}
+
+.rule-source {
+  margin: 12px 0 0;
+}
+
+.rule-heading-matches:not([hidden]) {
+  display: block;
+  color: var(--green);
+  margin-top: 4px;
+  font-weight: 500;
+}
+
+.rule-contents {
+  padding: 10px 14px;
+  margin: 0 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+}
+
+.rule-contents summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.rule-contents nav {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 5px 16px;
+  margin-top: 10px;
+}
+
+.rule-contents a {
+  color: var(--green);
+  font-size: 13px;
+}
+
+.rules-page .action-rules h2 {
+  font-size: 20px;
+  margin-top: 22px;
+}
+
+.rules-page .action-rules h3,
+.rules-page .action-rules h4 {
+  font-size: 16px;
+  margin: 16px 0 5px;
+}
+
+.rules-page .action-rules :target {
+  scroll-margin-top: 16px;
+  color: var(--green);
+}
+
+.rules-page .action-table th,
+.rules-page .action-table td {
+  white-space: normal;
+}
+
+.rule-action-icon {
+  color: var(--gold);
+  white-space: nowrap;
+}
+
+.rule-diagram {
+  margin: 16px 0;
+}
+
+.rule-diagram img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+.rule-diagram figcaption {
+  margin-top: 6px;
+  color: #b7c3b9;
+  font-size: 12px;
 }
 
 .action-icons::before {

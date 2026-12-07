@@ -1,3 +1,5 @@
+import { conditionBlockText, conditionSidebar, loadConditionData } from "./pf2e-condition-content.js";
+
 const search = document.querySelector("#rule-search");
 const category = document.querySelector("#rule-category");
 const results = document.querySelector("#rule-results");
@@ -25,7 +27,25 @@ function sourcePages(topic) {
 
 function appendRuns(node, runs) {
   for (const [text, bold, italic] of runs) {
-    let child = document.createTextNode(text);
+    let child = document.createDocumentFragment();
+    const icons = {
+      "one-action": ["◆›", "1 action"],
+      "two-actions": ["◆››", "2 actions"],
+      "three-actions": ["◆›››", "3 actions"],
+      reaction: ["↶", "Reaction"],
+      "free-action": ["◇", "Free action"],
+    };
+    for (const part of text.split(/(\[(?:one-action|two-actions|three-actions|free-action|reaction)\])/)) {
+      const icon = icons[part.slice(1, -1)];
+      if (part.startsWith("[") && icon) {
+        const symbol = element("span", icon[0], "rule-action-icon");
+        symbol.setAttribute("role", "img");
+        symbol.setAttribute("aria-label", icon[1]);
+        child.append(symbol);
+      } else {
+        child.append(part);
+      }
+    }
     if (italic) {
       const emphasis = element("em");
       emphasis.append(child);
@@ -42,6 +62,7 @@ function appendRuns(node, runs) {
 
 function blockText(block) {
   if (block.runs) return block.runs.map(([text]) => text).join("");
+  if (block.type === "condition-sidebar") return [block.title, ...block.blocks.map(conditionBlockText)].join(" ");
   if (block.type === "table") return [block.caption, ...block.headers, ...block.rows.flat()].join(" ");
   return [block.caption, block.alt].join(" ");
 }
@@ -55,8 +76,8 @@ function ruleEntry(topic) {
   title.append(metadata, matches);
   link.append(title, element("span", sourcePages(topic), "action-cost"));
 
-  const sections = topic.blocks.filter(block => block.type === "heading").map(block => ({
-    title: blockText(block),
+  const sections = topic.blocks.filter(block => block.type === "heading" || block.type === "condition-sidebar").map(block => ({
+    title: block.title ?? blockText(block),
     id: block.id,
   }));
   return {
@@ -135,6 +156,13 @@ function showTopic(topic) {
       continue;
     }
     list = null;
+    if (block.type === "condition-sidebar") {
+      article.append(conditionSidebar(block, 3));
+      const link = element("a", block.title);
+      link.href = `#${block.id}`;
+      navigation.append(link);
+      continue;
+    }
     if (block.type === "table" || block.type === "figure") {
       article.append(block.type === "table" ? ruleTable(block) : ruleFigure(block));
       continue;
@@ -155,9 +183,16 @@ function showTopic(topic) {
 }
 
 async function loadRules() {
-  const response = await fetch("./data/pf2e-rules.json");
+  const [response, { sidebars }] = await Promise.all([
+    fetch("./data/pf2e-rules.json"),
+    loadConditionData(),
+  ]);
   if (!response.ok) throw new Error(`Rule data request returned ${response.status}`);
   const topics = await response.json();
+  const effects = topics.find(topic => topic.blocks.some(block => block.id === "conditions"));
+  if (effects) {
+    effects.blocks.push(...sidebars.map(sidebar => ({ ...sidebar, type: "condition-sidebar" })));
+  }
   const requested = new URLSearchParams(location.search).get("rule");
   if (requested !== null) {
     showTopic(topics.find(topic => slug(topic.title) === requested));
@@ -172,7 +207,8 @@ async function loadRules() {
 
   function filter() {
     const terms = normalize(search.value).split(" ").filter(Boolean);
-    let count = 0;
+    const headingMatches = [];
+    const otherMatches = [];
     for (const entry of entries) {
       const matches = (!category.value || entry.topic.category === category.value)
         && terms.every(term => entry.text.includes(term));
@@ -183,8 +219,11 @@ async function loadRules() {
       entry.matches.hidden = !sections.length;
       entry.matches.textContent = sections.map(section => section.title).join(" · ");
       entry.link.href = sections.length ? `${entry.href}#${sections[0].id}` : entry.href;
-      count++;
+      const titleMatches = terms.length && terms.every(term => normalize(entry.topic.title).includes(term));
+      (sections.length || titleMatches ? headingMatches : otherMatches).push(entry.link);
     }
+    results.prepend(...headingMatches, ...otherMatches);
+    const count = headingMatches.length + otherMatches.length;
     status.textContent = count ? `${count} ${count === 1 ? "topic" : "topics"}` : "No rules match these filters.";
   }
 
