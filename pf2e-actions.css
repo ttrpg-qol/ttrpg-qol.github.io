@@ -1,0 +1,262 @@
+.actions-page main {
+  max-width: 860px;
+}
+
+.actions-page .eyebrow {
+  justify-content: flex-start;
+}
+
+.actions-browser {
+  margin-top: 36px;
+}
+
+.action-filters {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) repeat(2, minmax(135px, 22%));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.action-field {
+  display: grid;
+  gap: 7px;
+  color: #b7c3b9;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.action-filters[hidden] {
+  display: none;
+}
+
+.action-entry[hidden] {
+  display: none;
+}
+
+.action-filters input,
+.action-filters select {
+  width: 100%;
+  min-height: 46px;
+  border: 1px solid #344239;
+  border-radius: 7px;
+  padding: 8px 12px;
+  background: #18211c;
+  color: var(--text);
+  font: inherit;
+}
+
+.action-entry {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 15px;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.action-entry:hover {
+  background: #ffffff06;
+  border-color: #54654b;
+}
+
+.action-title {
+  display: block;
+  font-weight: 700;
+}
+
+.action-meta,
+.action-source {
+  display: block;
+  color: #a4b2a7;
+  font-size: 12px;
+}
+
+.action-meta {
+  margin-top: 4px;
+}
+
+.action-cost {
+  display: flex;
+  align-items: center;
+  flex: none;
+  gap: 7px;
+  color: var(--gold);
+  font-size: 12px;
+}
+
+.action-entry .action-cost::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border: solid var(--muted);
+  border-width: 0 1px 1px 0;
+  transform: rotate(-45deg);
+  margin: 0 2px 0 4px;
+}
+
+.action-icons {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.action-icons::before {
+  content: "";
+  width: 4px;
+  height: 4px;
+  background: currentColor;
+  transform: rotate(45deg);
+}
+
+.action-icons span {
+  width: 7px;
+  height: 7px;
+  border: solid currentColor;
+  border-width: 2px 2px 0 0;
+  transform: rotate(45deg);
+}
+
+.action-detail-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 16px;
+  margin-top: 12px;
+}
+
+.action-detail-meta .action-meta {
+  margin: 0;
+  font-size: 14px;
+}
+
+.action-rules {
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.action-rules p,
+.action-rules ul {
+  margin: 0 0 10px;
+}
+
+.action-rules h2 {
+  margin: 18px 0 6px;
+  font-size: 15px;
+}
+
+.action-example {
+  margin: 14px 0;
+  padding: 10px 12px;
+  border: 1px solid #665b41;
+  border-radius: 6px;
+  background: #23251c;
+}
+
+.action-example summary {
+  color: var(--gold);
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.action-example[open] summary {
+  margin-bottom: 10px;
+}
+
+.action-example > :last-child {
+  margin-bottom: 0;
+}
+
+.action-outcomes {
+  width: 100%;
+  margin: 14px 0;
+  border-collapse: collapse;
+}
+
+.action-outcomes caption {
+  margin-bottom: 5px;
+  text-align: left;
+  font-weight: 700;
+}
+
+.action-outcomes th,
+.action-outcomes td {
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.action-outcomes th {
+  width: 8.5rem;
+  background: var(--surface-2);
+}
+
+.action-outcomes td > :last-child {
+  margin-bottom: 0;
+}
+
+.action-traits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 12px;
+}
+
+.action-traits span {
+  padding: 1px 7px;
+  border: 1px solid #54654b;
+  border-radius: 4px;
+  color: var(--green);
+  font-size: 11px;
+  text-transform: capitalize;
+}
+
+.action-table {
+  overflow: auto;
+  margin: 12px 0;
+}
+
+.action-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.action-table caption {
+  text-align: left;
+  font-weight: 700;
+}
+
+.action-table th,
+.action-table td {
+  border-bottom: 1px solid var(--line);
+  padding: 5px 8px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.action-rules .action-source {
+  margin: 18px 0 0;
+}
+
+@media (max-width: 600px) {
+  .action-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .action-entry {
+    padding: 12px;
+  }
+
+  .action-outcomes th {
+    width: 27%;
+  }
+}

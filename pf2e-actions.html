@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101714" />
+    <title>Pathfinder 2 actions — Relic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="pf2e-actions.css" />
+    <script type="module" src="pf2e-actions.js"></script>
+  </head>
+  <body class="actions-page">
+    <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Relic home"><span class="brand-mark">✳</span><span>relic<span class="brand-period">.</span></span></a>
+      <nav class="system-nav" aria-label="Pathfinder compendiums">
+        <a href="pf2e.html">Items</a><a href="pf2e-actions.html" aria-current="page">Actions</a>
+      </nav>
+    </header>
+    <main>
+      <p class="eyebrow"><span></span> PLAYER CORE · CHAPTER 4</p>
+      <h1 id="action-heading">Pathfinder 2 <em>actions</em></h1>
+      <section class="actions-browser" aria-label="Skill actions">
+        <div class="action-filters">
+          <div class="action-field">
+            <label for="action-search">Search actions</label>
+            <input id="action-search" type="search" placeholder="Search names, traits, or rules…" autocomplete="off" disabled />
+          </div>
+          <div class="action-field">
+            <label for="action-skill">Skill</label>
+            <select id="action-skill" disabled><option value="">All skills</option></select>
+          </div>
+          <div class="action-field">
+            <label for="action-proficiency">Proficiency</label>
+            <select id="action-proficiency" disabled>
+              <option value="">Any proficiency</option>
+              <option value="trained">Trained</option>
+              <option value="untrained">Untrained</option>
+            </select>
+          </div>
+        </div>
+        <p id="action-status" class="result-count" role="status">Loading actions…</p>
+        <div id="action-results"></div>
+      </section>
+    </main>
+  </body>
+</html>
