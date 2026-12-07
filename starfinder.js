@@ -564,7 +564,7 @@ try {
  [creatures,rules,spells,classes,creatureOverrides,abilityReferenceExtras] = await Promise.all([fetch("data/starfinder-bestiary.json").then(r=>r.json()),fetch("data/starfinder-universal-rules.json").then(r=>r.json()),fetch("data/starfinder-spells.json").then(r=>r.json()),fetch("data/starfinder-classes.json").then(r=>r.json()),fetch("data/starfinder-creature-overrides.json").then(r=>r.json()),fetch("data/starfinder-ability-reference-extras.json").then(r=>r.json())]);
  indexReferences();
  indexAbilityReferenceText();
- const types=[...new Set(creatures.map(c=>cleanType(c.type)).filter(Boolean))].sort((a,b)=>a.localeCompare(b));
+ const types=[...new Set(creatures.map(c=>cleanType(c.type)).filter(type => type && type !== "See stat block" && !/^Starship /i.test(type)))].sort((a,b)=>a.localeCompare(b));
  for(const type of types){const o=document.createElement("option");o.value=type;o.textContent=type;typeFilter.append(o);}
  render();
  showCurrentRoute();

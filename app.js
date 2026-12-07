@@ -57,7 +57,10 @@ function render() {
   const visibleItems = selectedRarities.size
     ? matchingItems.filter((item) => selectedRarities.has(getItemRarity(item)))
     : matchingItems;
-  resultCount.textContent = visibleItems.length.toLocaleString();
+  resultCount.textContent = canBrowse ? visibleItems.length.toLocaleString() : "Start searching";
+  document.querySelector("#result-suffix").hidden = !canBrowse;
+  clearSources.hidden = selectedSources.size === 0;
+  clearRarities.hidden = selectedRarities.size === 0;
   caption.textContent = canBrowse ? "FILTERED ITEMS" : "ADD A FILTER TO BEGIN";
   grid.replaceChildren(...visibleItems.map((item, index) => {
     const card = document.createElement("a");
@@ -91,7 +94,7 @@ function render() {
     return card;
   }));
   emptyState.hidden = visibleItems.length > 0;
-  emptyState.querySelector("h3").textContent = canBrowse ? "No artifacts found" : "Your collection is ready";
+  emptyState.querySelector("h3").textContent = canBrowse ? "No artifacts found" : "Start searching";
   emptyState.querySelector("p").textContent = canBrowse
     ? "Try another name or a shorter search."
     : "Select a source or enter at least 3 characters to browse items.";
@@ -200,7 +203,7 @@ function appendEntry(parent, entry) {
 function openItem(item) {
   dialogTitle.textContent = item.name || "Unnamed item";
   dialogMeta.replaceChildren();
-  for (const value of [getItemRarity(item), item.source ? getSourceLabel(item.source) : null, getItemKind(item), isPf2e && item.level != null ? `Level ${item.level}` : null, isPf2e && item.bulk ? `Bulk ${item.bulk}` : null, item.weight ? `${item.weight} lb.` : null, item.reqAttune ? `Attunement: ${item.reqAttune === true ? "required" : item.reqAttune}` : null].filter(Boolean)) {
+  for (const value of [getItemRarity(item) === "Unspecified" ? null : getItemRarity(item), item.source ? getSourceLabel(item.source) : null, getItemKind(item), isPf2e && item.level != null ? `Level ${item.level}` : null, isPf2e && item.bulk ? `Bulk ${item.bulk}` : null, item.weight ? `${item.weight} lb.` : null, item.reqAttune ? `Attunement: ${item.reqAttune === true ? "required" : item.reqAttune}` : null].filter(Boolean)) {
     const chip = document.createElement("span");
     chip.className = "detail-chip";
     chip.textContent = String(value).toUpperCase();

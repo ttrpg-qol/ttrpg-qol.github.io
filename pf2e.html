@@ -17,7 +17,7 @@
     <header class="topbar">
       <a class="brand" href="index.html" aria-label="Relic home"><span class="brand-mark">✳</span><span>relic<span class="brand-period">.</span></span></a>
       <div class="topbar-note"><span class="status-dot"></span> THE FIELD GUIDE <span class="note-divider">/</span> PF2E ITEMS</div>
-      <nav class="system-nav" aria-label="Switch compendium"><a href="dnd.html">D&amp;D 5e</a><a href="pf2e.html" aria-current="page">Pathfinder 2e</a><a href="pf2e-actions.html">Actions</a><a href="pf2e-rules.html">Rules</a><a href="character.html" data-feature-flag="characterSheet" hidden>Character sheet</a></nav>
+      <nav class="system-nav" aria-label="Switch compendium"><a href="dnd.html">D&amp;D 5e</a><a href="pf2e.html" aria-current="page">Pathfinder 2e</a><a href="pf2e-actions.html">Actions</a><a href="pf2e-rules.html">Rules</a><a href="pf2e-conditions.html">Conditions</a><a href="starfinder.html">Starfinder 1E</a><a href="character.html" data-feature-flag="characterSheet" hidden>Character sheet</a></nav>
       <script>
         if (window.RELIC_FEATURE_FLAGS?.characterSheet) {
           document.querySelector('[data-feature-flag="characterSheet"]')?.removeAttribute("hidden");
@@ -28,20 +28,21 @@
     <main>
       <section class="intro">
         <p class="eyebrow"><span></span> YOUR NEXT GREAT FIND</p>
-        <h1>Every legend<br />starts with <em>an item.</em></h1>
+        <h1>Every legend <br />starts with <em>an item.</em></h1>
         <p class="intro-copy">A field guide to the curious, the powerful, and the<br class="desktop-break" /> almost certainly cursed.</p>
       </section>
 
       <section class="browser" aria-label="Item browser">
         <div class="browser-heading">
           <div><p class="section-kicker">THE COLLECTION</p><h2>Find your artifact</h2></div>
-          <div class="result-count" aria-live="polite"><strong id="result-count">—</strong><span> items</span></div>
+          <div class="result-count" aria-live="polite"><strong id="result-count">—</strong><span id="result-suffix"> items</span></div>
         </div>
         <label class="search-box" for="search-input">
           <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
-          <input id="search-input" type="search" placeholder="Search by item name…" autocomplete="off" />
+          <input id="search-input" type="search" placeholder="Search by item name…" aria-describedby="search-hint" autocomplete="off" />
           <kbd>/</kbd>
         </label>
+        <p id="search-hint" class="search-hint">Enter at least 3 characters, or choose a source or rarity.</p>
         <div class="filter-row rarity-filter-row">
           <span class="filter-label">RARITY</span>
           <div class="source-picker rarity-picker">
@@ -64,7 +65,7 @@
             </div>
             <button id="clear-sources" class="clear-sources" type="button">Clear</button>
           </div>
-          <span class="filter-hint">Select one or more source codes</span>
+          <span class="filter-hint">Select one or more books</span>
         </div>
         <div class="list-toolbar"><span id="list-caption">ALL ITEMS</span><span>NAME <span class="sort-arrow" aria-label="ascending">↑</span></span></div>
         <div id="items-grid" class="items-grid" aria-live="polite"></div>

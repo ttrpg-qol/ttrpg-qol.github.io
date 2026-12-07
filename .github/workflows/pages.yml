@@ -24,7 +24,7 @@ jobs:
       - name: Prepare static site
         run: |
           mkdir _site
-          cp index.html dnd.html pf2e.html starfinder.html app.js item-filter.js item-editions.js source-names.js styles.css starfinder.js starfinder.css _site/
+          cp index.html dnd.html pf2e.html starfinder.html app.js feature-flags.js item-filter.js item-editions.js source-names.js styles.css starfinder.js starfinder.css _site/
           cp pf2e-actions.html pf2e-actions.js pf2e-actions.css pf2e-rules.html pf2e-rules.js _site/
           cp pf2e-conditions.html pf2e-conditions.js pf2e-condition-content.js _site/
           cp -R data _site/data
