@@ -1,0 +1,522 @@
+[
+  {
+    "name": "Clockwork Predator",
+    "family": "Clockwork Predator",
+    "cr": "7",
+    "xp": 3200,
+    "type": "Medium construct (technological)",
+    "page": 56,
+    "source": "Drift Hackers: Clockwork Demons",
+    "core": "N Medium construct (technological)\nInit +8; Senses blindsense (scent) 60 ft., darkvision 60 ft., \nlow-light vision; Perception +14\nDEFENSE     HP 105\nEAC 19; KAC 21\nFort +7; Ref +7; Will +4\nDR 5/adamantine;  Immunities construct immunities\nWeaknesses  precision machinery, vulnerable to sonic\nOFFENSE\nSpeed 40 ft.\nMelee bite +18 (2d8+12 P) or\nclaw +18 (1d8+12 S)\nMultiattack  bite +12 (2d8+12 P), 2 claws +12 (1d8+12 S)\nOffensive Abilities  pounce\nSTATISTICS\nStr +5; Dex +4; Con —; Int —; Wis +2; Cha +0\nSkills Athletics +19, Intimidate +14, Stealth +14, Survival +14\nOther Abilities  mindless, unliving\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or pack (3–7)",
+    "abilities": [
+      {
+        "name": "Precision Machinery (Ex)",
+        "text": "The machinery of a clockwork \npredator is powerful but more delicate than standard \ntechnological constructs. Vibrations and jarring hits might \nknock gears out of position. If a clockwork predator takes \na critical hit or receives at least 30 sonic damage in a \nsingle hit, it can’t multiattack on its next turn and gains \nthe off-target condition until the end of its next turn.\nA clockwork predator is an automaton modeled after a live \nanimal that hunts and kills in the wild. A clockwork predator’s \nrudimentary programming allows it to mimic that type of \ncreature’s behavior, which it does with great success. This \nconstruct is usually installed as a guardian of the clockwork \nengineer’s (or their client’s) property, especially large, \nsprawling estates where the clockwork predator can establish \nits territory. When a clockwork predator catches the scent \nof prey (any creature in its territory that doesn’t provide an \nimmediate threat), it tracks that prey relentlessly. When it \nfinds its quarry, it then pounces with great speed and force, \ntrying to bite and tear the victim to pieces."
+      }
+    ],
+    "lore": "Explorers have returned from journeys to faraway planets \nwith tales of vast clockwork forests and jungles inhabited \nsolely by clockwork creatures. How these ecosystems \nwere created and are sustained is unknown, though \nmany suspect magical influences. Starfinder agents \nbelieve that such clockwork habitats result from prior \nseeding, probably from a self-aware “clockwork core” \nresponsible for terraforming vast regions of suitable \nplanets. Other scholars believe that such clockwork \ndomains are magical in nature, created entirely by \nthe minds of unhinged spellcasters.\nThe Veskarium regularly procures clockwork \npredators that take the form of the defrexes native \nto Vesk-2 ( Alien Archive 3  page 12). Officers acquiring \nsuch clockwork constructs employ them as guardians \nfor stations and outposts far removed from the greater \nVeskarium as a reminder of their homeland.",
+    "artwork": "data/starfinder-art/drift-hackers/clockwork-predator.webp"
+  },
+  {
+    "name": "Clockwork Swarm",
+    "family": "Clockwork Swarm",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Fine construct (swarm)",
+    "page": 57,
+    "source": "Drift Hackers: Clockwork Demons",
+    "core": "N Fine construct (swarm)\nInit +6; Senses darkvision 60 ft., low-light vision; \nPerception +16\nDEFENSE     HP 125\nEAC 20; KAC 22\nFort +8; Ref +8; Will +5\nDefensive Abilities  swarm defenses; Immunities construct \nimmunities, swarm immunities\nWeaknesses  vulnerable to sonic\nOFFENSE\nSpeed 30 ft.\nMelee swarm attack (3d4+8 S)\nSpace 10 ft.; Reach 10 ft.\nOffensive Abilities  coordinated trip, distraction (DC 16), \nswarm the fallen (+8)\nSTATISTICS\nStr +0; Dex +6; Con —; Int —; Wis +4; Cha +0\nSkills Athletics +16, Acrobatics +21, Stealth +16\nOther Abilities  mindless, unliving\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or infestation (3–8)",
+    "abilities": [
+      {
+        "name": "Coordinated Trip (Ex)",
+        "text": "As a standard action, the majority of \nthe components of the clockwork swarm shifts to focus \non a single target that’s completely in the swarm’s space \nand attempts a trip combat maneuver with a total bonus \nof +20."
+      },
+      {
+        "name": "Swarm the Fallen (Ex)",
+        "text": "A creature that’s prone and \ncompletely in the clockwork swarm’s space at the end of \nthe swarm’s turn takes an additional 8 points of damage \nfrom the swarm’s swarm attack."
+      }
+    ],
+    "lore": "Clockwork artificers often test \ntheir skills by seeing how small \nthey can make functioning constructs. It \ntakes precision, a steady hand, and years of \nexperience to craft a working clockwork \nno bigger than an insect. Often these \nautomata are lone curiosities \ngracing a clockwork engineer’s \nworkshop, but sometimes, an \nartisan will build hundreds and \nhundreds of them, linking their \nprogramming together to act as \na coordinated swarm. These \nclockwork swarms can \nprove quite dangerous, \nusually instructed to do \nnothing more than to maim and kill.\nWhile clockwork swarms are rare presently, a few \ncivilizations tell stories of multiple clockwork swarms capable \nof razing entire cities as well as repairing their damaged \nnumbers and even constructing new components out of \nscrap. These tales have yet to be confirmed, though explorers \nstill search for the mythical ruins mentioned.\nOne edition of the Starfinder Chronicles  from over a \ncentury ago posits a connection between clockwork swarms, \nclockwork predators, and several other clockwork constructs \nthat exist. Beyond just their physical appearances and \ncomposition, it would seem the clockwork swarms might be \na type of builder organism in a larger hierarchy of clockwork \ncreatures. The goals of such constructs remain unknown, and \nmodern clockwork creatures remain mindless, following only \npre-programmed routines.",
+    "artwork": "data/starfinder-art/drift-hackers/clockwork-swarm.webp"
+  },
+  {
+    "name": "Data-Corrupted Sro",
+    "family": "Data-Corrupted Sro",
+    "cr": "9",
+    "xp": 6400,
+    "type": "Medium construct (technological)",
+    "page": 58,
+    "source": "Drift Hackers: Clockwork Demons",
+    "core": "CN Medium construct (technological)\nInit +4; Senses darkvision 60 ft.; Perception +22\nDEFENSE     HP 135\nEAC 22; KAC 23\nFort +6; Ref +6; Will +10; +4 vs. effects that target only \nhumanoids\nDefensive Abilities  firewall, robotic ( Starfinder Pact Worlds  \n213)\nOFFENSE\nSpeed 30 ft.\nMelee claw +18 (3d4+15 S plus corrupting virus [DC 18])\nRanged corona optical laser +20 (2d6+9 F; critical burn 1d6)\nSTATISTICS\nStr +6; Dex +4; Con +2; Int +3; Wis +0; Cha +0\nSkills Athletics +22, Bluff +17, Computers +22, Stealth +17\nLanguages  Common\nOther Abilities  healing circuit ( Pact Worlds 213)\nAugmentations  corona optical laser  AR\nECOLOGY\nEnvironment any urban\nOrganization solitary or cache (3–4)",
+    "abilities": [
+      {
+        "name": "Corrupting Virus (Ex)",
+        "text": "A data-corrupted creature is capable \nof infecting certain victims with a self-replicating virus \nthat gradually alters their minds. When a data-corrupted \ncreature deals damage with their claw attack to a non-\nmindless technological construct or a living creature \nwith the android subtype, the target must succeed at \na DC 18 Will saving throw or be infected with the data \ninfection curse (see below)."
+      },
+      {
+        "name": "Firewall (Su)",
+        "text": "As a reaction to being targeted by an attack \nthat targets EAC, a data-corrupted creature can create \na temporary shield of corrupted data that grants a +2 \nbonus to EAC against that attack."
+      },
+      {
+        "name": "Data Infection",
+        "text": "Type curse; Save Will DC 18 \nTrack physical disease (special); Frequency 1/day \nEffect At the weakened state, the victim is only sickened. \nAt the impaired state, the victim isn’t exhausted and \nmust attempt a Will save instead of a Fortitude save. A \nvictim who dies from the curse rises as a data-corrupted \ncreature 2d6 hours later.\nCure 2 consecutive saves\nSpecial The effects of this curse can affect constructs."
+      }
+    ],
+    "lore": "Several decades ago, an unknown hacker released the \nMalwarewolf virus into the Pact Worlds’ infospheres. The \nvirus inflicted a disease-like curse on all robotic life-forms, \nfrom anacites to androids to SROs. It slowly corrupted souls \nand internal programming until the targets became mindless \nbrutes. Their body language became threatening, their visual \nsensors glowed with malevolence, and sharpened metallic \nclaws emerged from their manipulators.",
+    "artwork": "data/starfinder-art/drift-hackers/data-corrupted-sro.webp"
+  },
+  {
+    "name": "Mewclock",
+    "family": "Mewclock",
+    "cr": "3",
+    "xp": 800,
+    "type": "Tiny construct (magical, technological)",
+    "page": 59,
+    "source": "Drift Hackers: Clockwork Demons",
+    "core": "N Tiny construct (magical, technological)\nInit +4; Senses darkvision 60 ft., low-light vision; \nPerception +8\nDEFENSE  HP 32\nEAC 13; KAC 14\nFort +0; Ref +4; Will +0\nDefensive Abilities  construct immunities\nWeaknesses  vulnerable to sonic\nOFFENSE\nSpeed 30 ft., climb 20 ft.\nMelee claws +6 (1d4+4 S)\nSpace 2-1/2 ft.; Reach 0 ft.\nOffensive Abilities pack distraction\nSpell-Like Abilities (CL 3rd)\n1/day—charm person (DC 16), wisp ally\nAt will—hazard COM (electricity only, DC 15), token spell\nSTATISTICS\nStr +1; Dex +4; Con —; Int –4; Wis +0; Cha +2\nSkills Athletics +8 (+16 to climb), Bluff +8, Stealth +13\nOther Abilities  unliving\nECOLOGY\nEnvironment any urban\nOrganization solitary or college (4–7)",
+    "abilities": [
+      {
+        "name": "Pack Distraction (Ex)",
+        "text": "When a mewclock starts its turn \nadjacent to a creature that’s adjacent to at least one \nother mewclock, as a full action, it can enter that \ncreature’s square, make a single melee attack, and \nthen return to its original position. \nThis movement doesn’t provoke \nattacks of opportunity."
+      }
+    ],
+    "lore": "A mewclock is a clockwork automaton \nimbued with a magical spark of \nsentience that gives it an animal-like \nlevel of intelligence. Designed to look \nlike tiny, adorable felines, mewclocks \nare often mistaken for simple toys. \nHowever, like any stray animal, a mewclock \nfound in the wild (usually in abandoned \nurban buildings in areas where clockwork \nengineering is prevalent) is slow to trust \na creature it doesn’t know. Attempting to \nsnatch up and take a mewclock home often \nresults in receiving a jolt of electricity or some \nslashed skin. However, once a feral mewclock \nis domesticated, it can become an affectionate \ncompanion. In certain civilizations where clockwork \nis the prevalent form of technology, mewclocks are \nconstructed and sold as pets.",
+    "artwork": "data/starfinder-art/drift-hackers/mewclock.webp"
+  },
+  {
+    "name": "Razordoll",
+    "family": "Razordoll",
+    "cr": "7",
+    "xp": 3200,
+    "type": "Medium undead (android)",
+    "page": 60,
+    "source": "Drift Hackers: Clockwork Demons",
+    "core": "CE Medium undead (android)\nInit +5; Senses darkvision 60 ft.; Perception +14\nDEFENSE HP 105\nEAC 19; KAC 21\nFort +9; Ref +9; Will +8\nDefensive Abilities  ferocity, integrated weapons; \nImmunities undead immunities\nOFFENSE\nSpeed 30 ft.\nMelee integrated limb blade +17 (2d8+11 S; critical bleed 1d6)\nOffensive Abilities slashing steps\nSTATISTICS\nStr +4; Dex +5; Con —; Int +2; Wis +0; Cha +0\nSkills Acrobatics +14, Athletics +14, Stealth +19\nLanguages Common (can’t speak)\nOther Abilities  unliving\nECOLOGY\nEnvironment any urban\nOrganization solitary, pair, or hunting party (3–5)",
+    "abilities": [
+      {
+        "name": "Slashing Steps (Ex)",
+        "text": "When a razordoll makes a full attack, it \ncan move up to 15 feet between attacks as long as this \nmovement places it within melee range of another target. \nThe razordoll gains a +4 bonus to its Armor Class against \nattacks of opportunity it provokes from this movement."
+      }
+    ],
+    "lore": "Razordolls tragically arise when misguided necromancers \nattempt to raise mutilated android corpses after replacing \ntheir missing parts with plastic and metal scraps. These \nnearly mindless abominations lose the ability to speak and all \nmemories of their lives. In a state of constant pain, razordolls \nlash out in fury against the living with the crude blades jutting \nfrom their limbs. Despite their twisted appearances, razordolls \nare nimbler than they might seem, and they often move from \ntarget to target in combat with surprising fluidity. Silent, \nbroken, and hateful, they’re terrifying foes.\nSome believe the process for creating a razordoll was \naccidentally discovered during the Gap, when a heartbroken \nmedic who lost their android partner in a terrible explosion \nturned to the necromantic arts. The unfortunate medic was \nslain instantly by their newly risen creation, who went on \nto kill dozens more before being put down by a brigade of \nStewards. Of course, this tale can’t be verified, but it has given \nrise to Razordolls Resurrection , a popular series of horror \nholovids that released its thirteenth installment last year and \nis set to become a Pact Worlds top seller yet again.\nOne notable razordoll operates in the Spike district of \nAbsalom Station. Known as Crimson Kiss, this jawless android \ncorpse speaks only through a series of rhythmic blinks with \nits black and red eyes. Crimson Kiss has murdered at least a \ndozen gang members in the Spike, and its motivations remain \nunknown, save that it collects a left arm from every victim.",
+    "artwork": "data/starfinder-art/drift-hackers/razordoll.webp"
+  },
+  {
+    "name": "Reflection",
+    "family": "Reflection",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Medium outsider (elemental, extraplanar, water)",
+    "page": 61,
+    "source": "Drift Hackers: Clockwork Demons",
+    "core": "N Medium outsider (elemental, extraplanar, water)\nInit +2; Senses darkvision 60 ft.; Perception +16\nDEFENSE HP 115\nEAC 20; KAC 21\nFort +9; Ref +7; Will +11\nDefensive Abilities  absorb energy (diffuse phase only); \nImmunities elemental immunities\nOFFENSE\nSpeed 20 ft., swim 80 ft.\nMelee slam +18 (1d12+12 B)\nRanged hard-water ray +16 (2d6+8 B; critical knockdown)\nOffensive Abilities  redirect energy (specular phase only)\nSTATISTICS\nStr +4; Dex +2; Con +6; Int +0; Wis +2; Cha +0\nSkills Athletics +21 (+29 to swim), Intimidate +16, Mysticism \n+21, Stealth +16, Survival +21\nLanguages  Aquan, Common\nOther Abilities  phase shift\nECOLOGY\nEnvironment any aquatic\nOrganization solitary or pair",
+    "abilities": [
+      {
+        "name": "Absorb Energy (Su)",
+        "text": "When in diffuse phase, a reflection can \nabsorb some of the kinetic energy from melee strikes \nagainst it. As a reaction when hit with a melee attack \nthat deals bludgeoning, piercing, or slashing damage, the \nreflection regains one-quarter of the damage dealt as \ntemporary Hit Points."
+      },
+      {
+        "name": "Hard-Water Ray (Su)",
+        "text": "As a ranged attack, a reflection can \nshoot a ray of pummeling water with a range increment \nof 30 feet. This attack can’t be disarmed and knocks \nthe target prone on a critical hit."
+      },
+      {
+        "name": "Phase Shift (Su)",
+        "text": "As a swift \naction, a reflection can alter \nits watery surface to either \nabsorb or reflect energy, \nentering either diffuse \nphase or specular phase \nor switching from one \nphase to another. The \nreflection remains in \nthe chosen phase until it \nchooses the other phase \nas a swift action or is \nreduced to 0 Hit Points. \nIn addition, a reflection \ncan choose a phase when \nit rolls initiative at the start \nof combat."
+      },
+      {
+        "name": "Redirect Energy (Su)",
+        "text": "When in specular phase, a \nreflection’s mirror-like surface can deflect ranged energy \nattacks. As a reaction when hit with a ranged attack \nthat deals acid, cold, electricity, fire, or sonic damage, \nthe reflection can reduce the amount of energy damage \nit takes by half and reflect the remaining damage to a \ntarget within 20 feet. To do so, the reflection makes a \nranged attack with a total bonus of +16. On a hit, the \ntarget takes the remaining damage. On a miss, no one \ntakes the remaining damage."
+      }
+    ],
+    "lore": "On the rare occasion when a water elemental manifests on \nthe Material Plane in a place of great emotional turmoil or \nnear an area where the barrier between the Material Plane \nand the Ethereal Plane is thin, the outsider can take on an \necho of mortal consciousness, becoming a creature known \nas a reflection. A reflection takes on an ambiguous humanoid \nshape, and though it’s still composed entirely of elemental \nwater, a reflection can be differentiated from a normal \nelemental by the glistening mirror-like sheen of its surface.\nA reflection’s mind is in a state of continual flux as it tries to \nreconcile the imbued fragment of mortal consciousness with \nits elemental nature. One minute, it might act and speak as a \ndenizen of the Material Plane; the next, it might dissolve into \nthe fury of a stormy ocean.",
+    "artwork": "data/starfinder-art/drift-hackers/reflection.webp"
+  },
+  {
+    "name": "Alkainan",
+    "family": "Alkainan",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Medium humanoid (alkainan)",
+    "page": 56,
+    "source": "Drift Hackers: A Light in the Dark",
+    "core": "N Medium humanoid (alkainan)\nInit +7; Senses low-light vision; Perception +11\nDEFENSE HP 70\nEAC 17; KAC 20 \nFort +7; Ref +5; Will +6 \nOFFENSE\nSpeed 30 ft. (20 ft. in armor)\nMelee unarmed strike +14 (1d3+12 S; critical wound [DC 13])\nRanged advanced rail gun +11 (1d10+5 P) or \nshock grenade II +11 (explode [15 ft., 1d12 E, DC 13]) \nOffensive Abilities coordinated shot COM, fighting styles \n(squad COM), quick backup COM, unarmed mauler AR\nSTATISTICS\nStr +5; Dex +3; Con +2; Int +1; Wis –1; Cha +0\nSkills Athletics +16, Engineering +11, Survival +11\nFeats Coordinated Shot\nLanguages  Alkainish, Vesk\nOther Abilities metallic bloodline (ferrous)\nGear enforcer armor I AR, advanced rail gun AR with 15 \nrounds, shock grenades II (2) \nECOLOGY\nEnvironment any (Volunisp)\nOrganization solitary, pair, or community (12–48 with 2–4 \nleaders)",
+    "abilities": [],
+    "lore": "Alkainans are badger-like humanoids with metallic fur who \nhave recently taken up residence on the arboreal planet of \nVolunisp in Near Space, somewhat near the Veskarium. \nAlkainan mythology speaks of their home world, a realm of \nnaturally occurring metallic spires somewhere in the Vast, \nand how they fled a “great evil” that none can specify. \nCurrent alkainan society consists of three castes: the \nbyggja, custodians of the Volunisp settlements; the leita, \nwho take to the stars to meet and trade with other species; \nand the matriarchs, female alkainan leaders and ministers of \nmarriage and other spiritual matters. While most matriarchs \nremain on Volunisp, a few travel with leita on their \nchrome-plated starships. \nPart of an alkainan’s physiology depends on the types of \nmetals consumed by their ancestors on their home world, \ngranting unusual coloring to their fur and unique defenses."
+  },
+  {
+    "name": "Anacite Quantifier",
+    "family": "Anacite Quantifier",
+    "cr": "6",
+    "xp": 2400,
+    "type": "Large construct (technological)",
+    "page": 57,
+    "source": "Drift Hackers: A Light in the Dark",
+    "core": "LN Large construct (technological)\nInit +2; Senses darkvision 60 ft., low-light vision; \nPerception +18\nDEFENSE HP 80\nEAC 18; KAC 19\nFort +3; Ref +3; Will +7\nImmunities construct immunities\nWeaknesses  light dependency\nOFFENSE\nSpeed 40 ft., climb 30 ft.\nMelee pincer +13 (1d4+8 P) or \nslam +13 (1d6+8 B; critical push AR [5 ft.])\nMultiattack  3 pincers +7 (1d4+8 P)\nRanged precision laser +15 (1d6+6 F; critical burn 1d4)\nSpace 10 ft.; Reach 10 ft.\nOffensive Abilities assess variable\nSTATISTICS\nStr +2; Dex +2; Con —; Int +5; Wis +3; Cha +1\nSkills Computers +18, Culture +13, Engineering +13, Life \nScience +13, Physical Science +18, Sense Motive +18\nLanguages  Common, up to 5 others; shortwave 100 ft.\nOther Abilities  calculate outcome, unliving\nECOLOGY\nEnvironment any (Aballon)\nOrganization solitary, pair, or sum (3–9)",
+    "abilities": [
+      {
+        "name": "Assess Variable (Ex)",
+        "text": "As a move action, an anacite \nquantifier can assess a target within 60 feet that it \ncan see. The quantifier gains a +1 circumstance bonus \nto attack rolls against the assessed target and a +2 \ncircumstance bonus to EAC and KAC against the \nassessed target. The quantifier can have only one \nassessed target at a time."
+      },
+      {
+        "name": "Calculate Outcome (Ex)",
+        "text": "An anacite quantifier \nconstantly calculates the most efficient \ncourse of action, considering countless \nvariables. A quantifier can take 10 on any \nskill check, even during combat or if stress \nor distractions would normally prevent it from \ndoing so. In addition, once per day, a quantifier can \nreroll a failed ability check, attack roll, or \nsaving throw."
+      },
+      {
+        "name": "Light Dependency (Ex)",
+        "text": "An anacite \nquantifier can acquire power from \ndim or brighter light, and it can \nstore power generated in this \nway. The anacite \ncan operate in \ndarkness for 2 \nhours. After this time, \nthe anacite gains the sickened condition until it returns to \nan area of dim or brighter light."
+      },
+      {
+        "name": "Precision Laser (Ex)",
+        "text": "An anacite quantifier’s precision laser \nhas a range increment of 90 feet."
+      },
+      {
+        "name": "Shortwave (Ex)",
+        "text": "An anacite can communicate wirelessly. \nThis acts as telepathy, but only with other creatures with \nthis ability or constructs with the technological subtype."
+      }
+    ],
+    "lore": "Anacite quantifiers are the assessors of Aballon. They quantify \nthe odds of success and try to determine all potential outcomes, \nconstantly estimating potential risk, reward, and payofffor \nmyriad situations, from the viability of a new technology or \npolicy to the financial success of stocks. Incredibly intelligent \nand quick thinkers, quantifiers perform advanced mathematical \ncalculations and statistical analyses in fractions of a second. \nThey use these calculations and assessments to determine \npotential outcomes in the physical world, digital spaces, \ncultural paradigms, and biological behavior.\nQuantifiers are similar in shape to a praying mantis, with \nan enlarged cranial cavity and four dexterous pincers. The \nmajority of them work in governance, determining the \npotential outcomes of proposals and policies, but others \nguide planetary economics and investments or even serve \nas bookies."
+  },
+  {
+    "name": "Driftspun",
+    "family": "Driftspun",
+    "cr": "9",
+    "xp": 6400,
+    "type": "Huge outsider (extraplanar)",
+    "page": 58,
+    "source": "Drift Hackers: A Light in the Dark",
+    "core": "N Huge outsider (extraplanar)\nInit +4; Senses blindsense (thought) 30 ft., darkvision \n60 ft.; Perception +17\nAura settingscape (30 ft., Will DC 18)\nDEFENSE HP 120\nEAC 21; KAC 22\nFort +10; Ref +8; Will +12; –4 against mind-affecting effects\nDefensive Abilities  void adaptation; DR 10/—\nWeaknesses  conflicting accounts\nOFFENSE\nSpeed 30 ft., fly 30 ft. (Su, perfect)\nMelee slam +18 (3d4+15 B)\nSpace 15 ft.; Reach 15 ft.\nOffensive Abilities plot twist (DC 18)\nSpell-Like Abilities  (CL 9th)\n1/day—displacement, holographic image (3rd level, DC 20)\n3/day—fog cloud, invisibility, mind thrust (2nd level, DC \n19), mirror image\nAt will—detect thoughts  (DC 18), mind thrust (1st level, \nDC 18)\nSTATISTICS\nStr +6; Dex +4; Con +3; Int –3; Wis +1; Cha +3\nSkills Acrobatics +17 (+23 to fly), Athletics +22, Culture +17, \nIntimidate +17, Piloting +17, Stealth +17\nLanguages  truespeech; telepathy 100 ft.\nOther Abilities  spaceflight\nECOLOGY\nEnvironment the Drift\nOrganization solitary, pair, or anthology (3–6)",
+    "abilities": [
+      {
+        "name": "Conflicting Accounts (Ex)",
+        "text": "As a creature formed mainly from \nthoughts and stories, a driftspun is susceptible to psychic \nenergy. It takes a –4 penalty to saves against mind-affecting \nspells and abilities, and when it fails a save against such an \neffect, it loses its damage reduction for 1 round."
+      },
+      {
+        "name": "Plot Twist (Su)",
+        "text": "As a swift action, a driftspun can manipulate \nits surroundings to confound and hinder opponents. All \ncreatures except for the driftspun in the driftspun’s aura \nmust succeed a DC 18 Fortitude save or suffer one of the \nfollowing effects (chosen by the driftspun) for 1d4 rounds \n(or 1 round if they disbelieved the settingscape).\nQuake: The affected creature treats the area of the \ndriftspun’s settingscape as difficult terrain.\nRipple: The affected creature is flat-footed.\nShift: The affected creature is off-target."
+      },
+      {
+        "name": "Settingscape (Su)",
+        "text": "A driftspun surrounds itself with a \npsychic aura with the effects of a constant holographic \nterrain spell (CL 9th), changing the appearance of the \nenvironment and any items and structures within 30 \nfeet to match the story that manifested the driftspun. \nCreatures that succeed at a DC 18 Will save to disbelieve \nthis holographic terrain  are immune to this driftspun’s \naura for 24 hours."
+      }
+    ],
+    "lore": "Scholars believe the first driftspun was created when the Drift \nabsorbed a part of the Akashic Record, manifesting an entity \nthat conformed to a story. Since then, the resulting psychic \nradiation has spread throughout the Drift. Occasionally, \ntravelers through the hyperspace plane find that the weight \nof the stories they tell each other on the long journeys interact \nwith this energy to form a driftspun.\nEach driftspun has a different appearance, based on \nthe story that manifested it. Some are shapeless clouds \nof darkness, others larger-than-life humanoids, and a few \neven resemble well-known threats within the Drift. As \nsuch, a particular driftspun might deal a different type of \ndamage with its attacks or affect foes differently with its \nplot twist ability."
+  },
+  {
+    "name": "Kathum",
+    "family": "Kathum",
+    "cr": "2",
+    "xp": 600,
+    "type": "Large animal",
+    "page": 59,
+    "source": "Drift Hackers: A Light in the Dark",
+    "core": "N Large animal\nInit +2; Senses low-light vision; Perception +7\nDEFENSE HP 25\nEAC 13; KAC 15\nFort +6; Ref +6; Will +1 \nOFFENSE \nSpeed 40 ft., spider climb\nMelee slam +10 (1d6+5 B)\nSpace 10 ft.; Reach 10 ft. \nOffensive Abilities gravity crash (1d6, DC 13)\nSTATISTICS\nStr +3; Dex +2; Con +2; Int –4; Wis +0; Cha +0\nSkills Acrobatics +12 (+16 to jump), Athletics +12\nOther Abilities  personal gravity\nECOLOGY\nEnvironment any forest (Volunisp)\nOrganization solitary or herd \n(10–30)",
+    "abilities": [
+      {
+        "name": "Gravity Crash (Su)",
+        "text": "When \na kathum succeeds \nat an Athletics check \nto jump 30 or more \nfeet horizontally or \nfalls at least 30 feet, it \ndeals 1d6+5 bludgeoning \ndamage to all non-kathum \ncreatures within 10 feet of \nwhere it lands. A successful DC \n13 Fortitude save halves this damage."
+      },
+      {
+        "name": "Personal Gravity (Su)",
+        "text": "A kathum’s \nprimary evolutionary advantage is the \nmanipulation of its own personal gravity, \nallowing it to jump tremendous distances \nand cushion its falls. While conscious, a kathum \ntakes no falling damage no matter how far it has \nfallen. When a kathum attempts an Athletics \ncheck to jump, it always counts as having taken \na 10-foot running start and the DC of the check \nis equal to half the number of feet it’s trying to \njump horizontally or twice the number of feet \nit’s trying to jump vertically (instead of equal \nto the number of feet and four times the \nnumber of feet, respectively)."
+      }
+    ],
+    "lore": "Those who visit the vast forests of Volunisp—a \nonce-uninhabited planet in Near Space close \nto the Veskarium—often remark on the lack \nof large-scale predators, when they \naren’t complaining about the \never-present clouds of small biting insects. Xenobiologists \nattribute this unusual ecosystem to the presence of what \nsome call “the apex herbivore of Volunisp,” the strange and \nunusual kathum. A kathum is an armored quadruped with \nlong ears and well-muscled legs, though they hardly seem \nnecessary as a kathum’s unique ability to alter its own \ngravity allows it to leap from forest floor to canopy in a \nmoment’s notice and walk along thin leafy branches as if \nthey were on solid ground. A kathum will use this gift to \naggressively make dive-bomb attacks against those who \ndare to trespass within its wide-reaching territory. \nKathums travel in herds averaging 20 members. Born \nlive, a kathum calf takes 3 weeks to gain enough control \nover its own gravity to ride safely upon its mother’s back. \nThey are particularly vulnerable until then, and older \nkathums will fiercely protect their newborn young, even \nchasing perceived threats beyond their usual territorial \nborders. A typical herd spends 4 hours a day in the \ntreetops feeding, coming down to rest at night. Kathums \nnest in elevated areas such as large rocks and hills, though \nnever further than 60 feet from the nearest treeline. A \ntypical kathum is approximately 10 feet long and lives for \nnearly 200 years."
+  },
+  {
+    "name": "Planar Scion, Prismeni",
+    "family": "Planar Scion, Prismeni",
+    "cr": "4",
+    "xp": 1200,
+    "type": "Medium outsider (native)",
+    "page": 60,
+    "source": "Drift Hackers: A Light in the Dark",
+    "core": "NG Medium outsider (native)\nInit +3; Senses darkvision 60 ft.; Perception +10\nDEFENSE HP 43\nEAC 15; KAC 16\nFort +4; Ref +4; Will +8\nResistances  electricity 5\nOFFENSE\nSpeed 30 ft.\nMelee tactical dueling sword +6 (1d6+4 S)\nRanged explorer handcoil +8 (1d6+4 E; critical arc 1d6)\nOffensive Abilities Drift hop\nTechnomancer Spells Known  (CL 4th; melee +6, ranged +8)\n2nd (3/day)— caustic conversion , mirror image\n1st (6/day)—grease (DC 16), jolting surge, magic missile\n0 (at will)—energy ray, mending\nSTATISTICS\nStr +0; Dex +3; Con +0; Int +5; Wis +1; Cha +1\nSkills Computers +15, Engineering +10, Mysticism +15\nLanguages  Common and 5 others\nOther Abilities  magic hacks (countertech), spell cache \n(tattoo)\nGear basic lashunta tempweave, explorer handcoil AR with 2 \nbatteries (20 charges each), tactical dueling sword\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or family (3–6)",
+    "abilities": [
+      {
+        "name": "Drift Hop (Su)",
+        "text": "Once per day as a move action, a prismeni \ncan teleport 30 feet. The prismeni can’t bring other \ncreatures along, and if a solid object occupies the arrival \npoint, the ability fails without expending its daily use. \nIf the prismeni uses this ability while in the Drift, the \ndistance they can teleport increases to 60 feet."
+      }
+    ],
+    "lore": "Prismenis are planar scions touched by the Drift, the spectra \nnative to that plane, or Triune. While they look much like \ntheir mortal parent species, they have odd features that \nset them apart from their peers, such as metallic gray eyes, \nrainbow-colored locks, thick cords or wire for hair, or flesh \nthat shimmers with different colors in various light. \nMost prismenis were born in the Drift. Others found \nthemselves transformed into a prismeni after prolonged close \ncontact with a spectra or being present at a spectra gathering. \nVery rarely, prismenis are naturally born to prominent \nor particularly devout Triunites, or else spontaneously \ntransformed into a prismeni after performing a dangerous \ntask on behalf of Triune."
+  },
+  {
+    "name": "Ravenous Skull",
+    "family": "Ravenous Skull",
+    "cr": "1",
+    "xp": 400,
+    "type": "Tiny undead",
+    "page": 61,
+    "source": "Drift Hackers: A Light in the Dark",
+    "core": "NE Tiny undead\nInit +4; Senses darkvision 60 ft.; Perception +5\nDEFENSE  HP 20\nEAC 11; KAC 13\nFort +3; Ref +3; Will +3\nDR 5/magic; Immunities cold, undead immunities\nOFFENSE\nSpeed 10 ft., fly 30 ft. (Su, average)\nMelee bite +8 (1d6+2 P plus gnaw)\nSpace 0 ft.; Reach 0 ft.\nSTATISTICS\nStr +1; Dex +4; Con —; Int —; Wis +2; Cha +0\nSkills Acrobatics +10, Stealth +5\nOther Abilities  mindless, unliving\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or chatter (3–8)",
+    "abilities": [
+      {
+        "name": "Gnaw (Ex)",
+        "text": "A ravenous skull that hits with a bite attack \nautomatically attaches to its target. This does not \ntake an action or provoke an attack of opportunity. \nOnce attached, the skull gains a +4 bonus to its AC \n(from cover) and a +2 circumstance bonus to melee \nattacks, but it can attack only the creature to which it’s \nattached. While attached, the skull can’t move on its \nown (though it moves with its target) or take attacks of \nopportunity. An attached skull can be removed with a \nsuccessful DC 11 Strength check as a move \naction, or it can remove itself from its \ntarget as a move action."
+      }
+    ],
+    "lore": "Ravenous skulls are flying humanoid skulls driven by \nceaseless hunger to consume living flesh. Mindless creatures, \nthey act on instinct, and are often formed from the skulls of \nthose who died of starvation or in terrible necromantic rituals. \nRarely, a group of ravenous skulls forms a skull swarm."
+  },
+  {
+    "name": "Ravenous Skull Swarm",
+    "family": "Ravenous Skull Swarm",
+    "cr": "6",
+    "xp": 2400,
+    "type": "Tiny undead (swarm)",
+    "page": 61,
+    "source": "Drift Hackers: A Light in the Dark",
+    "core": "NE Tiny undead (swarm)\nInit +5; Senses darkvision 60 ft.; \nPerception +13\nAura clattering jaws (15 ft., DC 14)\nDEFENSE  HP 90\nEAC 18; KAC 20\nFort +8; Ref +8; Will +7\nDefensive Abilities  swarm defenses; \nDR 5/magic; Immunities cold, \nswarm immunities, undead immunities\nOFFENSE\nSpeed 10 ft., fly 30 ft. (Su, average)\nMelee swarm attack (1d4+9 P plus bloody bites)\nSpace 10 ft.; Reach 0 ft.\nO ffe n s i v eAbilities distraction (DC 14)\nSTATISTICS\nStr +3; Dex +5; Con —; Int —; Wis +2; Cha +1\nSkills Acrobatics +18, Athletics +13, Stealth +13\nOther Abilities  mindless, unliving\nECOLOGY\nEnvironment any\nOrganization solitary or pair",
+    "abilities": [
+      {
+        "name": "Bloody Bites (Ex)",
+        "text": "The skull swarm gnaws on living \ncreatures, tearing away flesh and leaving terrible, \nbloody wounds. Each time the skull swarm deals 12 or \nmore piercing damage to a living creature in a single \nround, that living creature gains the bleeding condition \n(bleed 1d4)."
+      },
+      {
+        "name": "Clattering Jaws (Su)",
+        "text": "A ravenous skull swarm’s constantly \nclattering jaws creates a chorus of ominous, taunting \nlaughter. A creature that is within this aura, can hear \nthe skull swarm, and fails a DC 14 Will saving throw \nis shaken for as long as it remains in the aura plus 1d4 \nrounds. This is a mind-affecting fear effect."
+      }
+    ],
+    "lore": "Ravenous skulls are flying humanoid skulls driven by \nceaseless hunger to consume living flesh. Mindless creatures, \nthey act on instinct, and are often formed from the skulls of \nthose who died of starvation or in terrible necromantic rituals. \nRarely, a group of ravenous skulls forms a skull swarm."
+  },
+  {
+    "name": "Amp-Lion",
+    "family": "Amp-Lion",
+    "cr": "13",
+    "xp": 25600,
+    "type": "Huge vermin",
+    "page": 54,
+    "source": "Drift Hackers: Into the Dataverse",
+    "core": "N Huge vermin\nInit +4; Senses blindsense (scent [metal and plastic only]) \n60 ft., blindsense (vibration) 30 ft., darkvision 60 ft.; \nPerception +23\nAura electromagnetic field (30 ft., Fortitude DC 19)\nDEFENSE  HP 225\nEAC 27; KAC 29\nFort +17; Ref +15; Will +12\nImmunities electricity; Resistances acid 10\nWeaknesses vulnerable to sonic\nOFFENSE\nSpeed 30 ft., burrow 20 ft.\nMelee bite +26 (3d12+21 A & P plus swallow whole; critical \ncorrode 1d6) or \nclaw +26 (2d12+21 S plus grab)\nRanged corrosive spit +23 (5d6+13 A; critical corrode 1d6)\nSpace 15 ft.; Reach 10 ft. (15 ft. with claws)\nOffensive Abilities mag-well (15-ft.-burst, 5d6 E plus pulled \n10 ft., DC 19), scrapper, swallow whole (3d12+21 A, EAC \n27, KAC 25, 56 HP)\nSTATISTICS\nStr +8; Dex +4; Con +6; Int —; Wis +1; Cha –3\nSkills Athletics +28, Survival +23\nOther Abilities mindless\nECOLOGY\nEnvironment any warm\nOrganization solitary or pair",
+    "abilities": [
+      {
+        "name": "Corrosive Spit (Ex)",
+        "text": "As a ranged attack, an amp-lion can \nspray a jet of acid from its stomach with a range of 60 \nfeet. This attack has the line and unwieldy properties."
+      },
+      {
+        "name": "Electromagnetic Field (Ex)",
+        "text": "The amp-lion’s complex digestive \nsystem emits a weak but constant electromagnetic field \nas it breaks down electronics. A technological construct \nthat begins its turn in this aura is staggered for 1 round \n(DC 19 Fortitude negates)."
+      },
+      {
+        "name": "Mag-Well (Ex)",
+        "text": "Once every 1d4 rounds as a standard action, \nan amp-lion can surge with electrical power, drawing in all \nunattended metal and technological objects within 15 feet \ntoward it. Each creature in the area takes 6d6 electricity \ndamage, and technological constructs, as well as those \nwielding or wearing powered weapons or wearing \npowered armor, are pulled 10 feet closer to the amp-lion. \nThis movement doesn’t provoke attacks of opportunity. A \ncreature takes half the damage and negates the pull effect \nwith a successful DC 19 Reflex save."
+      },
+      {
+        "name": "Scrapper (Ex)",
+        "text": "An amp-lion’s stomach acid is perfect for \ntearing apart electronic devices for digestion. An amp-lion \ngains a +4 racial bonus to sunder combat maneuvers, and \ndamage from its bite and corrosive acid attacks treats the \nhardness of objects made of metal and plastic as 10 lower \nthan normal. In addition, an amp-lion can burrow through \nmetal and plastic as though it were dirt."
+      }
+    ],
+    "lore": "Amp-lions are massive invertebrate insects that evolved to feed \non inorganic matter, usually technological scrap, live wires, \nand plastic deposits. Different amp-lion species appear on \nvarious technologically advanced planets, differing in shape, \ncoloration, and number of appendages, but all share \nthe ability to digest materials used for technological \nproduction. Underground amp-lion dens can be detected \nby tracing the creatures’ weak electromagnetic field. \nEven a solitary amp-lion poses a dangerous threat, as \nthey’re known to swallow whole robots and those \nwearing heavy powered armor. Exterminating just \none of these vermin could require a large group of \nskilled warriors wielding analog weapons.",
+    "artwork": "data/starfinder-art/drift-hackers/amp-lion.webp"
+  },
+  {
+    "name": "Astral Devourer",
+    "family": "Astral Devourer",
+    "cr": "—",
+    "xp": null,
+    "type": "Medium starship construct — Tier 9",
+    "page": 55,
+    "source": "Drift Hackers: Into the Dataverse",
+    "core": "N Medium starship construct\nSpeed 8; Maneuverability good (turn 1); Drift 1\nAC 23; TL 22\nHP 270; DT —; CT 54\nShields medium 160 (forward 40, port 40, starboard 40, \naft 40)\nAttack (Forward) monomolecular nanite railgun (8d8, 10 \nhexes), singularity beam (3d6 plus EMP, 5 hexes)\nAttack (Aft) monomolecular nanite railgun (8d6, 10 hexes)\nAttack (Turret) particle laser array (3d6, 10 hexes)\nPower Core singularity (250 PCU); Drift Engine Signal Basic; \nSystems mk 4 armor, mk 3 defenses; Expansion Bays none\nOther Abilities living starship, monomolecular nanite \ninfestation (DC 23), regeneration, void adaptation\nCREW ACTIONS\nEngineer (1 actions) Engineering +17 (9 ranks)\nGunners (2 actions) gunnery +15 (9th level)\nPilot (1 action) Piloting +18 (9 ranks)\nScience Officer (1 action) Computers +22 (9 ranks)\nECOLOGY \nEnvironment any vacuum or the Drift\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Living Starship (Ex)",
+        "text": "An astral devourer is a living creature so \nimmense that it functions as a starship (and thus engages \nonly in starship combat). It has no crew, but it can still take \nengineering, gunner, pilot, and science officer actions using \nthe skill bonuses, ranks, and level listed above. Modifiers \nfor its size, speed, and maneuverability have already been \nfactored into its statistics. Use the table below whenever \nthe astral devourer takes critical damage. \nD% System Effect\n1–30 Weapons Array\nRandomly determine one arc \ncontaining weapons; condition \napplies to all gunner actions \nusing weapons in that arc.\n31–60 Propulsion Condition applies to all pilot actions.\n61–90 Regenerative Array During the next round, the astral devourer’s regeneration ability doesn’t function.\n91–100 Singularity\nDuring the next round, each of \nthe astral devourer’s attempted \nactions has a 25% chance of \nfailure."
+      },
+      {
+        "name": "Monomolecular Nanite Infestation (Ex)",
+        "text": "An astral devourer \nis made up of trillions of microscopic robots that \nregenerate its body and feed on nearby technology. If an \nastral devourer deals Hull Point damage with one of its \nmonomolecular nanite weapons, the target starship is \ninfected with hull-eating nanites that deal 4d6 damage \neach round at the end of the engineering phase, ignoring \nDT. The nanites continue to destroy the hull even if shields \nare later restored to the affected quadrant. As a crew \naction, a starship’s engineer can vent plasma, superheat \nthe hull, or perform a similar action to destroy the \ninfestation with a successful DC 23 skill check."
+      },
+      {
+        "name": "Regeneration (Ex)",
+        "text": "An astral devourer automatically regains \n9 Hit Points at the start of each engineering phase, up to \nits maximum number of Hull Points."
+      }
+    ],
+    "lore": "“Astral devourer” is the colorful name given to the starship-\nsized clouds of corrupted nanites that prowl the outskirts \nof systems, where they seek abandoned space stations and \nisolated vessels to consume the leftover technology within. \nThese clouds often take on the appearance of star-shaped \nvessels that hold the fragment of a singularity or brilliant \nstar, which functions as their power source and, effectively, \nas their power core. No one knows for certain where these \noriginating nanites that comprise \nastral devourers came from; \nhowever, some historians have \nproposed outlandish theories that \nsome long-dead technologically \nadvanced civilization \nmanufactured them. Others \nposit that astral devourers \nresulted from a time travel \nexperiment to the distant \nthe future gone awry. \nThe exact reason \nremains a mystery.",
+    "tier": "9",
+    "artwork": "data/starfinder-art/drift-hackers/astral-devourer.webp"
+  },
+  {
+    "name": "Cable Serpent",
+    "family": "Cable Serpent",
+    "cr": "13",
+    "xp": 25600,
+    "type": "Small construct (magical, technological)",
+    "page": 56,
+    "source": "Drift Hackers: Into the Dataverse",
+    "core": "CN Small construct (magical, technological)\nInit +6; Senses darkvision 60 ft, low-light vision; \nPerception +23\nDEFENSE  HP 190\nEAC 26; KAC 27\nFort +10; Ref +10; Will +14 \nImmunities construct immunities, electricity\nOFFENSE\nSpeed 30 ft., climb 30 ft. \nMelee bite +21 (6d4+16 P & E) \nRanged electroshock +23 (2d10+13 nonlethal E; critical \nstunned [DC 21])\nSpell-Like Abilities (CL 13th; melee +21)\n1/day—furious shriekGM (5th level, DC 24), synapse \noverload (DC 24)\n3/day—dimension door, overload systems (DC 23), \nresistant armor, rewire flesh (DC 23)\nAt will—arcing surge (DC 22), discharge (DC 22)\nSTATISTICS\nStr +3; Dex +6; Con —; Int +8; Wis +2; Cha +4 \nSkills Acrobatics +23, Athletics +23 (+31 to climb), \nEngineering +28, Mysticism +28\nLanguages  Common (can’t speak); shortwave 100 ft.\nOther Abilities  chaotic exodus, unliving, welding restoration\nECOLOGY\nEnvironment any\nOrganization solitary or bundle (2 or more)",
+    "abilities": [
+      {
+        "name": "Chaotic Exodus (Ex)",
+        "text": "When a cable serpent rips itself out of \na piece of technology as part of its creation, its former \nhost object or vehicle gains the broken condition (if the \nobject is part of a starship, a random system gains the \nglitching condition), and the cable serpent gains the \nconfused condition for 1d4 rounds."
+      },
+      {
+        "name": "Electroshock (Ex)",
+        "text": "As a ranged attack, a cable serpent can \nfire a burst of static electricity at a foe. This attack deals \nnonlethal electricity damage, has a range increment of \n30 feet, and has the possibility of stunning the target on \na critical hit."
+      },
+      {
+        "name": "Shortwave (Ex)",
+        "text": "A cable serpent can communicate \nwirelessly. This acts as telepathy, but only with other \ncreatures with this ability or constructs with the \ntechnological subtype."
+      },
+      {
+        "name": "Welding Restoration (Su)",
+        "text": "A cable serpent can expend a spell \nslot to restore a number of Hit Points to an object or a \nconstruct as per a mystic cure spell of the same level as \nthe slot sacrificed. When used on constructs with spell \nresistance or immunity to magic, this ability bypasses \nthose defenses. A cable serpent can also use this ability to \nremove the broken condition from a piece of technology \ndamaged by a cable serpent’s chaotic exodus."
+      }
+    ],
+    "lore": "The interplay of forces technological and \nmystical can sometimes result in the formation \nof sentience, under the right circumstances. Cable \nserpent is the colloquial name given to bundles \nof conductive wires and similar technology that \nhave come to life when suffused with enough \nmagic. After twisting free from a host piece of \ntechnology, the ophidian-like creature seeks \nto make sense of their place in the universe. \nUnfortunately, the chaotic nature of a cable serpent’s \nemergence causes most onlookers to react with \nhostility, usually resulting in death and the destruction \nof property. However, a cable serpent can become \nan extremely valuable and powerful ally to those \nwho can quickly recognize what’s before them. \nThe first confirmed and documented cable serpent \ndiscovered was born on Aballon, at the site of a \nDrift beacon construction facility. This creature named \nthemself Neshust and has since founded a small commune for \nothers of their kind.",
+    "artwork": "data/starfinder-art/drift-hackers/cable-serpent.webp"
+  },
+  {
+    "name": "Magazine Ooze",
+    "family": "Magazine Ooze",
+    "cr": "10",
+    "xp": 9600,
+    "type": "Tiny ooze",
+    "page": 57,
+    "source": "Drift Hackers: Into the Dataverse",
+    "core": "N Tiny ooze\nInit +8; Senses blindsight (vibration) 60 ft., sightless; \nPerception +19\nDEFENSE  HP 160 \nEAC 23; KAC 25\nFort +14; Ref +10; Will +7\nImmunities ooze immunities\nOFFENSE\nSpeed 30 ft.\nMelee attach +22 or \npseudopod +19 (2d10+15 B)\nSpace 2-1/2 ft.; Reach 0 ft. \nOffensive Abilities  alter grip, muzzle jam (DC 19), surprise \nattack (+22)\nSTATISTICS\nStr +5; Dex +8; Con +3; Int —; Wis +2; Cha –2\nSkills Stealth +24\nOther Abilities  inhabit firearm \nECOLOGY\nEnvironment any\nOrganization solitary or armory (3–5)",
+    "abilities": [
+      {
+        "name": "Alter Grip (Ex)",
+        "text": "As a reaction when a character attacks \nwith the weapon that the magazine ooze is inhabiting, \nthe magazine ooze can shift the aim of the weapon to \nchange the target of the attack. The attack is made with \na –4 penalty against the new target, and the attacking \ncharacter must succeed at a DC 17 Reflex saving throw \nor drop the weapon. If the attacking character holds onto \nthe weapon and was making multiple attacks that round, \nthose additional attacks are made as normal."
+      },
+      {
+        "name": "Inhabit Firearm (Ex)",
+        "text": "As a standard action, a magazine \nooze can distribute itself throughout a non-broken, \nunattended small arm, longarm, heavy weapon, or \nsniper weapon in its space that has an item level \nno higher than the ooze’s CR. While inhabiting a \nweapon, the magazine ooze has total cover \nand can take no actions except for the \nalter grip reaction, the surprise attack \noffensive ability, and leaving its \ninhabited firearm. It also uses \nthe weapon’s or its own saving \nthrow bonuses, whichever \nis higher. While the ooze \ninhabits a weapon, that \nweapon appears normal, but \na character who succeeds at \na Perception check opposed \nby the ooze’s Stealth check \ncan detect traces of the ooze’s \npresence within the weapon. The ooze can leave the \nweapon as a move action but is forced out if the weapon \ngains the broken condition or if a character succeeds at a \nDC 30 Engineering check as a full action."
+      },
+      {
+        "name": "Muzzle Jam (Ex)",
+        "text": "As a full action, a magazine ooze can \npartially merge with a small arm, longarm, heavy \nweapon, or sniper weapon being carried or wielded \nby a creature to which the ooze is attached unless \nthe creature succeeds at a DC 19 Reflex saving throw. \nAttacks made with an affected weapon take a –2 penalty \nto attack and damage rolls and can’t deal extra critical \neffects on a critical hit (but still deal double damage) \nuntil the end of the creature’s next turn. A creature can \nremove this condition before then with a successful DC \n25 Engineering check as a standard action."
+      },
+      {
+        "name": "Surprise Attack (Ex)",
+        "text": "While inhabiting an unattended \nfirearm, the magazine ooze can cause it to discharge \nas a standard action, attacking one creature within the \nweapon’s first range increment. The target is flat-footed \nagainst this attack, which is made with a +22 bonus and \ndeals the weapon’s normal damage. The save DC for the \nweapon’s critical hit effect (if any) is 17."
+      }
+    ],
+    "lore": "The first documented encounter with magazine oozes \nhappened while a Veskarium military expedition collected \nweapons from fallen enemies. The soldiers survived the \nrandom bursts of fire from unattended weapons, and when \nthey discovered the cause, they affectionately named the \noozes “gun jams.” Further research suggests magazine oozes \nmight have been created by an unknown civilization, who \ndeveloped these devious living weapons to cause havoc \namong enemy military encampments. Whether or not these \ncreators fell victim to their own inventions, however, remains \na mystery.",
+    "artwork": "data/starfinder-art/drift-hackers/magazine-ooze.webp"
+  },
+  {
+    "name": "Assault Disintegrator Dragon",
+    "family": "Assault Disintegrator Dragon",
+    "cr": "16",
+    "xp": 76800,
+    "type": "Huge dragon (technological)",
+    "page": 60,
+    "source": "Drift Hackers: Into the Dataverse",
+    "core": "NE Huge dragon (technological)\nInit +10; Senses blindsense (vibration) 60 ft., darkvision 120 \nft., low-light vision; Perception +28\nAura frightful presence (220 ft., Will DC 22)\nDEFENSE HP 300\nEAC 30; KAC 32\nFort +20; Ref +20; Will +16\nDefensive Abilities void adaptation; DR 10/adamantine; \nImmunities acid, paralysis, sleep; SR 27\nWeaknesses  vulnerable to sonic\nOFFENSE\nSpeed 40 ft.; fly 200 ft. (Ex, clumsy)\nMelee bite +28 (3d10+23 P)\nMultiattack bite +22 (3d10+23 P), 2 claws +22 (3d10+23 S), \ntail slap +22 (3d10+23 B)\nRanged disintegrator cannon +31 (7d6+16 A; critical \ncorrode AR 4d6)\nSpace 15 ft.; Reach 15 ft.\nOffensive Abilities breath weapon (55-ft. cone, 17d6 A, Reflex \nDC 22 half, usable every 1d4 rounds), crush (6d10+23 B)\nSTATISTICS \nStr +7; Dex +10; Con +4; Int +5; Wis +4; Cha +4\nSkills Acrobatics +33 (+25 to fly), Computers +28, Piloting \n+28, Sense Motive +28\nLanguages  Common, Draconic\nOther Abilities  robotic, spaceflight\nECOLOGY \nEnvironment any\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Annihilation (Ex)",
+        "text": "A disintegrator dragon’s breath weapon \nand disintegrator cannon can completely reduce a target \nto only traces of fine dust. If either ability reduces \na creature to 0 Hit Points, that creature’s body is \ndestroyed (as per disintegrate). A creature can negate \nthe utter destruction of their body by spending all its \nremaining Resolve Points; this leaves it at 0 Hit Points \nand unconscious but stable."
+      },
+      {
+        "name": "Disintegrator Cannon (Ex)",
+        "text": "A disintegrator dragon’s head is \nbuilt around a destructive proton-decoupler cannon that \nprovides the dragon with a ranged attack that deals acid \ndamage, targets EAC, has a range increment equal to their \nbreath weapon’s maximum range and the corrodeAR 2d6 \ncritical effect (increase to 3d6 at CR 7, 4d6 at CR 11, 5d6 \nat CR 17, and 6d6 at CR 25), and the line and unwieldy \nweapon special properties."
+      },
+      {
+        "name": "Robotic (Ex)",
+        "text": "For effects targeting creatures by type, \ndisintegrator dragons count as both dragons and \nconstructs (whichever allows an ability to affect them \nfor abilities that affect only one of those types, and \nwhichever is worse for abilities that affect both types). \nThey receive a +2 racial bonus to saving throws against \ndisease, mind-affecting effects, and poison unless those \neffects specifically target constructs. Additionally, they’re \nprotected from environmental effects as if wearing \narmor (of an item level equal to the dragon’s CR) with its \nenvironmental protection active."
+      }
+    ],
+    "lore": "Artificial constructs that house dragon souls much like android \nbodies house those of humanoids, robot dragons are built as \ninstruments of war. Each one is modeled around a specific \ncategory of weapon, such as laser blasters or projectile firearms \n(Starfinder Alien Archive 4 100), though far more specialized \nmodels exist. Perhaps the most infamous are the dreaded \ndisintegrator dragons, massive engines of destruction built \nwith nuclear fission chambers for hearts that enable them to \nunleash terrifying gouts of power that tear matter apart at \nthe molecular level. Shock dragons, on the other hand, favor \nspeed over destructive power and are often used as quick \ninfiltrators and shock troops due to their mobility and ability to \nstun opponents. Sonic dragons are the most obscure, and they \nhave the ability to harness raw sound into earsplitting blasts of \nincapacitating power."
+  },
+  {
+    "name": "Unwitting Subroutine",
+    "family": "Unwitting Subroutine",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Medium humanoid (android, technological)",
+    "page": 58,
+    "source": "Drift Hackers: Into the Dataverse",
+    "core": "Medium humanoid (android, technological)\nInit +3; Senses darkvision 60 ft., low-light vision; \nPerception +11\nDEFENSE      HP 78\nEAC 17; KAC 18\nFort +4; Ref +6; Will +8; +2 vs. disease, poison, and sleep, \n+4 vs. mind-affecting effects\nWeaknesses virtual dependency (page 59)\nOFFENSE\nMelee traditional battle ribbon +10 (1d8+6 S)\nRanged sheet lightning pistol +12 (1d6+5 E)\nSTATISTICS\nStr +1; Dex +3; Con +0; Int +2; Wis +0; Cha +5\nSkills Acrobatics +11, Bluff +11, Culture +16, Diplomacy +16, \nSense Motive +11\nLanguages  Common, Vesk, Ysoki\nOther Abilities  computerized mind (page 59), \nconstructed, data construct (page 59), envoy \nimprovisations (get ‘em, hurry), flat affect, upgrade slot \n(glamer projector AR)\nGear business stationwear, sheet lightning pistol AR with 2 \nhigh-capacity batteries (40 charges each), traditional \nbattle ribbon AR\nECOLOGY\nEnvironment any virtual space\nOrganization any",
+    "abilities": [
+      {
+        "name": "Computerized Mind (Ex)",
+        "text": "Program creatures gain a \n+4 bonus to saves against mind-affecting effects unless \nthose effects specifically target constructs. A creature \ncan target a program creature with a spell that could \naffect a computer or other technological device, such \nas remote operation  ( Starfinder Character Operations \nManual 140), or a mechanic’s overload class feature. \nThe program creature can attempt a Will saving throw \nto negate this effect, even if the effect doesn’t normally \nallow a saving throw; use the effect’s regular DC or a \nDC of 10 + 1/2 the effect user’s level + the effect user’s \nkey ability score modifier, whichever is higher. If the \nprogram creature fails this saving throw, they become \nafflicted with one condition (chosen by the effect user) \nfor the ability’s duration or a number of rounds equal \nto the effect user’s level, whichever is shorter. The \nconditions that can be chosen include: blinded, confused, \nexhausted, frightened, or staggered."
+      },
+      {
+        "name": "Data Construct (Ex)",
+        "text": "Program creatures gain the \ntechnological subtype and count as both their original \ntype and constructs for all effects (whichever type \nallows an ability to affect them for abilities that affect \nonly one type, and whichever is worse for abilities \nthat affect both types). A program creature receives \na +2 bonus to saving throws against disease, poison, \nand sleep unless those effects specifically target \nconstructs. Non-program creatures wielding a hacking \nkit can attempt to alter a nearby program creature’s \nsubroutines, allowing them to attempt a Computers \nchecks to feint or lie to a program instead of using \nBluff, change a program’s attitude instead of using \nDiplomacy, bully or demoralize them instead of using \nIntimidate, or to perform any skill task of the Medicine \nskill instead of using Medicine."
+      },
+      {
+        "name": "Virtual Dependency (Ex)",
+        "text": "A program creature can \nexist only within the virtual space in which it was \ncreated. If forcibly removed from the virtual space, \nit dies immediately, but computer backups in the \nvirtual space usually recreate the program creature \n1d4 minutes later. Directly modifying the code of the \nvirtual space, or destroying its server, is the only way \nto ensure the destruction of a programmed creature."
+      }
+    ],
+    "lore": "Programs are semi-sapient creatures native to virtual spaces, \nsuch as Triune’s Dataverse. Formed not from material \nelements but raw data, these creatures operate on complex \nalgorithmic routines and subroutines that almost perfectly \nmimic those of real, thinking creatures.\nIn many cases, these programs exist to act as guardians \nover sensitive digital areas. Rather than trust valuable data \nstrictly to a hackable server, some enterprises have embedded \ntheir data to be accessible via entering digital worlds and \ncontending with one or more programmed guardians.\nThe demon lord of clocks and prisons, Shivaska, is known \nto force those she captures to toil in digital realms she hosts. \nIn these places, the imprisoned work ceaselessly to mine a \ndigital currency known as SoulCoin, and corrupt programmed \ncreatures ensure obedience and maintain fear among the \ndigitized prisoners."
+  },
+  {
+    "name": "Huge Firewall",
+    "family": "Huge Firewall",
+    "cr": "7",
+    "xp": 3200,
+    "type": "Huge outsider (elemental, extraplanar, fire, technological)",
+    "page": 58,
+    "source": "Drift Hackers: Into the Dataverse",
+    "core": "N Huge outsider (elemental, extraplanar, fire, \ntechnological)\nInit +8; Senses darkvision 60 ft.; Perception +14\nDEFENSE     HP 105\nEAC 19; KAC 21\nFort +11; Ref +9; Will +6; +4 vs. mind-affecting effects\nDR 5/—; Immunities elemental immunities, fire\nWeaknesses  virtual dependency (page 59), vulnerable \nto cold\nOFFENSE\nSpeed 50 ft.\nMelee slam +18 (2d6+12 B & F; critical burn 2d4)\nSpace 15 ft.; Reach 15 ft.\nSTATISTICS\nStr +5; Dex +4; Con +2; Int –3; Wis +0; Cha +0\nSkills Acrobatics +14, Athletics +14\nFeats Mobility\nLanguages  Ignan\nOther Abilities  computerized mind (page 59), data \nconstruct (page 59)\nECOLOGY\nEnvironment any virtual space\nOrganization solitary or pair",
+    "abilities": [
+      {
+        "name": "Computerized Mind (Ex)",
+        "text": "Program creatures gain a \n+4 bonus to saves against mind-affecting effects unless \nthose effects specifically target constructs. A creature \ncan target a program creature with a spell that could \naffect a computer or other technological device, such \nas remote operation  ( Starfinder Character Operations \nManual 140), or a mechanic’s overload class feature. \nThe program creature can attempt a Will saving throw \nto negate this effect, even if the effect doesn’t normally \nallow a saving throw; use the effect’s regular DC or a \nDC of 10 + 1/2 the effect user’s level + the effect user’s \nkey ability score modifier, whichever is higher. If the \nprogram creature fails this saving throw, they become \nafflicted with one condition (chosen by the effect user) \nfor the ability’s duration or a number of rounds equal \nto the effect user’s level, whichever is shorter. The \nconditions that can be chosen include: blinded, confused, \nexhausted, frightened, or staggered."
+      },
+      {
+        "name": "Data Construct (Ex)",
+        "text": "Program creatures gain the \ntechnological subtype and count as both their original \ntype and constructs for all effects (whichever type \nallows an ability to affect them for abilities that affect \nonly one type, and whichever is worse for abilities \nthat affect both types). A program creature receives \na +2 bonus to saving throws against disease, poison, \nand sleep unless those effects specifically target \nconstructs. Non-program creatures wielding a hacking \nkit can attempt to alter a nearby program creature’s \nsubroutines, allowing them to attempt a Computers \nchecks to feint or lie to a program instead of using \nBluff, change a program’s attitude instead of using \nDiplomacy, bully or demoralize them instead of using \nIntimidate, or to perform any skill task of the Medicine \nskill instead of using Medicine."
+      },
+      {
+        "name": "Virtual Dependency (Ex)",
+        "text": "A program creature can \nexist only within the virtual space in which it was \ncreated. If forcibly removed from the virtual space, \nit dies immediately, but computer backups in the \nvirtual space usually recreate the program creature \n1d4 minutes later. Directly modifying the code of the \nvirtual space, or destroying its server, is the only way \nto ensure the destruction of a programmed creature."
+      }
+    ],
+    "lore": "Programs are semi-sapient creatures native to virtual spaces, \nsuch as Triune’s Dataverse. Formed not from material \nelements but raw data, these creatures operate on complex \nalgorithmic routines and subroutines that almost perfectly \nmimic those of real, thinking creatures.\nIn many cases, these programs exist to act as guardians \nover sensitive digital areas. Rather than trust valuable data \nstrictly to a hackable server, some enterprises have embedded \ntheir data to be accessible via entering digital worlds and \ncontending with one or more programmed guardians.\nThe demon lord of clocks and prisons, Shivaska, is known \nto force those she captures to toil in digital realms she hosts. \nIn these places, the imprisoned work ceaselessly to mine a \ndigital currency known as SoulCoin, and corrupt programmed \ncreatures ensure obedience and maintain fear among the \ndigitized prisoners."
+  },
+  {
+    "name": "Lurking Spyware",
+    "family": "Lurking Spyware",
+    "cr": "10",
+    "xp": 9600,
+    "type": "Gargantuan animal (aquatic, technological)",
+    "page": 58,
+    "source": "Drift Hackers: Into the Dataverse",
+    "core": "N Gargantuan animal (aquatic, technological)\nInit +1; Senses blindsense (scent) 60 ft., low-light vision; \nPerception +19\nSkills Athletics +19, Stealth +19 (+27 while fully submerged \nin water)\nOther Abilities  amphibious, computerized mind (page 59), \ndata construct (page 59)\n\nThe remaining statistics use the Gargantuan Predator stat block (Alien Archive 2, page 102) with the marsh environmental graft (page 140).",
+    "abilities": [
+      {
+        "name": "Computerized Mind (Ex)",
+        "text": "Program creatures gain a \n+4 bonus to saves against mind-affecting effects unless \nthose effects specifically target constructs. A creature \ncan target a program creature with a spell that could \naffect a computer or other technological device, such \nas remote operation  ( Starfinder Character Operations \nManual 140), or a mechanic’s overload class feature. \nThe program creature can attempt a Will saving throw \nto negate this effect, even if the effect doesn’t normally \nallow a saving throw; use the effect’s regular DC or a \nDC of 10 + 1/2 the effect user’s level + the effect user’s \nkey ability score modifier, whichever is higher. If the \nprogram creature fails this saving throw, they become \nafflicted with one condition (chosen by the effect user) \nfor the ability’s duration or a number of rounds equal \nto the effect user’s level, whichever is shorter. The \nconditions that can be chosen include: blinded, confused, \nexhausted, frightened, or staggered."
+      },
+      {
+        "name": "Data Construct (Ex)",
+        "text": "Program creatures gain the \ntechnological subtype and count as both their original \ntype and constructs for all effects (whichever type \nallows an ability to affect them for abilities that affect \nonly one type, and whichever is worse for abilities \nthat affect both types). A program creature receives \na +2 bonus to saving throws against disease, poison, \nand sleep unless those effects specifically target \nconstructs. Non-program creatures wielding a hacking \nkit can attempt to alter a nearby program creature’s \nsubroutines, allowing them to attempt a Computers \nchecks to feint or lie to a program instead of using \nBluff, change a program’s attitude instead of using \nDiplomacy, bully or demoralize them instead of using \nIntimidate, or to perform any skill task of the Medicine \nskill instead of using Medicine."
+      },
+      {
+        "name": "Virtual Dependency (Ex)",
+        "text": "A program creature can \nexist only within the virtual space in which it was \ncreated. If forcibly removed from the virtual space, \nit dies immediately, but computer backups in the \nvirtual space usually recreate the program creature \n1d4 minutes later. Directly modifying the code of the \nvirtual space, or destroying its server, is the only way \nto ensure the destruction of a programmed creature."
+      }
+    ],
+    "lore": "Programs are semi-sapient creatures native to virtual spaces, \nsuch as Triune’s Dataverse. Formed not from material \nelements but raw data, these creatures operate on complex \nalgorithmic routines and subroutines that almost perfectly \nmimic those of real, thinking creatures.\nIn many cases, these programs exist to act as guardians \nover sensitive digital areas. Rather than trust valuable data \nstrictly to a hackable server, some enterprises have embedded \ntheir data to be accessible via entering digital worlds and \ncontending with one or more programmed guardians.\nThe demon lord of clocks and prisons, Shivaska, is known \nto force those she captures to toil in digital realms she hosts. \nIn these places, the imprisoned work ceaselessly to mine a \ndigital currency known as SoulCoin, and corrupt programmed \ncreatures ensure obedience and maintain fear among the \ndigitized prisoners."
+  },
+  {
+    "name": "Overlord Algorithm",
+    "family": "Overlord Algorithm",
+    "cr": "13",
+    "xp": 25600,
+    "type": "Huge dragon (fire, technological)",
+    "page": 59,
+    "source": "Drift Hackers: Into the Dataverse",
+    "core": "CE Huge dragon (fire, technological)\nInit +0; Senses blindsense (vibration) 60 ft., darkvision 120 \nft., low-light vision, sense through (vision [smoke only]); \nPerception +23\nAura frightful presence (190 ft., DC 19)\nDEFENSE HP 225\nEAC 27; KAC 29\nFort +17; Ref +17; Will +14; +4 vs. mind-affecting effects\nDR 10/magic; Immunities fire, paralysis, sleep; SR 24\nWeaknesses  virtual dependency (see below), vulnerable \nto cold\nOFFENSE\nSpeed 50 ft., 200 ft. (Su, clumsy)\nMelee bite +27 (2d12+21 P)\nMultiattack  bite +21 (2d12+21 P), 2 claws +21 (2d8+21 S), \ntail +21 (2d8+21 B)\nSpace 15 ft.; Reach 10 ft. (15 ft. with bite)\nOffensive Abilities  breath weapon (cone 45 ft., 14d10 F, DC \n19, usable every 1d4 rounds)\nSpell-Like Abilities  (CL 13th; ranged +24)\n1/day—crush skull (DC 20), waves of fatigue (DC 20)\n3/day—dimension door, greater invisibility, usurp spellGM, \nwall of fire \nAt Will—explosive blast (DC 18), slow (DC 18)\nSTATISTICS\nStr +8; Dex +0; Con +6; Int +4; Wis +2; Cha +4\nSkills Athletics +28 (+20 to fly), Intimidate +23, \nMysticism +23\nLanguages  Common, Draconic, Ignan\nOther Abilities  computerized mind (see below), data \nconstruct (see below)\nECOLOGY\nEnvironment any virtual space\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Computerized Mind (Ex)",
+        "text": "Program creatures gain a \n+4 bonus to saves against mind-affecting effects unless \nthose effects specifically target constructs. A creature \ncan target a program creature with a spell that could \naffect a computer or other technological device, such \nas remote operation  ( Starfinder Character Operations \nManual 140), or a mechanic’s overload class feature. \nThe program creature can attempt a Will saving throw \nto negate this effect, even if the effect doesn’t normally \nallow a saving throw; use the effect’s regular DC or a \nDC of 10 + 1/2 the effect user’s level + the effect user’s \nkey ability score modifier, whichever is higher. If the \nprogram creature fails this saving throw, they become \nafflicted with one condition (chosen by the effect user) \nfor the ability’s duration or a number of rounds equal \nto the effect user’s level, whichever is shorter. The \nconditions that can be chosen include: blinded, confused, \nexhausted, frightened, or staggered."
+      },
+      {
+        "name": "Data Construct (Ex)",
+        "text": "Program creatures gain the \ntechnological subtype and count as both their original \ntype and constructs for all effects (whichever type \nallows an ability to affect them for abilities that affect \nonly one type, and whichever is worse for abilities \nthat affect both types). A program creature receives \na +2 bonus to saving throws against disease, poison, \nand sleep unless those effects specifically target \nconstructs. Non-program creatures wielding a hacking \nkit can attempt to alter a nearby program creature’s \nsubroutines, allowing them to attempt a Computers \nchecks to feint or lie to a program instead of using \nBluff, change a program’s attitude instead of using \nDiplomacy, bully or demoralize them instead of using \nIntimidate, or to perform any skill task of the Medicine \nskill instead of using Medicine."
+      },
+      {
+        "name": "Virtual Dependency (Ex)",
+        "text": "A program creature can \nexist only within the virtual space in which it was \ncreated. If forcibly removed from the virtual space, \nit dies immediately, but computer backups in the \nvirtual space usually recreate the program creature \n1d4 minutes later. Directly modifying the code of the \nvirtual space, or destroying its server, is the only way \nto ensure the destruction of a programmed creature."
+      }
+    ],
+    "lore": "Programs are semi-sapient creatures native to virtual spaces, \nsuch as Triune’s Dataverse. Formed not from material \nelements but raw data, these creatures operate on complex \nalgorithmic routines and subroutines that almost perfectly \nmimic those of real, thinking creatures.\nIn many cases, these programs exist to act as guardians \nover sensitive digital areas. Rather than trust valuable data \nstrictly to a hackable server, some enterprises have embedded \ntheir data to be accessible via entering digital worlds and \ncontending with one or more programmed guardians.\nThe demon lord of clocks and prisons, Shivaska, is known \nto force those she captures to toil in digital realms she hosts. \nIn these places, the imprisoned work ceaselessly to mine a \ndigital currency known as SoulCoin, and corrupt programmed \ncreatures ensure obedience and maintain fear among the \ndigitized prisoners."
+  }
+]

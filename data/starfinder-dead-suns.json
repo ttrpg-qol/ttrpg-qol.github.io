@@ -1,0 +1,943 @@
+[
+  {
+    "name": "Akata",
+    "family": "Akata",
+    "cr": "1",
+    "xp": 400,
+    "type": "Medium aberration",
+    "page": 55,
+    "source": "Dead Suns: Incident at Absalom Station",
+    "core": "N Medium aberration\nInit +6; Senses  blindsense (life 10 ft., scent 60 ft.), \ndarkvision 120 ft.; Perception  +5\nDEFENSE HP 18\nEAC 12; KAC 13\nFort +3; Ref +3; Will +3\nDefensive Abilities  no breath; Immunities  cold, disease, \npoison, starvation; Resistances  fire 5\nWeaknesses  susceptible to salt water \nOFFENSE\nSpeed 40 ft., climb 20 ft.\nMelee bite +8 (1d6+2 P plus void bite)\nSTATISTICS\nStr +1; Dex +2; Con +4; Int –4; Wis +1; Cha +0\nSkills Acrobatics +5, Athletics +5, Stealth +10\nOther Abilities deaf, hibernation\nECOLOGY\nEnvironment any\nOrganization solitary, pair, pack (3–11), or colony (12–30)",
+    "abilities": [
+      {
+        "name": "Deaf (Ex)",
+        "text": "Akatas cannot attempt Perception checks to listen \nand are immune to effects that rely on hearing to function."
+      },
+      {
+        "name": "Hibernation (Ex)",
+        "text": "Akatas can enter a state of hibernation for \nan indefinite period of time when food is scarce. After \n3 or more days without eating, an akata can secrete \na fibrous material that hardens into a dense \ncocoon of the starmetal called noqual (see the \nsidebar on page 26). The cocoon has hardness \n30 and 30 Hit Points, and it is immune to \nbludgeoning and fire damage. As long as \nthe cocoon remains intact, the akata within \nremains unharmed. The akata remains in a state of \nhibernation until it is exposed to extreme heat \nor senses a living creature with its blindsense, \nat which point it claws itself free of its cocoon \nin 1d4 minutes, leaving the fragments of its \ncocoon behind."
+      },
+      {
+        "name": "No Breath (Ex)",
+        "text": "Akatas don’t breathe and are immune to \neffects that require breathing."
+      },
+      {
+        "name": "Susceptible to Salt Water (Ex)",
+        "text": "A splash of salt water deals \n1d6 damage to an akata, and full immersion in salt water \ndeals 4d6 damage per round."
+      },
+      {
+        "name": "Void Bite (Ex)",
+        "text": "Akatas hold hundreds of microscopic larval \nyoung within their mouths, spreading their parasitic \noffspring to hosts through their bite. Only humanoids make \nsuitable hosts for akata young—all other creature \ntypes are immune to this parasitic infection. \nThis affliction is known as void death."
+      },
+      {
+        "name": "Void Death",
+        "text": "Type disease (injury); Save Fortitude DC 10 \nTrack physical; Frequency  1/day \nEffect No latent/carrier state; an infected creature that dies \nrises as a void zombie (see page 61) 2d4 hours later.\nCure 2 consecutive saves"
+      }
+    ],
+    "lore": "Terrifying predators that dwell in the vast void of space, \nakatas make their homes on asteroids, comets, and dying \nplanets, hibernating in cocoons for countless centuries. \nWhen a meteorite carrying an akata colony crashes onto a \nplanet or another astronomical object that can support life, \nthe akatas awake from their cocoons to seek out suitable \nhosts for their young. A typical akata stands 3-1/2 feet tall \nand weighs 400 pounds.\nAkatas reproduce by implanting their parasitic larval \noffspring in humanoid hosts; this infection they cause, known \nas void death, functions as a disease and transforms its \nvictims into undead void zombies (see page 61).\nThe cocoon an akata can create around itself is composed \nprimarily of the starmetal noqual (see the sidebar on page 26). \nOne bulk of noqual worth 500 credits can be harvested from \nthe remnants of an akata cocoon.",
+    "artwork": "data/starfinder-art/dead-suns/akata-1.webp"
+  },
+  {
+    "name": "Bone Trooper",
+    "family": "Bone Trooper",
+    "cr": "3",
+    "xp": 800,
+    "type": "Medium undead",
+    "page": 56,
+    "source": "Dead Suns: Incident at Absalom Station",
+    "core": "LE Medium undead\nInit +7; Senses darkvision 60 ft.; Perception  +8\nDEFENSE HP 34\nEAC 13; KAC 14\nFort +2; Ref +2; Will +8\nDefensive Abilities  magic hack (countertech); \nDR 5/—; Immunities cold, undead immunities\nOFFENSE\nSpeed 30 ft.\nMelee tactical dueling sword +5 (1d6+4 S) or \nclaw +5 (1d4+4 S)\nRanged tactical semi-auto pistol +9 \n(1d6+3 P)\nOffensive Abilities  spell cache ( mk 1 \nring of resistance)\nTechnomancer Spells Known  \n(CL 3rd;  ranged +7)\n1st (3/day)— magic missile , \nsupercharge weapon\n0 (at will)—daze (DC 15), \nenergy ray\nSTATISTICS\nStr +1; Dex +3; Con —; \nInt +4; Wis +0; Cha +1\nSkills Computers +13, Mysticism +8, \nPiloting +13 \nLanguages  Common, Eoxian\nOther Abilities  unliving\nGear graphite carbon skin, \ntactical dueling sword, \ntactical semi-auto pistol \nwith 30 rounds, mk I ring \nof resistance\nECOLOGY\nEnvironment any (Eox)\nOrganization solitary, pair, or \nplatoon (3–12)",
+    "abilities": [],
+    "lore": "Using magic rituals, technomantic \nexperiments, and sometimes both, some \npowerful spellcasters can animate the \nbones of the dead with necromantic \nenergy. Although many of these \nundead skeletons are mindless and \neasily controlled by their masters, \nothers preserve their intellects, \nmemories, and personalities, and \nthus they are able to continue a \nsemblance of their former lives \nfor the rest of eternity. Called \nskeletal champions in previous ages, these undead creatures \nare now more commonly known as bone troopers due to \ntheir association with the feared Corpse Fleet of Eox. A bone \ntrooper looks like a fleshless humanoid skeleton but with a \ncold, cunning light burning in its \notherwise empty eye \nsockets. Bone troopers \nusually wear normal \nclothing or armor, \nand they wield \nmodern weapons.  \nBone troopers \nkeep all of their  old \nabilities, class features, \nand skills, and they \ncan benefit from class \ngrafts. Almost any \nrace or sentient species \n(provided that it has a \nskeleton) can become a \nbone trooper, but most \nbone troopers that are \nencountered in the Pact \nWorlds are elebrians from \nthe dead planet Eox; they are \nrecognizable by their elongated \ncraniums. The Corpse Fleet makes substantial \nuse of elebrian bone troopers, and as a result, \nthe elebrians far outnumber all other types \nof undead in the exiled navy’s ranks. The \nmajority of these creations are soldiers, \nunsurprisingly, though many specialize as \noperatives, technomancers, or even the \noccasional mindbreaker mystic.",
+    "artwork": "data/starfinder-art/dead-suns/bone-trooper-1.webp"
+  },
+  {
+    "name": "Driftdead",
+    "family": "Driftdead",
+    "cr": "2",
+    "xp": 600,
+    "type": "Medium undead (extraplanar)",
+    "page": 57,
+    "source": "Dead Suns: Incident at Absalom Station",
+    "core": "NE Medium undead (extraplanar)\nInit +4; Senses  darkvision 60 ft.; Perception  +7\nAura confusion (30 feet, DC 11)\nDEFENSE  HP  22\nEAC 13; KAC 15\nFort +4; Ref +4; Will +3\nDefensive Abilities  spatial incorporeality; Immunities  \nundead immunities\nOFFENSE\nSpeed 30 ft., fly 60 ft. (average)\nMelee claw or incorporeal claw +10 (1d6+4 S)\nRanged Drift rip +7 (1d4+2)\nSTATISTICS\nStr +2; Dex +4; Con —; Int –4; Wis +1; Cha +0\nSkills Acrobatics +7, Stealth +12\nLanguages  Common\nOther Abilities  unliving\nECOLOGY\nEnvironment any (the Drift)\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Confusion Aura (Su)",
+        "text": "Any creature that comes within 30 feet \nof a driftdead must succeed at a DC 11 Will save or be \nconfused for 2 rounds. Once a creature has attempted \nthis save, whether successful or not, it can’t be affected \nagain by the same driftdead’s aura for 24 hours."
+      },
+      {
+        "name": "Drift Rip (Su)",
+        "text": "Just as the Drift tears away chunks of planar \nmaterial, a driftdead can pull apart the molecular bonds of \nmatter, ripping open the flesh of nearby creatures. This is \na ranged attack against EAC that has a range of 30 feet."
+      },
+      {
+        "name": "Spatial Incorporeality (Ex)",
+        "text": "Within the Drift, a driftdead \nhas a physical body, but if removed from that plane, \nits physical body phases out of normal reality. On \nthe Material Plane or otherwise outside the \nDrift, a driftdead becomes incorporeal. This \ndoes not change any of the driftdead’s \nstatistics, but it gains all of the other \nbenefits of the incorporeal special ability \n(see page 264 of the Starfinder Core \nRulebook). If returned to the Drift, \na driftdead immediately loses the \nincorporeal special ability as its physical \nbody returns."
+      }
+    ],
+    "lore": "When a mortal humanoid dies within the Drift while consumed \nwith a strong negative emotion, it can become a driftdead, a \nrestless undead spirit bound to that plane, unable to escape \nthe confines of the Drift and reach its final judgment. What’s \nleft of a driftdead’s warped mind is filled with \ninsanity, rage, and a hatred for the living. \nSo overwhelming is this flux of emotions \nthat a driftdead psychically broadcasts its confusion, affecting \nall who venture too close.\nA driftdead leaves its mortal remains behind and forms a new \nundead body out of the mingled planar energies of the Drift—\njust as the Drift contains material snatched from countless \nplanes. This physical body, however, is inextricably linked to \nthe Drift. If a driftdead ever travels to the Material Plane (or any \nother plane), its planar body remains within the Drift, and the \ndriftdead becomes an incorporeal spirit. The driftdead recreates \nits corporeal form as soon as it returns to the Drift.",
+    "artwork": "data/starfinder-art/dead-suns/driftdead-1.webp"
+  },
+  {
+    "name": "Garaggakal",
+    "family": "Garaggakal",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Medium outsider (extraplanar)",
+    "page": 58,
+    "source": "Dead Suns: Incident at Absalom Station",
+    "core": "CE Medium outsider (extraplanar) \nInit +5; Senses blindsight (emotion) 60 ft., darkvision 60 ft., \nsense through (emotion) 60 ft.; Perception  +11\nDEFENSE  HP  75 RP 4\nEAC 17; KAC 19\nFort +7; Ref +7; Will +6\nDefensive Abilities  no breath; Immunities  radiation\nWeaknesses  vulnerable to electricity\nOFFENSE\nSpeed 30 ft., fly 60 ft. (perfect)\nMelee bite +12 (2d6+9 P)\nOffensive Abilities  leech life (DC 13)\nSTATISTICS\nStr +2; Dex +5; Con +3; Int +1; Wis +2; Cha –2\nSkills Acrobatics +16, Athletics +11, Stealth +16, Survival +11\nLanguages  Garaggakal (can’t speak); telepathy 100 ft.\nOther Abilities  phase through\nECOLOGY\nEnvironment any (the Drift)\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Leech Life (Su)",
+        "text": "As a standard action, a garaggakal can \nspend 1 Resolve Point to leech health from one target \nwithin 30 feet. This deals 5d6 damage (Fortitude DC 13 \nhalf), and the garaggakal gains temporary Hit Points \nequal to the amount of damage dealt."
+      },
+      {
+        "name": "No Breath (Ex)",
+        "text": "Garaggakals don’t breathe and are immune \nto effects that require breathing."
+      },
+      {
+        "name": "Phase Through (Su)",
+        "text": "A garaggakal can momentarily shift out \nof phase with reality. As a full action, a garaggakal can \nspend 1 Resolve Point to move through up to 15 feet of \nsolid matter. If it attempts to phase through something \nthat is too thick, the attempt fails, but the action and \nResolve Points are still expended. A garaggakal can’t \nphase through force effects such as force fields."
+      },
+      {
+        "name": "Vulnerable to Electricity (Ex)",
+        "text": "A garaggakal takes \nhalf again as much damage (+50%) from electricity, \nregardless of whether a saving throw is allowed or \nwhether the save result is a success or failure."
+      }
+    ],
+    "lore": "The Drift very much remains a mystery to explorers \nand scholars in the Pact Worlds. While life exists \nthere—usually dragged along when the piece of the \nplane it happened to be occupying was pulled into \nthe Drift by a traveling starship—scientists have \nonly recently begun to recognize that the Drift \nalso contains native life. One of these creatures is \nthe garaggakal, sometimes called a “Drift wraith” \nby those spacefarers fortunate enough to have \nsurvived an encounter with one.\nMany xenobiologists believe garaggakals can \nabsorb and subsist on the planar energies of the \nDrift and don’t actually need to feed on living \ncreatures, even though they hunt. A garaggakal \nwill make a temporary lair on a floating chunk of \nterrain, using it as a base from which to mount \nhunting forays into the plane nearby. Inevitably, \nhowever, the garaggakal abandons its lair in search \nof better hunting grounds.\nHighly intelligent, garaggakals display intense \ncuriosity about other creatures, but their extremely \nalien mindset makes peaceful interaction difficult, if not \nimpossible. Garaggakals seem to divide all life into two \ncategories: predators (such as itself) and prey (everything \nelse). To a garaggakal, the best way to learn more about a new \nalien species is to kill, dissect, and eat it—and not necessarily \nalways in that order.",
+    "artwork": "data/starfinder-art/dead-suns/garaggakal-1.webp"
+  },
+  {
+    "name": "Rauzhant",
+    "family": "Rauzhant",
+    "cr": "6",
+    "xp": 2400,
+    "type": "Large dragon",
+    "page": 59,
+    "source": "Dead Suns: Incident at Absalom Station",
+    "core": "N Large dragon\nInit +3; Senses blindsight (scent) 120 ft.; Perception  +13\nDEFENSE HP 92\nEAC 18; KAC 20\nFort +10; Ref +10; Will +7\nImmunities paralysis, sight-based attacks, sleep effects, \nvisual effects and illusions; Weaknesses  atmosphere \ndependent, blindsight dependent\nOFFENSE\nSpeed 5 ft., fly 60 ft. (average)\nMelee bite +17 (1d8+11 P plus clutch)\nSpace 10 ft.; Reach  10 ft.\nOffensive Abilities rake (2 claws +14, 1d4+11 S)\nSTATISTICS \nStr +5; Dex +3; Con +2; Int −2; Wis +0; Cha +0\nSkills Acrobatics +18, Intimidate +13, Survival +13\nLanguages Brethedan\nECOLOGY\nEnvironment any air (Liavara)\nOrganization solitary, pair, or flight (3 −6)",
+    "abilities": [
+      {
+        "name": "Atmosphere Dependent (Ex)",
+        "text": "A rauzhant \ndepends on an atmosphere rich in \nhydrogen and helium for its flight. In \nany other kind of atmosphere, it must hold \nits breath and its fly speed is reduced to 30 feet \n(clumsy maneuverability)."
+      },
+      {
+        "name": "Blindsight Dependent (Ex)",
+        "text": "A rauzhant that loses its \nblindsight ability gains the blinded condition."
+      },
+      {
+        "name": "Clutch (Ex)",
+        "text": "A rauzhant that hits with a bite attack \nautomatically initiates a grapple combat maneuver \nagainst its target (this does not take an action). \nIf successful, the rauzhant remains attached to \nthe target until the end of the dragon’s next \nturn, unless it succeeds at another \ngrapple combat maneuver (with a +4 \nbonus) during its next turn. The target \ncan break the clutch with a successful DC \n30 Acrobatics check to escape. The rauzhant \ncan’t use its bite attack while it is clutching a \ntarget, and the target can’t regain Stamina \nPoints while a rauzhant is clutching it."
+      },
+      {
+        "name": "Rake (Ex)",
+        "text": "When a rauzhant succeeds at \na grapple combat maneuver while \nclutching a target, it can make two \nclaw attacks against that target as a \nmove action."
+      }
+    ],
+    "lore": "Sometimes inaccurately referred to as \nclutch wyverns by offworlders, rauzhants \nsoar through the orange-white seas of gas \nthat make up Liavara’s atmosphere. Much less intelligent than \nchromatic and metallic dragons, rauzhants can still carry on \na conversation, but they spend most of their hours hunting \nfor meals. When a rauzhant finds suitable prey, it fastens \nonto its target with the series of long fangs around its mouth \nand folds its wings, usually causing both predator and prey \nto plummet deeper into the planet’s atmosphere. As they \nboth fall, the rauzhant rakes its victim with its hook-shaped \nclaws until the creature is a shredded mass of flesh and bone. \nThe rauzhant then takes flight again, feasting on its victim’s \ncorpse as it gains altitude.\nA rauzhant has no eyes, but its skin acts as an olfactory \norgan able to detect the faintest smell in the swirling gases \nthat make up its home environment. Instead of collecting \nphysical trinkets like other dragons do, a rauzhant \naccumulates “tastes,” with the flavor of each new species it \neats cataloged within its extensive memory. \nA rauzhant is about 14 feet long from mouth to tail and \nweighs an average of 2,500 pounds.",
+    "artwork": "data/starfinder-art/dead-suns/rauzhant-1.webp"
+  },
+  {
+    "name": "Vracinea",
+    "family": "Vracinea",
+    "cr": "4",
+    "xp": 1200,
+    "type": "Large plant",
+    "page": 60,
+    "source": "Dead Suns: Incident at Absalom Station",
+    "core": "N Large plant\nInit +3; Senses low-light vision; Perception +10\nAura paralyzing scent (15 ft., DC 13)\nDEFENSE  HP 51\nEAC 16; KAC 18\nFort +8; Ref +6; Will +3\nImmunities plant immunities\nOFFENSE\nSpeed 15 ft.\nMelee bite +12 (1d6+9 P)\nSpace 10 ft.; Reach  10 ft.\nOffensive Abilities lure (DC 13)\nSTATISTICS \nStr +5; Dex +3; Con +1; Int −4; Wis +0; Cha +0\nSkills Athletics +10, Stealth +15, Survival +10\nECOLOGY\nEnvironment temperate and warm forests (Castrovel)\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Lure (Su)",
+        "text": "Any living creature within 120 feet of a vracinea \nthat can see its violet blossoms must succeed at a DC 13 \nWill save each round at the beginning of its turn or be \ndrawn toward the plant. An affected target must use 2 \nmove actions each round to move directly toward the \nvracinea at its full speed, and it can’t move in such a way \nthat it loses line of sight to the vracinea. If the only path to \nthe vracinea passes through terrain that could harm the \ntarget (such as a river of lava or a bed of sharp thorns), the \ntarget can attempt an additional saving throw to shake \noff the effect before moving into the dangerous area. An \naffected creature within 5 feet of the vracinea can take no \nactions and offers no resistance to the vracinea’s attacks. \nOnce a creature successfully saves against this effect, it \nis immune to the same vracinea’s lure ability for 24 hours. \nThis is a mind-affecting, sense-dependent effect."
+      },
+      {
+        "name": "Paralyzing Scent (Ex)",
+        "text": "A vracinea constantly exudes a \nsweet odor to a radius of 15 feet. Any living creature \nwith a sense of smell that enters or starts its turn in this \narea of effect must succeed at a DC 13 Fortitude save or \nbe paralyzed for 1 round. Once a creature successfully \nsaves against this effect, it is immune to the same \nvracinea’s paralyzing scent for 24 hours. This is an \ninhaled poison effect."
+      },
+      {
+        "name": "Plant Immunities (Ex)",
+        "text": "A vracinea is immune to mind-\naffecting effects, paralysis, poison, sleep effects, \nand stunning."
+      }
+    ],
+    "lore": "The vracinea is one of many plant predators that evolved \nin the lush jungles of Castrovel. Standing almost 12 feet \ntall, a typical vracinea weighs 2,000 pounds.\nUsually, a vracinea lies motionless in wait for \nits next meal, covering itself with vines and \nleaving only its blossom lures visible. \nOnce its mesmerized prey has gotten \nclose, the vracinea bursts forth from \nits camouflage. If a victim manages \nto shake off the effects of the vracinea’s \nparalyzing scent and escape, the vracinea \npursues it for only a short time.\nVracineas are solitary and territorial \ncreatures. When two vracineas see \none another, they often charge at each \nother, quickly becoming locked in a \nstruggle of gnashing teeth until one falls \ndead or retreats to nurse its wounds.\nBotanists aren’t sure of the mechanisms \nbehind a vracinea’s blossom lures. Some \nbelieve the flowers vibrate at a subatomic level, \nstimulating a target’s subconscious desires.",
+    "artwork": "data/starfinder-art/dead-suns/vracinea-1.webp"
+  },
+  {
+    "name": "Zombie, Void",
+    "family": "Zombie, Void",
+    "cr": "1",
+    "xp": 400,
+    "type": "Medium undead",
+    "page": 61,
+    "source": "Dead Suns: Incident at Absalom Station",
+    "core": "NE Medium undead\nInit +2; Senses darkvision 60 ft.; Perception  +5\nDEFENSE  HP  22\nEAC 11; KAC 15\nFort +3; Ref +3; Will +3\nImmunities undead immunities\nWeaknesses  susceptible to salt water \nOFFENSE\nSpeed 40 ft.\nMelee slam +8 (1d6+5 B) or\nfeeding tendril +8 (1d6+5 P plus blood drain)\nSTATISTICS\nStr +4; Dex +2; Con —; Int —; Wis +0; Cha +0\nSkills Athletics +10\nOther Abilities  mindless, unliving\nECOLOGY\nEnvironment any\nOrganization any",
+    "abilities": [
+      {
+        "name": "Blood Drain (Ex)",
+        "text": "If a void zombie hits a living \ncreature with its feeding tendril, it drains that \ncreature’s blood, dealing 2 Strength damage \nbefore the tendril detaches."
+      },
+      {
+        "name": "Mindless (Ex)",
+        "text": "A void zombie has no Intelligence \nscore and is immune to mind-affecting effects. \nAny DCs or other statistics that rely on an Intelligence \nscore are calculated as if the creature had an ability \nmodifier of +0."
+      },
+      {
+        "name": "Susceptible to Salt Water (Ex)",
+        "text": "Salt water acts as a strong \nacid to void zombies. A splash of salt water deals 1d6 \ndamage to a void zombie, and full immersion in salt \nwater deals 4d6 damage per round.\nA humanoid that faces akatas (see page 55) might become \ninfested with those creatures’ microscopic larvae and suffer \nthe ravages of void death. Those who perish from void death \nbecome void zombies. A void zombie looks like a walking \nrotting corpse, often with a bloated blue-gray “tongue”—the \nfanged tail of the parasitic larva inside—dangling from \nits broken skull where its lower jaw once was."
+      }
+    ],
+    "lore": "After a humanoid host dies from void death, the \nstrongest of the akata larvae infesting the corpse \nworms its way to the host’s brain and undergoes \na swift gestation within 2d4 hours. This accelerated \ngrowth causes the feeler-covered head of the oversized, \ntadpole-shaped parasite to latch on to the base of its victim’s \nbrain and reenergize the dying organ, taking total control and \nturning the host into a void zombie.\nAkata larvae require 1d4 weeks to gestate before \nundergoing the transformation into adult akatas. A \nvoid zombie bearing an akata larva ready to emerge seeks \nout a secluded area and vomits the akata’s offspring into a \nshallow hole or crevice. The void zombie then “dies,” toppling \nover the disgorged larva. A scant 2d6 hours later, a full-grown \nakata emerges, usually taking the rotting corpse of its former \nhost as its first meal.",
+    "artwork": "data/starfinder-art/dead-suns/zombie-void-1.webp"
+  },
+  {
+    "name": "Ferran",
+    "family": "Ferran",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Small humanoid (ferran)",
+    "page": 55,
+    "source": "Dead Suns: Temple of the Twelve",
+    "core": "N Small humanoid (ferran)\nInit +0; Senses  low-light vision; Perception +11\nDEFENSE  HP  64\nEAC 17; KAC 18; +2 vs. bull rush and reposition\nFort +6; Ref +4; Will +8; +4 vs. radiation  \nOFFENSE\nSpeed 30 ft.\nMelee tactical dueling sword +12 (1d6+7 S)\nRanged frostbite-class zero pistol +10 (1d6+5 C; critical \nstaggered [DC 17])\nOffensive Abilities  momentum, overload (DC 17), \ntarget tracking \nSTATISTICS\nStr +2; Dex +0; Con +3; Int +5; Wis +0; Cha +0\nSkills Athletics +11, Computers +16, Engineering +16, \nIntimidate +11, Physical Science +16\nLanguages  Common, Ferran\nOther Abilities  artificial intelligence (exocortex), custom rig \n(datapad), mechanic tricks (energy shield [10 HP, 5 min.], \nneural shunt), remote hack (DC 17), wireless hack\nGear d-suit I, frostbite-class zero pistol with 1 battery, \ntactical dueling sword, datapad\nECOLOGY\nEnvironment any high-gravity (Ratheren)\nOrganization solitary, pair, or shift (3–5)",
+    "abilities": [
+      {
+        "name": "Momentum (Ex)",
+        "text": "A ferran deals 5 additional damage with \nits first melee attack after it moves at least 10 feet in \nthe same round."
+      },
+      {
+        "name": "Target Tracking (Ex)",
+        "text": "As a move action, a ferran can \ndesignate a single foe to track, gaining a +2 bonus to \nattack rolls against that target."
+      }
+    ],
+    "lore": "Ferrans are the native inhabitants of Ferrantus-4, a high-\ngravity world that disappeared into a massive black \nhole several decades ago. The surviving ferrans live \nin a sprawling complex on the moon Ratheren (see \npage 62), which once orbited their home world but \nis now held in place just outside of the black hole’s \nevent horizon. Though the Ratheren moon base \nis self-sufficient, ferrans are just another disaster \naway from becoming completely wiped out.\nFerrans are short, squat humanoids with \nconstantly furrowed brows and bald heads. Much of ferran \ntradition is rooted in science, and as such, they tend to be \nagnostics and atheists. Compared to other species, \nthe ferran population is relatively small; \nthey will eventually need to do something \nto grow their numbers if they wish to \nsecure their continuation as a species.",
+    "artwork": "data/starfinder-art/dead-suns/ferran-2.webp"
+  },
+  {
+    "name": "Kaukariki",
+    "family": "Kaukariki",
+    "cr": "1",
+    "xp": 400,
+    "type": "Small magical beast",
+    "page": 56,
+    "source": "Dead Suns: Temple of the Twelve",
+    "core": "N Small magical beast\nInit +3; Senses darkvision 60 ft., low-light vision; \nPerception +5\nDEFENSE HP 18\nEAC 11; KAC 13\nFort +5; Ref +5; Will +1\nDefensive Abilities  scamper\nOFFENSE\nSpeed 30 ft., climb 30 ft., fly 40 ft. (Ex, clumsy)\nMelee sting +9 (1d4+2 P plus kaukariki venom)\nSTATISTICS\nStr +1; Dex +3; Con +1; Int –2; Wis +1; Cha +0\nSkills Acrobatics +10, Athletics +5, Intimidate +5, Stealth +5\nECOLOGY\nEnvironment warm forests (Castrovel)\nOrganization solitary, pair, or troop (3–18)",
+    "abilities": [
+      {
+        "name": "Scamper (Ex)",
+        "text": "When a kaukariki is hit by an attack of \nopportunity, it can attempt an Acrobatics check as a \nreaction. If the result of the Acrobatics check equals \nor exceeds the result of the attack roll, the attack of \nopportunity misses, and the kaukariki gains a +1 morale \nbonus to attack and damage rolls until the end of its \nnext turn."
+      },
+      {
+        "name": "Kaukariki Venom",
+        "text": "Type poison (injury); Save Fortitude DC 11\nTrack Dexterity; Frequency  1/round for 6 rounds\nCure 1 save"
+      }
+    ],
+    "lore": "Kaukarikis are inquisitive pests named after the sound of \ntheir warning vocalizations in the presence of threats; \nmost who interact with the creatures directly prefer to \ncall them by the less endearing moniker of “stingbats.” \nPrimarily frugivores, kaukarikis scamper about in \nwoodland canopies and glide from tree to tree, each \ntroop migrating widely over its claimed territory \nto exploit seasonal food sources. The creatures \nreadily take advantage of other supplies of food \nas needed, including insects, \nyoung leaves, bark, and even \nmeat on rare occasions. In \nfact, particularly large troops—\nespecially those with a newly \nascendant alpha female—sometimes \norganize a hunt to take down modest prey and \nshare the kill to reinforce social bonds within \nthe group.\nThe creature’s eponymous stinger serves both defensive \nand offensive purposes. Few predators in the kaukarikis’ range \nare willing to risk the painful venom, especially because the \npests often rally to one another’s defense to mob assailants. \nThis fearsome reputation seems to embolden kaukarikis, \nwhich infamously incite each other to harass trespassers as \na way of demonstrating bravery and establishing a pecking \norder within the troop. For all their venom’s power, it isn’t \nproduced directly by the kaukarikis’ bodies; many of their \nfavorite fruits and seeds are toxic, and the creatures’ digestive \nsystems separate and store the poisons within a small venom \nsac near the tip of the tail. As a result, kaukarikis fed different \ndiets might develop venom that damages a different ability \nscore or lose their poison altogether.\nKaukariki mating habits often coincide with massive \nfeasts of fruits, with the male that consumes the most food \nbeing seen as the most desirable mate. The alpha female \nchooses first from among the potential mates, followed by \nthe other females that have the alpha’s permission. A female \nthat attempts to take a mate without permission is often \nattacked and driven off by the rest of the troop. Such a \nkaukariki is then left to fend for herself, and sometimes she \nbecomes the alpha of her own troop.\nKaukarikis are most common on the continent of Ukulam, \nthough on Asana they have adapted to the dominant \nlashunta city-states by adopting new habits better suited \nto urban environments. The people of Castrovel err on \nthe side of deterring and dispersing kaukarikis back into \nthe wild, though they don’t hesitate to take more drastic \naction when a local population gets out of \nhand. That’s even truer in the famed fruit \norchards of southern Asana, where the \nkaukarikis can be so disruptive \nthat local authorities often \nincentivize  hunting  down \nthe creatures to trim \ntheir numbers.",
+    "artwork": "data/starfinder-art/dead-suns/kaukariki-2.webp"
+  },
+  {
+    "name": "Lore Guardian",
+    "family": "Lore Guardian",
+    "cr": "2",
+    "xp": 600,
+    "type": "Medium construct (magical)",
+    "page": 57,
+    "source": "Dead Suns: Temple of the Twelve",
+    "core": "N Medium construct (magical)\nInit +2; Senses darkvision 60 ft., low-light vision; \nPerception +12\nDEFENSE  HP  28\nEAC 13; KAC 15\nFort +2; Ref +2; Will +0\nImmunities construct immunities; DR 2/adamantine; SR  13\nOFFENSE\nSpeed 30 ft.\nMelee tactical spear +10 \n(1d6+6 P) or\nslam +10 (1d4+6 B)\nRanged tactical spear +8 (1d6+6 P)\nOffensive Abilities  eldritch \nattacks, transposing strike\nSTATISTICS\nStr +4; Dex +2; Con —; Int —; Wis +0; \nCha –5\nLanguages  see species tradition \n(can’t speak)\nOther Abilities  mindless, species \ntradition, unliving\nGear tactical spear\nECOLOGY\nEnvironment any\nOrganization solitary or \ncongregation (2–8)",
+    "abilities": [
+      {
+        "name": "Eldritch Attacks (Su)",
+        "text": "A lore guardian’s \nslam attack and attacks it makes \nwith analog weapons are treated \nas magic for the purpose of \novercoming DR and damaging \nincorporeal creatures."
+      },
+      {
+        "name": "Species Tradition (Ex)",
+        "text": "A lore guardian \nmimics the anatomy and mannerisms \nof the culture that created it. A lore \nguardian counts as both a construct \nand a member of its parent species \nfor any effect related to its type \nand subtype (such as for the \nbane weapon fusion). It also \nunderstands but cannot speak one \nof its parent species’ languages."
+      },
+      {
+        "name": "Transposing Strike (Su)",
+        "text": "Once per day \nafter making a ranged attack \nwith an analog weapon, \na lore guardian can \nactivate a special \nteleportation effect \nas a swift action. \nThis either teleports the ranged weapon back into the \nconstruct’s hands or teleports the construct to the \nweapon’s location (maximum 100 feet). When using the \nlatter option, the lore guardian appears with the weapon \nin its hands adjacent to the target of its ranged attack \n(if it hit) or in a randomly determined nearby space (if it \nmissed; see Missing with a Thrown Weapon on page 245 \nof the Starfinder Core Rulebook )."
+      }
+    ],
+    "lore": "Although technological constructs are especially popular \nin the modern era, many ancient cultures created magical \nautomatons in their own images. Known as lore guardians, \nthese sentries are fairly common in abandoned ruins from \nbygone eras, where they tirelessly chase off would-be looters. \nUnlike golems, lore guardians have only limited magical \nresistances, and they are animated strictly by \nmagic, not by bound spirits or outsiders.\nLore guardians are echoes of their parent \ncultures, and they are often psychically imbued \nwith those societies’ basic traditions. They \ninfrequently move about their assigned \nareas, mindlessly aping their creators’ \nbehaviors and rituals. Even after millennia, \nlore guardians recognize their creators’ \nspecies, and a creature of such a species can \noften approach the constructs peacefully. A \nsuccessful DC 18 Diplomacy check is often \nsufficient to calm most lore guardians \nsusceptible to negotiation (though \nthe GM can decide whether this is \npossible for a particular lore guardian).\nVARIANT LORE GUARDIANS\nMost lore guardians are made of stone, \nbut different materials are equally \nsuitable. The following are typical variants, \nthough versions made of stronger materials \nare possible and often have \na higher CR.\nCommon Metal: The \nconstruct’s DR increases \nto 4/adamantine, but the \nconstruct’s spell resistance \ndoesn’t apply to spells that \ndeal electricity damage.\nWood: The construct’s \nbase speed increases to \n40 feet, and its Reflex \nsave bonus increases to \n+4, but it loses its DR.",
+    "artwork": "data/starfinder-art/dead-suns/lore-guardian-2.webp"
+  },
+  {
+    "name": "Renkroda, Whiskered",
+    "family": "Renkroda, Whiskered",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Large animal",
+    "page": 58,
+    "source": "Dead Suns: Temple of the Twelve",
+    "core": "N Large animal\nInit +2; Senses low-light vision; Perception +11\nDEFENSE  HP  75\nEAC 17; KAC 19\nFort +9; Ref +9; Will +4\nOFFENSE\nSpeed 50 ft.\nMelee bite +14 (1d6+10 P) or\ntail +11 (1d8+10 B)\nSpace 10 ft.; Reach 10 ft.\nOffensive Abilities roar, upending charge\nSTATISTICS\nStr +5; Dex +2; Con +3; Int –4; Wis +1; Cha +0\nSkills Athletics +16, Stealth +11, Survival +11\nECOLOGY\nEnvironment temperate or warm forests (Castrovel)\nOrganization solitary or gang (2–5)",
+    "abilities": [
+      {
+        "name": "Roar (Ex)",
+        "text": "As a standard action, a whiskered renkroda can \nbellow ferociously, causing all enemies within 60 feet to \nbecome shaken for 1d4+1 rounds (Will DC 13 negates). If \nthe renkroda hits an opponent with its tail attack, it can \nactivate this ability as a move action before the end of \nits next turn. After a whiskered renkroda roars, it must \nwait 1d6 rounds before it can do so again. This \nis a mind-affecting, sense-\ndependent fear effect."
+      },
+      {
+        "name": "Upending Charge (Ex)",
+        "text": "A whiskered \nrenkroda takes no penalty to \nits attack roll when using the \ncharge action. If it hits, it \ncan immediately initiate a \ntrip combat maneuver \n(this takes \nno action)."
+      }
+    ],
+    "lore": "Renkrodas make up an extensive category of large reptilian \nhypercarnivores that are distinguished by their long necks, \ndecorative spines, and deadly sprints. They range across \nbroad swaths of the continents of Asana and Ukulam on \nCastrovel, and due to their size and place near the top of \nthe food chain, they are often solitary and aggressively \nterritorial. Their terrifying bellows—signaling the creatures’ \nefforts to maintain boundaries between one another and \nwarn scavengers away from fresh kills—are one of the \niconic sounds of northern Castrovel’s wilderness.\nThe whiskered renkroda is among the smaller varieties of \nrenkroda, adapted to move easily through heavily forested \nareas and distinguished by the additional antennae that \ngrow from its chin, which help it detect prey hiding in \ndense foliage. Like others of its kind, a whiskered renkroda \nhas a four-chambered heart and a throat that can expand \nup to twice its normal diameter, allowing the creature to \ngulp air quickly and circulate \nblood effectively while \nin pursuit of prey. A \ntypical hunting whiskered \nrenkroda uses trees for cover \nas it stalks its victims or waits \nfor a target to approach and \nthen makes a sudden charge to \nsnag its victim or knock it down. \nBecause many of Castrovel’s \nherbivores boast deadly defenses, \nthe smaller renkrodas are fairly \ndiscerning when selecting prey. \nSome whiskered renkrodas  can \nbe initially timid around \nunfamiliar humanoids,  not \nknowing whether they are too \ndangerous or more trouble than they’re \nworth. The hungrier the animals grow, \nthough, the more likely they are to \nattack, especially during lean times \nwhen other prey is limited.\nUnlike young males of many other species of renkrodas, \nwhiskered adolescent males sometimes form small gangs \nfor mutual protection against mature adults and even \nlarger predators. They wander widely across forested \nterritory, moving to another location when food grows \nscarce. As an alpha member of the gang emerges, the \nrest of the group typically scatters, ceding that territory \nto the dominant male. In order to broadcast its superiority, \nthis triumphant renkroda often engages in reckless attacks \nthroughout its new home and destroys its surroundings, \nfrequently roaring, scratching at nearby trees and rocks, and \nmarking with its scent to claim its territory.",
+    "artwork": "data/starfinder-art/dead-suns/renkroda-whiskered-2.webp"
+  },
+  {
+    "name": "Sky Fisher",
+    "family": "Sky Fisher",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Huge aberration",
+    "page": 59,
+    "source": "Dead Suns: Temple of the Twelve",
+    "core": "N Huge aberration\nInit +5; Senses darkvision 60 ft.; Perception  +16\nDEFENSE  HP 75\nEAC 17; KAC 18\nFort +7; Ref +7; Will +6\nDefensive Abilities  aerial camouflage\nOFFENSE\nSpeed 15 ft., fly 50 ft. (Ex, good)\nMelee bite +14 (1d6+7 P plus fisher poison) or\ntentacle +11 (1d8+7 B)\nRanged lasso +14 (1d4+7 B nonlethal plus entangled)\nSpace 15 ft.; Reach  5 ft. (15 ft. with tentacle)\nOffensive Abilities  lasso\nSTATISTICS\nStr +2; Dex +4; Con +3; Int –1; Wis +0; Cha –1\nSkills Acrobatics +11, Stealth +11\nLanguages  Castrovelian (can’t speak); telepathy 60 ft.\nECOLOGY\nEnvironment any sky (Castrovel)\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Aerial Camouflage (Su)",
+        "text": "As a swift action, a sky fisher \ncan cause its body to become transparent. While \nairborne and using this ability, the sky fisher gains the \nstaggered condition, but it also gains a +10 racial bonus \nto Stealth checks and can attempt Stealth checks \nwithout cover or concealment."
+      },
+      {
+        "name": "Lasso (Ex)",
+        "text": "A sky fisher is capable of spinning and casting \ngooey filaments that target KAC and have a range \nincrement of 50 feet (maximum 250 feet). A target \nstruck by one of these filaments takes the listed \namount of nonlethal bludgeoning damage and \ngains the entangled condition for 1 minute. While \nentangled, the target can’t move farther from \nthe sky fisher than where it began its turn. As a \nmove action, a sky fisher can attempt a combat \nmaneuver check with a +8 bonus to reposition \nthe target, though only to move the target closer; \na sky fisher can lift a Medium or smaller target \ninto the air in this way. A creature can end the \nentangled condition early with a successful DC 23 \nAcrobatics check to escape or by dealing at least 10 \nfire or slashing damage to the filament, severing it (the \nfilament has the same AC as the sky fisher). A sky fisher \ncan detach or remove slack in a filament as a swift action \nand can maintain up to three filaments at a time."
+      },
+      {
+        "name": "Fisher Poison",
+        "text": "Type poison (injury); Save Fortitude DC 13\nTrack Strength; Frequency  1/round for 6 rounds\nCure 1 save"
+      }
+    ],
+    "lore": "Sky fishers are aerial ambush predators notorious for casting \nsticky, anesthetizing filaments with which they reel in their \nquarry. A sky fisher’s blood contains hemocyanin, which gives \nthe creature a bluish tone. However, it can deoxygenate its \nblood to turn its body colorless, making the sky fisher sluggish \nbut rendering it mostly translucent as it watches for prey.\nThe aberrations have remarkably complex brains that \nallow them to analyze patterns and even learn speech, which \nthey observe by using their rounded bodies to magnify \nsounds emanating from the ground below. This predatory \nintelligence makes sky fishers a major threat to Castrovelian \ncities, most of which employ automated defenses to scare off  \nthe creatures.\nThough they spend the entirety of their adult lives in the \nair, sky fishers lay their eggs in saltwater. Their amphibious \nyoung spend 7–8 months in the seas before clambering onto \nnearby rocks—losing the ability to breathe underwater—and \nthen catching the seasonal winds to become airborne.",
+    "artwork": "data/starfinder-art/dead-suns/sky-fisher-2.webp"
+  },
+  {
+    "name": "Woioko",
+    "family": "Woioko",
+    "cr": "4",
+    "xp": 1200,
+    "type": "Medium humanoid (woioko)",
+    "page": 60,
+    "source": "Dead Suns: Temple of the Twelve",
+    "core": "LN Medium humanoid (woioko)\nInit +3; Senses low-light vision; Perception +10\nDEFENSE  HP  45\nEAC 17; KAC 17\nFort +3; Ref +5; Will +7\nDefensive Abilities  slippery mind\nOFFENSE\nSpeed 30 ft., swim 30 ft.\nMelee tactical spear +8 (1d6+5 P)\nRanged trailblazer tactical semi-auto pistol +10 (1d6+4 P)\nSTATISTICS\nStr +1; Dex +3; Con +0; Int +1; Wis +1; Cha +5\nSkills Athletics +15 (+23 when swimming), Culture +10, \nDiplomacy +15, Piloting +10, Sense Motive +15\nLanguages  Common, Woiokan\nOther Abilities  envoy improvisations (get ’em, inspiring \nboost [13 SP], quick inspiring boost [9 SP]), hold breath\nGear woiokan bodyglove (functions as basic lashunta \ntempweave), tactical spear, trailblazer tactical \nsemi-auto pistol  with 90 small arm rounds\nECOLOGY\nEnvironment any oceans (Heicoron IV)\nOrganization solitary, pair, or delegation (3–12)",
+    "abilities": [
+      {
+        "name": "Hold Breath (Ex)",
+        "text": "A Floatborn woioko \ncan hold her breath for 10 minutes \nbefore she risks drowning."
+      },
+      {
+        "name": "Slippery Mind (Ex)",
+        "text": "The first time \na woioko fails her saving throw \nagainst an enchantment spell or \neffect, she can attempt a second \nsaving throw 1 round later."
+      }
+    ],
+    "lore": "Inhabitants of the ocean planet Heicoron IV \n(Starfinder Adventure Path #1  62), woiokos are \nhumanoids who have smooth, eellike skin. They \nevolved from underwater-dwelling ancestors, \nbut more recently they split into two subspecies \nwhen rising sea levels destroyed their terrestrial \ncivilization. The air-breathing Floatborn remained \nabove the waves and now reside in vast floating \narcologies divided into dozens of autonomous \nnations. The Deepborn genetically modified \nthemselves to breathe water as well as air and \nreturned to their primeval homes deep in the ocean, \nwhere short-lived domains constantly vie for \ndominance. The two subspecies \nhave little contact with one \nanother, each remaining in \nits preferred environment.",
+    "artwork": "data/starfinder-art/dead-suns/woioko-2.webp"
+  },
+  {
+    "name": "Yaruk",
+    "family": "Yaruk",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Gargantuan animal",
+    "page": 61,
+    "source": "Dead Suns: Temple of the Twelve",
+    "core": "N Gargantuan animal\nInit +0; Senses  blindsense (scent), low-light vision; \nPerception +21\nDEFENSE HP 130\nEAC 20; KAC 22\nFort +12; Ref +10; Will +7\nDR 5/—; Resistances  sonic 10\nOFFENSE\nSpeed 40 ft.\nMelee slam +20 (3d4+14 B) or\ntail slap +17 (2d6+14 B)\nSpace 20 ft.; Reach  15 ft. (20 ft. with tail slap)\nOffensive Abilities  bulldoze, trample, trumpet\nSTATISTICS\nStr +6; Dex +0; Con +4; Int –4; Wis +2; Cha +1\nSkills Athletics +16, Survival +16\nECOLOGY\nEnvironment temperate plains and forests (Castrovel)\nOrganization solitary or moot (2–12)",
+    "abilities": [
+      {
+        "name": "Bulldoze (Ex)",
+        "text": "When a yaruk uses its trample ability, \nit ignores difficult terrain created by plants. Each \ninanimate obstacle in its path takes twice the yaruk’s \ntrample damage (inanimate plants take quadruple \ndamage), and if this would reduce the obstacle to half \nits Hit Points or fewer, the yaruk can move through the \nobstacle as though it were difficult terrain."
+      },
+      {
+        "name": "Trample (Ex)",
+        "text": "As a full action, a yaruk can move up to its \nspeed and through the space of any creatures that are \nat least one size smaller than itself. The yaruk does not \nneed to make an attack roll; each creature whose space \nit moves through takes 3d4+14 bludgeoning damage. \nA target of a trample can attempt a DC 16 Reflex save \nto take half damage; if it does, it can’t make an attack \nof opportunity against the yaruk due to the yaruk’s \nmovement. A yaruk can deal trample damage to the \nsame creature only once per round."
+      },
+      {
+        "name": "Trumpet (Ex)",
+        "text": "A yaruk’s vocalizations are audible up to 3 \nmiles away in typical outdoor conditions. As a standard \naction once per 1d6 rounds, a yaruk can blare loudly in a \n60-foot cone, dealing 2d8+8 sonic damage and inflicting \nboth the deafened condition and the off-target condition \nfor 1d4 rounds (a successful DC 16 Fortitude save halves \nthe damage and negates these conditions)."
+      }
+    ],
+    "lore": "Yaruks are immense herbivores that can readily crop tree \nleaves, even using their sturdy forelimbs to partly climb trunks \nto reach even higher. Yaruks are infamously destructive in \ntheir ongoing migrations, toppling whatever isn’t convenient \nto walk around. This has hidden benefits, though. Not only \ndoes this create natural pathways and game trails that \nother species exploit, but it also clears swaths through thick \ncanopies, allowing for new growth.\nWhile most yaruks are solitary, they regularly call to \ntheir neighbors with deafening bellows magnified \nby their hollow crests. The yaruks then form \ntemporary gatherings, called moots, and \nwander together for up to a week \nafterward before the individual \nyaruks gradually disperse.",
+    "artwork": "data/starfinder-art/dead-suns/yaruk-2.webp"
+  },
+  {
+    "name": "Elebrian",
+    "family": "Elebrian",
+    "cr": "1/3",
+    "xp": 135,
+    "type": "Medium humanoid (elebrian)",
+    "page": 53,
+    "source": "Dead Suns: Splintered Worlds",
+    "core": "N Medium humanoid (elebrian)\nInit +1; Senses low-light vision; Perception –1\nDEFENSE HP 6\nEAC 11; KAC 12\nFort +0; Ref +2; Will +2\nOFFENSE\nSpeed 30 ft.\nMelee tactical baton +0 (1d4 B) \nRanged azimuth laser pistol +2 (1d4 F; critical burn 1d4)\nOffensive Abilities find weakness\nSTATISTICS\nStr +0; Dex +1; Con +1; Int +3; Wis –1; Cha +0\nSkills Computers +3, Culture +3, Engineering +7, Life \nScience +3, Mysticism +7, Physical Science +7\nLanguages  Akitonian, Castrovelian, Common, Eoxian\nGear estex suit I, azimuth laser pistol with 2 batteries \n(20 charges each), tactical baton\nOther Abilities  intellectual knack",
+    "abilities": [
+      {
+        "name": "Find Weakness (Ex)",
+        "text": "Elebrians can instinctively find and \ntake advantage of other creatures’ weak points. An \nelebrian can make a single melee or ranged attack as \na full action, and if she hits, she can add half her level \nto the damage dealt (minimum +1 damage). Whether \nsuccessful or not, once an elebrian has used this ability \non a creature, that creature is immune to it for 24 hours."
+      },
+      {
+        "name": "Intellectual Knack (Ex)",
+        "text": "Elebrians can easily comprehend \ncomplex issues and remember minutia. An elebrian can \nattempt a skill check to recall knowledge untrained, \nregardless of the DC, and can always take 20 to do so \n(though this takes 2 minutes), even without access to an \ninformation network or data set."
+      }
+    ],
+    "lore": "Elebrians, the native race of Eox, were nearly wiped out in the \ncalamity that ravaged the planet. Only a tiny population of \nliving elebrians now remain.\nElebrians are very humanlike, and it has been suggested \nthat they and humanity may share a common ancestor in the \nancient past. A typical elebrian stands slightly over 6 feet tall \nand has pale skin and large, dark eyes. They have oversized \ncraniums with slightly distended foreheads to house their \nlarge brains. Most elebrians are entirely hairless, but a small \nminority grow wispy hair on their scalps and thin eyebrows.\nElebrians have quick wits and a \nnatural desire to accumulate \nboth knowledge and \npower. They are driven \nto undertake tasks that \nprovide either a valued \ninsight or a significant \npersonal advantage.",
+    "artwork": "data/starfinder-art/dead-suns/elebrian-3.webp"
+  },
+  {
+    "name": "Ghoul",
+    "family": "Ghoul",
+    "cr": "1",
+    "xp": 400,
+    "type": "Medium undead",
+    "page": 54,
+    "source": "Dead Suns: Splintered Worlds",
+    "core": "CE Medium undead\nInit +4; Senses darkvision 60 ft.; Perception +10\nDEFENSE HP 18\nEAC 14; KAC 14\nFort +3; Ref +3; Will +3\nImmunities undead immunities\nOFFENSE\nSpeed 30 ft.\nMelee bite +5 (1d6+3 P plus ghoul fever and paralysis) or\nclaw +5 (1d6+3 S plus paralysis)\nRanged azimuth laser pistol +8 (1d4+1 F; critical burn 1d4)\nSTATISTICS\nStr +2; Dex +4; Con —; Int +1; Wis +0; Cha +1\nSkills Acrobatics +5, Athletics +5, Stealth +10\nLanguages  Common, Eoxian\nOther Abilities unliving\nGear azimuth laser pistol with 1 battery (20 charges)\nECOLOGY\nEnvironment any\nOrganization solitary, gang (2–6), or pack (7–12)",
+    "abilities": [
+      {
+        "name": "Paralysis (Ex)",
+        "text": "When a ghoul deals damage to a creature \nwith its bite or claw attack, the target must succeed at \na DC 12 Fortitude saving throw or gain the paralyzed \ncondition for 1d4+1 rounds. As a full action, the target \ncan attempt a new saving throw to end the condition. \nElves are immune to this ability."
+      },
+      {
+        "name": "Ghoul Fever",
+        "text": "Type disease (injury); Save Fortitude DC 12\nTrack physical; Frequency 1/day\nCure 1 save\nIn ages past, ghouls shunned society and haunted cemeteries \nand city sewers. However, ghouls in the Pact Worlds are often \nmore likely to live in cities, especially settlements inhabited \nprimarily by undead. Ghouls are resourceful and hardy, and \nmake good workers across a variety of industries. Ghouls are \nespecially populous on the undead planet of Eox."
+      }
+    ],
+    "lore": "Ghouls spread—sometimes purposefully—a virulent disease \nknown as ghoul fever through their saliva. A creature that \ndies of ghoul fever often rises as a ghoul within 24 hours; if \nnot checked immediately, ghoul fever can quickly lead to an \nundead population explosion.\nCertain powerful ghouls known as ghasts can affect even \nelves with their paralysis and exude a powerful stench; \nthese undead usually hold important positions in ghoul \nsociety. Ghouls that lurk underwater and in coastal areas \nare called lacedons.",
+    "artwork": "data/starfinder-art/dead-suns/ghoul-3.webp"
+  },
+  {
+    "name": "Marrowblight",
+    "family": "Marrowblight",
+    "cr": "7",
+    "xp": 3200,
+    "type": "Medium undead",
+    "page": 55,
+    "source": "Dead Suns: Splintered Worlds",
+    "core": "CE Medium undead\nInit +4; Senses darkvision 60 ft.; Perception +14\nDEFENSE HP 105\nEAC 19; KAC 21\nFort +9; Ref +9; Will +8\nImmunities undead immunities\nOFFENSE\nSpeed 30 ft.\nMelee claw +17 (1d8+12 S) or\nspur +17 (1d8+12 P plus red ache)\nMultiattack claw +12 (1d8+12), spur +12 (1d8+12 plus red ache)\nOffensive Abilities  pounce\nSTATISTICS\nStr +5; Dex +4; Con —; Int +2; Wis +1; Cha –1\nSkills Acrobatics +14, Athletics +14, Intimidate +19 \nLanguages  Common, Eoxian\nOther Abilities  unliving\nECOLOGY\nEnvironment any ruins (Eox)\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Pounce (Ex)",
+        "text": "As a standard action, a marrowblight can leap \nup to 15 feet into an empty space, provoking attacks of \nopportunity as normal for this movement. Each creature \nin a square adjacent to the marrowblight at the end of its \nmovement must succeed at a DC 15 Reflex saving throw \nor gain the off-target condition for 1 round. Creatures \nthat fail this check by 10 or more are also knocked prone. \nThe marrowblight can exclude a number of allies \nfrom this effect equal to its \nIntelligence modifier (2 for \nmost marrowblights)."
+      }
+    ],
+    "lore": "Marrowblights are muscular \nundead monstrosities filled \nwith hate. They typically arise from \nbrawny humanoids that were exposed \nto strange radiation or arcane energy \nthat painfully warped their flesh at the moments \nof demise, creating hideous bone spurs that protrude \nfrom the creatures’ backs, cheeks, jaws, and shoulders. \nMarrowblights can use these spurs as weapons, as they \ndrip with the disease that courses through the creature’s \nundead bones like marrow. \nScientifically advanced planets, such as Eox in the \nPact Worlds, have pinpointed the biology-warping processes \nrequired to create marrowblights, and some elebrians have \nwillingly succumbed to this horrific undead fate. On Eox, \nnaturally occurring marrowblights created during the \nplanet’s cataclysm still exist. These are typically among \nthe universe’s most vicious and hateful undead, eschewing \nsociety and living creatures in particular. Sometimes, though, \nsuch marrowblights ally with forces that seek to assert and \nspread the superiority of undead creatures throughout the \nuniverse and beyond, including the Corpse Fleet and those \nwho sympathize with the exiled navy.\nMarrowblights are typically 8 to 10 feet tall—including the \nhorrific bone spurs that protrude from their backs—and weigh \nupward of 300 pounds.",
+    "artwork": "data/starfinder-art/dead-suns/marrowblight-3.webp"
+  },
+  {
+    "name": "Skreeling",
+    "family": "Skreeling",
+    "cr": "3",
+    "xp": 800,
+    "type": "Small aberration",
+    "page": 56,
+    "source": "Dead Suns: Splintered Worlds",
+    "core": "NE Small aberration\nInit +4; Senses darkvision \n60 ft.; Perception +8\nDEFENSE HP 35\nEAC 14; KAC 15\nFort +2; Ref +2; Will +8\nDR 5/cold iron\nOFFENSE\nSpeed 20 ft., fly 40 ft. (Ex, average)\nMelee bite +9 (1d4+4 P) or\nclaw +9 (1d4+4 S)\nOffensive Abilities  cluster\nSTATISTICS\nStr +1; Dex +4; Con +2; Int +1; Wis –1; Cha –1\nSkills Acrobatics +8, Athletics +13, Intimidate +8, \nStealth +13 (+18 in rocky terrain), Survival +13\nLanguages  Aklo, Common (can’t speak any language)\nECOLOGY\nEnvironment any hills or mountains\nOrganization pair, trio, or host (4–8)",
+    "abilities": [
+      {
+        "name": "Cluster (Ex)",
+        "text": "Skreelings are born and grow to adulthood \nin small packs, and they are more comfortable fighting \nalongside other skreelings, including their siblings. \nWhen two or more skreelings flank a single creature, \neach skreeling attacking that creature receives an \nadditional +1 circumstance bonus to attack rolls. When \ntwo or more skreelings flank a single creature, each \nskreeling deals 1 point of bleed damage in addition to its \nnormal damage on a successful hit. This bleed damage \nstacks with bleed damage from other skreelings, but \nnot with itself. (For instance, two skreelings that flank a \nsingle creature each deal 1 point of bleed damage every \nround that they successfully attack, but each individual \nskreeling can never deal more than 1 bleed damage \nper round.)"
+      }
+    ],
+    "lore": "Brutal and shrewd, skreelings are the immature offspring of \nskreesires (see page 57), but they have not yet developed the \nfull mental abilities of their progenitors. Skreeling siblings \nhunt in packs, pooling their nascent fighting abilities, and \nthey are much stronger when they work together. Skreeling \nhosts, as xenobiologists call these packs, often live in rocky \ncrannies or caves where they can better protect themselves \nfrom threats until they reach adulthood. Although they lack \ntelepathy and the physical characteristics that would allow \nthem to speak, skreelings can emit shrill, distinctive battle \ncries, often to distract prey or frighten predators away from \ntheir lairs. \nSkreelings are typically found on rocky planetoids with \nthin atmospheres, and they almost always lair within 100 \nyards or so of a parent skreesire’s territory. Skreelings hatch \nfrom eggs their parent has laid in corpses, gathered brush, \nor nests of sand; they then work together to survive \nuntil they reach adulthood. Skreelings are omnivorous \nand even ingest ash, metal shavings, or wood when \nregular food is scarce. Once the vicious creatures reach \nadulthood, their expanded intellects combined with their \nburgeoning appetites for territory often see siblings turn \non each other until the host eventually disperses and the \nindividual skreelings search for new lairs.\nSkreelings typically stand about 3 feet tall, weigh about \n30 pounds, and have a wingspan of about 3-1/2 feet—\nalthough, as the creatures grow larger, their wings lose \ntheir functionality, their lower legs atrophy and drop off, \nand their tails develop into multiple ambulatory tentacles. \nThis is a very gradual process that begins the moment they \nare born.\nOccasionally, a skreeling becomes stunted in its \ndevelopment, growing too large to fly but not yet having  \na skreesire’s psychic faculties. These mutants—known as \n“skreemules”—are often killed by their siblings, but they \nsometimes escape to live miserable solitary lives, crawling \nthrough the hills on their malformed tentacles and snapping \nat any potential prey.\nThough uncommon, skreeling infestations near civilized \nsettlements are treated more like natural hazards to \nbe avoided than pests to be eliminated. Some residents \neven derive a kind of pride from these annoyances, going \nso far as to name geological features of the area or local \nbusinesses after the creatures. These citizens make sure to \nwarn travelers and newcomers about the skreeling lairs, as \nmuch to keep the flying aberrations safe as the people they \ncaution. However, they are quick to turn on the skreelings if \nthey get too aggressive and hold no such love for their far \nmore dangerous adult forms.",
+    "artwork": "data/starfinder-art/dead-suns/skreeling-3.webp"
+  },
+  {
+    "name": "Skreesire",
+    "family": "Skreesire",
+    "cr": "7",
+    "xp": 3200,
+    "type": "Large aberration",
+    "page": 57,
+    "source": "Dead Suns: Splintered Worlds",
+    "core": "NE Large aberration\nInit +4; Senses darkvision 60 ft.; Perception +14\nDEFENSE HP 100\nEAC 19; KAC 20\nFort +6; Ref +6; Will +12\nDR 5/cold iron; Immunities acid\nOFFENSE\nSpeed 30 ft., swim 20 ft.\nMelee bite +15 (1d8+9 P) or\ntentacle +15 (1d8+9 B plus grab)\nSpace 10 ft.; Reach 10 ft.\nOffensive Abilities  enthrall\nSTATISTICS\nStr +2; Dex +4; Con +1; Int +5; Wis +1; Cha –2\nSkills Acrobatics +14, Athletics +19, Intimidate +14, Stealth \n+19 (+24 in rocky terrain), Survival +19\nLanguages  Aklo, Common (can’t speak any language); \ntelepathy 100 ft.\nOther Abilities camouflage\nECOLOGY\nEnvironment any hills or mountains\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Camouflage (Ex)",
+        "text": "Skreesires have a mottled exterior that \nblends in well with their preferred surroundings in rocky \nhill and mountain terrains. In addition to a skreesire’s \nnormal racial bonus to Stealth, when a skreesire remains \nstationary for 1 round in rocky terrain, it gains a +10 \ncircumstance bonus to Stealth checks (this bonus \ndoesn’t stack with the invisibility spell or similar \neffects). If the skreesire takes any action, it \nloses this bonus until it once again spends 1 \nround remaining stationary."
+      },
+      {
+        "name": "Enthrall (Su)",
+        "text": "Skreesires have powerful wills \nand can use them to change the course of \nan intelligent creature’s thoughts. Three \ntimes per day as a standard action, a \nskreesire can project its will into the mind \nof an intelligent creature with 40 feet. The \ntarget hears a mighty telepathic screech, \nand if it fails a DC 17 Will saving throw, \nit is affected as per suggestion. \nWhether or not it succeeds at its \nsave, a creature can’t be affected \nby the same skreesire’s enthrall \nability for 24 hours. This is a \nmind-affecting effect."
+      }
+    ],
+    "lore": "Skreesires are insidious horrors that \nlurk in the rocky reaches of the \nuniverse. They are omnivorous and \nconsume all manner of matter, but they prefer the same \ndiet of plants that sustains and empowers their progeny—\nnasty winged creatures known as skreelings (see page 56). \nSkreesires round bodies are bulky and intimidating. Their \nwings are nonfunctional, and they use their tentacles for \ngrabbing prey. They stand up to 10 feet tall and weigh up to \n500 pounds. \nUnlike their young, skreesires live solitary lives and \nare fiercely protective of their territories, even from other \nskreesires. They view any intrusion from a sentient creature \nas a threat, and thus they often use their infamous mental \nabilities to twist intruders’ minds and cause those creatures \nto flee. If that fails, they descend on the trespasser with teeth \nand tentacles.\nSkreesires are hermaphroditic and can self-fertilize, \nthough they usually do so only after particularly large \nfeasts, as extra genetic material they harvest from their \nfood helps to mitigate the effects of inbreeding. They tend \nto lay their clutches of eggs in the corpses of the creatures \nthey have just fed upon, but they use soft sand or tangles \nof vines if needed.",
+    "artwork": "data/starfinder-art/dead-suns/skreesire-3.webp"
+  },
+  {
+    "name": "Vampire, Jiang-Shi",
+    "family": "Vampire, Jiang-Shi",
+    "cr": "6",
+    "xp": 2400,
+    "type": "Medium undead",
+    "page": 58,
+    "source": "Dead Suns: Splintered Worlds",
+    "core": "LE Medium undead\nInit +6; Senses blindsight (breath) 60 ft., darkvision 60 ft.; \nPerception +19\nDEFENSE HP 80\nEAC 18; KAC 20\nFort +5, Ref +8, Will +9\nDefensive Abilities  evasion, fast healing 5, prayer scroll; \nDR 10/magic; Immunities effects from spell gems, \nundead immunities; Resistances  cold 10\n\nWeaknesses  jiang-shi weaknesses\nOFFENSE\nSpeed 30 ft.\nMelee bite +12 (1d6+8 P) or\nclaw +14 (1d6+8 S plus grab)\nRanged advanced shirren-eye rifle +14 (2d10+6 P) or\ncorona laser pistol +14 (2d4+6 F; critical burn 1d4)\nOffensive Abilities  debilitating trick, deft claws, drain chi, \ntrick attack +3d8\nSTATISTICS\nStr +2, Dex +5, Con —, Int +3, Wis +3, Cha +2\nSkills Acrobatics +19, Bluff +19, Disguise +19, \nEngineering +14, Stealth +14\nLanguages  Common, Eoxian\nOther Abilities  hopping gait, operative exploits \n(debilitating sniper, master of disguise \n[2/day, 60 minutes or 6 minutes, DC 16]), \nspecialization (spy), unliving\nGear freebooter armor II, advanced shirren-\neye rifle with 25 sniper rounds, corona laser pistol \nwith 2 batteries (20 charges each)\nECOLOGY\nEnvironment any\nOrganization solitary or cabal (2–8)",
+    "abilities": [
+      {
+        "name": "Blindsight (Ex)",
+        "text": "A jiang-shi can sense the breathing of living \ncreatures. A creature that holds its breath or doesn’t need \nto breathe cannot be perceived by a jiang-shi’s blindsight."
+      },
+      {
+        "name": "Deft Claws (Ex)",
+        "text": "A jiang-shi’s claw attack has the \ngrab ability ( Starfinder Alien Archive 155) and the \noperative weapon special property."
+      },
+      {
+        "name": "Drain Chi (Su)",
+        "text": "When a jiang-shi succeeds at a grapple \ncombat maneuver, it can drain “chi,” or life energy, by \ndrinking its victim’s breath. A victim must succeed at \nDC 16 Fortitude save or gain 1 negative level and \nbe staggered for 1d4 rounds."
+      },
+      {
+        "name": "Hopping Gait (Ex)",
+        "text": "A jiang-shi moves by hopping, \nand its land speed is reduced by 10 feet from its \nbase creature’s speed (this adjustment is already \nincluded in the statistics above). A jiang-shi \nignores difficult terrain and can’t be tripped. \nOther speeds (such as fly and swim speeds) are \nunaffected by this ability."
+      },
+      {
+        "name": "Jiang-Shi Weaknesses (Ex)",
+        "text": "A jiang-shi is held at \nbay by cooked rice, mirrors, or ringing a handbell. It \nmust stay at least 5 feet away from the object of its \nrevulsion and cannot touch or make melee attacks \nagainst a creature brandishing such an object. Holding \na jiang-shi at bay is a standard action. After being held \nat bay for 1 round, a jiang-shi can attempt a DC 20 \nWill save at the beginning of its turn to act normally.\n\n59\nPART 1: \n FIELD OF  \nTHE LOST\nPART 2:  \nTHE  \nVANISHED  \nCULT\nPART 3:"
+      },
+      {
+        "name": "Prayer Scroll (Su)",
+        "text": "The holographic prayer scroll at a jiang-\nshi’s brow grants immunity to any effects from spell \ngems or other items that store spells, as if the jiang-shi \nhad unbeatable spell resistance. It also grants the jiang-\nshi fast healing 5 and prevents the jiang-shi from being \ndestroyed. When reduced to 0 Hit Points, a jiang-shi \ncrumbles to dust, but it re-forms in 1 minute with 1 Hit \nPoint in the nearest unoccupied space. Scattering the \ndust or mixing rice into the dust with a dose of vinegar \nbefore the jiang-shi re-forms destroys it permanently."
+      }
+    ],
+    "lore": "Jiang-shis (often called “hopping vampires”) are grotesque \nundead creatures that drink the breath of the living to feed \non their life energy, or “chi.” A creature can become a jiang-shi \nwhen its spirit does not depart when the creature dies, \ninstead remaining within the rotting corpse. Eventually, the \ndecomposing body reanimates and the newly risen jiang-shi \ngoes in search of living creatures to feed upon.\nA jiang-shi’s appearance depends on both the \ncircumstances of the creature’s death and the state of its \ncorpse at the time of its reanimation. A jiang-shi that fell to \nits death on a warm, wet world would likely have twisted \nor broken limbs and be in a state of advanced putrefaction, \nwhile one who was killed by laser fire on an airless asteroid \nin the void of space might exhibit laser burns but manifest \nno signs of decomposition at all. Regardless of the state of \ndecay, most jiang-shis wear clothing or gear that is out of \nstyle, if not completely outdated, due to the fact that it can \ntake decades—or even centuries—before a jiang-shi rises \nfrom the dead.\nAll jiang-shis display a prayer scroll in front of their \nfaces. In ancient, pre-Gap days, these prayer scrolls were \nhandwritten on parchment and affixed to the corpse’s brow \nwith stitches or staples in order to protect the deceased from \nthe ravages of restless spirits. In modern times, holographic \nprayer scrolls projected in front of a jiang-shi’s forehead \nhave typically replaced the parchment scrolls and protect \nthe jiang-shi’s body from both physical and magical harm. If \na jiang-shi’s prayer scroll is ever stolen or destroyed, it loses \nthe defensive benefits granted by the scroll (see above), but \nthe jiang-shi may replace it with a handwritten scroll. This \nrequires a strip of paper or cloth, a writing implement, and \n10 minutes of uninterrupted work. Alternatively, a jiang-shi \ncan recreate a holographic prayer scroll by crafting a hybrid \nholoskin (Starfinder Core Rulebook 220) to project the scroll. \nThis requires at least 2 ranks in both the Engineering and \nMysticism skills and UPBs worth 500 credits.\nBecause most jiang-shis become undead only after their \ncorpses have undergone some measure of decomposition, \ntheir bodies often display signs of rigor mortis. The rigid \ninflexibility of a jiang-shi’s muscle tissue makes the creature’s \nmovements especially stiff, and causes the distinctive \nbouncing gait which gives jiang-shis their colloquial name of \nhopping vampires. Nevertheless, jiang-shis can be surprisingly \nnimble in rough terrain, and the stiffness of their joints has \nlittle adverse effect in zero gravity.\nJiang-shis are horrified by their own reflections, and the \nsound of a handbell or the call of a rooster fills them with \nterror. Cooked rice, which reminds jiang-shis that they \nare dead and can no longer eat normal food, shames them. \nCuriously, uncooked rice and other types of grain (cooked \nor not) don’t affect jiang-shis at all, though rice mixed with \nvinegar and the dust of a destroyed jiang-shi prevents that \nvampire from returning to unlife.\nAlthough they normally try to avoid daylight, jiang-shis \nsuffer no detrimental effects from sunlight and can move \naround during the day unharmed. Nevertheless, most \njiang-shis prefer to operate at night or in darkness, when \ntheir more obvious physical traits are not as noticeable to \nthe living among whom they mingle. On the other hand, a \nglowing holographic prayer scroll can be difficult to conceal \nin the darkness.\nJiang-shis tend to lead solitary existences, but they \nare not averse to working with other undead creatures, \nespecially if those undead feed on the flesh of the living, \nleaving the victim’s chi for the jiang-shi to drain. However, \njiang-shis are known to be jealous of blood-sucking vampires \nbecause of their ability to create their own undead spawn. \nAs a result, most hopping vampires refuse to cooperate with \ntheir bloodsucking rivals, even if they might profit from such \nan arrangement.\nIn the Pact Worlds, jiang-shis are most associated with \nthe dead world of Eox, though the hopping vampires can \nbe found anywhere there are living, breathing creatures to \nfeed upon. Some jiang-shis serve as officers in the exiled \nCorpse Fleet as well, working just as tirelessly as their \nother undead comrades-in-arms for Eoxian supremacy and \nindependence. At least one of the Golden League’s powerful \nfamilies is said to be led by an ancient jiang-shi matriarch who \nwas alive on pre-Gap Golarion, and inhabitants of Absalom \nStation’s “Downside” swear that a cabal of seven jiang-shis \nhas inhabited an abandoned level of the Spike since at least \nthe end of the Gap. Each member of the cabal supposedly \n“specializes” in drinking the breath of just one species, and \nrefuses to feed on the chi of a different race.",
+    "artwork": "data/starfinder-art/dead-suns/vampire-jiang-shi-3.webp"
+  },
+  {
+    "name": "Veolisk",
+    "family": "Veolisk",
+    "cr": "6",
+    "xp": 2400,
+    "type": "Medium magical beast",
+    "page": 60,
+    "source": "Dead Suns: Splintered Worlds",
+    "core": "CE Medium magical beast\nInit +6; Senses  darkvision 60 ft., low-light vision; \nPerception +13\nDEFENSE HP 90\nEAC 18; KAC 20\nFort +10; Ref +10; Will +5\nOFFENSE\nSpeed 20 ft.\nMelee bite +17 (1d8+11 P)\nOffensive Abilities  void gaze (30 ft., DC 16)\nSTATISTICS\nStr +5; Dex +2; Con +3; Int –4; Wis +0; Cha +2\nSkills Acrobatics +13, Intimidate +13, Stealth +18\nECOLOGY\nEnvironment any\nOrganization solitary or pair",
+    "abilities": [
+      {
+        "name": "Void Gaze (Ex)",
+        "text": "A veolisk embodies the claustrophobic, dark, \nand often maddening aspects of deep space, and it can \nproject a sliver of the void into its enemies with its mere \ngaze. A creature that fails a DC 16 Will saving throw \nagainst this gaze ability is confused until the beginning \nof its next turn. This is a mind-affecting effect."
+      }
+    ],
+    "lore": "Veolisks are lumbering, reptilelike quadrupeds with bony \nexoskeletons. They are often compared to many planets’ \nprehistoric megafauna, despite being much smaller. Veolisks \nare typically found only on remote planets and planetoids \nin the Vast, as most xenobiologists believe their maddening \ngazes tend to drive off other species and make settling near \nveolisk territory very difficult. If veolisks are discovered near \nestablished communities, the creatures are usually hunted \nruthlessly until there are none left.\nThe veolisk’s signature void gaze ability has led to speculation \nthat the creatures are descended from ancestors with similar \ngaze attacks that had far more severe \neffects, and they have earned the \nnickname “void basilisks” from those \nversed in the ancient folklore \nof Golarion. Some sages \nbelieve destruction-loving \ncultists of the Devourer \nbred the first veolisks \nmillennia ago, well \nbefore the Gap. \nWhether or not this \nis true, the beasts \nhave become popular \nas guardians of remote \nDevourer cult bases and as \npets to those who believe \nthemselves to be at one with the universe’s entropy. \nCuriously, though most cultures would never think to try \ndomesticating veolisks, the beasts become quite docile and \nmostly harmless when wearing blinders, veils, or other \nmethods of negating their gaze ability.\nThese hulking beasts can survive on very little food, \nusually eating only one small meal—flesh, fruits, fungus, plant \nlife, or anything it can find—a day. Scientists don’t agree on \nexactly what maintains a veolisk’s physiology; some believe \nthe creatures simply have a hyperefficient metabolism, while \nothers suggest that they feed on cosmic radiation like trees \ngathering sustenance through photosynthesis. A few experts \ntheorize that veolisks don’t need to eat at all to survive and \nsubsist solely on the background arcane energies that are \npresent everywhere in the galaxy. Reputable xenobiologists \ntend to scoff at this hypothesis, but their opponents are quick \nto point out that universe is full of strange and unknowable \nwonders that defy scientific explanation. \nVeolisks lay fist-sized leathery eggs, usually six to eight at \na time. These eggs are recognizable as belonging to a veolisk \ndue to their ebony coloring and their tendency to give off  \nfaint wisps of odorless smoke. Once laid, the eggs don’t \nrequire any kind of incubation and usually hatch on their \nown after a few weeks. In most broods, the first veolisks \nto hatch tend to devour the unhatched eggs as their first \nmeals. Veolisk young begin to hunt for themselves after this \ninitial meal and are fully mature in less than a year. Adult \nveolisks usually mate whenever the opportunity presents \nitself, though neither parent takes any interest in their eggs \nor offspring.\nA typical veolisk is about 7 feet long from the tip of its \nsnout to the end of its tail and weighs approximately \n200 pounds.",
+    "artwork": "data/starfinder-art/dead-suns/veolisk-3.webp"
+  },
+  {
+    "name": "Acrochor",
+    "family": "Acrochor",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Medium animal",
+    "page": 55,
+    "source": "Dead Suns: The Ruined Cloud",
+    "core": "N Medium animal\nInit +6; Senses  low-light vision; Perception +16\nDEFENSE  HP  128\nEAC 20; KAC 22\nFort +12; Ref +12; Will +7\nResistances  fire 5 \nOFFENSE\nSpeed 40 ft., climb 30 ft.\nMelee bite +19 (3d4+12 P plus grab)\nSpecial Attacks  constrict (3d4+12 B)\nSTATISTICS\nStr +4; Dex +6; Con +2; Int –5; Wis +0; Cha +0\nSkills Athletics +21 (+29 to climb), Stealth +16, Survival +16\nFeats Lunge\nECOLOGY\nEnvironment warm hills or mountains (Nejeor V)\nOrganization solitary or pair",
+    "abilities": [
+      {
+        "name": "Constrict (Ex)",
+        "text": "When an acrochor successfully renews a \ngrapple or a pin against an opponent, it automatically \ndeals 3d4+12 bludgeoning damage to that creature."
+      }
+    ],
+    "lore": "The serpentine acrochors originally evolved on the fifth \nplanet of the Nejeor system, a rocky and volcanically \nactive world, where they slithered among crevasses \nand lava tubes, hunting small prey such as the furry \nmammalian knuggs and creeping up on jaexus birds’ \nnests to feast on the dusky eggs. Acrochors usually \ngrow up to 8 to 12 feet in length and almost 1 \nfoot in diameter. They are red and black in \ncolor with tough, knobby skin and a cluster \nof visual sensors that allow the creatures \nto see well even in dim light. Acrochors’ \nmouths are on the undersides of their bodies, \nand they usually keep them closed except \nwhen attacking.\nAn acrochor often begins attacking its prey \nby lashing out with surprising speed to bite with \njaws filled with razor-sharp teeth. Once its fangs \nare firmly implanted, the acrochor whips its \ntail to coil several times around the victim’s \nbody, using its powerful musculature to \nsqueeze the life from the unfortunate \nprey. When its prey is dead, the acrochor \nleisurely tears into the flesh in a bloody \nand gruesome fashion. If an acrochor \ntakes down a victim of its size or larger, \nthe acrochor might need several days to \ndevour the corpse, but it can digest both \nfresh and rotting meat without trouble.\nAfter mating, an acrochor lays its fertilized eggs in a thermal \nvent or other warm place. Over the next day, the parent \nacrochor eats as much as it can, often consuming pieces of \nobsidian or other volcanic glass in the process. It then enters \na state of hibernation in close proximity to its eggs, which \nincubate over the next few months. The acrochor’s stomach \nacids slowly dissolve the volcanic glass as it sleeps, providing \nit with the minerals it needs to survive. Despite its dormant \nstate, the acrochor has an almost supernatural connection \nto its eggs, waking the moment they hatch or if anything \ndisturbs them.\nThe kishalee of Nejeor VI (see page 62) captured a \nnumber of acrochor specimens ages ago, housing the \ncreatures in temperature-controlled habitats in wildlife \nparks. As kishalee civilization declined, the acrochors \nescaped captivity and began living in the bowels of the \ncities, maintaining their body heat via energy conduits and \nbreeding with impunity. The kish of Istamak (see page 38) \nsometimes hunt these dangerous creatures for their hides, \nthough acrochor meat is too tough to make it a viable \nsource of food.",
+    "artwork": "data/starfinder-art/dead-suns/acrochor-4.webp"
+  },
+  {
+    "name": "Atrocite",
+    "family": "Atrocite",
+    "cr": "10",
+    "xp": 9600,
+    "type": "Medium outsider (chaotic, evil, native)",
+    "page": 56,
+    "source": "Dead Suns: The Ruined Cloud",
+    "core": "CE Medium outsider (chaotic, evil, native)\nInit +2; Senses blindsense (life) 30 ft., darkvision 60 ft.; \nPerception +19\nDEFENSE  HP  147\nEAC 23; KAC 22\nFort +9; Ref +9; Will +15\nImmunities poison, vacuum\nOFFENSE\nSpeed 40 ft., fly 40 ft. (Su, average)\nMelee slam +17 (2d8+15 B)\nRanged void bolt +19 (3d4+10 force; critical severe wound \n[DC 19])\nSpell-Like Abilities (CL 10th; melee +18, ranged +19)\n1/week—interplanetary teleport (self only), plane shift\n1/day—cosmic eddy (DC 22), enervation\n3/day—arcing surge (DC 21), bestow curse (DC 21), \ndisplacement, synaptic pulse (DC 21)\nAt will—mirror image, see invisibility\nOffensive Abilities words of destruction\nSTATISTICS\nStr +5; Dex +2; Con +2; Int +0; Wis +3; Cha +8\nSkills Intimidate +24, Mysticism +24, Sense Motive +19\nLanguages Abyssal, Common; telepathy (100 ft.)\nOther Abilities no breath\nECOLOGY\nEnvironment any\nOrganization solitary or cult (1 plus 13–20 cultists)",
+    "abilities": [
+      {
+        "name": "Words of Destruction (Su)",
+        "text": "Once per day as a swift \naction, the many mouths of an atrocite can speak \nwords of total devastation. For the next 3 rounds, \nany chaotic evil worshiper of the Devourer within \n60 feet adds the wound critical hit effect to all its \nattacks (in addition to any existing critical hit effect); if \nan attack already has the wound critical hit effect, it gains \nthe severe wound critical hit effect instead. If the atrocite \ntakes damage at any point during this 3-round period, the \neffects of its words of destruction end immediately."
+      }
+    ],
+    "lore": "The monstrous atrocites are potent agents of the Devourer. \nEach atrocite has a unique form roughly similar to that \nof a member of some sentient species. If the original \nform has eyes, the atrocite’s are instead empty voids. \nIf it has hands, each holds a fanged mouth that speaks of \ndestruction. A gray haze forms above atrocites, constantly \ncrackling with red energy and serving as the source of \ntheir void bolts.\nAlthough they are outsiders, atrocites dwell primarily \non the Material Plane, searching through space for places \nripe for the depredations of a Devourer cult or helping \nextant cults execute massive acts of destruction beyond \ntheir normal capacity. An atrocite remains with a cult only \nso long as its presence and guidance clearly increases \nthe recruiting power or destructive capacity of the cult, \nleaving as soon as it can to further spread its message of \ninfinite unmaking.\nCultists sometimes smuggle atrocites into highly populated \nsystems to spread the Devourer’s dire gospel, but atrocites \ntravel on their own just as often, either teleporting over vast \ndistances through space or using planar travel.",
+    "artwork": "data/starfinder-art/dead-suns/atrocite-4.webp"
+  },
+  {
+    "name": "Eohi",
+    "family": "Eohi",
+    "cr": "6",
+    "xp": 2400,
+    "type": "Small animal",
+    "page": 57,
+    "source": "Dead Suns: The Ruined Cloud",
+    "core": "N Small animal\nInit +2; Senses blindsight (scent) 60 ft., low-light vision; \nPerception +13\nDEFENSE  HP  90\nEAC 18; KAC 20\nFort +10; Ref +10; Will +5 \nOFFENSE\nSpeed 40 ft., climb 20 ft.\nMelee bite +16 (1d8+11 P) or\nslam +16 (1d8+11 B)\nSpecial Attacks pounce\nSTATISTICS\nStr +5; Dex +2; Con +3; Int –4; Wis +1; Cha +0\nSkills Athletics +13, Acrobatics +13, Survival +18\nFeats Improved Combat Maneuver (trip)\nECOLOGY\nEnvironment any forests (Nejeor IV)\nOrganization solitary, pair, or pack (3–8)",
+    "abilities": [
+      {
+        "name": "Pounce (Ex)",
+        "text": "As a full action, an eohi can move \nup to its speed and make a full attack \nat the end of its movement. Each attack \ntakes a –5 penalty instead of the usual \n–4 penalty."
+      }
+    ],
+    "lore": "Originally from the heavily forested world of \nNejeor IV, carnivorous eohis prefer to hunt in \npacks, often climbing to precarious heights in the \ntreetops, where they can leap quickly from branch \nto branch, easily chasing down prey that is slowed \nby underbrush. Another favored hunting tactic is to \ndrop down in a ring around an unsuspecting victim \nbefore closing in for the kill. \nThese furred quadrupeds are the size of large \nhounds, with muscular forelimbs and six-digit \nhumanlike hands that assist in scaling trunks and \nhanging onto branches. Their powerful jaws and sharp \nteeth are capable of tearing into tough flesh, and \ntheir large, flaring nostrils help them pick up even the \nfaintest scent. But eohis are not entirely dependent on \nscent; their keen eyes allow them to see well even in \nthe dim light under the forest canopy. \nMale eohis have darker fur, ranging from black \nto slate gray, while female eohis are usually light \nbrown, tan, or brindled. Eohis give birth to live \nyoung, which are nursed by their mothers until \ntheir fangs grow in, usually in about 3 months. \nThe young then feast on carcasses left behind \nby older eohis, but as they grow and learn to \nwork cooperatively to take down living prey, \nthey form their own hunting packs.\nMillennia ago, the kishalee empire captured a handful of \neohis and brought them to the cities of Nejeor VI (see page 62) \nto populate their zoos. The kishalee occasionally introduced \nnew eohis to the captive animals to keep the gene pool \nviable, and the creatures became a popular attraction. When \nthe kishalee civilization crumbled, though, these captive \neohis were left to fend for themselves in their pens. Many \nof them died from lack of food; others perished when their \nhost cities plummeted into the clouds. However, the eohis \nin Istamak (see page 38) survived by breaking out of their \ncages and eating many of the other animals in their zoo before \neventually establishing a stable population in the city’s park. \nEventually, the kish (see page 58) in that city saw how useful \neohis could be in a hunt and tamed some of them, training \nthem to take down larger prey and to guard kish homes and \nlivestock from the city’s other predators.\nAn eohi stands about 2 feet tall at the shoulder and weighs \nalmost 70 pounds.",
+    "artwork": "data/starfinder-art/dead-suns/eohi-4.webp"
+  },
+  {
+    "name": "Kish",
+    "family": "Kish",
+    "cr": "4",
+    "xp": 1200,
+    "type": "Medium humanoid (kish)",
+    "page": 58,
+    "source": "Dead Suns: The Ruined Cloud",
+    "core": "N Medium humanoid (kish)\nInit +7; Senses darkvision 60 ft.; Perception  +10\nDEFENSE  HP  60\nEAC 16; KAC 18\nFort +6; Ref +6; Will +5 \nOFFENSE\nSpeed 30 ft.\nMelee skirmish kishaxe +13 (1d10+9 S)\nRanged tactical battlebow +9 (1d8+4 P)\nSTATISTICS\nStr +5; Dex +3; Con +0; Int –1; \nWis +1; Cha +0\nRACIAL TRAITS\nAbility Adjustments: +2 Str, +2 Wis, –2 Int\nHit Points: 5\nSize and Type:  Kish are Medium humanoids with the \nkish subtype.\nBonus Feat: Kish select one extra feat at 1st level. \nDarkvision: Kish have darkvision with a range of 60 feet.\nSurvivalist: Kish have a +2 racial bonus to Survival \nchecks and can take 20 on Survival checks to endure \nsevere weather and predict weather. \n\nSkills Athletics +15, Acrobatics +10, Intimidate +10, \nSurvival +15\nFeats Cleave\nLanguages  Vulgar Kishaleen \nGear basic acrochor hide (see page 44), \nskirmish kishaxe (see page 44), tactical \nbattlebow (see page 44) with 20 arrows\nECOLOGY\nEnvironment any (Nejeor VI)\nOrganization solitary, pair, or patrol (3–6)",
+    "abilities": [],
+    "lore": "Kish are the descendants of the kishalee, \nan advanced civilization that ruled \nthe stars millennia ago, though \nthey have lost any firm grasp of \nkishalee mystical and technological \ninnovations. In the floating metropolis \nof Istamak (see page 38), kish live among \nthe ruins of their ancestors’ civilization.\nKish are tall humanoids with three \neyes and long, powerful limbs. They have \nsharp-toothed mandibles and smooth, \nhairless heads. Kish skin color ranges \nfrom gray to sky blue, with gradations \nin hue across their bodies. There is little \nvariation between kish genders, though \nkish can easily tell males from females \nby subtle differences in the shape of the \ncentral eye.\nKish tend to congregate into tribes that are \nled by either the strongest or the wisest of their \nnumber. Some kish tribes pass leadership peacefully among \nthemselves, while others put potential leaders to a test of \nmight or wits—or both.",
+    "artwork": "data/starfinder-art/dead-suns/kish-4.webp"
+  },
+  {
+    "name": "Living Hologram",
+    "family": "Living Hologram",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Medium construct (incorporeal, technological)",
+    "page": 59,
+    "source": "Dead Suns: The Ruined Cloud",
+    "core": "CE Medium construct (incorporeal, technological)\nInit +6; Senses  darkvision 60 ft., low-light vision; \nPerception +16\nDEFENSE  HP  115\nEAC 20; KAC 21\nFort +5; Ref +5; Will +9\nDefensive Abilities  incorporeal, rejuvenation; \nImmunities construct immunities\nWeaknesses  tethered \nOFFENSE\nSpeed fly 30 ft. (Su, perfect)\nMelee hardlight slam +18 (1d12+8 B; critical dazzled [DC 18])\nSpell-Like Abilities  (CL 8th)\nAt will—holographic image  (1st level, DC 16)\nSTATISTICS\nStr +0; Dex +6; Con —; Int +2; Wis +1; Cha +4\nSkills Acrobatics +21 (+29 to fly), Bluff +16, \nComputers +21, Culture +16, Stealth +21\nLanguages  one language determined by \noriginal creator \nOther Abilities  freeze (hologram), unliving\nECOLOGY\nEnvironment any\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Freeze (Ex)",
+        "text": "A living hologram can hold \nperfectly still so that it appears to be \na normal hologram. It can take 20 \non Stealth checks to hide in plain \nsight as a hologram (usually among \nother holograms)."
+      },
+      {
+        "name": "Hardlight Slam (Ex)",
+        "text": "As an attack, a \nliving hologram can temporarily \ncause its fist (or a melee weapon, \nif it has been programmed \nto have one) to become \nsubstantial. This functions as \na natural weapon that deals \nbludgeoning damage. On a \ncritical hit, the attack creates \na bright flash of light and \nthe target must succeed at \na DC 18 Reflex save or be \ndazzled for 1 round."
+      },
+      {
+        "name": "Rejuvenation (Ex)",
+        "text": "In most \ncases, it is difficult to \ncompletely destroy a living \nhologram in combat. A \nliving hologram reduced \nto 0 Hit Points vanishes, \nthough its corrupted \nprojector reconstructs it in 1d4 hours. The only way \nto permanently destroy a living hologram is to find \nits projector and either repair or destroy it. Living \nholograms are aware their existences are tied to their \nprojectors and protect the machinery at all costs."
+      },
+      {
+        "name": "Tethered (Ex)",
+        "text": "A living hologram can’t travel more than 100 \nfeet from its projector. If it is ever forced to do so, it is \nimmediately destroyed, though only temporarily (see \nrejuvenation above)."
+      }
+    ],
+    "lore": "In many technologically advanced societies, holograms are \nused in advertising, entertainment, and other industries to \ncatch the eye when two-dimensional images would \notherwise fall flat. At their simplest, holograms are \nsilent, still images in a single color, often at a low \nresolution. More complex projectors can offer full \ncolor and a few repeated frames of animation, \nwhile the most advanced varieties \ncan be programmed with artificial \npersonalities and interact with their \nviewers. Implementations of this \nmost sophisticated version of the \ntechnology are wide ranging, and \nholograms serve as instructors in \neducational institutions, as tour \nguides for famous locales in large \ncities, and even as concierges at \nluxury hotels. \nOn very rare occasions, usually \nthrough a fault in the machinery of its \nprojector, an advanced hologram gains a \nmodicum of sentience and, sometimes, \na twisted idea of the reason for its \nexistence. These “tech ghosts,” as some \ncall them, can appear in almost any \nshape, limited only by the capabilities \nof their projectors, and they use their \nforms of living light to harass their \nfoes—sometimes even striking from \na hiding spot in another holographic \ndisplay—though they are always confined \nto the area near their projector.\nLiving holograms pose an even greater \nthreat when they are able to recruit \nbiological creatures to act on their behalf; \nsuch tech ghosts use gullible or fearful \nservants to create additional corrupted \nholograms, increase the power and range \nof their projector, or otherwise help the evil \ntechnological anomaly exert influence beyond \nthe initial bounds of its projection area.",
+    "artwork": "data/starfinder-art/dead-suns/living-hologram-4.webp"
+  },
+  {
+    "name": "Rebuilt",
+    "family": "Rebuilt",
+    "cr": "7",
+    "xp": 3200,
+    "type": "Medium aberration",
+    "page": 60,
+    "source": "Dead Suns: The Ruined Cloud",
+    "core": "CN Medium aberration\nInit +2; Senses darkvision 60 ft.; Perception  +14\nDEFENSE  HP 105\nEAC 19; KAC 21\nFort +9; Ref +9; Will +8; +4 vs. pain effects\nDefensive Abilities  amorphous; DR  5/— \nWeaknesses  unworkable extremities\nOFFENSE\nSpeed 15 ft.\nMelee slam +17 (2d6+12 B)\nSTATISTICS\nStr +5; Dex +2; Con +4; Int –2; Wis +0; Cha –2\nSkills Acrobatics +14, Athletics +19, Intimidate +14, \nSurvival +19\nLanguages  Vulgar Kishaleen (can’t speak) \n\nECOLOGY\nEnvironment any ruins (Nejeor VI)\nOrganization solitary or pair",
+    "abilities": [
+      {
+        "name": "Unworkable Extremities (Ex)",
+        "text": "A rebuilt can neither wield \nweapons nor use items that require an action to activate."
+      }
+    ],
+    "lore": "Modern medical equipment, like any technology, can \nmalfunction, sometimes resulting in further injury to a patient \nor even a fatality. Rarer still is the catastrophic glitch that \nresults in a fate worse than death. The tortured monstrosities \nknown as rebuilt are created when a technological medical \nprocedure goes horribly awry, irreparably fracturing the \nvictim’s genetic code and reshaping the patient’s body into \nsomething that barely resembles its previous form.\nCreatures that have been rebuilt in this way have limbs \nthat jut in odd directions, and their flesh can be turned inside \nout, exposing misshapen organs to the air. Much of a rebuilt’s \nbiology doesn’t function as it did for its previous form. Its \neyeballs might serve as its pulmonary organs, while it sees \nout of its toenails. In addition, because of its perpetual \nagony and the rearrangement of its physiology, a rebuilt \ncan speak only in tortured moans and screams. Strangely, \nthis reshaping doesn’t make a rebuilt more susceptible to \ndamage; pain effects pale in comparison to its constant agony, \nand its often-ossified flesh protects it from mundane harm. \nA rebuilt has no capacity for higher reasoning, and it lashes \nout at anything in its way with ruinously transformed limbs. \nRebuilt are very rare, as horrified hospital personnel \nusually euthanize such unfortunates as soon as they \narise. They mostly appear in ruined areas where medical \nequipment has been left unattended or in places that are \nexposed to high doses of radiation or mystical forces.",
+    "artwork": "data/starfinder-art/dead-suns/rebuilt-4.webp"
+  },
+  {
+    "name": "Writher Swarm",
+    "family": "Writher Swarm",
+    "cr": "9",
+    "xp": 6400,
+    "type": "Fine plant (swarm)",
+    "page": 61,
+    "source": "Dead Suns: The Ruined Cloud",
+    "core": "N Fine plant (swarm)\nInit +4; Senses  low-light vision; Perception +17\nDEFENSE  HP 145\nEAC 22; KAC 24\nFort +14; Ref +12; Will +9\nDefensive Abilities  swarm defenses; Immunities  plant \nimmunities, swarm immunities\nOFFENSE\nSpeed 10 ft., climb 10 ft.\nMelee swarm attack (2d10+9 P plus distraction [DC 16] and \nwrither infestation)\nSpecial Attacks  distraction (DC 16)\nSpace 10 ft.; Reach  0 ft.\nSTATISTICS\nStr +0; Dex +4; Con +6; Int —; Wis +3; Cha +0\nSkills Athletics +17 (+25 to climb), Survival +17\nOther Abilities  mindless\nECOLOGY\nEnvironment any temperate or warm lands\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Writher Infestation",
+        "text": "Type disease (injury); Save Fortitude DC 16 \nTrack physical; Frequency  1/day \nEffect If the victim dies from this disease, a new writher \nswarm immediately bursts forth from the corpse and \nattacks nearby creatures. \nCure 2 consecutive saves"
+      }
+    ],
+    "lore": "A writher swarm consists of thousands of pale \nwhite fungal filaments that wave slowly back and \nforth, as if swaying in a light breeze. This mobile \nmold creeps its way through even the narrowest \nof crevices to infest a building and slowly digests \nall the organic matter within, whether discarded \nfood, flesh, or wood. A writher swarm leaves \nbehind only ceramic, concrete, metal, plastic, and \nstone, making them less of a threat in large urban \ncenters where structures are largely composed \nof such materials, but potentially devastating to \nless advanced settlements.\nA single spore of a writher swarm can lie \ndormant for as long as several centuries, \nwhether as a passenger on a meteor or \nin a cavern deep below the ground. Under \nthe right conditions, that spore can attach \nto a modicum of organic material, such as a \nstale piece of bread or the rotting corpse \nof a tiny animal, after which it quickly \nbegins growing and multiplying. If it is not \neradicated, a writher swarm becomes fully \n\nmobile in a matter of weeks and can start to seek out new \nsources of nourishment. Even if a writher swarm presence \nis discovered before this point and thoroughly scoured, it’s \nlikely that several spores will survive undetected, possibly \nhitching rides to new environs. \nThough a writher swarm’s tiny filaments can pierce hide \nand flesh, the true danger comes from the infectious particles \nit can implant in the wounds of its prey. These infestations \ngrow at a rapid rate just under the victim’s skin, draining the \ncreature’s vitality, forcing it into a coma, and eventually killing \nit. Unless the unfortunate victim is treated before it dies, it \nbecomes host to a new writher swarm, which tears its way \nout through the creature’s skin after it dies.\nWhen a writher swarm infests a structure for several \ndecades—getting enough food to sustain it but not causing \nso much death as to draw attention to itself—it grows long, \nrootlike filaments that thread through the floors, ceilings, and \nwalls. This allows the plant to surround itself with a kind of \norganic security system that alerts it as soon as new prey \nsets foot in its domain. However, this fungal framework can \neventually supplant the building’s own structural supports, \nand when such a writher swarm dies and its network of \nfilaments turns to dust, the surrounding building often \ncollapses soon afterward.",
+    "artwork": "data/starfinder-art/dead-suns/writher-swarm-4.webp"
+  },
+  {
+    "name": "Ghibrani",
+    "family": "Ghibrani",
+    "cr": "3",
+    "xp": 800,
+    "type": "Medium humanoid (ghibrani)",
+    "page": 55,
+    "source": "Dead Suns: The Thirteenth Gate",
+    "core": "N Medium humanoid (ghibrani)\nInit +2; Senses low-light vision; Perception +13\nDEFENSE HP 32\nEAC 13; KAC 14\nFort +2; Ref +2; Will +6 \nOFFENSE\nSpeed 30 ft., fly 20 ft. (Ex, average)\nMelee battle staff +5 (1d4+3 B; critical knockdown)\nRanged static arc pistol +7 (1d6+3 E; critical arc 2)\nOffensive Abilities distracting buzz (DC 15)\nMystic Spells Known (CL 3rd)\n1st (3/day)— detect thoughts  (DC 16), mind thrust (DC 16)\n0 (at will)—daze (DC 15), telepathic message\nConnection  empath\nSTATISTICS\nStr +0; Dex +2; \nCon +0; Int +0; \nWis +4; Cha +1\nSkills Culture +8, \nDiplomacy +13, \nMysticism +13, \nSense Motive +13\nLanguages  Ghibran\nOther Abilities  empathy, \ngreater mindlink\nGear casual stationwear, battle staff, \nstatic arc pistol with 2 batteries \n(20 charges each)\nECOLOGY\nEnvironment any (Elytrio)\nOrganization solitary, pair, or \ncoterie (3–6)",
+    "abilities": [
+      {
+        "name": "Distracting Buzz (Ex)",
+        "text": "As a standard \naction, a membrane ghibrani can \nvibrate her wings fast enough to \nproduce an almost imperceptible \nhum. All creatures within 15 feet \nof the membrane ghibrani that hear \nthis buzz must attempt a Will saving \nthrow (DC = 10 + half the ghibrani’s \ncharacter level or CR + her Wisdom \nmodifier) or gain the off-target condition \nfor 1 round. This is a mind-affecting, \nsense-dependent ability. The membrane \nghibrani can’t use her wings to fly in the \nsame round in which she uses this ability."
+      }
+    ],
+    "lore": "Ghibranis are beetle-like humanoids \nnative to the planet Elytrio (see page  46). After the \nghibranis devastated their \nworld with nuclear war, \nsome of the survivors fended \nfor themselves in the wastes, while \nthe rest lived comfortably in \na city protected by a bubble \nof force. The lingering \nradiation (even within the \ncity) caused a rapid change \nin their biology, leading to two subspecies: husks, who \nhave lost the use of their wings, and membranes, who \nhave grown idle \nin  their luxury.",
+    "artwork": "data/starfinder-art/dead-suns/ghibrani-5.webp"
+  },
+  {
+    "name": "Ilthisarian",
+    "family": "Ilthisarian",
+    "cr": "4",
+    "xp": 1200,
+    "type": "Large monstrous humanoid (ilthisarian)",
+    "page": 56,
+    "source": "Dead Suns: The Thirteenth Gate",
+    "core": "LN Large monstrous humanoid (ilthisarian)\nInit +0; Senses  darkvision 60 ft.; Perception  +10\nDEFENSE HP 45\nEAC 16; KAC 17\nFort +5; Ref +5; Will +7\nDefensive Abilities redundant vitals, unflankable ; \nImmunities poison\nOFFENSE\nSpeed 30 ft., swim 20 ft.\nMelee bite +11 (1d6+7 P)\nRanged static arc pistol +9 (1d6+4 E; critical arc 2)\nSpace 10 ft.; Reach 10 ft.\nSTATISTICS\nStr +5; Dex +0; Con +1; Int +3; Wis +0; Cha +0\nSkills Athletics +15 (+23 to swim), Engineering +15, \nIntimidate +10, Physical Science +10, Survival +15\nLanguages  Ilthisarian\nGear casual stationwear, static arc pistol with battery \n(20 charges)\nECOLOGY\nEnvironment any swamp (Arshalin) \nOrganization solitary, pair, or nest (3–8)",
+    "abilities": [
+      {
+        "name": "Deadly Grasp (Ex)",
+        "text": "When an ilthisarian succeeds at a \ncombat maneuver to maintain a grapple, it can make a \nmelee attack with its bite as a move action."
+      },
+      {
+        "name": "Redundant Vitals (Ex)",
+        "text": "Ilthisarian receive a +4 racial bonus to \nsaving throws against effects that target specific organs, \nsuch as the wound and severe wound critical hit effects."
+      }
+    ],
+    "lore": "Ilthisarians are multiheaded, serpentlike humanoids with \nforked tails instead of legs. Though they are most comfortable in \nthe marshy environments of the planet Arshalin (see page 44), \nilthisarians can remain active in a wide range of climates.",
+    "artwork": "data/starfinder-art/dead-suns/ilthisarian-5.webp"
+  },
+  {
+    "name": "Jubsnuth",
+    "family": "Jubsnuth",
+    "cr": "9",
+    "xp": 6400,
+    "type": "Huge animal",
+    "page": 57,
+    "source": "Dead Suns: The Thirteenth Gate",
+    "core": "CN Huge animal\nInit +3; Senses low-light vision; Perception +17\nDEFENSE HP 145\nEAC 20; KAC 22\nFort +13; Ref +13; Will +8\nOFFENSE\nSpeed 40 ft.\nMelee bite +21 (2d10+15 P plus swallow whole) \nOffensive Abilities  double bite, swallow whole (2d10+15 A, \nEAC 22, KAC 20, 36 HP), trample (2d10+15 B, DC 16)\nSTATISTICS\nStr +6; Dex +3; Con +4; Int –5; Wis +3; Cha +0\nSkills Acrobatics +17, Athletics +22, Survival +17\nECOLOGY\nEnvironment any temperate (former kishalee worlds)\nOrganization solitary, pair, or herd (3–8)",
+    "abilities": [
+      {
+        "name": "Double Bite (Ex)",
+        "text": "If a jubsnuth misses with its bite attack, \nit can make another bite attack with its other mouth \nas a move action, though it takes a –4 penalty to this \nattack roll."
+      }
+    ],
+    "lore": "During the height of their influence, the kishalee colonized \nmany worlds, bringing with them a versatile stock animal: \nthe docile jubsnuth. When the kishalee civilization fell, these \nonce-domesticated creatures were eventually left to fend for \nthemselves on a variety of worlds and environments. For \nmany herds, this was tantamount to a death sentence, \nbut others survived long enough to evolve into \nravaging predators. Though many evolved \nvarieties of jubsnuth now exist on \nvarious worlds out in the Vast, they \nshare surprisingly similar traits. \nJubsnuths are extremely brutal, \ncarnivorous, dim witted, \nand territorial.\nA jubsnuth is a large, \nbulbous creature with a \npair of mouths, one at \nthe top of its mass and \nanother lower on the \nbody. It moves about on \ntwo muscular legs, and \na hefty tail serves as a \ncounterbalance for its \nweight. It uses a mass of \njointed appendages lining its \nunderbelly to gather up food. \nA jubsnuth’s coloration depends \non the nature of the world on \nwhich it evolved. Many are \nshades of green to aid in camouflage on planets with foliage \nof such coloration, though the creature’s size generally \nmakes attempts at stealth useless.\nJUBSNUTH VARIANTS\nThanks to the breadth of worlds on which the kishalee settled \nand the vagaries of evolution, several variants of the jubsnuth \nhave yet to be discovered by Pact Worlds explorers. Except \nfor the changes listed, these variants use the same statistics \nas the jubsnuth presented above, but they can be used to \ncreate a jubsnuth of any CR. Even more jubsnuth variants \nmay yet exist on uncharted planets.\nAmbush Jubsnuth: These Large jubsnuths lack the swallow \nwhole and trample abilities, and they gain the see in darkness \nand tracking (scent) special abilities and have Stealth as a \nmaster skill.\nAquatic Jubsnuth: The legs of these creatures are longer \nand end in large fins. They have the amphibious and water \nbreathing special abilities, and while their land speeds drop to \n10 feet, they gain a 40-foot swim speed. \nFlying Jubsnuth: These Large jubsnuths have leathery \nwings instead of legs, giving them an extraordinary fly speed \nof 30 feet with average maneuverability but reducing their \nland speed to 10 feet.",
+    "artwork": "data/starfinder-art/dead-suns/jubsnuth-5.webp"
+  },
+  {
+    "name": "Oblivion Shade",
+    "family": "Oblivion Shade",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Medium undead (incorporeal)",
+    "page": 58,
+    "source": "Dead Suns: The Thirteenth Gate",
+    "core": "NE Medium undead (incorporeal)\nInit +5; Senses blindsight (life) 60 ft., darkvision 60 ft.; \nPerception +21\nDEFENSE HP 115\nEAC 20; KAC 21\nFort +7; Ref +7; Will +13\nDefensive Abilities  incorporeal; Immunities  undead \nimmunities\nOFFENSE\nSpeed fly 40 ft. (Su, perfect)\nMelee incorporeal touch +17 (1d12+8 A; critical corrode 1d6) \nOffensive Abilities  create spawn (DC 18)\n\nSTATISTICS\nStr —; Dex +6; Con —; Int +4; Wis +2; Cha +2\nSkills Acrobatics +21, Intimidate +21, Stealth +21\nLanguages  Common\nOther Abilities  unliving, void leap\nECOLOGY\nEnvironment any\nOrganization solitary or cabal (1–2 with 4–20 oblivion \nshade spawn)",
+    "abilities": [
+      {
+        "name": "Create Spawn (Su)",
+        "text": "A living humanoid creature killed by \nan oblivion shade’s incorporeal touch must attempt a \nDC 18 Will saving throw just before it is killed. If it fails, \nit becomes an oblivion shade spawn under the control \nof the original oblivion shade in 1d4 rounds. An oblivion \nshade spawn usually has a CR that is 3 lower than that \nof the original oblivion shade."
+      },
+      {
+        "name": "Void Leap (Su)",
+        "text": "An oblivion shade can pass incorporeally \nthrough the center of a solid object whose space is larger \nthan its own, but not an object whose space is larger \nthan the distance an oblivion shade can move with a \nsingle move action (40 feet for most oblivion shades)."
+      }
+    ],
+    "lore": "A kind of incorporeal undead, an oblivion shade comes into \nexistence when an evil being dies in the throes of utter \nnihilism. With that negativity burning in its heart, the \nmiserable soul rises again as an oblivion shade.\nOblivion shades are animate expressions of entropy, able \nto disintegrate matter with a touch. Though their bodies melt \naway to nearly nothing, victims killed by oblivion shades \noften find their souls twisted, becoming oblivion shade spawn \nunder the thrall of the original undead.\nMost oblivion shades embrace devotion to the Devourer. \nSome function as soldiers of the Star-Eater’s cults, while \nothers act as revered mystics and sages of the most \nfaithful choirs. A few create their own sects by slaughtering \ninnocents to create spawn. These “invisible choirs” are looked \nupon with fear and awe even by other cultists of \nthe Devourer.",
+    "artwork": "data/starfinder-art/dead-suns/oblivion-shade-5.webp"
+  },
+  {
+    "name": "Scyphozoan",
+    "family": "Scyphozoan",
+    "cr": "3",
+    "xp": 800,
+    "type": "Medium aberration",
+    "page": 59,
+    "source": "Dead Suns: The Thirteenth Gate",
+    "core": "N Medium aberration\nInit +2; Senses blindsense (vibration) 30 ft.; Perception  +8\nDEFENSE HP 42\nEAC 14; KAC 15\nFort +5; Ref +5; Will +5\nOFFENSE\nSpeed 30 ft., swim 30 ft.\nMelee tentacle +7 (1d4+3 A & B)\nRanged tactical arc emitter +9 (1d4+3 E)\nOffensive Abilities  overload, target tracking\nSTATISTICS\nStr +0; Dex +2; Con +1; Int +4; Wis +0; Cha +0\nSkills Computers +13, Engineering +13, Life Science +8, \nMedicine +13, Physical Science +8\nLanguages Common, Scyphozoan\nOther Abilities  amphibious, artificial \nintelligence (exocortex), \ncustom rig, mechanic tricks \n(energy shield [7 HP, \n3 minutes])\nGear scyphozoan bio-weave \n\nRACIAL TRAITS\nAbility Adjustments: +2 Con, +2 Int, –2 Cha\nHit Points: 4\nSize and Type: Scyphozoans are Medium aberrations.\nAcidic Tentacles: See the stat block.\nAmphibious: Scyphozoans are able to breathe both \nwater and air normally.\nScyphozoan Senses: Scyphozoans have blindsense \n(vibration) with a range of 30 feet.\nSea-Born: A scyphozoan has a land speed of 30 feet \nand a swim speed of 30 feet.\nTranslucent: Scyphozoans receive a +2 \nracial bonus to Stealth skill checks.\n(functions as \ngraphite carbon skin), \ntactical arc emitter with 1 battery \n(20 charges)\nECOLOGY \nEnvironment temperate aquatic or \nurban (Primoria)\nOrganization solitary, pair, or \nbloom (3–18)",
+    "abilities": [
+      {
+        "name": "Acidic Tentacles (Ex)",
+        "text": "As a swift action, \na scyphozoan can make one of her \nprehensile tentacles secrete acid; her \nunarmed strikes with that tentacle \ncount as having the corrosive  weapon \nfusion, except the ability is not \nmagical. While the effect is activated, \nthe scyphozoan is considered armed, \nand the attack doesn’t \ncount as archaic, but the \nscyphozoan cannot \nhold an item in \nthat tentacle. \nStarting at 3rd level, a scyphozoan \nadds 1-1/2 × her character level \nto the damage while the effect \nis activated. A scyphozoan can \ndeactivate the effect as a swift action."
+      }
+    ],
+    "lore": "Scyphozoans evolved from a species \nof large amphibious sea jellies, \nwhich hunted on land \nand in water along \nthe coastlines \nof Primoria’s \ntemperate zones \n(see page 48). A \nscyphozoan has \na soft and translucent body, with \nseveral ambulatory tentacles as well as two \nprehensile tentacles. In water, a scyphozoan \nswims by expanding and contracting its \nbell, which propels the creature forward. \nThe bell and tentacles are sensitive to \nvibrations in the air or water, allowing the \nscyphozoan to sense nearby creatures \neven if she can’t see them. A scyphozoan \nis approximately 7 feet tall and weighs \nup to 200 pounds. Other species find \nit difficult to tell male and female \nscyphozoans apart because the \ntwo sexes exhibit few \ndiffering characteristics.",
+    "artwork": "data/starfinder-art/dead-suns/scyphozoan-5.webp"
+  },
+  {
+    "name": "Selamid",
+    "family": "Selamid",
+    "cr": "6",
+    "xp": 2400,
+    "type": "Medium ooze (selamid)",
+    "page": 60,
+    "source": "Dead Suns: The Thirteenth Gate",
+    "core": "NG Medium ooze (selamid)\nInit +3; Senses blindsight (vibration) 60 ft., sightless; \nPerception +18\nDEFENSE HP 80 \nEAC 18; KAC 19\nFort +7; Ref +3; Will +7; +2 vs. gravity effects\nDefensive Abilities  amorphous, gravity adaptation\nOFFENSE\nSpeed 30 ft., climb 20 ft., swim 10 ft.\nMelee pseudopod +12 (1d6+8 B plus grab)\nRanged advanced semi-auto pistol +14 (2d6+6 P)\nSpace 5 ft.; Reach  5 ft. (10 ft. with pseudopod)\nSTATISTICS\nStr +2; Dex +3; Con +5; Int +0; Wis +1; Cha +0 \nSkills Athletics +18, Culture +18, Sense Motive +13, Survival +13 \nLanguages Common, Selamidian\nOther Abilities  advanced ooze biology, compression, \nmalleable\nGear advanced semi-auto pistol with 12 rounds\n\nECOLOGY \nEnvironment any (Silselrik) \nOrganization solitary, pair, work crew (3–12), or \ncommunity (50+ plus 50% noncombatants)",
+    "abilities": [
+      {
+        "name": "Advanced Ooze Biology (Ex)",
+        "text": "Selamids are not \nimmune to critical hits, are not mindless, and \ncan gain and use skills normally. For effects \ntargeting creatures by type, selamids count as \nboth humanoids and oozes (whichever type \nallows an ability to affect them for abilities \nthat affect only one type, and whichever \nis worse for abilities that affect both \ncreature types)."
+      },
+      {
+        "name": "Gravity Adaptation (Ex)",
+        "text": "Selamids can always \ntake 10 on Athletics checks in zero gravity."
+      },
+      {
+        "name": "Malleable (Ex)",
+        "text": "A selamid can manipulate and \nwear equipment as a creature with two arms, \nand equipment and armor of the appropriate \nsize never needs to be adjusted to allow the \nselamid to use it. It gains a +8 racial bonus to \nAcrobatics checks to escape."
+      }
+    ],
+    "lore": "Adapted to survive in fluctuating gravity, \nselamids are creatures of complex, flexible \nprotoplasm. Though selamids can eat nearly \nany organic matter, their diets usually consist \nof material sloughed from other oozes on \ntheir home world (see page 52). At the end \nof its 40-year life span, a selamid divides \nto “birth” new selamids.",
+    "artwork": "data/starfinder-art/dead-suns/selamid-5.webp"
+  },
+  {
+    "name": "Seprevoi",
+    "family": "Seprevoi",
+    "cr": "3",
+    "xp": 800,
+    "type": "Medium monstrous humanoid (seprevoi)",
+    "page": 61,
+    "source": "Dead Suns: The Thirteenth Gate",
+    "core": "LN Medium monstrous humanoid (seprevoi)\nInit +4; Senses  darkvision 60 ft.; Perception  +13\nDEFENSE HP 35\nEAC 14; KAC 15\nFort +4, Ref +4, Will +6; +2 vs. radiation, –2 vs. disease\nDefensive Abilities  multi-legged, orbital adaptation\nWeaknesses  vulnerable to disease\nOFFENSE\nSpeed 40 ft.\nMelee tactical dueling sword +9 (1d6+4 S)\nRanged autotarget rifle +11 (1d6+3 P)\nOffensive Abilities  analog attunement\nSTATISTICS\nStr +1; Dex +4; Con +0; Int –1; Wis +0; Cha +2\nSkills Acrobatics +13, Culture +8, Diplomacy +8, \nSense Motive +13\nLanguages Seprevoi",
+    "abilities": [
+      {
+        "name": "Analog Attunement (Ex)",
+        "text": "A seprevoi using a weapon with \nthe analog or archaic weapon property receives a \n+1 racial bonus on attack rolls, due to \nthe centuries of rationing \nthat restricted the race’s \naccess to and familiarity \nwith powered or otherwise \nadvanced technology."
+      },
+      {
+        "name": "Multi-Legged (Ex)",
+        "text": "Seprevois have four legs, which \nmakes them particularly stable in areas of normal or \nhigher gravity. A seprevois gains a +2 bonus to its KAC \nagainst combat maneuvers to trip or move it from its \nposition."
+      },
+      {
+        "name": "Orbital Adaptation (Ex)",
+        "text": "Most seprevois live their whole \nlives in zero-g environments in the spacecraft orbiting \ntheir home world. While a seprevoi must still attempt \nall required skill checks to move in zero-g, failure at \nany such checks never imparts the off-kilter condition \nto the creature. Additionally, seprevois have a natural \nresistance to radiation. A seprevoi gains a +2 bonus \nto saving throws to resist radiation and radiation \nsickness ( Starfinder Core Rulebook 404). Finally, \nseprevois have weakened immune systems, such \nthat they take a –2 penalty to saving throws against \ndiseases (except radiation sickness)."
+      }
+    ],
+    "lore": "Seprevois evolved from the simian creatures of their home \nworld (see page 50). They are covered in fine, short hair \nranging in color from dark brown to pale blond, except for \nthe black skin of their faces and hands. Seprevois have \nsix elongated fingers on each hand, each featuring an \nadditional joint compared to a human’s hand. \nSeprevois’ four feet have three unjointed toes each.",
+    "artwork": "data/starfinder-art/dead-suns/seprevoi-5.webp"
+  },
+  {
+    "name": "Baykok",
+    "family": "Baykok",
+    "cr": "9",
+    "xp": 6400,
+    "type": "Medium undead",
+    "page": 55,
+    "source": "Dead Suns: Empire of Bones",
+    "core": "NE Medium undead\nInit +6; Senses  darkvision 60 ft.; Perception  +17\nDEFENSE  HP  144\nEAC 23; KAC 23\nFort +11; Ref +11; Will +10\nImmunities undead immunities\nOFFENSE\nSpeed 30 ft., fly 60 ft. (Su, perfect)\nMelee claw +18 (2d8+13 S)\nRanged combat rifle +21 (3d8+9 P)\nOffensive Abilities devour soul, dread howl, infused ammunition\nSTATISTICS\nStr +4; Dex +6; Con —; Int +0; Wis +0; Cha +3\nSkills Acrobatics +17, Stealth +22, Survival +17\nOther Abilities  unliving\nGear d-suit III, combat rifle\nECOLOGY\nEnvironment any\nOrganization solitary, gang (2–5), or flight (6–12)",
+    "abilities": [
+      {
+        "name": "Devour Soul (Su)",
+        "text": "A baykok can take a standard action to \ndevour the soul of an adjacent dead or dying creature. A \ndying creature can resist this attack with a successful \nDC 18 Fortitude save. If it fails, the target is instantly \nslain. If the creature is already dead, it can’t attempt \nthe saving throw, although the target can’t have been \ndead for more than 1 hour. A creature subjected to this \nattack can’t be brought back to life via mystic cure cast \nas a 4th-level or higher spell (though \nraise dead and more powerful effects \nwork normally). When a baykok devours \na soul in this way, it recovers a number \nof Hit Points equal to 2d10 + its CR and \nbecomes hasted for 4 rounds (as if affected \nby haste). This is a death effect."
+      },
+      {
+        "name": "Dread Howl (Su)",
+        "text": "Once per day as a standard \naction, a baykok can let out a howl. Each living creature \nwithin a 30-foot-radius burst must succeed at a DC 16 \nFortitude save or become paralyzed with fear for 1 round. \nA creature that succeeds at this saving throw is instead \nshaken for 1 round. This is a sense-dependent fear effect."
+      },
+      {
+        "name": "Infused Ammunition (Su)",
+        "text": "As part of making an attack or \nfull attack with a projectile weapon, a baykok can create \na round or rounds of ammunition made from bone and \ninfused with negative energy. This ammunition appears \nloaded into the projectile weapon the baykok is wielding. \nThe baykok can’t create ammunition quickly enough \nto use when making an attack in automatic mode. Half \nthe damage from attacks made with this ammunition is \nnegative energy damage, and a creature struck by such \nan attack must succeed at a DC 16 Fortitude save or \nbe paralyzed for 1d3 rounds. A baykok can fire normal \nammunition from its projectile weapon if it wishes, though \nsuch ammunition doesn’t gain the extra benefits."
+      }
+    ],
+    "lore": "Those who revel too much in the thrill of chasing and killing \nliving creatures might arise as baykoks after death.",
+    "artwork": "data/starfinder-art/dead-suns/baykok-6.webp"
+  },
+  {
+    "name": "Corpsefolk",
+    "family": "Corpsefolk",
+    "cr": "3",
+    "xp": 800,
+    "type": "Medium undead",
+    "page": 56,
+    "source": "Dead Suns: Empire of Bones",
+    "core": "NE Medium undead\nInit +6; Senses  darkvision 60 ft.; Perception  +14\nDEFENSE HP 42\nEAC 14; KAC 15\nFort +3; Ref +6; Will +7\nDefensive Abilities  evasion; DR 5/magic; Immunities  \nundead immunities\nOFFENSE\nSpeed 40 ft.\nMelee survival knife +7 (1d4+4 S)\nRanged static arc pistol +9 (1d6+3 E; critical arc 2) or\ntactical shirren-eye rifle +9 (1d10+3 P)\nOffensive Abilities  trick attack +1d8\nSTATISTICS\nStr +1; Dex +4; Con —; Int +1; Wis +2; Cha +0\nSkills Acrobatics +8, Intimidate +9, Sleight of \nHand +13, Stealth +13\nOther Abilities  operative exploits (uncanny mobility), \nspecialization (thief), unliving\nLanguages  Common, Eoxian\nGear graphite carbon skin, static arc pistol with 2 \nbatteries (20 charges each), survival \nknife, tactical shirren-eye rifle with 25 \nsniper rounds\nECOLOGY\nEnvironment any (Eox)\nOrganization solitary, pair, or \nassociation (3–20)",
+    "abilities": [],
+    "lore": "Corpsefolk rise from the dead \nbodies of beings infused \nwith necromantic energies. \nThough they often have an \nappearance similar to various \nforms of zombies, unlike \nthose common undead minions, \ncorpsefolk retain the memories of \ntheir previous lives, the skills \nand abilities gained through \nliving experience, and the \nwill to make decisions on \ntheir own. Undead creatures \nof this type were called “zombie \nmasters” in ancient days, but \nas a common class of rank-\nand-file citizens of Eox and \nsoldiers in the Corpse Fleet, \nthey have become known \nas “corpsefolk” to reflect their \nindependent mentalities.\n\nCorpsefolk can be found in all roles in societies that accept \nundead citizens, often serving as assistants to powerful \nspellcasters, guards, marines, menial managers, and technicians. \nThey are able to use any armor, equipment, and weapons they \nmastered in life and can even gain new skills. Though no less \nmotivated than living creatures, and still able to experience \nboth positive and negative emotions, corpsefolk generally \ntake patient, long-term views of their existences. Even when \nenduring menial tasks, most corpsefolk assume their current \npositions are temporary, and as centuries or eons pass, they \nwill come into positions of power and influence, freed as they \nare from the constraints of age, breath, food, and sleep.\nInitially, a corpsefolk appears much as she did when she \nwas alive, though with paler skin due to a lack of blood \npumping through her veins. Some corpsefolk are a bit more \nsunken and emaciated, depending on how long their bodies \nwere left to rot before rising as undead. \nHowever, as a corpsefolk progresses \nthrough the years, her body grows \nincreasingly torn and tattered. Some \ncorpsefolk resort to surgery and magic \nin an effort to maintain more wholesome \nappearances, but after a few decades, \nmost cease to care what they \nlook like and focus only on \nwhat they can do to gain \nwealth and power.",
+    "artwork": "data/starfinder-art/dead-suns/corpsefolk-6.webp"
+  },
+  {
+    "name": "Gatecrasher",
+    "family": "Gatecrasher",
+    "cr": "10",
+    "xp": 9600,
+    "type": "Large undead",
+    "page": 57,
+    "source": "Dead Suns: Empire of Bones",
+    "core": "LE Large undead\nInit +5; Senses darkvision 60 ft.; Perception  +19\nDEFENSE HP 198\nEAC 24; KAC 25\nFort +12; Ref +12; Will +11\nImmunities undead immunities\nOFFENSE\nSpeed 20 ft.\nMelee advanced swoop hammer +22 (3d10+18 B; critical \nknockdown)\nRanged aurora shock caster +19 (2d12+10 E, explode [15 ft., \nDC 19])\nOffensive Abilities  juggernaut of destruction\nSTATISTICS\nStr +8; Dex +5; Con —; Int +0; Wis +3; Cha +1\nSkills Athletics +19, Engineering +19, Intimidate +24\nOther Abilities  integral upgrades ( forcepack, haste circuit, \ntargeting computer), unliving\nLanguages  Common, Eoxian\nGear advanced swoop \nhammer, aurora shock \ncaster with 3 high-\ncapacity batteries \n(40 charges each)\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or squad \n(3–6)",
+    "abilities": [
+      {
+        "name": "Integral Upgrades (Su)",
+        "text": "A gatecrasher can install up to \nthree armor upgrades (each with \nan item level no greater than the \ngatecrasher’s CR) into its heavily \narmored frame. It is treated as \nwearing heavy or powered armor \nfor this purpose. Its armor upgrades \ncannot be damaged or removed \nunless the gatecrasher is destroyed and \nleaves intact physical remains."
+      },
+      {
+        "name": "Juggernaut of Destruction (Ex)",
+        "text": "A \ngatecrasher can use a two-handed \nweapon in one hand without taking \na penalty, and, when wielding two \nsuch weapons, as a full action can \nattack with each weapon once \n(taking a –6 penalty to each attack \nroll and to the saving throw DCs of \nany special properties or critical hit \neffects the weapons have), even if either \nof the weapons has the unwieldy weapon \nspecial property. A gatecrasher can use any \nweapons designed for creatures within one size category \nof its size without penalty."
+      }
+    ],
+    "lore": "Gatecrashers are undead abominations, horrific blends of \npowered armor and necromancy-infused flesh. These undead \nmonstrosities revel in combat, seeking it out wherever possible.",
+    "artwork": "data/starfinder-art/dead-suns/gatecrasher-6.webp"
+  },
+  {
+    "name": "Kurobozu",
+    "family": "Kurobozu",
+    "cr": "9",
+    "xp": 6400,
+    "type": "Medium undead",
+    "page": 58,
+    "source": "Dead Suns: Empire of Bones",
+    "core": "CE Medium undead\nInit +6; Senses  darkvision 60 ft.; Perception  +17\nDEFENSE HP 135\nEAC 23; KAC 24\nFort +8; Ref +10; Will +12\nDefensive Abilities evasion; Immunities undead immunities; \nResistances cold or fire 5\nOFFENSE\nSpeed 50 ft.\nMelee unarmed strike +19 (1d6+13 B; critical stunned)\nMultiattack 4 unarmed strikes +14 (1d6+13 B; critical stunned)\nOffensive Abilities  black apoxia (30-ft. cone, DC 18), \nflashing strikes, sage’s bane (DC 18), stellar revelations \n(black hole [30-ft.-radius, pull 20 ft., DC 16], crush \n[DC 16], gravity surge [+7], starquake [1d8 B, DC 16])\nSTATISTICS\nStr +4; Dex +6; Con —; Int +0; Wis +0; Cha +3\nSkills Acrobatics +22, Athletics +22, Mysticism +22, \nStealth +17\nOther Abilities  solar manifestation (armor), stellar \nalignment (graviton), unliving\nLanguages  Common, Eoxian \nECOLOGY\nEnvironment any\nOrganization solitary, pair, or guard (3–5)",
+    "abilities": [
+      {
+        "name": "Black Apoxia (Su)",
+        "text": "As a standard action, a kurobozu can \ncreate a 30-foot cone of breathlessness, making it hard \nfor creatures to breathe properly even if they are wearing \nenvironmental protection, such as a sealed suit of armor. \nEach creature within the area must succeed at a DC 18 \nFortitude saving throw or be fatigued for 1d4 minutes. \nCreatures that do not breathe are immune to this effect."
+      },
+      {
+        "name": "Sage’s Bane (Su)",
+        "text": "Once per day, as a reaction when a \nkurobozu successfully damages a foe with a melee \nattack, the kurobozu can cloud that foe’s mind. The \ntarget must succeed at a DC 18 Fortitude saving throw \nor gain the flat-footed and off-target conditions, as well \nas be rendered unable to use any Wisdom-based skills or \ncommunicate through any means for 1d4 minutes."
+      }
+    ],
+    "lore": "Kurobozus, also known as black monks, are the vengeful \nundead remains of members of highly structured groups, \nsuch as ascetics, priesthoods, and solarian orders. \nThey have empty, black eye sockets and often \nseem to be little more than leathery husks of skin, \ndespite their significant physical power. \nSome kurobozus arise when they violate \nthe tenets of their orders in ways that create \ngreat suffering. Others are the result of \nliving creatures following a rigid path designed \nspecifically to lead to this undead state. \nTheir entire lives are spent preparing themselves for a vile \nceremony in which they are ritualistically choked to death.",
+    "artwork": "data/starfinder-art/dead-suns/kurobozu-6.webp"
+  },
+  {
+    "name": "Mohrg",
+    "family": "Mohrg",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Medium undead",
+    "page": 59,
+    "source": "Dead Suns: Empire of Bones",
+    "core": "CE Medium undead\nInit +4; Senses  darkvision 60 ft.; Perception  +16\nDEFENSE HP 125\nEAC 20; KAC 22\nFort +10; Ref +10; Will +9\nImmunities undead immunities\nOFFENSE\nSpeed 30 ft.\nMelee clawed tongue +19 (1d6+14 S plus paralyzing touch \n[DC 19]) or\nslam +19 (1d10+14 B)\nMultiattack  2 slams +13 (1d10+14 B) and clawed tongue +13 \n(1d6+14 S plus paralyzing touch [DC 19])\nOffensive Abilities  create spawn, paralyzing \ntouch (DC 18)\nSTATISTICS\nStr +6; Dex +4; Con —; Int +0; Wis +0; \nCha +2\nSkills Acrobatics +16, Athletics +21, \nStealth +16\nOther Abilities  unliving \nLanguages  Common, \nEoxian\nECOLOGY\nEnvironment any\nOrganization solitary, gang \n(2–4), or mob (3–5 plus 4–12 \noccult zombies)",
+    "abilities": [
+      {
+        "name": "Create Spawn (Su)",
+        "text": "A \nliving humanoid \ncreature slain by a \nmohrg’s slam attack \nrises immediately as \nan occult zombie ( Starfinder Alien Archive  115) of \na CR equal to the victim’s CR or level. This zombie \nis permanently under the mohrg’s control. The \nmohrg recovers 1d8+4 Hit Points from the \nsurge of negative energy created by the \nspawning process."
+      },
+      {
+        "name": "Paralyzing Touch (Su)",
+        "text": "A mohrg uses its \nclawed tongue to make its first melee \nattack each round. If a target is struck \nand damaged by this attack, it must succeed \nat a DC 18 Fortitude save or be paralyzed for \n1d4 minutes.\nA mohrg is a horrific undead \nthat appears to be an \nambulatory skeleton \nwith a writhing, rotting \nmass of intestines held within its ribcage (or the creature’s \nanatomical equivalent). A tendril of these intestines winds \nup into the mohrg’s mouth, with a clawed tongue at the \nend. Though mohrgs can wear clothing and armor, they \nusually don’t (or they wear clothes that expose their torsos), \nensuring that their horrific appearances are maintained and \ntheir clawed tongues remain free to make attacks."
+      }
+    ],
+    "lore": "Mohrgs are created from the souls of those who revel \nin killing sentient victims, preferably in ways that bring \nconsiderable pain and suffering. In life, most mohrgs were \nexecutioners, murderers, torturers, or warmongering \nsoldiers who dedicated themselves to spilling blood and \neliciting tortured cries. So strong are these urges that even \ndeath can’t stop them, and while the rest of their bodies rot \naway, a vile core of their bones and guts remains. \nEarly in a mohrg’s existence, its need to kill often \noverrides its desire for self-preservation, leading many \nto take extreme risks to reach more victims, which \nsometimes leads to their own destruction. \nBut as they age and grow more powerful, \nmohrgs become more cunning about \nfulfilling their urges. They often become \npart of larger groups, ranging from packs \nof undead roaming the dark places \nnear civilization to organized military \ngroups such as the Corpse Fleet, \nand use their positions within such \ngroups to ensure their bloodlust \ncan be slaked consistently for \ncenturies to come.",
+    "artwork": "data/starfinder-art/dead-suns/mohrg-6.webp"
+  },
+  {
+    "name": "Pale Stranger",
+    "family": "Pale Stranger",
+    "cr": "11",
+    "xp": 12800,
+    "type": "Medium undead",
+    "page": 60,
+    "source": "Dead Suns: Empire of Bones",
+    "core": "NE Medium undead\nInit +12; Senses darkvision 60 ft.; Perception  +20\nAura frightful presence (30 ft., DC 20)\nDEFENSE HP 170\nEAC 24; KAC 25\nFort +10; Ref +10; Will +16\nImmunities undead immunities; DR 11/magic; SR  21\nOFFENSE\nSpeed 30 ft.\nMelee ultrathin longsword +19 (4d8+14 S)\nRanged elite semi-auto pistol +21 (3d6+10 E or F or P)\nOffensive Abilities  stranger’s shot\nSTATISTICS\nStr +3; Dex +8; Con —; Int +0; Wis +0; Cha +5\nSkills Acrobatics +25, Athletics +25, Computers +20, \nPiloting +20, Stealth +25\nFeats Quick Draw\nOther Abilities  unliving\nLanguages  Common, Eoxian\nGear elite semi-auto pistols (4), ultrathin longsword\nECOLOGY\nEnvironment any\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Stranger’s Shot (Su)",
+        "text": "As long as a pale stranger is using a \nsmall arm (even a broken or archaic \none), he can make ranged attacks \nwithout provoking attacks of \nopportunity and without consuming \nammunition. With each attack, the pale \nstrange can choose to fire bullets (dealing \npiercing damage), electrical bolts (dealing \nelectricity damage) or laser beams (dealing \nfire damage), regardless of the type of small \narm used or the type of damage the weapon \nnormally deals. These attacks never count as \nattacks from archaic weapons. Such attacks always \ntarget a foe’s KAC, even when dealing energy \ndamage. Additionally, if the pale stranger aims as \na swift action, the next ranged attack he makes \nduring that round ignores all concealment and cover \n(even total cover) and deals an additional 1d6 damage."
+      }
+    ],
+    "lore": "Pale strangers are wasted-looking undead that wear dry, dusty \ngarb, usually a uniform or clothing with similar significance. \nThey always carry one or more small arms, with many \nancient pale strangers favoring the weapons of bygone eras. \nA pale stranger arises from the corpse of a small arms \nexpert who was killed through betrayal, was slain by a hated \nenemy, or died while seeking vengeance for an act committed \nagainst him or his family. The first act of an arisen pale stranger \nis to kill the person or entities responsible for his death.",
+    "artwork": "data/starfinder-art/dead-suns/pale-stranger-6.webp"
+  },
+  {
+    "name": "Shimreen",
+    "family": "Shimreen",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Medium humanoid (shimreen)",
+    "page": 61,
+    "source": "Dead Suns: Empire of Bones",
+    "core": "LN Medium humanoid (shimreen)\nInit +7; Perception +11\nDEFENSE HP 84\nEAC 17; KAC 20 \nFort +7; Ref +5; Will +6 \nResistances  electricity 5\nOFFENSE\nSpeed 35 ft.\nMelee crystal lance +14 (1d3+12 P)\nRanged thunderstrike sonic rifle +11 (1d10+5 So; \ncritical deafen [DC 13]) or\nfrag grenade II +11 (explode [15 ft., 2d6 P, DC 13])\nOffensive Abilities  amplify (1d4), charge attack, \nfighting styles (blitz)\nSTATISTICS\nStr +5; Dex +3; Con +0; Int +2; Wis +0; Cha +0 \nSkills Acrobatics +11, Athletics +16, \nEngineering +11\nLanguages  Shimreeni, Terran\nOther Abilities  radiant\nGear shimreen crystal extracarapace II \n(functions as lashunta ringwear II), \nthunderstrike sonic rifle with 1 \nhigh-capacity batteries (20 \ncharge), frag grenades II (2)\nECOLOGY \nEnvironment any \n(Shimrinsara)\nOrganization solitary, pair, \nor cluster (3–8)",
+    "abilities": [
+      {
+        "name": "Amplify (Ex)",
+        "text": "Whenever \na shimreen takes energy \ndamage, she can \nvoluntarily take \nan additional \n1d4 damage \nof the \nsame type \nby amplifying \nthe energy within her \ncrystalline form. This \nempowers her next \nmelee attack. The \nnext melee attack \nthe shimreen \nmakes \nreleases \nthis \nenergy, \ndealing an additional amount of damage equal \nto the extra damage the shimreen took (and \nof the same type). The shimreen can’t take \nadditional damage again until she releases the \nenergy she is storing. If unused, this stored \nenergy dissipates after 10 \nminutes. The amount \nof extra damage the \nshimreen takes (and \ndeals) increases to 2d4 at \nCR 8 and 3d4 at CR 16."
+      },
+      {
+        "name": "Radiant (Ex)",
+        "text": "Shimreens constantly emit light \n(dim, normal, or bright) in a 5-foot radius and \nare immune to the dazzled condition. \nShimreens can adjust their current \nlevel of light as a move action, but \nthey can never extinguish it."
+      }
+    ],
+    "lore": "Shimreens hail from the \nstorm-ravaged planet of \nShimrinsara (see page 62), \nand are humanoids \nformed of glowing, \njagged crystal.",
+    "artwork": "data/starfinder-art/dead-suns/shimreen-6.webp"
+  }
+]

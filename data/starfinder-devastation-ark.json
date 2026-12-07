@@ -1,0 +1,552 @@
+[
+  {
+    "name": "Azata, Avigwyr",
+    "family": "Azata, Avigwyr",
+    "cr": "13",
+    "xp": 25600,
+    "type": "Medium outsider (azata, chaotic, extraplanar, good)",
+    "page": 55,
+    "source": "Devastation Ark: Waking the Worldseed",
+    "core": "CG Medium outsider (azata, chaotic, extraplanar, good) \nInit +4; Senses darkvision 60 ft., low-light vision; \nPerception +23\nDEFENSE HP 210\nEAC 27; KAC 28 \nFort +14; Ref +16; Will +14 \nImmunities electricity, petrification; Resistances  cold 10, \nfire 10\nOFFENSE\nSpeed 30 ft., fly 60 ft. (Su, perfect) \nMelee limning shock ultrathin longsword +25 (4d8+17 E & S \nplus revealing strike) \nRanged electric bolt +25 (2d10+13 E plus revealing strike) \nOffensive Abilities revealing strike \nSpell-Like Abilities  (CL 13th) \n1/day—break enchantment,  holographic image (5th level, \nDC 22)\n3/day—arcane eyes, discern lies (DC 21), mind probe (DC 21)\nAt will—clairaudience/clairvoyance,  hologram memory  \n(DC 20)\nSTATISTICS\nStr +1; Dex +4; Con +0; Int +8; Wis +6; Cha +2\nSkills Computers +28, Diplomacy +28, Engineering +23, \nMysticism +23, Sense Motive +28 \nLanguages  Celestial, Common; truespeech\nOther Abilities  digital transfer\nGear limning shock ultrathin longsword\nECOLOGY\nEnvironment any (Elysium)\nOrganization solitary, pair, or cell (3–8)",
+    "abilities": [
+      {
+        "name": "Digital Transfer (Su)",
+        "text": "An avigwyr can turn themself into \ncode to merge with a computer. This functions as transfer \nconsciousness (Starfinder Character Operations Manual \n142), but the avigwyr can target only computers with this \neffect. An avigwyr’s body and gear disappear \nwhile they’re merged, and they can transfer \nto any other computer they’re connected to \nvia a control module, infosphere, or network, \nprovided that computer is a valid target for \ntransfer consciousness. An avigwyr can exit \na computer they’re merged with at any time, \nappearing in an adjacent space."
+      },
+      {
+        "name": "Electric Bolt (Ex)",
+        "text": "An avigwyr can hurl deadly bolts \nof electricity as a ranged attack with a range \nincrement of 50 feet."
+      },
+      {
+        "name": "Revealing Strike (Sp)",
+        "text": "An avigwyr’s attack reveals \nthe true nature of their opponent. When a target \nis hit by an avigwyr’s attack, any illusions or spells \nthat change the target’s appearance or shape (such \nas polymorph) are subject to dispel magic with a caster \nlevel equal to the avigwyr’s CR. If the target is disguised, \nall creatures viewing the target can attempt a Perception \ncheck with a +10 circumstance bonus to pierce the disguise."
+      }
+    ],
+    "lore": "Like other azatas, avigwyrs value freedom and truth. While \ntritidairs (Starfinder Alien Archive 2 14) carry messages between \nstars, avigwyrs root out corruption and avarice on city streets, \ninvestigating greedy corporations and corrupt politicians. Their \nindigo skin, neon hair, and sparking fingertips make them easily \nrecognizable, so they prefer operating behind the scenes. They \noften work together in covert cells or alongside like -minded \nvigilante groups of mixed species. Avigwyrs too paranoid to trust \na team work alone and likely assume any strangers who cross \ntheir path are agents sent by their enemies.",
+    "artwork": "data/starfinder-art/devastation-ark/azata-avigwyr-1.webp"
+  },
+  {
+    "name": "Daemon, Adikodaemon",
+    "family": "Daemon, Adikodaemon",
+    "cr": "18",
+    "xp": 153600,
+    "type": "Medium outsider (daemon, evil, extraplanar)",
+    "page": 56,
+    "source": "Devastation Ark: Waking the Worldseed",
+    "core": "NE Medium outsider (daemon, evil, extraplanar)\nInit +8; Senses darkvision 60 ft., true seeing; Perception +31\nDEFENSE HP 315\nEAC 31; KAC 32\nFort +16; Ref +16; Will +22\nDR 10/good or silver; Immunities acid, death effects, \ndisease, poison; Resistances  cold 10, electricity 10, \nfire 10; SR 29\nOFFENSE\nSpeed 30 ft., fly 60 ft. (average)\nMelee claw +27 (8d8+22 S)\nRanged executioner disintegrator pistol +29 (2d20+18 A; \ncorrode 1d6)\nSpell-Like Abilities  (CL 18th)\n1/day—summon allies  (1 adikodaemon 35%)\nSpells Known (CL 18th, ranged +29)\n1/day—disintegrate (DC 27)\n3/day—holographic image  (5th level, DC 26), holographic \nterrain (DC 26), unwilling guardian  (DC 26)\nAt will—destruction protocol , greater invisibility  \nConstant— true seeing\nSTATISTICS\nStr +4; Dex +8; Con +2; Int +6; Wis +4; Cha +11\nSkills Bluff +36, Computers +31, Culture +31, Disguise +36, \nMysticism +31\nLanguages  Abyssal, Common, Infernal; telepathy 100 ft. \nOther Abilities  change shape (any Small, Medium, or Large \ncreature), terms and conditions\nGear bespoke echelon fashion,  executioner disintegrator \npistolAR with 1 high-capacity battery (40 charges)\nECOLOGY\nEnvironment any \nOrganization solitary, pair, or board (3–6)",
+    "abilities": [
+      {
+        "name": "Terms and Conditions (Su)",
+        "text": "When a creature unwittingly \nallies with an adikodaemon, typically by accepting a boon \nor favor from the daemon in disguise, they must succeed \nat a DC 25 Will save or succumb to the curse of planned \nobsolescence (see below)."
+      },
+      {
+        "name": "Curse Of Planned Obsolescence",
+        "text": "Type curse; Save Will DC 25\nEffect Some of the victim’s gear seems to occasionally \nwork better. The first three times per day that the victim \nattempts an equipment-based skill check (such as using \na tool kit), the victim adds 1d6 as an insight bonus to that \nskill check as a reaction. However, for 1 minute afterward, \nall of the victim’s other gear becomes slightly corrupted. \nSkill checks using that other gear take a –4 circumstance \npenalty. Weapons have a 25% chance of targeting the \nnearest friendly target instead of the intended target. Any \nother piece of gear (such as activated armor upgrades) has \na 50% chance of having its usage doubled for that time.\nCure The victim must spend 1 month abstaining from the \nuse of mass-produced gear (which is most equipment \navailable for purchase); this doesn’t include gear that the \nvictim or one of the victim’s allies crafts."
+      }
+    ],
+    "lore": "Adikodaemons are shapeshifters and tricksters who personify \nthe deaths caused by corporate malfeasance—from casualties \nbrought about by lax safety regulations or by companies \ndeciding not to recall a defective product because it would \nhurt the bottom line.",
+    "artwork": "data/starfinder-art/devastation-ark/daemon-adikodaemon-1.webp"
+  },
+  {
+    "name": "Death Cruiser",
+    "family": "Death Cruiser",
+    "cr": "14",
+    "xp": 38400,
+    "type": "Huge undead (incorporeal)",
+    "page": 57,
+    "source": "Devastation Ark: Waking the Worldseed",
+    "core": "NE Huge undead (incorporeal)\nInit +8; Senses blindsense (life), darkvision 60 ft.; \nPerception +25\nAura frightful presence (30 ft., DC 20)\nDEFENSE HP 250 RP 5\nEAC 28; KAC 30 \nFort +16; Ref +16; Will +12 \nDefensive Abilities incorporeal; Immunities undead immunities\nOFFENSE\nSpeed 40 ft., fly 40 ft. (Su, average) \nMelee incorporeal slam +27 (8d6+14 B plus collect soul [DC 20]) \nSpace 15 ft.; Reach 5 ft. \nSTATISTICS\nStr +0; Dex +8; Con —; Int +0; Wis +4; Cha +6 \nSkills Intimidate +25, Pilot +30, Survival +25\nLanguages  Abyssal, Common, Infernal (can’t speak any \nlanguage)\nOther Abilities death racer, soulbound boost\nECOLOGY\nEnvironment any\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Collect Soul (Su)",
+        "text": "When a death cruiser deals damage to a \ncreature with its incorporeal slam attack, it can spend \n1 RP to immediately attempt to collect the creature’s \nsoul, affecting that creature as snuff life (Fortitude DC \n20 partial). Creatures suffering from a fear effect take \na –4 penalty to this save. The soul of a creature slain by \nthis ability is trapped inside the death cruiser. A trapped \nsoul can be restored to life only by miracle, warp reality \n(Character Operations Manual  143), or wish. A creature \nthat succeeds at its save is immune to that death \ncruiser’s collect soul ability for 24 hours."
+      },
+      {
+        "name": "Death Racer (Su)",
+        "text": "A death cruiser has many characteristics of \na vehicle, including full speed 650 feet and overland speed \n75 mph (ground and fly). It obeys the tactical vehicle and \nvehicle chase rules, using its own Piloting skill to pilot itself \nand treating its CR as its vehicle level. A death cruiser using \nthe race maneuver when starting from a full stop doesn’t \nincrease the DC of Piloting checks by 5. At the beginning \nof any of its turns, a death cruiser can choose to suppress \nits incorporeal ability until the beginning of its next turn; \nwhen it does, it gains a collision attack that deals 15d10 \nbludgeoning damage (Reflex DC 18 half) and hardness 20."
+      },
+      {
+        "name": "Soulbound Boost (Su)",
+        "text": "When the death cruiser has trapped a \nsoul with collect soul, all of the death cruiser’s movement \nspeeds double (including the speeds listed in the death racer \nability). This does not affect its collision attack damage, and \nthe doubling occurs before applying any other effects that \nincrease its speed."
+      }
+    ],
+    "lore": "These spectral vehicles materialize without warning to snatch \nup the souls of mortal victims. Though each death cruiser has \na unique appearance, and each one manifests in a different \nway, their behavior is predictable: they chase their prey with \nfrightening efficiency, collect the soul of their target, and carry \nit off. Sometimes, however, a death cruiser can be driven off or \nchallenged to a race; if beaten in a race, the cruiser abandons the \npursuit of its target, at least for a time. \nTales of chilling encounters with death cruisers have made \ntheir way through the Vast, and ancient records describe similar \nphantasms that take the form of archaic modes of transportation.",
+    "artwork": "data/starfinder-art/devastation-ark/death-cruiser-1.webp"
+  },
+  {
+    "name": "Exsiccate",
+    "family": "Exsiccate",
+    "cr": "12",
+    "xp": 19200,
+    "type": "Small undead",
+    "page": 58,
+    "source": "Devastation Ark: Waking the Worldseed",
+    "core": "NE Small undead \nInit +8; Senses blindsense (life) 60 ft., darkvision 60 ft.; \nPerception +22\nDEFENSE HP 200\nEAC 26; KAC 28\nFort +14; Ref +14; Will +13\nDefensive Abilities  regeneration 15 (fire); Immunities \nundead immunities\nOFFENSE\nSpeed 40 ft., spider climb \nMelee writhing appendage +25 (2d6+17 B plus grab)\nSpace 5 ft.; Reach 5 ft. (15 ft. with writhing appendage)\nOffensive Abilities  strip flesh (6d4+17 S, DC 19)\nSTATISTICS\nStr +5; Dex +8; Con —; Int +3; Wis +0; Cha –2 \nSkills Acrobatics +22, Athletics +22, Stealth +27\nLanguages  Bantridi, Sivvian (can’t speak any language)\nOther Abilities  compression, unliving \nECOLOGY\nEnvironment any \nOrganization solitary, pair, or gathering (3–7)",
+    "abilities": [
+      {
+        "name": "Strip Flesh (Ex)",
+        "text": "As a standard action, an exsiccate can \npull strips of flesh from the body of a living creature it \nhas grappled. The target takes 6d4+17 slashing damage \nand is sickened for 2d4 rounds; a target that succeeds \nat a DC 19 Fortitude saving throw takes half damage \nand reduces the sickened condition to 1 round. This is a \npain effect."
+      }
+    ],
+    "lore": "When a nonhumanoid sentient being dies in a cold place \nwith a thin atmosphere (such as a mountain peak or a \nfrozen comet) and is forgotten for millennia without proper \nburial rites, it sometimes attracts negative energy. As this \nenergy collects, the corpse can rise again as an exsiccate, \na mummified undead that hungers to replace its own \nflesh. An exsiccate’s hideously dried husk bears little \nresemblance to its original form. It has long, spindly limbs \nand nearly nonexistent facial features. Most exsiccates \narise from deceased aberrations who hailed from rich cultures \nunfamiliar (and sometimes considered strange) to most Pact \nWorlds citizens and who have been isolated or abandoned by \ntheir societies.\nThese damned creatures have a singular desire to regain \nsome part of the community they lost upon death. Their \ncorrupted minds twist this yearning for companionship into \nterrible attacks on living creatures. Exsiccates search for \nthose with warm bodies and beating hearts to latch onto and \ntear off strips of their flesh. Unlike ghouls, exsiccates don’t eat \nthis flesh, instead layering it across their bodies as if trying \nto create a second skin. This stolen skin doesn’t last for long, \ndrying similarly to the exsiccate’s original flesh, and usually \nflakes away within a matter of hours. Sadly, this doesn’t abate \nan exsiccate’s miserable desire.",
+    "artwork": "data/starfinder-art/devastation-ark/exsiccate-1.webp"
+  },
+  {
+    "name": "Nullsoul Host",
+    "family": "Nullsoul Host",
+    "cr": "13",
+    "xp": 25600,
+    "type": "Medium construct (android, magical, technological)",
+    "page": 59,
+    "source": "Devastation Ark: Waking the Worldseed",
+    "core": "CE Medium construct (android, magical, technological)\nInit +8; Senses darkvision 60 ft., low-light vision; \nPerception +23\nDEFENSE  HP 235\nEAC 27; KAC 29\nFort +13; Ref +13; Will +10\nDR 10/adamantine; Immunities construct immunities\nWeaknesses disrupt soul\nOFFENSE\nSpeed 40 ft.\nMelee slam +27 (3d12+17 B plus nullsoul)\nRanged nanite shard +24 (6d6+13 P plus nullsoul)\nSpell-Like Abilities (CL 13th)\n1/day—rapid repair\n3/day—digital doorway\nAt will—nondetection\nSTATISTICS\nStr +4; Dex +8; Con —; Int +6; Wis +2; Cha –4\nSkills Athletics +28, Computers +23, \nEngineering +23\nOther Abilities integrated tools\nECOLOGY\nEnvironment any\nOrganization solitary or plague (2–15)",
+    "abilities": [
+      {
+        "name": "Disrupt Soul (Su)",
+        "text": "A nullsoul host traps the soul of its \nvictim within itself, but healing magic disrupts this \neffect and damages the host. Any effect that heals the Hit \nPoints of living creatures instead deals damage to a nullsoul \nhost; the nullsoul host does not get a saving throw against \nthis damage, even if the effect would normally grant one."
+      },
+      {
+        "name": "Integrated Tools (Ex)",
+        "text": "A nullsoul host can quickly reconfigure \nits limbs and digits into whatever tools it requires. As a \nmove action, a nullsoul host can turn one of its limbs into \na tool kit of any type or turn the tool kit back into a limb. \nThe nullsoul host can manipulate these tools without \nrequiring an additional hand. These tool kits cannot be \nremoved from the nullsoul host even after it’s destroyed."
+      },
+      {
+        "name": "Nanite Shard (Su)",
+        "text": "A nullsoul host can fling a shard of nanites \ncontaining raw nullsoul data. This attack has a range \nincrement of 40 feet and exposes androids to nullsoul."
+      }
+    ],
+    "lore": "Nullsoul is a supernatural plague that spreads through androids, \ncutting them off from the River of Souls, corrupting their spiritual \nessence, and turning victims into atavistic conductors. Nullsoul \nspreads by touch, causing more and more androids to lose their \nminds. In their place, a cruel and hungry intellect rises. \nWhen a victim transforms into a nullsoul host, their organs \nharden into machinery. They become fast and implacable, \nreconfiguring their own bodies to make necessary tools and \ninfect other androids. When rumors of “the android plague” \nbreak out on a planet or space station, military forces often \nquarantine and exterminate the victims.\nNULLSOUL\nType disease (contact); Save Fortitude DC 19\nTrack mental (special); Frequency 1/day\nEffect progression track is Healthy—Latent—Weakened—Allied—\nCompelled—Transformed. Only androids can contract nullsoul. At \nthe allied state, the victim cannot willingly harm other creatures \nafflicted with nullsoul, though it gains no special knowledge of \nwho has the disease. At the compelled state, the victim is subject \nto a suggestion (CL 13th) to spread nullsoul to as many androids as \npossible. Transformed is the end state; the target is transformed \ninto a nullsoul host of their original CR and only miracle, warp \nreality  (Character Operations Manual  143), and wish can cure \nthe disease and restore the android to their original self.",
+    "artwork": "data/starfinder-art/devastation-ark/nullsoul-host-1.webp"
+  },
+  {
+    "name": "Quantum Clone",
+    "family": "Quantum Clone",
+    "cr": "13",
+    "xp": 25600,
+    "type": "Medium aberration",
+    "page": 60,
+    "source": "Devastation Ark: Waking the Worldseed",
+    "core": "N Medium aberration\nInit +6; Senses darkvision 60 ft.; Perception +23\nDEFENSE HP 210\nEAC 27; KAC 28\nFort +12; Ref +12; Will +18\nDefensive Abilities  shifting form\nOFFENSE\nSpeed 30 ft. \nMelee ultrathin dagger +22 (4d4+16 S)\nRanged aurora arc pistol +24 (3d6+13 E; critical arc 2d6)\nOffensive Abilities  quantum mimicry \nSTATISTICS\nStr +3; Dex +6; Con +1; Int +4; Wis +2; Cha +8 \nSkills Bluff +28, Disguise +28, Life Science +23, Mysticism \n+23, Physical Science +23 \nLanguages  Common\nOther Abilities  existential paralysis (DC 21)\nGear platinum AbadarCorp travel suit, aurora arc pistol \nwith 1 high-capacity battery (40 charges), ultrathin \ndagger\nECOLOGY\nEnvironment any \nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Existential Paralysis (Ex)",
+        "text": "The first time a cloned creature \ncomes within 30 feet and line of sight of their quantum \nclone, they must succeed at a DC 21 Will save or be \nparalyzed with dread for 1d4 rounds."
+      },
+      {
+        "name": "Quantum Mimicry (Su)",
+        "text": "As a being of infinite possibilities, a \nquantum clone can mimic actions taken by others. As a \nreaction, every 1d4 rounds when a creature the quantum \nclone can see uses a spell, spell-like ability, or feat, the \nquantum clone can gain use of that spell or ability until \nthe end of its next turn (even if it doesn’t meet the \nprerequisites). The spell, spell-like ability, or feat must be \none that requires an action to perform (such as Amplified \nGlitch but not Great Fortitude). The quantum clone uses \nits CR as its caster level if necessary."
+      },
+      {
+        "name": "Shifting Form (Ex)",
+        "text": "A quantum clone’s physical body is \ninherently unstable. In very stressful situations (such as \ncombat or interacting with the being they were cloned \nfrom), the quantum clone has difficulty retaining a fixed \nform. This might manifest through the growth of extra \nlimbs, rippling skin, or the warping of facial features. \nDuring this time and for 1 round after, the quantum clone \ngains the amorphous defensive ability but takes a –10 \npenalty to Disguise checks."
+      }
+    ],
+    "lore": "Quantum clones are near-exact copies of living beings, usually \ncreated by accident through the misuse of quantum technology, \nthough some powerful technomancers have claimed they’ve \nduplicated the process through magic. Since quantum clones \nare very rare, they have yet to be studied in detail. Some \nphysicists believe they are composed of microscopic virtual \nparticles formed by the fluctuation of spacetime (called \n“quantum foam”) writ large. Others believe quantum clones \nwere ripped from an alternate dimension.\nWhatever the case, a creature’s quantum clone has the exact \nappearance, personality, and memories of the original creature \nat the time of its cloning. A quantum clone isn’t inherently \nevil, nor do they necessarily wish others harm. However, they \ninitially believe themself the being they were cloned from, \nwhich occasionally results in altercations. When faced with \ntheir double, the quantum clone quickly realizes they’re an \nunstable copy. While this revelation sometimes leads to great \nemotional distress, most quantum clones attempt to forge new \nlives far away from those who might recognize them.",
+    "artwork": "data/starfinder-art/devastation-ark/quantum-clone-1.webp"
+  },
+  {
+    "name": "Umbracygot",
+    "family": "Umbracygot",
+    "cr": "12",
+    "xp": 19200,
+    "type": "Large aberration",
+    "page": 61,
+    "source": "Devastation Ark: Waking the Worldseed",
+    "core": "NE Large aberration\nInit +3; Senses blindsense (vibration) 60 ft., darkvision 60 \nft.; Perception +27\nDEFENSE HP 197\nEAC 26; KAC 27\nFort +17; Ref +15; Will +12\nDefensive Abilities void adaptation; DR 10/—; Immunities \nacid, cold\nWeaknesses  vulnerable to sonic\nOFFENSE\nSpeed 40 ft., burrow 20 ft.\nMelee bite +25 (3d4+20 A & P) or\ntentacle +25 (2d4+20 B plus grab)\nMultiattack  bite +19 (3d4+20 A & P), 4 tentacles +19 \n(2d4+20 B plus grab)\nOffensive Abilities  acid spray (60-ft. line, 10d6 A, Reflex DC \n19 half, usable every 1d4 rounds)\nSpace 10 ft.; Reach 10 ft. (15 ft. with tentacles)\nSTATISTICS\nStr +8; Dex +3; Con +5; Int +1; Wis +4; Cha +0\nSkills Acrobatics +22, Athletics +27, Stealth +22\nLanguages  Aklo; telepathy 60 ft.\nECOLOGY\nEnvironment any (terrestrial vacuum)\nOrganization solitary, pair, or clutch (3–6)",
+    "abilities": [
+      {
+        "name": "Acid Spray (Ex)",
+        "text": "Every 1d4 rounds as a standard action, \nan umbracygot can spit a 60-foot line of acid that deals \n10d6 acid damage. The acid continues to burn each \naffected creature, dealing an additional 4d6 acid damage \non the following round. A target that succeeds at a DC 19 \nReflex save takes half the initial damage and avoids \nthe ongoing damage."
+      }
+    ],
+    "lore": "Once known as somalcygots—named after \nthe Azlanti designation of Lost Golarion’s \nonly moon, Somal—these enormous, \nterritorial flatworms claim mile -wide \nareas of a moon, asteroid, or similar \npatches of airless environments. \nNow referred to as umbracygots, these \nbeasts enter vicious frenzies when other \nspecies stumble into their domains, looking to consume \nthe interlopers. While relentless in their attempts to feed, \numbracygots rarely pursue intruders beyond the borders of \ntheir territories to better conserve energy in an environment \nwith limited nutrition.\nWhen not feeding, an umbracygot enters a trancelike \nhibernation during which it constantly burrows in circles \nand strange patterns beneath the surface with endless, \nunthinking repetition. Some xenobiologists speculate that \nthe patterns an umbracygot creates within the territory \nit inhabits indicate the creature’s mood or even their \npsychic impressions on the cosmos. Unfortunately, not \nenough data has been collected on these designs because \nan umbracygot awakens from its trance to attack when it \nsenses a trespasser.\nA typical adult umbracygot is 16 feet long and weighs \n1,500 pounds. These creatures possess more intelligence \nthan their monstrous appearances would suggest, but \nconversations with them are rare. Umbracygots usually \nsocialize on the rare occasions when they’re full and \ndon’t wish to exert energy on a wasteful meal, or when \nthey’re mating. The knowledge gleaned from these unique \ninteractions has proven useful in understanding their \npsychology, though their main concerns are defending their \nterritory and consuming.",
+    "artwork": "data/starfinder-art/devastation-ark/umbracygot-1.webp"
+  },
+  {
+    "name": "Angel, Exodus",
+    "family": "Angel, Exodus",
+    "cr": "17",
+    "xp": 102400,
+    "type": "Medium outsider (angel, good, extraplanar)",
+    "page": 55,
+    "source": "Devastation Ark: The Starstone Blockade",
+    "core": "NG Medium outsider (angel, good, extraplanar)\nInit +5; Senses darkvision 60 ft., detect alignment, \nlow-light vision; Perception +29\nAura protective aura (100 ft.)\nDEFENSE HP 340\nEAC 31; KAC 33\nFort +19; Ref +17; Will +19; +4 vs. poison\nDR 10/evil; Immunities acid, cold, petrification; Resistances  \nelectricity 10, fire 10; SR 28\nOFFENSE\nSpeed 30 ft., fly 60 ft. (Su, average)\nMelee holy inferno skyfire sword  +32 (7d8+22 F; critical \nburn 4d12)\nRanged holy zenith laser pistol  +29 (8d4+17 F; critical \nburn 4d4)\nOffensive Abilities  side swipe\nSpell-Like Abilities  (CL 17th)\n1/day—mass suggestion  (DC 22)\n3/day—resistant aegis\nAt will—make whole, shield other\nSTATISTICS\nStr +5; Dex +5; Con +8; Int +1; Wis +11; Cha +3\nSkills Culture +29, Disguise +29, Piloting +34\nLanguages  Celestial, Draconic, Infernal; truespeech\nOther Abilities  change shape (any Small, Medium, or Large \nhumanoid), holy chariot\nGear bespoke echelon fashion, holy inferno skyfire sword  \nwith 2 batteries (20 charges each), holy zenith laser \npistol with 1 super-capacity battery (80 charges)\nECOLOGY\nEnvironment any (Heaven)\nOrganization solitary, pair, or caravan (3–6)",
+    "abilities": [
+      {
+        "name": "Holy Chariot (Su)",
+        "text": "As a move action, an exodus angel can \nconjure a celestial motorcycle called a holy chariot as per \nphantom cycle (CL 17th, Starfinder Character Operations \nManual 139) that has a speed of 75 feet, a full speed \nof 1,100 feet, and an overland speed of 110 mph. This \nholy chariot also has an item level of 12th, EAC of \n26, a KAC of 28, 200 Hit Points, and a hardness of \n10; it can also traverse difficult terrain without \npenalty and deals 11d10 bludgeoning damage on \na collision (Reflex DC 19). The angel can board \nthe holy chariot as part of conjuring it. Due to \nits divine connection with the holy chariot, \nthe exodus angel doesn’t suffer attack \nroll penalties while riding the vehicle. An \nexodus angel must be driving their holy \nchariot to use their side swipe ability and \ncan dismiss the vehicle as a swift action."
+      },
+      {
+        "name": "Side Swipe (Ex)",
+        "text": "When an exodus angel takes any full action \nto pilot their celestial motorcycle (race, ram, or run \nover), the angel can make a single melee attack against \nany one creature the vehicle is adjacent to at any point \nduring its movement, though the angel cannot attack \nany creatures they target using ram or run over with this \nfull action."
+      }
+    ],
+    "lore": "Whether by choice or by force, many communities throughout \nthe galaxy have ventured from their homes, risking the \nunknown to seek out new lands and opportunities for their \npeople. Exodus angels serve as the guardians of these \ncommunities, watching over migrant groups as they wander. \nThe angels remain within these new societies for several \ngenerations, disguised as mundane citizens, before returning \nto Heaven. As a result, these angels are sometimes considered \nby their wards to be spiritual embodiments of their associated \ndiasporas—both a reminder of the community’s roots and a \nguardian of the new society that has been created. \nExodus angels are highly varied in their \nappearance, often taking on cultural aspects from \nthe community they guard. Though they seek to \navoid undue influence on their mortal neighbors, \ntheir quiet efforts to aid these communities \nand preserve unique cultural roots \noften means they become important, \nif niche, community leaders.",
+    "artwork": "data/starfinder-art/devastation-ark/angel-exodus-2.webp"
+  },
+  {
+    "name": "Meteorite Drake",
+    "family": "Meteorite Drake",
+    "cr": "16",
+    "xp": 76800,
+    "type": "Small magical beast (earth)",
+    "page": 56,
+    "source": "Devastation Ark: The Starstone Blockade",
+    "core": "N Small magical beast (earth)\nInit +7; Senses blindsight (vibration) 60 ft., darkvision \n200 ft.; Perception +33\nDEFENSE HP 300 \nEAC 30; KAC 32 \nFort +20; Ref +20; Will +14\nDR 10/adamantine; Immunities fire\nOFFENSE\nSpeed 20 ft., burrow 10 ft., fly 200 ft. (Su, perfect)\nMelee claw +31 (6d10+26 S plus grab and carry off)\nRanged hurl micrometeorite +27 (6d10+16 B)\nOffensive Abilities  explosive impact, ferocious charge \nSTATISTICS\nStr +10; Dex +7; Con +5; Int –1; Wis +3; Cha +0\nSkills Acrobatics +28 (+36 to fly), Athletics +28, Stealth +28\nFeats Spring Attack\nECOLOGY\nEnvironment any high elevation\nOrganization solitary, pair, or shower (3–10)",
+    "abilities": [
+      {
+        "name": "Carry Off (Ex)",
+        "text": "A meteorite drake is extremely \nstrong and can carry things much \nheavier than itself. If the drake grapples a target of Large \nsize or smaller, it can bring the creature with it when it \nflies. This ability can be combined with Spring Attack. \nIf the target is Medium, the drake’s fly speed is reduced \nto 100 feet (average); if the target is Large, the drake’s \nfly speed is reduced to 50 feet (clumsy) and the drake \nis flat footed."
+      },
+      {
+        "name": "Explosive Impact (Ex)",
+        "text": "As a full action, a meteorite drake \ncan fly up to twice its speed and slam into a hard \nsurface, creating a 20 ft. radius explosion centered \non the point of impact. Any creature in the blast \nmust succeed at a DC 22 Reflex save or take 17d10 \nbludgeoning and fire damage and be knocked prone (a \nsuccessful save halves the damage and negates the \nprone condition). The drake retains some heat from \nthis explosion, making its attacks more dangerous but \nsoftening its stony hide. For the next 1d4+1 rounds, the \ndrake’s attacks deal an extra 2d6 fire damage, it loses \nthe benefit of its damage reduction, and it cannot use \nexplosive impact."
+      },
+      {
+        "name": "Hurl Micrometeorite (Ex)",
+        "text": "As a standard action, a meteorite \ndrake can rip off and hurl a piece of its stony hide. This \nattack has a range increment of 30 feet and deals 1d6 \ndamage to the meteorite drake."
+      }
+    ],
+    "lore": "Though meteorite drakes bear a striking resemblance \nto dragons, these high-flying predators are not actually \nrelated to them. With a short stature and wide wingspan, \na meteorite drake is frequently misidentified as an \nordinary bird of prey as it circles overhead—a mistake \nthat often proves fatal. Like raptors, the meteorite \ndrake takes advantage of its blazing speed to swoop \ndown on unsuspecting prey and attack with its \nvicious talons. Deceptively strong for its size, \nthe drake can also carry off prey much larger \nthan itself. Unafraid to take on large groups of \ncreatures to secure a meal, the drake emulates \nits astronomical namesake by slamming into \nthe ground at a high speed. Protected from \nthe impact and the resulting explosion by its \nstony hide, it carries off its choice of prey in \nthe resulting confusion.\nFound on planets throughout Near \nSpace, the meteorite drake lays eggs \ndeep within large boulders that it then \nhurls into space. The eggs lay dormant \nwithin these stony cradles for years—even \nmillennia—until incubated by the heat \nof reentry into the atmosphere of their \nnew home.",
+    "artwork": "data/starfinder-art/devastation-ark/meteorite-drake-2.webp"
+  },
+  {
+    "name": "Exhaust Ooze",
+    "family": "Exhaust Ooze",
+    "cr": "18",
+    "xp": 153600,
+    "type": "Large ooze (air)",
+    "page": 57,
+    "source": "Devastation Ark: The Starstone Blockade",
+    "core": "N Large ooze (air)\nInit +11; Senses blindsight (heat) 120 ft., sightless; \nPerception +31\nDEFENSE  HP 375\nEAC 32; KAC 34\nFort +21; Ref +17; Will +14\nImmunities electricity, fire, ooze immunities\nWeaknesses  cold\nOFFENSE\nSpeed fly 60 ft. (Su, perfect)\nMelee slam +29 (13d6+24 B)\nRanged noxious torrent +32 (8d10+18 B plus noxious fumes)\nSpace 10 ft.; Reach 5 ft.\nOffensive Abilities  engulf (13d6+24 B plus noxious fumes, \nDC 25), suffocating presence\nSTATISTICS\nStr +6; Dex +11; Con +8; Int —; Wis +0; Cha +0\nSkills Acrobatics +31 (+39 when flying), Stealth +36\nOther Abilities  blend with atmosphere, compression, \nmindless\nECOLOGY\nEnvironment any urban\nOrganization solitary, pair, or wash (3-5)",
+    "abilities": [
+      {
+        "name": "Blend with Atmosphere (Ex)",
+        "text": "An exhaust ooze \nis composed of transparent gas. While in an \natmosphere, it can use Stealth to hide as part of a move \naction without the need for cover or concealment, \nand it takes no penalty to Stealth while moving at \ngreater than half speed. As a standard action, the \nooze can blend in with its environment, gaining \na +10 bonus to Stealth until the beginning of its \nnext turn."
+      },
+      {
+        "name": "Noxious Torrent (Ex)",
+        "text": "An exhaust ooze can batter its \nprey with a torrent of foul gas. A creature struck \nby this attack is exposed to the ooze’s noxious \nfumes as if they had entered an area containing the \npoison. This attack is difficult to see—although the \ntarget is automatically aware of it, other observers \nmust succeed at a DC 25 Perception check to also \nbe aware of it. Anyone aware of the attack is also \naware of the ooze’s presence and can sense from which \ndirection the attack came, but is not aware of the ooze’s \nlocation without a successful Perception check; they gain \na +5 bonus to this check."
+      },
+      {
+        "name": "Suffocating Presence (Su)",
+        "text": "An exhaust ooze can seep into the \nsmallest of openings. The environmental protections of \narmor and space suits do not protect against the suffocating \neffects of the ooze’s engulf ability unless the environmental \nprotections come from an item of higher level than the ooze."
+      },
+      {
+        "name": "Noxious Fumes",
+        "text": "Type poison (inhaled); Save Fortitude DC 25\nTrack Wisdom (special); Frequency 1/round for 6 rounds \nEffect Healthy—Weakened—Impaired—Confused—Comatose; \nno end state\nCure 1 save"
+      }
+    ],
+    "lore": "Nearly invisible blobs of noxious gas, exhaust oozes live in the \nwarm toxic output of industrial machinery and large vehicles. \nAlthough often content to feed on the heat of these machines, \nexhaust oozes are drawn to the warmth and expelled byproducts \nof breathing creatures, seeking such meals whenever available. \nWhen hunting living creatures, the exhaust ooze uses its \nnatural camouflage to stalk and engulf its isolated prey.",
+    "artwork": "data/starfinder-art/devastation-ark/exhaust-ooze-2.webp"
+  },
+  {
+    "name": "Kami, Toshigami",
+    "family": "Kami, Toshigami",
+    "cr": "13",
+    "xp": 25600,
+    "type": "Medium outsider (kami, native)",
+    "page": 58,
+    "source": "Devastation Ark: The Starstone Blockade",
+    "core": "NG Medium outsider (kami, native)\nInit +6; Senses blindsight (life) 60 ft., darkvision 60 ft., \nlow-light vision; Perception +23\nDEFENSE HP 190\nEAC 26; KAC 27\nFort +11; Ref +18; Will +13\nDefensive Abilities  fast healing 10; Immunities bleed, \nmind-affecting effects, petrification, polymorph; \nResistances  acid 10, electricity 10, fire 10\nOFFENSE\nSpeed 30 ft., fly 60 ft. (Su, perfect)\nMelee hybridized advanced living staff  +21 (4d6+15 B plus \ntouch of ages; critical bind)\nSpell-Like Abilities  (CL 13th)\n1/day—snuff life (DC 25), waves of fatigue (DC 24)\n3/day—restoration, slow (DC 22)\nAt will—haste, mystic cure (3rd level)\nSTATISTICS\nStr +2; Dex +6; Con +4; Int +2; Wis +2; Cha +8\nSkills Bluff +28, Diplomacy +28, Stealth +23\nLanguages  Common; speak with plants, telepathy 100 ft.\nOther Abilities  merge with ward (cherry tree), no breath\nGear hybridized advanced living staffAR with 1 battery \n(20 charges)\nECOLOGY\nEnvironment any land\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Merge with Ward (Su)",
+        "text": "See page 149 of Starfinder \nAlien Archive 3."
+      },
+      {
+        "name": "Speak with Plants (Su)",
+        "text": "A toshigami can communicate \nwith normal plants and plant creatures, though this \ndoesn’t make them friendly. A normal plant’s sense \nof its surroundings is limited. This ability allows the \ntoshigami to use Diplomacy and Intimidate, as well \nas other language-dependent effects, on normal plants \nand plant creatures."
+      },
+      {
+        "name": "Touch of Ages (Su)",
+        "text": "When a toshigami hits a target with \nany melee weapon, the target must succeed at a DC 21 \nFortitude save to avoid having their age magically altered. \nWhen a toshigami strikes a foe, it decides to either \nphysically increase the target’s age or mentally reduce the \ntarget’s age. If it chooses to increase the target’s physical \nage, the target takes 1 point of Strength, Dexterity, \nand Constitution drain on a failed save. If it chooses to \ndecrease the target’s mental age, the target takes 1 point \nof Intelligence, Wisdom, and Charisma drain on a failed \nsave. Once a target succeeds at a saving throw against \ntouch of ages, it can no longer be affected by this ability \nfor 1 round. This is a magical aging effect but does not \nactually alter the victim’s true age—it merely simulates the \ncreeping effect of age on the flesh or causes a reversion to \nan increasingly infantile state of mind."
+      }
+    ],
+    "lore": "Once common on lost Golarion, toshigamis—also called blossom \nkamis—are now found mainly in certain protected arboretums \non Castrovel and parks on Absalom Station. Snippets of pre-Gap \nlore suggest that toshigamis held a special relationship with \ncherry trees, and while these trees have become critically \nendangered with the loss of their home planet, toshigamis seem \nunwilling to reside among any other species of tree. Toshigamis \nhave become symbols of the transition into the new year as \ntime marches inexorably forward.",
+    "artwork": "data/starfinder-art/devastation-ark/kami-toshigami-2.webp"
+  },
+  {
+    "name": "Limina",
+    "family": "Limina",
+    "cr": "16",
+    "xp": 76800,
+    "type": "Medium fey",
+    "page": 59,
+    "source": "Devastation Ark: The Starstone Blockade",
+    "core": "N Medium fey\nInit +10; Senses darkvision 60 ft., low-light vision; \nPerception +28\nDEFENSE HP 255\nEAC 29; KAC 30\nFort +16; Ref +16; Will +19\nDefensive Abilities  fast healing 10; DR 10/cold iron; \nResistances  cold 10, fire 10; SR 27\nWeaknesses  susceptible to dimensional anchor\nOFFENSE\nSpeed 30 ft.\nMelee zero-edge longsword +25 (7d8+23 S; critical severe \nwound [DC 24])\nRanged wasp sting pistol +23 (5d8+16 A & B; critical \ncorrode 3d6)\nOffensive Abilities  grasping vines\nSpell-Like Abilities  (CL 16th)\n1/day—planar barrier, plane shift  (Elemental Planes, First \nWorld, and Material Plane), terraform (only an area \naround or adjacent to a First World breach)\n3/day—call cosmos, commune with nature , heat leech (DC \n25), summon allies (1 limina 35% or 1 hulsa [ Adventure \nPath #9: The Rune Drive Gambit  59] 60%)\nAt will—dimension door, displacement  (self only)\nConstant— life bubble (self only)\nSTATISTICS\nStr +7; Dex +10; Con +0; Int +5; Wis +2; Cha +5\nSkills Acrobatics +33, Bluff +33, Mysticism +28\nLanguages  Common, First Speech, Gnome; truespeech\nGear wasp sting pistol with 2 high-capacity batteries (40 \ncharges each), zero-edge longsword\nECOLOGY\nEnvironment any First World or Material Plane\nOrganization solitary or rift (2–4)",
+    "abilities": [
+      {
+        "name": "Commune with Nature (Sp)",
+        "text": "When a limina casts commune \nwith nature, it can sense any First World breaches or \nplaces where the dimensional barrier between the \nFirst World and Material Plane is thin, within the \nspell’s range."
+      },
+      {
+        "name": "Grasping Vines (Su)",
+        "text": "As a standard action, a limina \ncan use the xenodruid mystic’s grasping vines \nconnection power (Reflex DC 24) as if the \nlimina was a 16th-level mystic."
+      },
+      {
+        "name": "Susceptible to Dimensional Anchor (Su)",
+        "text": "When targeted by dimensional anchor \nor similar effects, a limina’s spell \nresistance does not apply, and the limina \ntakes 4d10 points of damage in addition to the \nnormal effects of the spell or other effect."
+      }
+    ],
+    "lore": "A limina embodies a tear in the fabric of reality between the First \nWorld and the Material Plane. Known as a “breach” or a “bloom,” \nthese dimensional rents create beachheads of stability in the \nFirst World and zones of wild, verdant growth on the Material \nPlane. Unlike many fey, the limina are not abandoned divine \nconcepts, instead created by the First World itself in response \nto breaches. They are kin to the similarly created calecor and \noffer loyalty to the Eldest Ng. Limina are haughty and exacting, \nand decide whether a breach should be tolerated or sealed. They \ncrave secrets to curry favor with their Eldest, and the promise \nof a valuable secret is incentive enough to open a dialogue or \nnegotiation with one. Liminas know the ritual to open or seal a \nbreach from the Material Plane or First World, which requires the \nsacrifice of a fey or mortal creature, respectively.",
+    "artwork": "data/starfinder-art/devastation-ark/limina-2.webp"
+  },
+  {
+    "name": "Spectra, Nacrea",
+    "family": "Spectra, Nacrea",
+    "cr": "16",
+    "xp": 76800,
+    "type": "Medium outsider (extraplanar, spectra)",
+    "page": 60,
+    "source": "Devastation Ark: The Starstone Blockade",
+    "core": "N Medium outsider (extraplanar, spectra) \nInit +5; Senses darkvision 60 ft., Driftsense 1 mile; \nPerception +28\nDEFENSE HP 255\nEAC 29; KAC 30\nFort +14; Ref +16; Will +19\nDefensive Abilities void adaptation; DR 10/chaotic, evil, \ngood, or lawful; Immunities electricity; Resistances  cold \n5, sonic 5; SR 26\nOFFENSE\nSpeed 30 ft. fly 90 ft. (Ex, perfect)\nMelee slam +25 (6d8+20 plus Drift strike [DC 24])\nRanged helix beam +27 (6d4+16 C & F plus Drift strike \n[DC 24])\nSpell-Like Abilities  (CL 16th; melee +25)\n1/day—gravitational singularity  (DC 26), plane shift  \n(DC 26)\n3/day— holographic image  (5th level, DC 25),  holographic \nterrain (DC 25), rapid repair, wall of force\nAt-will—overload systems (DC 24), resilient sphere  \n(DC 24)\nSTATISTICS\nStr +4; Dex +5; Con +3; Int +7; Wis +10; Cha +5\nSkills Computers +33, Engineering +33, Mysticism +33\nLanguages  machine telepathy 100 ft., truespeech\nOther Abilities  slip drive, spaceflight (Mysticism)\nECOLOGY\nEnvironment any (the Drift)\nOrganization solitary or prime (2, 3, 5, or 7)",
+    "abilities": [
+      {
+        "name": "Driftsense (Su)",
+        "text": "A nacrea can automatically pinpoint \nthe location of Drift beacons, Drift drives, and other \nDrift-related technology within a 1 mile radius."
+      },
+      {
+        "name": "Drift Strike (Su)",
+        "text": "A creature struck by a nacrea’s attacks is \nteleported 30 feet to a location of the nacrea’s choosing \n(DC 24 Will save negates). This is a teleportation effect."
+      },
+      {
+        "name": "Helix Beam (Su)",
+        "text": "As a ranged attack, a nacrea can fire \na twisting beam of flame and frost that has a range \nincrement of 60 feet and the explode (10 feet, DC 24) \nand unwieldy weapon special properties."
+      },
+      {
+        "name": "Machine Telepathy (Ex)",
+        "text": "See page 149 of Starfinder Alien \nArchive 3."
+      },
+      {
+        "name": "Slip Drive (Ex)",
+        "text": "See page 149 of Starfinder Alien Archive 3 ."
+      }
+    ],
+    "lore": "One of the spectra ( Starfinder Alien Archive 3  102)—native \ninhabitants of the Drift—nacreas focus on the protection \nof Drift beacons and have been known to appear on ships \nwith disabled Drift engines to perform repairs. With a \nhollow-faced head that seems to be filled with passing \nstars, a nacrea is surrounded by rings of solid light slowly \nspinning around a humanoid body made from what appears \nto be muscle-like clusters of wires and some kind of dull \nstarmetal. Nacreas can rapidly travel through space and flit \nbetween beacons both within the Drift and without, yet they \nrarely linger for long, vanishing to a new location as soon \nas their targets are secured. As a result, despite being one \nof the most commonly found spectra on the Material Plane, \nthey are also one of the most rarely seen, and were only \nrecently confirmed to exist by planar scholars.",
+    "artwork": "data/starfinder-art/devastation-ark/spectra-nacrea-2.webp"
+  },
+  {
+    "name": "Tapestry Moth",
+    "family": "Tapestry Moth",
+    "cr": "16",
+    "xp": 76800,
+    "type": "Medium magical beast",
+    "page": 61,
+    "source": "Devastation Ark: The Starstone Blockade",
+    "core": "NE Medium magical beast\nInit +7; Senses darkvision 60 ft; low-light vision; \nPerception +28\nDEFENSE HP 280\nEAC 30; KAC 31 \nFort +16; Ref +16; Will +19\nDefensive Abilities  nondetection , void adaption; Immunities \ncold; Resistances  electricity 10, fire 10\nOFFENSE\nSpeed 30 ft., fly 40 ft. (Su, perfect), spider climb\nMelee bite +28 (6d8+26 P plus grab and tapestry toxin) or\nmonomolecular claw +28 (6d8+26 S plus grab)\nRanged venom spit +26 (tapestry toxin)\nSpell-Like Abilities  (CL 16th)\n3/day—dimension door\nConstant— nondetection  (self only)\nSTATISTICS\nStr +10; Dex +7; Con +4; Int +5; Wis +2; Cha +0\nSkills Acrobatics +33, Athletics +28 (+36 when climbing or \nflying), Engineering +33, Piloting +28, Stealth +33\nLanguages  Aklo, Common (can’t speak any language); \ntelepathy 100 ft.\nOther Abilities  compression, implant, spaceflight\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or infestation (3–5)",
+    "abilities": [
+      {
+        "name": "Implant (Ex)",
+        "text": "As a full action, a tapestry moth can implant one \nof its eggs into an adjacent helpless or paralyzed living \ncreature that does not already have an egg implanted. The \ntarget takes 32 nonlethal piercing damage and is exposed \nto tapestry moth gestation, a deadly disease."
+      },
+      {
+        "name": "Monomolecular Claws (Su)",
+        "text": "A tapestry moth’s claws ignore \n10 points of hardness."
+      },
+      {
+        "name": "Venom Spit (Ex)",
+        "text": "This ranged attack targets EAC and has \na range of 30 feet. On a hit, the target is exposed to \ntapestry toxin."
+      },
+      {
+        "name": "Tapestry Toxin",
+        "text": "Type poison (injury and contact); Save Fortitude DC 24\nTrack Dexterity (special); Frequency 1/round for 6 rounds\nEffect progression track is Healthy—Sluggish—Stiffened—\nStaggered—Immobile; no end state\nCure 2 saves"
+      },
+      {
+        "name": "Tapestry Moth Gestation",
+        "text": "Type disease (injury); Save Fortitude DC 24\nTrack physical (special); Frequency 1/day\nEffect no latent state; the victim dies on the fifth day as a \nminiature tapestry moth cuts itself free of its body\nCure surgically extract egg with a Medicine check (DC 24) \nthat takes 1 hour and requires a medical lab; subject \ntakes 1d4 Constitution damage on each attempt"
+      }
+    ],
+    "lore": "The tapestry moth is an interstellar nightmare whose \nexistence has only been recently confirmed. They approach \nstarships in space and dimension door  onto the starship’s \nhull, bypassing starship shields or other defenses. Able to \nsqueeze into openings only inches wide, they skitter to cargo \nbay doors, air locks, or other ports and access panels. Once \ninside, tapestry moths systematically slaughter the crew of \nthese starships, ambushing their prey one by one or in small \nnumbers and hiding the bodies, or stowing away to slip past \na space station’s defenses. No matter the strategy, these acts \nof mayhem aren’t random, but rather the purposeful acts of \nbioengineered living weapons of unknown origin.",
+    "artwork": "data/starfinder-art/devastation-ark/tapestry-moth-2.webp"
+  },
+  {
+    "name": "Aqlath",
+    "family": "Aqlath",
+    "cr": "16",
+    "xp": 76800,
+    "type": "Large monstrous humanoid",
+    "page": 55,
+    "source": "Devastation Ark: Dominion’s End",
+    "core": "N Large monstrous humanoid\nInit +4; Senses darkvision 60 ft; Perception +28\nDEFENSE HP 300 RP 6 \nEAC 30; KAC 32\nFort +20; Ref +18; Will +16\nDefensive Abilities  ferocity; Immunities cold; Resistances  \nacid 10\nOFFENSE\nSpeed 30 ft.\nMelee gore +31 (6d10+26 P)\nRanged ice shard +28 (7d6+16 C & S; critical staggered \n[DC 22])\nSpace 10 ft.; Reach 10 ft.\nOffensive Abilities  psychic horns\nSpell-Like Abilities  (CL 16th)\n1/day—mass inflict pain  (DC 22)\n3/day—mind thrust (5th level; DC 21)\nAt will—hold monster (DC 20), share language\nSTATISTICS\nStr +10; Dex +4; Con +7; Int +3; Wis +5; Cha +2\nSkills Athletics +33, Mysticism +28, Survival +28\nLanguages  Aqlathian\nECOLOGY\nEnvironment any (Lathlath IV)\nOrganization solitary, pair, or squad (3–6)",
+    "abilities": [
+      {
+        "name": "Ice Shard (Su)",
+        "text": "As a ranged attack, an aqlath can \npsychically manifest and hurl a shard of ice. This attack \ntargets EAC and has a range of 40 feet."
+      },
+      {
+        "name": "Psychic Horns (Su)",
+        "text": "An aqlath’s crown of horns is a \npsychic manifestation that allows them to wrench \nrevitalizing energy from an enemy’s mind. An \naqlath’s crown always has as many protrusions \nas their current number of Resolve Points. \nWhen a creature fails a saving throw against \none of the aqlath’s mind-affecting spell-like \nabilities, the aqlath can spend 1 Resolve Point \nas a reaction to regain 40 Hit Points. When \nan aqlath has 0 Resolve Points (and therefore \nno more horns in their crown), they can’t use their \nspell-like abilities."
+      }
+    ],
+    "lore": "Aqlaths resemble shaggy, humanoid boars with large tusks \nand three legs. As the predominant species on Lathlath IV, \nthese creatures have adapted to the perpetual winter caused \nby the inhospitable planet’s distant position from its sun. \nAqlaths value physical might and insight, and over thousands \nof generations, their people have grown strong and developed \npowerful communal bonds. Good sites to build large cities \non Lathlath are rare; yet long ago, aqlaths learned to hew \nthe permafrost and stone of their cold world, working together \nto create settlements and fortifications. Aqlaths warm their \nbuildings by tapping into geothermal heat beneath the thick \nplanetary crust. Centuries of digging for heat have made \naqlaths skilled miners, and they’ve learned that the crust of \ntheir world contains many rare and valuable elements. Their \nsudden arrival in interplanetary trading markets has attracted \nmany enemies who wish to subjugate the aqlaths and steal \ntheir planet’s wealth—including sivvs. \nEven a young aqlath towers several feet taller than a \nhuman. Aqlaths grow ever larger as they age, reaching \nheights of 15 feet or more. As they mature, aqlaths develop \npsychic abilities that allow them to inflict their will on others. \nThese abilities manifest as a crown of psychically charged \nbone horns sprouting from their furry heads. Larger aqlaths \nhave bigger and more numerous horns, therefore possessing \nstronger psychic abilities. Only the most misanthropic aqlaths \nuse their psychic abilities against others of their species; as \nwith their great strength, aqlaths hone their mental powers \nonly to defend their world against alien aggressors.",
+    "artwork": "data/starfinder-art/devastation-ark/aqlath-3.webp"
+  },
+  {
+    "name": "Brood Sovereign",
+    "family": "Brood Sovereign",
+    "cr": "20",
+    "xp": 307200,
+    "type": "Gargantuan magical beast (aquatic, cold)",
+    "page": 56,
+    "source": "Devastation Ark: Dominion’s End",
+    "core": "NE Gargantuan magical beast (aquatic, cold)\nInit +5; Senses blindsight (vibration) 120 ft., darkvision \n60 ft., low-light vision; Perception +34\nDEFENSE HP 400\nEAC 34; KAC 35\nFort +19; Ref +19; Will +22\nDefensive Abilities  depth-inured; Immunities cold\nWeaknesses  vulnerable to fire\nOFFENSE\nSpeed 20 ft., swim 60 ft.\nMelee slam +29 (13d6+25 B plus swallow whole)\nRanged keratin dart +31 (8d8+20 P)\nSpace 20 ft.; Reach 20 ft.\nOffensive Abilities  rage spasm (two 120-ft. cones, 4d12+20 \nE plus terrify, Reflex DC 27 half, usable every 1d4 \nrounds), swallow whole (13d6+25 A, EAC 34, KAC 31, \n100 HP), terrify (DC 27)\nSpell-Like Abilities  (CL 20th; ranged +31)\n1/day—mass inflict pain  (DC 29), mass suggestion  (DC 29), \nmind thrust (6th level, DC 29), psychic surgery\n3/day—dominate person  (DC 28), feeblemind  (DC 28), \ngreater synaptic pulse  (DC 28)\nAt will—confusion (DC 27), fear (4th level, DC 27)\nSTATISTICS\nStr +5; Dex +5; Con +9; Int +6; Wis +12; Cha +6\nSkills Athletics +34 (+42 to swim), Intimidate +39, \nMysticism +39, Stealth +34, Survival +34\nLanguages  Common, Sarcesian (can’t speak any language); \ntelepathy 120 ft.\nOther Abilities  compression, water breathing\nECOLOGY\nEnvironment any cold aquatic (Nisis)\nOrganization solitary or breeding scrum (2–4)",
+    "abilities": [
+      {
+        "name": "Depth-Inured (Ex)",
+        "text": "A brood sovereign’s invertebrate body \nis accustomed to navigating ocean depths. They’re \nimmune to damage related to changes in atmospheric or \nliquid pressure."
+      },
+      {
+        "name": "Keratin Dart (Ex)",
+        "text": "As a ranged attack, a brood sovereign can \nfire a horn-like dart with a range increment of 100 feet. This \nranged attack ignores penalties for attacking underwater."
+      },
+      {
+        "name": "Rage Spasm (Su)",
+        "text": "A brood sovereign’s xenophobic rage is so \ngreat that they can radiate it from their bodies in both \nphysical and psychic manifestations. As a full action, a \nbrood sovereign can cause their tree-like crowns to spasm \nviolently, sending out two 120-foot cones of concentrated \npsychic anger that can be aimed independently. A creature \ncaught in the area of at least one cone takes 4d12+20 \nelectricity damage as its brain and nervous system short \nout (Reflex DC 27 half)."
+      },
+      {
+        "name": "Terrify (Su)",
+        "text": "A creature that takes damage from \na brood sovereign’s rage spasm ability must \nattempt a DC 27 Will saving throw. On a failure, \nthe creature gains the panicked condition for 1d6 \nrounds. At the end of an affected creature’s turn, \nit can attempt an additional saving throw to end \nthe panicked condition early; on a successful save, it’s \ninstead shaken for the remainder of the effect’s duration."
+      }
+    ],
+    "lore": "These rare, titanic slug-like creatures dwell amid coral \nreefs of polar oceans, such as the core of icy Nisis \nin the Diaspora. Nibbling on the reef ridges with \ntheir rasping footpads and conifer-like sensory \nappendages, brood sovereigns consume silicon-laced \ncorallites, and their bodies process the element into \ndefensive dermal nodules and pseudo -circuitry \nwithin their brains. Over millennia, this augmented \nbrainpower has endowed brood sovereigns with \ntrue, but malign, intelligence.\nThe brood sovereigns of Nisis believe \nthemselves the world’s true rulers, so they’ve \nbegun to psychically direct other sea life to drive off  \nthe intelligent species that they view as interlopers.",
+    "artwork": "data/starfinder-art/devastation-ark/brood-sovereign-3.webp"
+  },
+  {
+    "name": "Genesis Wraith",
+    "family": "Genesis Wraith",
+    "cr": "17",
+    "xp": 102400,
+    "type": "Medium undead (incorporeal)",
+    "page": 57,
+    "source": "Devastation Ark: Dominion’s End",
+    "core": "N Medium undead (incorporeal)\nInit +3; Senses blindsight (life) 60 ft., darkvision 60 ft.; \nPerception +29\nAura life sphere (30 ft.)\nDEFENSE HP 310\nEAC 30; KAC 31 \nFort +15; Ref +15; Will +22\nDefensive Abilities  incorporeal; Immunities undead \nimmunities\nOFFENSE\nSpeed fly 60 ft. (Su, perfect)\nMelee incorporeal claw +29 (4d8+17 S plus lignify [DC 24])\nOffensive Abilities  erupting branches (20-ft. burst, 3d12+17 \nP, Reflex DC 24 half, usable every 1d4 rounds)\nSTATISTICS\nStr —; Dex +8; Con —; Int +5 Wis +11; Cha +5\nSkills Intimidate +32, Life Science +34, Mysticism +34, \nStealth +34, Survival +32\nLanguages  Common, Gnome\nOther Abilities  unearthly terraforming, unliving\nECOLOGY\nEnvironment any vacuum\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Erupting Branches (Su)",
+        "text": "As a standard action, a \ngenesis wraith can cause branches to erupt \nfrom a nearby computer, access panel, or other \ntechnological item within 120 feet. The branches \ndeal 3d12+17 piercing damage to the item and each \ncreature in a 20-foot burst centered on the item \n(Reflex DC 24 half)."
+      },
+      {
+        "name": "Life Sphere (Su)",
+        "text": "A genesis wraith exudes a 30-foot-\nradius aura of tolerable living conditions, similar \nto those provided by life bubble."
+      },
+      {
+        "name": "Lignify (Su)",
+        "text": "A creature struck by a genesis \nwraith’s incorporeal claw must succeed at a \nDC 24 Fortitude save or take a cumulative –1 \npenalty to attack rolls, Reflex saving throws, \nand Dexterity-based ability and skill checks \nas they slowly turn to wood. Creatures with \nthe plant subtype and plantlike universal \ncreature rule have a +4 racial bonus to \nthis saving throw. These penalties last for \n10 minutes or until the genesis wraith is slain, \nwhichever comes first. This is a curse effect."
+      },
+      {
+        "name": "Unearthly Terraforming (Sp)",
+        "text": "Once per day, a genesis wraith \ncan cast terraform as a spell-like ability (CL 17th) without \nhaving to spend credits. Any structure or starship \nwithin the area of effect takes 50 damage, \nignoring hardness or Damage Threshold."
+      }
+    ],
+    "lore": "When a traveler with strong ties to nature (such as a \nxenodruid or intelligent plant) dies in the airless void of space \nor on blasted, lifeless terrain, their unique trauma sometimes \ntraps them between life and death as a genesis wraith. \nThis incorporeal undead seeks to manifest light, oxygen, \nand greenery where they perished, but they often destroy \ntechnology in the process.",
+    "artwork": "data/starfinder-art/devastation-ark/genesis-wraith-3.webp"
+  },
+  {
+    "name": "Giant, Eclipse",
+    "family": "Giant, Eclipse",
+    "cr": "19",
+    "xp": 204800,
+    "type": "Gargantuan humanoid (giant)",
+    "page": 58,
+    "source": "Devastation Ark: Dominion’s End",
+    "core": "N Gargantuan humanoid (giant)\nInit +1; Senses low-light vision, see in darkness; Perception +37\nDEFENSE HP 415\nEAC 33; KAC 35\nFort +20; Ref +16; Will +22\nImmunities death effects\nOFFENSE\nSpeed 50 ft.\nMelee ultraserrated longsword +33 (8d10+30; critical \nbleed 6d6)\nRanged hurled debris +30 (9d10+19 B plus 10-ft.-radius area \nof difficult terrain around the spot where the debris hit)\nSpace 20 ft.; Reach 20 ft.\nOffensive Abilities  infuse debris (19 HP or damage)\nSpell-Like Abilities  (CL 19th)\n1/day—regenerate, shadow walk, snuff life  (DC 24), star \nstormCOM (DC 24)\n3/day—call cosmos (DC 23), mass mystic cure (5th level), \nmystic cure (5th level)\nAt will—cosmic eddy (DC 22), death ward\nSTATISTICS\nStr +11; Dex +1; Con +6; Int +2; Wis +9; Cha +4\nSkills Athletics +37, Intimidate +37, Mysticism +32, Survival +32\nFeats Deadly Aim\nLanguages  Aklo, Common, Giant \nOther Abilities  eclipse empowered ( greater resistant armor )\nGear ultraserrated longsword\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or family (3–5)",
+    "abilities": [
+      {
+        "name": "Eclipse Empowered (Su)",
+        "text": "When an eclipse giant is \nin the presence of and can see either a solar or a \nlunar eclipse, they’re affected by greater resistant \narmor for as long as the eclipse lasts or until the giant \ncan no longer see the eclipse, whichever comes first. \nUpon first being affected by greater resistant armor, the \neclipse giant can choose to be protected against all kinetic \ndamage or four types of energy damage; the giant can’t \nalter this choice."
+      },
+      {
+        "name": "Infuse Debris (Su)",
+        "text": "As a move action, an eclipse giant \ninfuses the next bit of debris they hurl with healing or \ndestructive energies. If they choose healing energy, the \ndifficult terrain the debris creates is infused with healing \nenergy for 1 minute; a creature that ends its turn in that \narea heals an amount of Hit Points equal to the giant’s CR. \nIf the giant chooses destructive energy, their next hurled \ndebris attack is made against EAC and deals additional \nforce damage equal to the eclipse giant’s CR on a hit."
+      }
+    ],
+    "lore": "Eclipse giants are known to wander worlds with little care, \nand during an eclipse, a hidden “inner self” takes control, often \nchanging the giant’s personality and approach to life.",
+    "artwork": "data/starfinder-art/devastation-ark/giant-eclipse-3.webp"
+  },
+  {
+    "name": "Mahadatari",
+    "family": "Mahadatari",
+    "cr": "19",
+    "xp": 204800,
+    "type": "Medium humanoid (kasatha)",
+    "page": 59,
+    "source": "Devastation Ark: Dominion’s End",
+    "core": "LN Medium humanoid (kasatha)\nInit +11; Senses darkvision 60 ft.; Perception +37\nAura sandstorm (30 ft., DC 26)\nDEFENSE HP 385 RP 6\nEAC 33; KAC 34\nFort +18; Ref +18; Will +18\nOFFENSE\nSpeed 60 ft., fly 40 ft. (Su, perfect)\nMelee slam +31 (3d12+25 B)\nMultiattack  4 slams +25 (3d12+25 B)\nOffensive Abilities  tempered arms (19th level)\nSTATISTICS\nStr +6; Dex +9; Con +6; Int +3; Wis +11; Cha +3\nSkills Acrobatics +37, Athletics +37, Culture +32, \nMysticism +37, Sense Motive +32\nLanguages  Common, Kasatha; telepathy 100 ft.\nOther Abilities  multiarmed (4), preternatural grace, \ntestament to history\nGear bespoke echelon fashion\nECOLOGY\nEnvironment any\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Preternatural Grace (Su)",
+        "text": "A mahadatari moves with almost \nunreal agility. As a swift action, they can spend 1 Resolve \nPoint to be affected by haste for 1 minute."
+      },
+      {
+        "name": "Sandstorm (Su)",
+        "text": "A mahadatari can call forth the power \nof Kasath’s deserts. As a move action, they surround \nthemself with the swirling winds of a sandstorm. When \na creature enters or begins its turn in the aura, it must \nattempt a DC 26 Reflex save or be blinded for 1 round and \ntake 4d12 slashing damage (which counts as magic); on a \nsuccess, it takes half damage and isn’t blinded."
+      },
+      {
+        "name": "Testament to History (Su)",
+        "text": "A mahadatari is a testament to the \nhistory of Kasath and all its people. As a swift action, they \ncan spend 1 Resolve Point to choose three combat feats \nwhose prerequisites they meet and gain one of those feats \nfor 1 minute. As a move action while benefiting from this \nability, a mahadatari can exchange the chosen feat for one \nof the other chosen feats for the remaining duration or \nuntil they exchange the feat again."
+      },
+      {
+        "name": "Tempered Arms (Su)",
+        "text": "When the mahadatari makes a \nmultiattack with its slams, another set of four ghostly \narms materializes and infuses the mahadatari’s corporeal \narms with magic. All the mahadatari’s slam attacks gain \nthe benefits of weapon fusions of the mahadatari’s choice \nuntil the beginning of their next turn. These weapon fusions \nmust be able to be placed on melee weapons, and multiple \nfusions can be used on a single slam, but they can’t have a \ncombined item level greater than the mahadatari’s CR."
+      }
+    ],
+    "lore": "Within the Sholar Adat on the Idari (Starfinder Pact Worlds \n76), wise kasathas known as adatas prepare and guard \nthe most treasured cultural memories of their society \nin the form of technomagically treated slices of kasatha \nbrains. When adatas sort through these memories, they \nuse a machine called the Sensorium. The process of \nopening their minds to another’s memories can be quite \nexhausting and sometimes dangerous but also very \nenlightening. Rarely, adatas who undergo this experience \nmultiple times over the course of decades unlock powerful \npsychic potential, leading them to become mahadataris. \nOnce ascended, a mahadatari usually leaves the Sholar \nAdat to explore the galaxy on a journey referred to as the \nSecond Tempering.",
+    "artwork": "data/starfinder-art/devastation-ark/mahadatari-3.webp"
+  },
+  {
+    "name": "Sivv Sage-Coffer",
+    "family": "Sivv Sage-Coffer",
+    "cr": "17",
+    "xp": 102400,
+    "type": "Large construct (magical, sivv, technological)",
+    "page": 60,
+    "source": "Devastation Ark: Dominion’s End",
+    "core": "LE Large construct (magical, sivv, technological)\nInit +2; Senses blindsense (vibration) 60 ft., darkvision 60 ft., \nlow-light vision; Perception +29\nDEFENSE HP 315 RP 6 \nEAC 31; KAC 32\nFort +13; Ref +13; Will +18\nDR 15/adamantine; Immunities construct immunities; \nSR 28 \nOFFENSE\nSpeed 20 ft., spider climb\nMelee slam +30 (8d6+25 B; critical knockdown [DC 24])\nRanged ensnaring military degenerator rifle +28 (7d8+17 A \n& So; critical degeneration 4d6) or\ndegeneration grenade +28 (explode [20 ft., 11d6 A & So, \ndegeneration 5d6, DC 24])\nSpace 10 ft.; Range 10 ft.\nOffensive Abilities  rel-state snare (DC 24)\nSTATISTICS\nStr +8; Dex +2; Con —; Int +11; Wis +5; Cha +0\nSkills Computers +34, Culture +29, Engineering +29, \nIntimidate +34, Life Science +34, Medicine +29\nLanguages  Sivvian; telepathy 100 ft.\nOther Abilities  intangible step, quantum storage, unliving\nGear ensnaringAR military degenerator rifle  (page 48) with 2 \nhigh-capacity batteries (40 charges each), degeneration \ngrenades (2; page 48)\nECOLOGY\nEnvironment any (Davvirex or Ark Prime)\nOrganization solitary or pair",
+    "abilities": [
+      {
+        "name": "Intangible Step (Su)",
+        "text": "A sivv sage-coffer can enter rel-state \non their own for a brief period. As a move action, they \ncan spend 1 Resolve Point to become incorporeal and \nmove up to their speed. They become corporeal at the \nend of their movement."
+      },
+      {
+        "name": "Quantum Storage (Su)",
+        "text": "As a move action, the sage-coffer can \nshift an item in their possession into rel-state, quantum \nentangling the item’s molecules with their own. This \neffectively reduces the item’s bulk to 0 and makes the \nitem impossible to disarm or otherwise remove from the \nsage-coffer, though the item can’t be used. The sage-coffer \ncan shift items weighing a total of 10 bulk, though no one \nitem can be more than 4 bulk. The sage-coffer can retrieve \nan item from rel-state as a move action. Anything that the \nsage-coffer placed into rel-state becomes fully real when \nthe sage-coffer is killed."
+      },
+      {
+        "name": "Rel-State Snare (Su)",
+        "text": "As a standard action, the sage-coffer \ncan force part of a foe into rel-state. The sage-coffer \nchooses a single limb on a non-sivv target within 30 \nfeet. The target must attempt a DC 24 Reflex save. On \na failure, the designated limb enters a phased quantum \nstate—it and anything held in it can’t be used. If the \nlimb was used for locomotion, the target is flat-footed; \notherwise, the target takes a –2 penalty to attack rolls. \nAt the end of each of its turns, the target \ncan attempt a DC 24 Fortitude save to \nend the effect. The effect ends on its \nown after 1 minute. If the sage-coffer \nspends 1 Resolve Point when they use \nthis ability, they can choose up \nto three separate targets for \nthis effect, no two of which \ncan be more than 30 feet apart."
+      }
+    ],
+    "lore": "Unwilling to let talent go to waste, the Sivv Dominion (page \n61) entombs the spirits of dead sivv scientists in large robotic \nbodies with blunt tentacles and durable plating. Beyond \ndeath, these sage-coffers continue to serve the directive of \nthe Dominion in perpetuity.",
+    "artwork": "data/starfinder-art/devastation-ark/sivv-sage-coffer-3.webp"
+  },
+  {
+    "name": "Sivv Warmaster",
+    "family": "Sivv Warmaster",
+    "cr": "17",
+    "xp": 102400,
+    "type": "Medium aberration (sivv)",
+    "page": 61,
+    "source": "Devastation Ark: Dominion’s End",
+    "core": "LE Medium aberration (sivv)\nInit +4; Senses blindsense (vibration) 60 ft., darkvision 60 \nft.; Perception +34\nDEFENSE HP 340 RP 6 \nEAC 31; KAC 33\nFort +19; Ref +19; Will +17\nDefensive Abilities  fast healing 5; Immunities fear effects; \nSR 28 \nOFFENSE\nSpeed 30 ft.\nMelee military quantum entangler +31 (8d6+28 A & So; \ncritical degeneration 3d6)\nRanged military degenerator rifle +28 (7d8+17 A & So; \ncritical degeneration 4d6) or\nmutation gun +28 (7d10+17 A & So; critical mutation \n[DC 22]) or\ndegeneration grenade +28 (explode [20 ft., 11d6 A & So, \ndegeneration 5d6, DC 22])\nOffensive Abilities  domineering gaze (30 feet; DC 22), \nrel-state dispersal (ranged +28; DC 22)\nSTATISTICS\nStr +11; Dex +4; Con +8; Int +1; Wis +0; Cha +5\nSkills Athletics +29, Computers +29, Intimidate +34\nLanguages  Sivvian; telepathy 100 ft.\nOther Abilities  intangible step, quantum storage\nGear vitrum plate, military quantum entangler \n(page 48) with 2 batteries (20 charges each), \nmilitary degenerator rifle (page 48) with 2 high-\ncapacity batteries (40 charges each), mutation gun \n(page 49) with 1 battery (20 charges), degeneration \ngrenades (2; page 48) \nECOLOGY\nEnvironment any (Davvirex or Ark Prime)\nOrganization solitary, pair, or tyranny (3–8)",
+    "abilities": [
+      {
+        "name": "Domineering Gaze (Su)",
+        "text": "As a move action, a sivv warmaster \nunsettles its foes with a stern look bolstered by psychic \nconditioning. Each non-sivv creature within 30 feet is \nstaggered for 1d4 rounds unless it succeeds at a DC \n22 Will save. A creature staggered by this effect has \na –2 penalty to attacks made against creatures with \nthe sivv subtype, and it reduces the DC \nof its spells and abilities used \nagainst creatures with the \nsivv subtype by 2. This is \na mind-affecting, sense-\ndependent effect."
+      },
+      {
+        "name": "Intangible Step (Su)",
+        "text": "See page 60."
+      },
+      {
+        "name": "Quantum Storage (Su)",
+        "text": "See page 60."
+      },
+      {
+        "name": "Rel-State Dispersal (Sp)",
+        "text": "As a standard action, a sivv \nwarmaster can spend 1 Resolve Point to cast disintegrate \nas a spell-like ability with a caster level equal to its CR. \nThe beam of energy forces many of the target’s molecules \ninto rel-state, potentially destroying it."
+      }
+    ],
+    "lore": "Sivvs are serious-minded and domineering aberrations with \nlong, curving necks; grasping claws; and a sturdy carapace \nfrom which several tentacles protrude. Eons ago, sivvs \nformed the Sivv Dominion, which subjugated its galactic \nneighbors with its superior hybrid technology until its own \nhubris allowed one of its enemies, the kishalee, to deal a \nmortal blow to its economy. \nDuring the Sivv Dominion’s period of expansion, the most \nbrutal and martially inclined sivvs trained as warmasters, \nleading assaults throughout the galaxy. These warriors \nunderwent rigorous mental conditioning to render them \nimmune to fear and to command obedience in non-sivvs with \nmerely a stern look. Equipped with the best weaponry the \nSivv Dominion had to offer, warmasters served as powerful \ncombatants, and like all sivvs, they’re skilled in the use of \nrel-state. For more information, see “Relics of the Sivvs” on \npage 46.",
+    "artwork": "data/starfinder-art/devastation-ark/sivv-warmaster-3.webp"
+  }
+]

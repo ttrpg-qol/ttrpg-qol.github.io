@@ -1,0 +1,968 @@
+[
+  {
+    "name": "Aanung-An",
+    "family": "Aanung-An",
+    "cr": "4",
+    "xp": 1200,
+    "type": "Medium undead",
+    "page": 55,
+    "source": "Threefold Conspiracy: Part 1",
+    "core": "LE Medium undead\nInit +1; Senses darkvision 60 ft., blindsense (thought) 30 ft.; \nPerception +10\nDEFENSE HP 43\nEAC 15; KAC 16\nFort +3; Ref +3; Will +9\nDR 5/magic; Immunities undead immunities; SR 15\nOFFENSE\nSpeed 30 ft., fly 20 ft. (Su, perfect)\nMelee claw +8 (1d4+4 S plus grab)\nOffensive Abilities  ritual scar\nSpell-Like Abilities  (CL 4th; ranged +8)\n1/day—inflict pain (DC 17), mind thrust (2nd level, DC 17)\n3/day—command (DC 16), detect thoughts  (DC 16), fear \n(DC 16)\nAt will—ghost sound (DC 15), telekinetic projectile\nSTATISTICS\nStr +0; Dex +1; Con —; Int +5; Wis +1; Cha +3\nSkills Athletics +10, Intimidate +15, Mysticism +15, Stealth +15\nLanguages Aklo, Common, up to three others; limited \ntelepathy 30 ft.\nOther Abilities  unliving\nECOLOGY\nEnvironment any\nOrganization solitary or circle (1 plus 3–5 occult zombies)",
+    "abilities": [
+      {
+        "name": "Ritual Scar (Su)",
+        "text": "An aanung-an that starts its turn grappling \na creature can attempt to carve a ritual scar into its \nvictim’s body as a standard action, afflicting it with \npotent magic. The aanung-an attempts a Mysticism \ncheck (DC = 20 + target’s level or CR). On a success, \nthe aanung-an renews the grapple, and the target \ntakes 1d6+4 slashing damage as the aanung-an claws a \nsymbol into its body. The target must then succeed at \na DC 15 Will saving throw or suffer one of the following \neffects of the aanung-an’s choice: bestow curse, slow, or \nsuggestion. These effects function at the aanung-an’s \ncaster level. Certain aanung-ans might inflict different or \nunique effects with this ability, at the GM’s discretion."
+      }
+    ],
+    "lore": "Aanung-ans, sometimes called the occulted dead, are rare \nundead creatures that rise from the corpses of those who \ndied while performing vile and malignant occult rituals. \nRising as gangly, emaciated corpses attired in ritual trappings, \naanung-ans wield obscure lore in service to unknowable \nagendas. Some scholars theorize that aanung-ans are somehow \nlinked to one another and are attempting to enact a galaxy-\nwide ritual, though none agree on their final goal. Conjecture \nruns from summoning an eldritch horror from beyond space \nand time to snuffing out all life in the blink of an eye.\nWhile aanung-ans are almost always solitary, rumors persist \nof individual aanung-ans raising small cabals of zombies to \nfunction as bodyguards and servants. Such aanung-ans are \nlikely very powerful spellcasters with sinister schemes.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/aanung-an-1.webp"
+  },
+  {
+    "name": "Aerial Devil",
+    "family": "Aerial Devil",
+    "cr": "2",
+    "xp": 600,
+    "type": "Small animal",
+    "page": 56,
+    "source": "Threefold Conspiracy: Part 1",
+    "core": "N Small animal\nInit +4; Senses low-light vision; Perception +7\nDEFENSE HP 22\nEAC 13; KAC 15 \nFort +5; Ref +7; Will +1\nDefensive Abilities  bewildering velocity, bullet eater, \nevasion\nOFFENSE\nSpeed 10 ft., fly 80 ft. (Ex, perfect)\nMelee bite +7 (1d6+3 P; critical bleed 1d4)\nSTATISTICS\nStr +1; Dex +4; Con +2; Int –5; Wis +0; Cha +0\nSkills Acrobatics +12 (+20 to fly), Stealth +7, Survival +7\nFeats Spring Attack\nECOLOGY\nEnvironment cold and temperate forests\nOrganization solitary, pair, or cloud (3–8)",
+    "abilities": [
+      {
+        "name": "Bewildering Velocity (Ex)",
+        "text": "After moving at least 30 \nfeet, an aerial devil gains concealment until the start of \nits next turn."
+      },
+      {
+        "name": "Bullet Eater (Ex)",
+        "text": "When an aerial devil would be hit by a \nranged attack against KAC, it can attempt to pick the \nprojectile out of the air with its beak as a reaction. The \naerial devil attempts an Acrobatics check (DC = the \nresult of the successful attack roll). If successful, the \naerial devil takes no damage. The aerial devil must be \naware of the attack and not flat-footed. An aerial devil \ncan’t eat ammunition from incredibly large ranged \nweapons (such as starship’s mass driver cannon)."
+      }
+    ],
+    "lore": "Aerial devils are birdlike animals with leathery wings and \nstrong, hooked beaks. These creatures are consummate \ncarnivores, their small frames belying their large caloric \nrequirements. Aerial devils attack in small groups, taking \nturns swooping in and tearing at their victims until the \ncreatures fall, at which point the feast begins in earnest. \nThanks to their aerodynamic shape and wing structure, aerial \ndevils can reach incredible speeds. They prefer cold \nand temperate woodlands (such as those found \non the Brethedan moon of Marata) and nest high \nup in the trees. A typical aerial devil is 3 feet long \nand weighs a surprisingly light 10 pounds.\nBut aerial devils are not, in fact, devils in the \nliteral sense. Instead, these creatures gained \ntheir moniker from loggers working in the \nforests inhabited by these creatures. They \nare considered dangerous pests, as \nthey are sometimes driven to attack \nconservationists, hikers, tourists, \nand anyone else who might threaten \ntheir nests. Aerial devils have developed \nthe impressive ability to pick incoming \nsolid projectiles out of the air and crush \nthe munitions in their vicious beaks. \nOrnithologists have yet to discover when \naerial devils developed this evolutionary \nquirk, though not for lack of trying; it is easy \nto spot scientists who study these creatures \nfrom their missing digits and scarred faces. \nIn rare cases, those who live in close proximity \nto these little bundles of fury have been able to \ntame them to a limited degree and train them to \ndo minor tricks. If an aerial devil is kept well fed—a \nchallenge to be sure—it can learn to pick bullets out \nof the air on command. Some fighter pilots have a \nstylized image of an aerial devil stenciled onto their \nspacecraft, paying respect (or perhaps attempting to \nchannel) the creature’s impressive flying ability.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/aerial-devil-1.webp"
+  },
+  {
+    "name": "Barghest",
+    "family": "Barghest",
+    "cr": "4",
+    "xp": 1200,
+    "type": "Medium outsider (evil, extraplanar, lawful, shapechanger)",
+    "page": 57,
+    "source": "Threefold Conspiracy: Part 1",
+    "core": "LE Medium outsider (evil, extraplanar, lawful, shapechanger)\nInit +6; Senses blindsense (scent) 30 ft., darkvision 60 ft.; \nPerception +10\nDEFENSE HP 50\nEAC 16; KAC 18\nFort +6; Ref +6; Will +5\nDR 5/magic\nOFFENSE\nSpeed 30 ft.\nMelee bite +13 (1d6+8 P) or \nclaw +13 (1d4+8 S; critical bleed 1d4)\nRanged azimuth laser pistol +11 (1d4+4 F; critical burn 1d4)\nOffensive Abilities feed\nSpell-Like Abilities  (CL 4th)\n1/day—charm monster (DC 14), dimension door (self only), \nfear (2nd level, DC 13)\nAt will—flight (2nd level), nondetection\nSTATISTICS\nStr +4; Dex +2; Con +2; Int +2; Wis +2; Cha +2\nSkills Bluff +10, Intimidate +10, Sense Motive +10, Stealth +10\nLanguages  Abyssal, Common, Goblin, Infernal\nOther Abilities  change shape (goblinoid or wolf)\nGear basic lashunta tempweave, azimuth laser pistol with 2 \nbatteries (20 charges each)\nECOLOGY\nEnvironment any\nOrganization solitary or cult (1 plus space goblin tribe)",
+    "abilities": [
+      {
+        "name": "Change Shape (Su)",
+        "text": "Each barghest has only one specific \ngoblinoid form and one specific wolf form."
+      },
+      {
+        "name": "Feed (Su)",
+        "text": "A barghest can devour a nonevil humanoid’s \ncorpse as a full-round action. Once per month, if the \ncreature consumed is of a level or CR no more than 2 \nlower than the barghest’s, the barghest gains a growth \npoint. When the barghest gains 2 growth points, its \nCR increases by 1, with commensurate changes to its \nstatistics. Barghests that increase their CR sometimes \ngain additional spell-like abilities, changing into what is \nknown as a greater barghest at CR 7."
+      }
+    ],
+    "lore": "Barghests are lupine outsiders that exist to spread fear \nand feed upon humanoid heroes. Cunning and disciplined \nbut utterly self-centered hunters, barghests shun chaos. \nHowever, legend says the goddess of monsters, Lamashtu, \nfreed the first barghests from the kennels of Hell. The \ngreatest among them still live in a section of the Abyss \nthey claim as their territory. Goblin belief holds that the \nstrongest of these barghests helped create goblinkind in \ntime immemorial. Evil goblins, therefore, revere barghests \nas wicked hero-gods.\nThese fiends hunt and kill good-hearted humanoids to feed \non the spiritual energy left within the corpses of such foes. \nAlthough a barghest might slay the innocent or weak, and \neven eat such prey, it gains the growth-inducing nourishment \nit seeks only from worthy opponents. Barghests commit \natrocities to attract the attention of such would-be champions \nbefore murdering and devouring them, growing in size, \nmagical power, and social standing with each success. \nMasters of deception, barghests can transform into \ngoblinoids or wolves at will. They use such forms to remain \nbeneath notice to travel incognito or until ready to pounce. \nA typical barghest is 6 feet long and weighs 200 pounds. \nWhen it gains power, a barghest also gains size. The mightiest \namong them are twice the size of their lesser kin.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/barghest-1.webp"
+  },
+  {
+    "name": "Cargo Creep",
+    "family": "Cargo Creep",
+    "cr": "4",
+    "xp": 1200,
+    "type": "Medium aberration",
+    "page": 58,
+    "source": "Threefold Conspiracy: Part 1",
+    "core": "N Medium aberration\nInit +3; Senses darkvision 60 ft.; Perception +10\nDEFENSE HP 46\nEAC 16; KAC 17\nFort +7; Ref +5; Will +5 \nDefensive Abilities  molecular mimicry; DR 5/—\nWeaknesses  vulnerable to acid\nOFFENSE\nSpeed 15 ft., climb 20 ft.\nMelee tentacle +10 (1d4+5 B)\nSpace 5 ft.; Reach 5 ft. (10 ft. with tentacle) \nSTATISTICS\nStr +1; Dex +3; Con +5; Int –3; Wis +1; Cha +0 \nSkills Athletics +10 (+18 when climbing), Disguise +15 (+19 \nwhen imitating an appropriate material), Stealth +15 (+19 \nwhen in an appropriate environment), Survival +15\nLanguages  Common (can’t speak any language)\nOther Abilities  compression\nECOLOGY\nEnvironment any \nOrganization solitary, pair, or pod (3–5)",
+    "abilities": [
+      {
+        "name": "Molecular Mimicry (Ex)",
+        "text": "As a standard action, a cargo creep \ncan alter its physical composition to match a material \nwithin reach of its tentacle. When it does so, it gains a \nspecific benefit and a vulnerability to a specific energy \ntype based on the material. In addition, the cargo creep \ngains a +4 circumstance bonus to Disguise and Stealth \nchecks when attempting to imitate or hide among that \nmaterial, such as disguising itself as a metal plate in \nmetallic form or hiding among plants in vegetation form. \nA cargo creep can match one of the following materials \nand can revert back to its default flesh state as a move \naction. The above cargo creep begins in its flesh state. \nFlesh: When a cargo creep touches the flesh, fur, scales, \nor other skin covering of a creature, it gains a +2 \ncircumstance bonus to Reflex saving throws and a \nvulnerability to acid.\nMetallic: When a cargo creep touches worked metal, it \ngains DR 5/adamantine and a vulnerability to electricity.\nMineral: When a cargo creep touches natural, non-\nworked minerals such as stones and gems, it gains a +1 \ncircumstance bonus to KAC and a vulnerability to sonic.\nSynthetic: When a cargo creep touches material \nlike fibers, plastics, and polymers, it gains a +1 \ncircumstance bonus to EAC and a vulnerability to cold.\nVegetation: When a cargo creep touches natural plant \nmatter (including that of plant creatures) or worked \nwood, it gains a +2 circumstance bonus to Fortitude \nsaving throws and a vulnerability to fire."
+      }
+    ],
+    "lore": "The exact origin of cargo creeps is a \nmystery, though those who have seen them \nunderstand they are nuisances to crews of \ntransport ships, especially those carrying the \ntypes of perishable goods that cargo creeps find \ndelicious. A cargo creep vaguely resembles a cephalopod, \nwith four large eyes and five tentacles that it uses for \nlocomotion. The unusual cells in its skin allow a cargo \ncreep to mimic any sort of material with uncanny \naccuracy, almost down to its molecular structure. \nThis allows a cargo creep to hide almost anywhere \nand easily slip into cargo holds in search for food. A cargo \ncreep is generally quick to hide or flee at the first sign of \ndanger, except when cornered, at which point it strikes out at \nanything that gets too close.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/cargo-creep-1.webp"
+  },
+  {
+    "name": "Oni, Spirit",
+    "family": "Oni, Spirit",
+    "cr": "2",
+    "xp": 600,
+    "type": "Tiny outsider (native, oni)",
+    "page": 59,
+    "source": "Threefold Conspiracy: Part 1",
+    "core": "LE Tiny outsider (native, oni)\nInit +4; Senses darkvision 60 ft., detect magic ; \nPerception +7\nDEFENSE HP 20\nEAC 14; KAC 16\nFort +1; Ref +6; Will +4\nDefensive Abilities  fast healing 2\nOFFENSE\nSpeed 10 ft., fly 30 ft. (Su, average)\nMelee bite +8 (1d6 P) or\ngore +8 (1d6 P plus oni venom) \nSpace 2-1/2 ft.; Reach 0 ft.\nSpell-Like Abilities  (CL 2nd)\n1/week— contact other plane\n1/day—command (DC 11), invisibility (self only)\nAt will—psychokinetic hand\nConstant— detect magic\nSTATISTICS\nStr –2; Dex +4; Con +1; Int +1; Wis +1; Cha +2\nSkills Acrobatics +12, Bluff +7, Mysticism +7, Sense \nMotive +7, Stealth +12\nLanguages  Common\nOther Abilities  mask symbiosis\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or rack (3–12)",
+    "abilities": [
+      {
+        "name": "Mask Symbiosis (Ex)",
+        "text": "A spirit oni can be worn as a mask \nby a willing Small or Medium creature. While wearing \nthe oni in this way, the wearer can see through the \noni’s eyes and speak through its mouth, although the \nwearer retains its own senses and voice. The oni grants \nits wearer a +2 insight bonus to Perception checks. The \nspirit oni remains a separate creature and must detach \nfrom the wearer’s face (as a move action) if it wishes to \ntake any action of its own (including attacking or using a \nspell-like ability)."
+      },
+      {
+        "name": "Oni Venom",
+        "text": "Type poison (injury); Save Fortitude DC 11\nTrack Charisma (special); Onset 1 round; Frequency 1/round \nfor 6 rounds\nEffect progression track is Healthy—Weakened—Impaired—\nPliable; pliable is the end state.\nCure 2 consecutive saves"
+      }
+    ],
+    "lore": "While most oni transition from their spirit state to a physical \nform on their own, spirit oni are instead forced into their \nlesser forms through the work of evil spellcasters. These \nspellcasters perform a unique ritual that allows them to draw \nupon an unmanifested spirit and bind it to a unique mask. \nThese masks are key to these rituals and are usually crafted \nwith fearsome and fiendish visages that resemble typical oni \nfaces. If the spellcaster’s ritual is successful, a spirit oni enters \nthe mask and transforms it into an animated, living creature \nbound to the spellcaster.\nThe ritual to create the spirit oni robs the oni of the \nopportunity to ever coalesce into a humanoid form on its own \nand effectively traps it in the mask indefinitely. This leads \nmany spirit oni to develop foul tempers and act abrasive \ntoward others, including their masters. A spellcaster will \noften make use of their spirit oni’s harsh nature by wearing \nthe outsider as a mask to appear more intimidating. In cases \nwhere intimidation fails, such a spellcaster can then unleash \nthe spirit oni against their foes. If a spirit oni’s master dies, \nthe oni is left to fend for itself and is free to live its own life. \nSpirit oni are cowardly and dishonorable creatures, however, \nand are usually quick to seek out other oni in hopes that \nthese new masters would grant the spirit oni positions of \npower that befit their larger-than-life personalities.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/oni-spirit-1.webp"
+  },
+  {
+    "name": "Proog",
+    "family": "Proog",
+    "cr": "1/2",
+    "xp": 200,
+    "type": "Tiny ooze",
+    "page": 60,
+    "source": "Threefold Conspiracy: Part 1",
+    "core": "N Tiny ooze\nInit +3; Senses blindsight (life) 60 ft., sightless; \nPerception +4\nDEFENSE HP 13\nEAC 10; KAC 12\nFort +4; Ref +0; Will –2\nImmunities acid, ooze immunities\nOFFENSE\nSpeed 20 ft.\nMelee pseudopod +6 (1d6+1 B)\nSpace 1 ft.; Reach 0 ft. \nSTATISTICS\nStr +1; Dex +3; Con +2; Int —; Wis +0; Cha +0\nSkills Acrobatics +4, Disguise +9, Stealth +4\nOther Abilities  mimic object, mindless\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or swarm (150–350)",
+    "abilities": [
+      {
+        "name": "Mimic Object (Ex)",
+        "text": "A proog can look like any solid object \nof 1 bulk or less that it comes into contact with. It \ncan’t imitate such an item’s function, moving parts, or \nthe like. A creature that closely examines a mimicking \nproog can determine its true nature with a successful \nPerception check, but the proog gains a +10 bonus \nto Disguise checks when imitating an object in \nthis manner."
+      }
+    ],
+    "lore": "While sapient creatures throughout the galaxy consider \nmost oozes to simply be disgusting monstrosities, the tiny \nproog is relatively harmless—at its worst a minor pest, and \nat times a pleasant companion or pet. According to records \n(or more precisely, the lack of records) proogs were first \ndiscovered, or possibly created, during the Gap. Today, \nthey are known mostly as novelty companions, due to their \ndiminutive size, gentle attitude, and ability to transform \ninto small objects. Proogs can mimic objects with exact \nprecision even though they have no eyes or other visual \nsensors, although scientists are still uncertain on how the \noozes do so. Some believe proogs have psychic abilities, but \nothers insist proogs are able to quickly analyze objects on a \nmolecular level before adopting the new shape.\nRegardless of the facts of a proog’s biology, retailers are \nhappy to sell them as pets, and a proog is perfectly content \nto be toted around in a small bag and fed the occasional table \nscrap. Proog companions ( Starfinder Alien Archive 3  145) \nare surprisingly affectionate toward their masters and are \neasy to train, able to perform simple transformation tricks \nduring which they adopt the shape of various small objects \nas instructed by their owners. Proogs are especially popular \nwith small children, who delight in sliding the oozes through \ntheir fingers and watching them change colors. The only \ndownside of keeping a proog companion is the nuisance that \ncomes with trying to find a proog after it has misbehaved. \nThose shopping for a proog pet should be wary, however, \nas unscrupulous retailers have been caught selling imitation \nproogs, which the merchant insists are merely sleeping or \nlethargic but then are later discovered to be molded gelatin \nin the shape of a common household object.\nAs is often the case with small designer pets, many \nproogs have escaped their owners over the years \nonly to reproduce in the wild. Untamed proogs can \nbe found in a variety of environments, and though \nthey are relatively harmless, they sometimes lash \nout in fear. A wild proog will transform into a small \nobject, such as a coffee mug, and hide in plain \nsight. There it will remain for hours at a time, \nonly moving to feed off discarded garbage \nwhen it is alone and unobserved. However, \na proog’s ability to mimic is not perfect, \nand their telltale sheen sometimes gives \nthem away. Wild proogs are often \ndiscovered when they are accidentally \ndropped and, instead of shattering, the \ninjured ooze scurries away to hide.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/proog-1.webp"
+  },
+  {
+    "name": "Robot, Incapacitator",
+    "family": "Robot, Incapacitator",
+    "cr": "3",
+    "xp": 800,
+    "type": "Medium construct (technological)",
+    "page": 61,
+    "source": "Threefold Conspiracy: Part 1",
+    "core": "N Medium construct (technological)\nInit +2; Senses darkvision 60 ft., low-light vision; \nPerception +8\nDEFENSE HP 40\nEAC 14; KAC 16\nFort +3; Ref +3; Will +0\nDefensive Abilities integrated weapons, unflankable; \nImmunities construct immunities\nWeaknesses vulnerable to critical hits, vulnerable to \nelectricity\nOFFENSE\nSpeed 30 ft.\nMelee slam +12 (1d6+7 nonlethal B plus grab)\nRanged integrated voltaic anchor pistol +10 (1d6+3 \nnonlethal E; critical bind AR) or\nstickybomb grenade I +10 (explode [10 ft., entangled 2d4 \nrounds, DC 12])\nOffensive Abilities exploit advantage\nSTATISTICS\nStr +4; Dex +2; Con —; Int +1; Wis +0; Cha +0\nSkills Acrobatics +8, Athletics +13, Intimidate +8\nLanguages Common\nOther Abilities unliving\nGear voltaic anchor pistol AR with 2 high-capacity batteries \n(40 charges each), stickybomb grenades I (2)\nECOLOGY\nEnvironment any \nOrganization solitary, pair, or gang (3–8)",
+    "abilities": [
+      {
+        "name": "Exploit Advantage (Ex)",
+        "text": "When an \nincapacitator robot hits an entangled \ncreature, it deals that target extra \nnonlethal damage equal to its \nCR (3 extra damage for most \nincapacitator robots)."
+      }
+    ],
+    "lore": "Incapacitator robots are built to restrain \nand subdue, so they are popular among \nbounty hunters who want to bring quarry \nback alive and also among security forces \nwith safety concerns. Their large, padded \nfists strike hard but focus on getting a \nsubduing hold on targets and are designed to deal no \nlasting damage. When forced to deal with targets at \na distance, the robots hurl stickybomb grenades to \nslow down their marks while closing to melee range. \nBarring that, integrated shock pistols allow the \nrobots to use jolts of electricity that cause muscles \nto seize up. Specialized programming allows the \nrobots to strike at a hampered target’s weak points.\nMost models of incapacitator robot are shaped like \nhemispheres balanced on four articulated legs. Two to three \narms used for striking and grabbing jut from the hemisphere’s \ntop surface, along with an integrated weapon on a rotating \nturret. A single sensor bar runs the entire circumference \nof the robot’s body and can see in every direction at once. \nThese models stand about 5 feet tall, 5 feet long, and 5 feet \nwide. They can weigh up to 1 ton.\nSome manufacturers build incapacitator robots, especially \nthose used in public sectors, to have a more humanoid \nappearance. These may have friendly faces and a layer \nof soft, cushioning material enclosing the robot’s frame. \nSometimes colloquially referred to as “hugbots,” these \nmodels can envelop their targets in a crushing embrace that \ncan squeeze the breath (and consciousness) out of almost \nany living creature. The typical “hugbot” is about 7 feet tall \nand weighs 750 pounds.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/robot-incapacitator-1.webp"
+  },
+  {
+    "name": "Gray Bounder",
+    "family": "Gray Bounder",
+    "cr": "4",
+    "xp": 1200,
+    "type": "Small aberration (gray)",
+    "page": 55,
+    "source": "Threefold Conspiracy: Part 2",
+    "core": "NE Small aberration (gray)\nInit +5; Senses darkvision 30 ft.; Perception +10\nDEFENSE HP 50\nEAC 14; KAC 16\nFort +6; Ref +6; Will +5\nDefensive Abilities  phase\nOFFENSE\nSpeed 40 ft.\nMelee bite +12 (1d6+7 P plus psychic terror) or\ntail +12 (1d4+7 P plus psychic terror)\nOffensive Abilities  pounce\nSTATISTICS\nStr +3; Dex +5; Con +1; Int –3; Wis +0; Cha –1\nSkills Acrobatics +15, Athletics +10, Sense Motive +10, \nStealth +10\nLanguages  Aklo (can’t speak any language); telepathy 30 ft.\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or conspiracy (3–8)",
+    "abilities": [
+      {
+        "name": "Phase (Su)",
+        "text": "Gray bounders exist slightly out of phase with \nthe Material Plane. A gray bounder can pass through \nwalls or material objects (but not corporeal creatures) \nif it begins and ends its turn outside a wall or obstacle. \nIn addition, a gray bounder benefits from a 20% \nmiss chance against attacks and effects targeting it \ndirectly and takes only half damage from area effects. \nForce effects, however, function normally against a \ngray bounder."
+      },
+      {
+        "name": "Pounce (Ex)",
+        "text": "When a gray bounder charges, it can make a \nfull attack in place of the normal melee attack."
+      },
+      {
+        "name": "Psychic Terror (Su)",
+        "text": "An aggressive gray bounder infects \nits prey with psychic fear. A creature hit by a gray \nbounder’s melee attacks must succeed at a DC 13 Will \nsaving throw or become shaken for 1d4 rounds. A target \nthat fails the saving throw effect becomes immune to \nany gray bounder’s terror for 1 hour or until any gray \nbounder scores a critical hit against the target. This \nis a mind-affecting, emotion, and fear effect."
+      }
+    ],
+    "lore": "Few know of what some theorists call the doglike \ngray bounders, but these alien quadrupeds are \nrarely encountered far from grays or places \nwhere grays have been. Scientists who study \ngrays theorize that gray bounders are \nnative to the gray home world. The \nspecies are similar and share genetic \nmaterial. While specific bounders \nmight show signs of augmentation \nor bioengineering, some evidence suggests that \nbounders were naturally domesticated by grays for their own \nnefarious purposes.\nGray bounders are more cunning than dogs, though, \nand far more malevolent. Unlike their gray masters, gray \nbounders are muscular, fast, and agile. They move with \nlittle of the deliberation a gray normally employs. Instead, \ngray bounders are jittery and in near-constant motion, \nas though endlessly looking for a position from which \nto leap on potential prey. When they stalk or strike prey, \ngray bounders can be cruel, toying with targets for as long \nas possible before finishing them off.\nGray bounders can’t speak or make vocalizations of any \nkind, much like grays. These monstrosities are, however, \nclever enough to carry out complex plans and improvise \nbased on what they know of their masters’ inscrutable plans.\nA typical gray bounder stands 3 feet tall at the shoulder \nand weighs 90 pounds.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/gray-bounder-2.webp"
+  },
+  {
+    "name": "Kunnid",
+    "family": "Kunnid",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Large magical beast",
+    "page": 56,
+    "source": "Threefold Conspiracy: Part 2",
+    "core": "N Large magical beast\nInit +3; Senses darkvision 60 ft., low-light vision; \nPerception +11\nDEFENSE HP 72\nEAC 17; KAC 19\nFort +9; Ref +9; Will +4\nOFFENSE\nSpeed 50 ft., spider climb \nMelee gore +15 (1d6+10 P; critical bleed 1d4)\nRanged magnetic beam +12 (1d8+5 B plus shift [DC 13])\nOffensive Abilities  magnetic beam, relentless\nSTATISTICS\nStr +5; Dex +3; Con +2; Int –4; Wis +2; Cha +0 \nSkills Acrobatics +11, Athletics +11, Survival +16 (+24 to \norienteering)\nECOLOGY\nEnvironment any \nOrganization solitary, pair, or migration (3–20)",
+    "abilities": [
+      {
+        "name": "Magnetic Beam (Su)",
+        "text": "As a ranged attack, a kunnid can emit \na crushing magnetic beam with a range increment of \n20 feet."
+      },
+      {
+        "name": "Relentless (Ex)",
+        "text": "A kunnid can charge without taking the \nnormal penalties to its attack roll and AC and can charge \nthrough difficult terrain."
+      },
+      {
+        "name": "Shift (Su)",
+        "text": "If a kunnid hits with its magnetic beam attack, \nit deals normal damage. If the kunnid’s attack roll hits \nthe target’s KAC + 4, the target must succeed at a DC 13 \nFortitude save or be moved 5 feet in a direction of the \nkunnid’s choosing. This distance increases to 10 feet if the \nkunnid’s attack roll hits the target’s KAC + 13. The kunnid \ncan’t move the target past an obstacle. If the target \nis wearing, wielding, or carrying any metallic objects \n(including starmetals), it takes a –4 penalty to its save."
+      }
+    ],
+    "lore": "Rarely seen and frequently misunderstood, kunnids are \nnomadic creatures that wander planetoids across the galaxy \nin an inexorable journey toward areas where the planetoids’ \nexternal magnetic field is strongest. A kunnid has three legs \nwith hooved feet, irregular hornlike growths protruding from \nits skull, and dozens of prehensile tendrils that dangle from \nits swollen body. The average kunnid stands 10 to 12 feet \ntall at the shoulder and weighs 1,200 pounds. Many other \nspecies on these worlds never glimpse a kunnid in the flesh; \nfrequently, the only evidence of a kunnid’s presence is odd, \ncloven-hooved tracks marching in straight lines around \nsettlements. Locals frequently attribute these tracks to \ncryptids and incorporate them into their superstitions.\nMany researchers believe that kunnids were created \nby another intelligent species as living tools for \nexploration. Others maintain that kunnids belong to an \nindependent lost culture. Some even think that kunnids are \nthe spirits of deceased explorers. With few hard facts about \nhow or why they appear on a world, kunnids’ existence has \nfueled many conspiracy theories. \nWhen on a planet, kunnids travel relentlessly in straight \nlines toward magnetic north. They are generally peaceful \ncreatures unless their journey is obstructed or confused by \nunnatural magnetic fields, at which point they lash out. Once \nat a world’s magnetic north pole, kunnids establish lairs and \nmate. However, this never seems to result in an increase in \nkunnid populations, as groups of kunnids often mysteriously \ndisappear overnight.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/kunnid-2.webp"
+  },
+  {
+    "name": "Linyf",
+    "family": "Linyf",
+    "cr": "3",
+    "xp": 800,
+    "type": "Large plant",
+    "page": 57,
+    "source": "Threefold Conspiracy: Part 2",
+    "core": "N Large plant\nInit +4; Senses blindsense (heat), low-light vision; \nPerception +8\nDEFENSE HP 38\nEAC 14; KAC 16 \nFort +7; Ref +5; Will +2\nImmunities fire, plant immunities\nWeaknesses  cold\nOFFENSE\nSpeed 20 ft., climb 10 ft.\nMelee fiber lash +11 (1d6+4 S plus fibrous growth and grab)\nOffensive Abilities silken snare (DC 12)\nSpace 10 ft.; Reach 5 ft.\nSTATISTICS\nStr +1; Dex +4; Con +2; Int –2; Wis +1; Cha +0 \nSkills Acrobatics +8, Stealth +13, Survival +8\nECOLOGY\nEnvironment any temperate\nOrganization solitary, growth (3–5), or colony (6–300)",
+    "abilities": [
+      {
+        "name": "Silken Snare (Ex)",
+        "text": "As a move action, a linyf can secrete \nsticky, threadlike fibers in a 10-foot-radius burst. This \narea counts as difficult terrain for all creatures except for \nthe linyf, and the linyf gains a +4 circumstance bonus to \nattack rolls to grab or maintain a grapple on a creature \nin the area of the silken snare. Creatures exposed to a \nlinyf’s silken snare who aren’t wearing protective gear \n(such as armor) must attempt a DC 12 Fortitude save \nto avoid contracting fibrous growth. A linyf’s silken \nsnares remain until it moves."
+      },
+      {
+        "name": "Fibrous Growth",
+        "text": "Type disease (injury); Save Fortitude DC 12\nTrack physical; Frequency 1/day\nEffect no latent state\nCure 2 consecutive saves"
+      }
+    ],
+    "lore": "Linyfs are invasive plants with unusual life cycles. \nTheir translucent seeds travel alongside charged \nparticles with the solar winds that move across \nthe void of space, frequently attaching to starships \nor falling in a near-invisible rain onto a planet. In \nthe presence of light, moisture, and heat, the seeds \ngerminate into wide masses of silky strands \nwith solid cores of plant matter. Linyfs are \ndriven to grow and reproduce. They are highly \nsusceptible to cold, and significant drops in \ntemperature often kill budding linyf colonies. \nA linyf is a collection of thick, translucent \nvines that resemble tentacles, surrounding \na central mass. These vines sprout sticky fibers that can \ntransmit a deadly disease. Curious creatures who inspect a \nlinyf lying in wait notice that it radiates a pleasant warmth but \nis extraordinarily sticky to the touch. The vines then reach out \nto slash at the victim, who soon discovers that their wounds \neventually close up, though not as a result of the healing \nprocess. The affliction initially causes transparent fibers to \nsprout from the creature’s skin, suturing the damaged tissue. \nBut after a period of sickness and constant itching as more \nthreads burst out of the creature’s body, the victim typically \nfalls comatose and dies. \nDespite the aggressive affliction their fibers induce, \nlinyfs aren’t carnivorous and receive their nutrition through \nphotosynthesis, like most other plants. Several months after \nmaturation, a healthy linyf produces a few dozen seeds that \nit propels into the atmosphere with amazing force and speed. \nMost of these seeds return to the surface of the same world \n(with a few catching currents of wind), but a few achieve exit \nvelocity and go on to infest other planets.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/linyf-2.webp"
+  },
+  {
+    "name": "Replicant Ooze",
+    "family": "Replicant Ooze",
+    "cr": "7",
+    "xp": 3200,
+    "type": "Large ooze (shapechanger)",
+    "page": 58,
+    "source": "Threefold Conspiracy: Part 2",
+    "core": "N Large ooze (shapechanger)\nInit +2; Senses blindsight (vibration) 60 ft., sightless; \nPerception +15\nDEFENSE HP 100\nEAC 19; KAC 20\nFort +12; Ref +4; Will +4\nImmunities ooze immunities\nOFFENSE\nSpeed 20 ft.\nMelee slam +15 (1d8+11 B)\nSpace 10 ft.; Reach 10 ft.\nSTATISTICS\nStr +4; Dex +2; Con +5; Int —; Wis +0; Cha +0\nSkills Athletics +15, Bluff +20, Disguise +20, Sense \nMotive +20, Stealth +15\nLanguages  Aklo (can’t speak any language)\nOther Abilities  mimic corpse, mindless\nECOLOGY\nEnvironment any\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Mimic Corpse (Ex)",
+        "text": "A replicant ooze can engulf the adjacent \ncorpse of a Large or smaller creature as a full action. Over \nthe course of the following 10 minutes, the ooze consumes \nthe corpse, apart from its brain (or similar organ), while \nshaping its own biomass into a replica of the creature. \nAfter this time, the replicant ooze looks like an exact \nduplicate of the dead creature, though without any major \nvisible trauma, and compressing any excess ooze material \nwithin itself. While in this form, the replicant ooze loses \nthe blindsense, mindless, and sightless abilities and gains \nthe consumed creature’s size, reach, natural attacks, \nnon-magical move speeds, languages (as well as ability \nto speak all languages it knows), and memories, as well \nas an Intelligence modifier equal to that of the creature \nconsumed minus 1. Also, the replicant ooze has the skills \nthe creature had in life, using the creature’s total skill \nbonus with a –5 penalty. This ability otherwise functions \nas change shape. When a replicant ooze loses more than \nhalf of its total Hit Points, it immediately reverts back to \nits Large ooze form. When this happens, the ooze can’t \nuse this ability again until it regains all its Hit Points."
+      }
+    ],
+    "lore": "Grays bioengineered the first replicant oozes during their first \nattempts to create full clones. While the grays found that \nthe protoplasm could be shaped into the forms of sapient \ncreatures through liberal use of electric shocks, the resultant \nshape was essentially still an ooze, requiring actual brains to \nbe able to function. Once the grays incorporated brains into the \nprotoplasm, they realized that the altered oozes took on the \npersonality and memories of the “donors.\" Grays then began to \nuse these oozes as quick, albeit messy, ways to replace subjects \nwho accidentally perished from too-rigorous experimentation.\nA replicant ooze requires a fresh brain (or similar organ) to be \nable to believably impersonate a victim, usually requiring the \nooze to consume the corpse within minutes after it has died. \nWhen a replicant ooze duplicates a person, it often doesn’t \nrealize it is an impostor and attempts to live out the victim’s \ndaily life. After a while, though, the victim’s friends and family \nbegin to suspect that something is wrong, as the replicant ooze \nis usually less intelligent and socially adept than the original. \nThough replicant oozes are eventually found out if left out \nin the field for too long, gray agents use them as stopgap \nmeasures. Eventually, grays usually abduct the replicant ooze \nand replace it with a true clone, using memory extraction and \nimplantation technology to copy any memories the replicant \nooze might have formed into the clone’s brain.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/replicant-ooze-2.webp"
+  },
+  {
+    "name": "Scouring Swarm",
+    "family": "Scouring Swarm",
+    "cr": "2",
+    "xp": 600,
+    "type": "Fine aberration (swarm)",
+    "page": 59,
+    "source": "Threefold Conspiracy: Part 2",
+    "core": "N Fine aberration (swarm)\nInit +4; Senses blindsense (organic material) 30 ft., \ndarkvision 60 ft.; Perception +7\nDEFENSE HP 26\nEAC 13; KAC 15\nFort +6; Ref +4; Will +1\nDefensive Abilities  swarm defenses; Immunities swarm \nimmunities\nWeaknesses vulnerable to oxygen\nOFFENSE\nSpeed 5 ft., fly 30 ft. (Ex, average), swim 30 ft.\nMelee swarm attack (1d4+2 A)\nSpace 10 ft.; Reach 0 ft.\nOffensive Abilities  devour organics, distraction (DC 11)\nSTATISTICS\nStr –2; Dex +4; Con +2; Int –3; Wis +1; Cha +0\nSkills Acrobatics +7, Athletics +7, Stealth +12\nOther Abilities  death cloud, no breath\nECOLOGY\nEnvironment any\nOrganization solitary or sanitation (2–6)",
+    "abilities": [
+      {
+        "name": "Death Cloud (Ex)",
+        "text": "When a scouring swarm dies, its \ncomponent creatures decompose in 1 round, leaving \nbehind freezing neon gas. At the end of this round, \nall creatures within 30 feet of the scouring swarm’s \nfinal position take 1d6 cold damage and gain the \nsickened condition for 1 minute. A successful \nDC 11 Fortitude save halves the damage \nand negates the sickened condition. Active \nenvironmental protections from armor \nprotect against this sickened condition."
+      },
+      {
+        "name": "Devour Organics (Ex)",
+        "text": "A scouring swarm’s \nswarm attack deals acid damage that \nharms only organic material. Entirely \ninorganic creatures are not harmed \nby a scouring swarm’s attack. The \nenvironmental protections of most light \nand heavy armor provide no defense \nagainst a scouring swarm, but powered \narmor with active environmental protections \nprotects against a scouring swarm. A scouring \nswarm leaves no trace of organic material in \nany square it moves through. It can completely \nconsume a Large or smaller corpse by spending 1d4 \nrounds in the corpse’s space, leaving behind only the \ncreature’s inorganic gear."
+      },
+      {
+        "name": "Vulnerable to Oxygen (Ex)",
+        "text": "A scouring swarm cannot \nsurvive in atmospheres that are at least 10% oxygen \n(this includes atmospheres that most species consider \nbreathable, including thick, thin, and some toxic \natmospheres). A scouring swarm in such an environment \ntakes 1d6 damage at the beginning of each of its turns. In \nan atmosphere of 100% oxygen, this damage is doubled."
+      }
+    ],
+    "lore": "Each component of a scouring swarm is a slimy, silver gnat \nwith three hook-like legs, a short spout for spraying acidic \ndigestive compounds, and a long proboscis used to slurp \nup liquefied food. Alone, it is a mere irritant that rapidly \nperishes in a breathable atmosphere. But despite having \nno trace of reproductive biology, when two or more are left \nalone in an oxygen-free environment with plenty of food \nto consume, they rapidly multiply into a swarm of several \nthousand creatures.\nThe swarm appears as a roiling cloud of glittering silver \nfoam, consuming massive amounts of organic material in \nminutes. Grays—who are believed to have created these \ncreatures—use canisters full of scouring swarms to erase \nevidence of their presence, even destroying microscopic \ntraces of DNA.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/scouring-swarm-2.webp"
+  },
+  {
+    "name": "Troll, Quantum",
+    "family": "Troll, Quantum",
+    "cr": "6",
+    "xp": 2400,
+    "type": "Large humanoid (giant)",
+    "page": 60,
+    "source": "Threefold Conspiracy: Part 2",
+    "core": "CE Large humanoid (giant)\nInit +2; Senses blindsense (scent) 60 ft., darkvision 60 ft., \nlow-light vision, radiation sense 60 ft.; Perception +13\nDEFENSE HP 80\nEAC 17; KAC 19\nFort +10; Ref +8; Will +5\nDefensive Abilities  fast healing 5, spawn polyp, versatile \nregeneration 5 (see text); Immunities radiation\nOFFENSE\nSpeed 30 ft. (see spooky action)\nMelee bite +14 (1d8+11 P; critical wound [DC 14]) or\nclaw +14 (1d6+11 S; critical wound [DC 14])\nSpace 10 ft.; Reach 10 ft. (see spooky action)\nOffensive Abilities  spooky action, two-headed maul\nSTATISTICS\nStr +5; Dex +2; Con +5; Int –2; Wis –1; Cha –2\nSkills Athletics +18, Intimidate +13\nLanguages  Common\nOther Abilities  tracking (scent)\nECOLOGY\nEnvironment any\nOrganization solitary or gang (2–4)",
+    "abilities": [
+      {
+        "name": "Fast Healing (Ex)",
+        "text": "A quantum troll exposed to radiation—\nwhether from an attack, a hazard, or other effect— \nbenefits from its fast healing while exposed or for 1 \nround after a brief exposure, such as an attack."
+      },
+      {
+        "name": "Spawn Polyp (Ex)",
+        "text": "If a quantum troll takes a critical hit while \nits regeneration is functional, a troll polyp (page 61) tears \nfree of the damaged area and lands in an open space \nadjacent to the troll. This polyp starts with Hit Points \nequal to the damage the critical hit dealt."
+      },
+      {
+        "name": "Spooky Action (Su)",
+        "text": "A quantum troll exists in several \npossible quantum states at once. It threatens squares \nwithin 30 feet of it. In addition, as a move action, \nit can teleport up to 30 feet to an unoccupied \nspace it can see, or as part of a full action, it can \nteleport 15 feet. The troll must teleport at least \nonce per round if it can. A creature able to see \nthe invisible, or with blindsight or true seeing, \ncan make an attack of opportunity against the \ntroll when it leaves its space as it teleports if \nthe troll is within reach in its staring space or its \narrival space."
+      },
+      {
+        "name": "Two-Headed Maul (Ex)",
+        "text": "If a quantum troll hits the \nsame target with two claw attacks or with one \nclaw attack and one bite attack during the same \nturn, it can attempt another bite attack against that \ntarget with a –4 penalty to the attack roll."
+      },
+      {
+        "name": "Versatile Regeneration (Ex)",
+        "text": "See page 61."
+      }
+    ],
+    "lore": "Quantum trolls were the result of gray experiments intended \nto create highly mobile and resilient guardians. In these \nexperiments, gray scientists severed trolls’ limbs and placed \nthe trolls and their limbs in a state of superposition, hoping \nthat new trolls would grow from the severed limbs while the \norigin trolls regenerates new limbs. These trials only partially \nsucceeded, resulting in the creation of quantum trolls and \ntroll polyps (page 61). Quantum trolls are two-headed trolls \nthat exists in multiple quantum states, able to skirt the laws \nof reality by teleporting erratically.\nA typical quantum troll is about 13 feet tall and weighs \napproximately 2,500 pounds.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/troll-quantum-2.webp"
+  },
+  {
+    "name": "Troll Polyp",
+    "family": "Troll Polyp",
+    "cr": "3",
+    "xp": 800,
+    "type": "Small aberration (giant)",
+    "page": 61,
+    "source": "Threefold Conspiracy: Part 2",
+    "core": "CE Small aberration (giant)\nInit +6; Senses darkvision 60 ft.; Perception +8\nDEFENSE HP 35\nEAC 14; KAC 14\nFort +5; Ref +5; Will +4\nDefensive Abilities  versatile regeneration 5 (see text)\nOFFENSE\nSpeed 20 ft., climb 20 ft.\nMelee versatile slam +11 (1d6+7 B, P, or S plus biomass \nentanglement)\nSpace 5 ft.; Reach 10 ft.\nSTATISTICS\nStr +4; Dex +2; Con +1; Int –4; Wis –1; Cha –3\nSkills Athletics +8, Stealth +8\nOther Abilities  compression\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or rout (3–10)",
+    "abilities": [
+      {
+        "name": "Biomass Entanglement (Ex)",
+        "text": "A troll polyp’s slam splatters \nregenerating biomass onto that target. The target must \nsucceed at a DC 12 Reflex saving throw (DC 14 if the troll \npolyp scored a critical hit) or become entangled until \nit escapes by succeeding at a DC 15 Acrobatics \nor Athletics check made as a move action. The \nbiomass also releases its target if the mass \ntakes 5 damage from one attack (AC 10)."
+      },
+      {
+        "name": "Versatile Regeneration (Ex)",
+        "text": "A troll polyp’s \nregeneration stops functioning for 1 round \nonly if the polyp takes simultaneous \ndamage from more than one energy damage \ntype during the same turn or takes damage of \nthree or more energy types in a given round. If \none foe readies an action to attack the polyp when \nanother foe does, the two attacks are treated as \noccurring on the same turn for this ability’s purposes."
+      },
+      {
+        "name": "Versatile Slam (Ex)",
+        "text": "When a troll polyp hits with its slam \nattack, it can deal one of the following kinetic damage \ntypes: bludgeoning, piercing, or slashing.\nA troll polyp is a mass of tissue with predatory awareness, \nresulting from horrific gray experiments intended \nto create trolls that not only would regenerate \nsevered limbs, but whose severed limbs would \nalso grow into new trolls. These experiments \nonly partially succeeded, resulting in the \ncreation of quantum trolls (page 60) and troll \npolyps, ooze-like creatures that can operate \nindependently of the troll they came from. Some \ntrolls or polyps exposed to strange energies or gates \nto other planes, especially the Abyss, form tumors that rip \nfree as a new troll polyp every 2 to 3 weeks. Such polyps \ninstinctively avoid attacking their progenitor or one another \nbut otherwise show no loyalty."
+      }
+    ],
+    "lore": "Troll polyps are barely sentient, lacking a life cycle or \ncognitive functions. They are hungry and aggressive, with little \nmotivation beyond the desires to kill, eat, and assimilate organic \nmatter into themselves, and they smash anything that seems \nto be an artificial construction. Troll polyps mindlessly attack \nlife-forms that are whole and ordered, and they also are driven \nto break technological objects, although their motivations, if \nany, are unknown. Without targets to destroy, troll polyps seek \nfood and warm nooks to cram themselves into. \nA typical troll polyp is 3 feet tall and weighs 45 pounds.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/troll-polyp-2.webp"
+  },
+  {
+    "name": "Autofly Swarm",
+    "family": "Autofly Swarm",
+    "cr": "3",
+    "xp": 800,
+    "type": "Diminutive construct (swarm, technological)",
+    "page": 55,
+    "source": "Threefold Conspiracy: Part 3",
+    "core": "CN Diminutive construct (swarm, technological)\nInit +4; Senses darkvision 60 ft., low-light vision; \nPerception +8\nDEFENSE HP 40\nEAC 14; KAC 16\nFort +3; Ref +3; Will +0\nDefensive Abilities  swarm defenses; Immunities construct \nimmunities, swarm immunities\nWeaknesses  sunlight dependency\nOFFENSE\nSpeed 10 ft., fly 30 ft. (Ex, perfect) \nMelee swarm attack (1d4 P plus consume flesh)\nSpace 10 ft.; Reach 0 ft.\nOffensive Abilities  distraction (DC 12)\nSTATISTICS\nStr –3; Dex +4; Con —; Int +1; Wis +2; Cha +0\nSkills Stealth +13\nLanguages  Common (can’t speak any language)\nOther Abilities  rebuild, unliving\nECOLOGY\nEnvironment any (Aballon)\nOrganization solitary or tempest (5–20)",
+    "abilities": [
+      {
+        "name": "Consume Flesh (Ex)",
+        "text": "The autofly swarm \nstrips the flesh from living creatures \nand breaks down the material into \ncomponents it can use to create more \nautoflies. For every 2 damage dealt by \nan autofly swarm to living creatures in a \nsingle round, the autofly swarm regains 1 \nHit Point."
+      },
+      {
+        "name": "Rebuild (Ex)",
+        "text": "The autofly swarm can also \nrepair other constructs. Once per day \nas a full action, the autofly swarm \ncan restore 1d8 Hit Points to any \nconstructs or objects that share \nits space."
+      },
+      {
+        "name": "Sunlight Dependency (Ex)",
+        "text": "Like anacites, \nautoflies are solar-powered constructs, \nthough they can function at reduced \ncapacity away from light. In areas of darkness, \nthe autofly swarm gains the staggered condition."
+      }
+    ],
+    "lore": "Originating from Aballon, an autofly swarm \nconsists of hundreds of 6-inch-long metallic \ninsects. Because they are designed to rebuild both \nthemselves and other constructs, constructs see them as \nbeneficial, potentially immortal guardians. However, due to \ntheir nature as protectors, they are ravenous when around \nmost living things.\nWhile autofly swarms can fix physical damage to constructs \nand machines, they cannot restore data or uncorrupt code. \nOver the centuries, their original programming has corrupted, \nso even though they were once designed to serve a particular \narea, they now roam the blasted lands of Aballon and \nbeyond. They are attracted to creatures of flesh and blood for \nconsumption, but they are also drawn toward high electrical \nactivity, such as that produced by large machines, constructs, \nand cities (which are usually also filled with living beings).\nAnacites do not consider autoflies to be part of their own \nspecies, though the swarms can be incredibly useful to them. \nHowever, autoflies are mindless and can’t be reasoned with, \na fact that frustrates most anacites. Since their discovery on \nAballon, autoflies have been accidentally brought aboard the \nships of unfortunate starfarers and have now spread across \nthe galaxy, despite all attempts to contain them.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/autofly-swarm-3.webp"
+  },
+  {
+    "name": "Glacial Borer",
+    "family": "Glacial Borer",
+    "cr": "6",
+    "xp": 2400,
+    "type": "Medium animal",
+    "page": 56,
+    "source": "Threefold Conspiracy: Part 3",
+    "core": "N Medium animal\nInit +2; Senses low-light vision; Perception +13\nDEFENSE HP 85\nEAC 18; KAC 20\nFort +10; Ref +10; Will +5\nDefensive Abilities  body of fire; Resistances  cold 10\nOFFENSE\nSpeed 30 ft., burrow 30 ft.\nMelee gore +16 (1d8+9 B & F) \nRanged flame jet +13 (1d10+6 F; critical burn 1d6)\nSTATISTICS\nStr +3; Dex +2; Con +5; Int –4; Wis +1; Cha +0\nSkills Acrobatics +13, Athletics +13, Survival +18\nECOLOGY\nEnvironment any cold (Verces)\nOrganization solitary, pair, or muster (3–10)",
+    "abilities": [
+      {
+        "name": "Body of Fire (Ex)",
+        "text": "As a move action, a glacier borer can \nwreathe its body in flames from its horns until the start \nof its next turn. During this time, the glacial borer gains \nimmunity to fire, but it can’t use its flame jet ability."
+      },
+      {
+        "name": "Flame Jet (Ex)",
+        "text": "As a ranged attack, a glacier borer can issue \nforth a jet of flame from its horns. This attack has the \nblast weapon special property and a range of 20 feet."
+      }
+    ],
+    "lore": "This quadruped hails from the Darkside of the tidally locked \nworld of Verces. A typical glacial borer is about 5-1/2 feet \nlong and weighs around 225 pounds. The creature is covered \nin white or gray fur and has two beady eyes spaced far apart \non its face; its most striking feature is a set of fiery tusks, \nglowing with heat. Though as strong as steel, each tusk is \nhollow and has numerous holes along its length that are \nthe endpoints of ducts leading from a fleshy sac within the \nbeast’s forehead. This bladder contains naturally produced \nchemicals that, when mixed together, can produce intense \nheat. \nGlacial borers get their name from how they use their \nheated horns to burrow through ice and snow, leaving \nbehind smooth tunnels. The beasts gain sustenance from \nslurping up the melted material, which usually contains \nfrozen strands of plant life and nutritional microscopic \norganisms; the borers tend to leave behind whatever \ndoesn’t liquefy. Enterprising individuals explore these \npassageways to search for valuable detritus, but must \nbe careful not to anger the glacial borers \nliving there.\nFor centuries, glacial borers were \nlimited to the Darkside of Verces and \nmostly spoken of in rumors. In recent \nyears, though, its existence was officially \nconfirmed by the Xenowardens, \nand enterprising Vercites have \ntaken to domesticating glacial \nborers and exporting them to \nother worlds as organic mining \nmachines. Unfortunately, while \nthe creatures remain largely docile \nin their natively cold climate, \nwarmer conditions cause the \ncreatures to become extremely \nornery and volatile. Its powerful flames \nand horns have caused massive damage to space stations \nand planetary habitats in which the temperature wasn’t \nkept below freezing. Nevertheless, there is a burgeoning \nindustry on Verces for capturing, taming, and breeding \nglacial borers. Many of these small companies have agreed \nto be regulated by the Xenowardens to maintain ethical \nand humane practices for securing the beasts, but more \nconservative ecological preservation groups are concerned \nthat displacing too many glacial borers could lead to an \nimbalance in the Darkside’s ecosystem.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/glacial-borer-3.webp"
+  },
+  {
+    "name": "Megalonyxa",
+    "family": "Megalonyxa",
+    "cr": "4",
+    "xp": 1200,
+    "type": "Large monstrous humanoid",
+    "page": 57,
+    "source": "Threefold Conspiracy: Part 3",
+    "core": "LG Large monstrous humanoid\nInit +0; Senses darkvision 60 ft.; Perception +10\nDEFENSE HP 43\nEAC 15; KAC 16\nFort +3; Ref +3; Will +7\nDR 5/—\nOFFENSE\nSpeed 20 ft. \nMelee survival knife +8 (1d4+7 S) \nRanged thunderstrike sonic pistol +6 (1d8+4 So; critical \ndeafen [DC 15]) or\nsquad machine gun +6 (1d10+4 P)\nSpace 10 ft.; Reach 10 ft.\nTechnomancer Spells Known (CL 4th; ranged +6)\n2nd (3/day)— caustic conversion , fog cloud\n1st (6/day)—hold portal, magic missile, supercharge weapon \n0 (at will)—dancing lights , telepathic message\nSTATISTICS\nStr +3; Dex +0; Con +0; Int +5; Wis +1; Cha +0\nSkills Computers +15, Engineering +15, Mysticism +10\nLanguages Common, Dwarven, Megalonic, Terran, Vesk\nOther Abilities efficient sabotage, magic hacks \n(countertech), spell cache (tattoo)\nGear defrex hide, squad machine gun with 40 heavy \nrounds, survival knife, thunderstrike sonic pistol with 2 \nbatteries (20 charges each) \nECOLOGY\nEnvironment any\nOrganization solitary, pair, or family (3–8)",
+    "abilities": [
+      {
+        "name": "Efficient Sabotage (Ex)",
+        "text": "Once per day when attempting an \nEngineering check to disable a device, a megaloynxa can \nroll 1d6 and add the result of the roll as an insight bonus \nto the check."
+      }
+    ],
+    "lore": "The stocky megalonyxa hail from the heavy \ngravity world of Karnoq in the Vast. There, they \ncontemplated the stars as a mostly sedentary \nspecies, and were able to build a thriving civilization \nthrough the use of magic. Spaceflight eluded them, \nhowever. As such, when extraplanetary visitors arrived, \nthey found a highly evolved society eager to take to the \nstars. Within a few decades, all megalonyxas left Karnoq, \nconsigning their cities and other settlements to the wastes \nof history. Explorers from other worlds can learn much \nfrom these remains if they can withstand the planet’s \ncrushing gravity.\nA typical megalonyxa stands about 10 feet tall and weighs \n500 pounds.",
+    "className": "Technomancer",
+    "artwork": "data/starfinder-art/threefold-conspiracy/megalonyxa-3.webp"
+  },
+  {
+    "name": "Psydrake",
+    "family": "Psydrake",
+    "cr": "6",
+    "xp": 2400,
+    "type": "Small dragon",
+    "page": 58,
+    "source": "Threefold Conspiracy: Part 3",
+    "core": "CE Small dragon \nInit +1; Senses darkvision 60 ft., low-light vision; \nPerception +13\nDEFENSE HP 80 \nEAC 18; KAC 19\nFort +7; Ref +7; Will +13; +17 vs. mind-affecting effects\nImmunities paralysis, sleep\nOFFENSE\nSpeed 30 ft., climb 20 ft., fly 30 ft. (Ex, perfect)\nMelee bite +15 (1d6+7 P) or\nclaw +15 (1d6+7 S) or\ntail slap +15 (1d4+7 B) \nOffensive Abilities  diatribe (120 ft., DC 14)\nSpell-Like Abilities  (CL 6th) \n1/day—mirror image, see invisibility  \nSTATISTICS\nStr +1; Dex +1; Con +0; Int +5; Wis +3; Cha +2 \nSkills Bluff +18, Culture +18, Diplomacy +13, Sense Motive \n+18, Stealth +13\nLanguages  Common, Draconic; limited telepathy 120 ft.\nECOLOGY\nEnvironment any\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Diatribe (Su)",
+        "text": "As a full action, a psydrake can start a lengthy \ndiatribe detailing various conspiracy theories it believes \nor explaining the esoteric connections between two \nconcepts. Each creature within 120 feet that can hear \nand understand the psydrake must attempt a DC 14 Will \nsaving throw or become fascinated by the creature’s \nramblings for as long as it speaks. The psydrake must \ntake a move action each round to continue talking. This \nis a mind-affecting, language-dependent, and sense-\ndependent effect."
+      }
+    ],
+    "lore": "While most dragons hoard treasure and others consolidate \npower, this smaller species of dragon values a different sort \nof asset: information. The psydrake has a particular fondness \nfor conspiracy theories and sets itself up as an information \nbroker in order to learn as much new knowledge as possible \nbefore finding a new area to prowl. A psydrake makes a \nnest in one place long enough to make contacts, investigate \nleads, and collect rumors, but they don’t \nfeel comfortable in one location for long. \nEven when a psydrake stays put, they are \ndifficult to locate, as only their most trusted \ncontacts know where to find them. The few bits \nof physical evidence a psydrake keeps of their \ntheories tend to be cryptic; they make enough \nsense to help the psydrake follow clues in case \ntheir memories are somehow tampered with, \nbut they’re nearly impossible for anyone else to \ninterpret, meaning no one can learn of a psydrake’s \ntheories without speaking to them.\nA psydrake is more than happy to spread the \nseeds of their conspiracy theories to anyone who \nwill listen, but they charge a high price for full details \nor any kind of proof. They can be convinced to trade \na story for a story—the more outlandish and unusual, \nthe better. After a lifetime of investigating wild claims, \nhowever, a psydrake can root out true theories of \nconspiracy from stories fabricated to falsify a trade, \nand the dragon does not take kindly to being tricked. \nEven once a bargain is struck, they must hear a story \nbefore telling one of their own, and they tend to leave out \nmajor details of whatever they share so as not to reveal all \ntheir secrets. The best way to rid yourself of a psydrake \ndemanding information is to trick it into trading theories \nwith another psydrake so it ends up swapping stories back \nand forth endlessly with the other.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/psydrake-3.webp"
+  },
+  {
+    "name": "Reptoid Hybrid",
+    "family": "Reptoid Hybrid",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Medium humanoid (kasatha, reptoid)",
+    "page": 59,
+    "source": "Threefold Conspiracy: Part 3",
+    "core": "NE Medium humanoid (kasatha, reptoid)\nInit +2; Senses low-light vision; Perception +16\nDEFENSE  HP 105 RP 4\nEAC 19; KAC 20\nFort +7; Ref +7; Will +13\nDefensive Abilities  share pain (DC 18)\nOFFENSE\nSpeed 30 ft.\nMelee hook knife +14 (1d8+9 S; critical bleed 1d6)\nRanged liquidator disintegrator pistol +14 (1d10+8 A) or\nfighter handcoil +14 (1d10+8 E; critical arc 1d10)\nOffensive Abilities  backlash (8 damage), sow doubt (4 \nrounds, DC 18)\nMystic Spell-Like Abilities  (CL 8th)\nAt will—mindlink\nMystic Spells Known  (CL 8th)\n3rd (3/day)— psychokinetic strangulation  (DC 20), slow \n(DC 20)\n2nd (6/day)—hold person (DC 19), inflict pain (DC 19), \nmind thrust (DC 19), spider climb\n1st (at will)—charm person (DC 18), lesser confusion (DC 18)\nConnection  mindbreaker\nSTATISTICS\nStr +1; Dex +1; Con +1; Int +2; Wis +4; Cha +6\nSkills Intimidate +16, Mysticism +21, Sense Motive +16\nLanguages  Common, Kasatha, Reptoid\nOther Abilities  desert stride, four-armed\nGear kasatha microcord III, fighter handcoils AR (2) with 1 \nbattery each (20 charges), hook knives (2), liquidator \ndisintegrator pistols AR (2) with 1 battery each \n(20 charges)",
+    "abilities": [],
+    "lore": "Pairings of a reptoid and another humanoid might create \na hybrid offspring that shares traits of both species. Reptoid \nleaders have duplicated this process under controlled \nconditions, engineering hybrids in a lab, but such attempts \noften end tragically.\nA reptoid hybrid does not possess the shape-changing \nquality for which reptoids are notorious, and their reptoid \nparent risks exposure as soon as the hybrid’s nature is \nrevealed. Some reptoid parents abandon such a child and their \nhumanoid family, fleeing to take on a new identity. Still others \ntry to raise the child in their partner’s humanoid society. A \nfew of these parents feel strongly enough for their hybrid \nchild and humanoid family to forsake the reptoid masters.",
+    "className": "Mystic",
+    "artwork": "data/starfinder-art/threefold-conspiracy/reptoid-hybrid-3.webp"
+  },
+  {
+    "name": "Shadow Hopper",
+    "family": "Shadow Hopper",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Medium magical beast (shapechanger)",
+    "page": 60,
+    "source": "Threefold Conspiracy: Part 3",
+    "core": "CN Medium magical beast (shapechanger) \nInit +4; Senses darkvision 60 ft., low-light vision; \nPerception +16\nAura frightful presence (30 ft., DC 16) \nDEFENSE HP 122\nEAC 20; KAC 22 \nFort +12; Ref +12; Will +7 \nDefensive Abilities  shadow hop \nWeaknesses  light blindness\nOFFENSE\nSpeed 30 ft., burrow 30 ft.\nMelee bite +20 (3d4+10 P) or\nclaw +20 (1d10+10 S) \nOffensive Abilities  create darkness \nSTATISTICS\nStr +2; Dex +4; Con +1; Int +6; Wis +2; \nCha +1 \nSkills Athletics +16, Disguise +16, \nEngineering +21 \nLanguages  Shadowtongue; telepathy \n60 ft.\nOther Abilities  change shape\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or umbra (3–5)",
+    "abilities": [
+      {
+        "name": "Change Shape (Su)",
+        "text": "A shadow hopper can assume the \nappearance of a harmless-looking Small creature, usually \na cute leporine animal with gray fur, floppy ears, large \neyes, and a puffy tail. While in this form, it loses its \nfrightful presence aura and the range of its shadow hop \nability is doubled."
+      },
+      {
+        "name": "Shadow Hop (Su)",
+        "text": "When a foe attacks a shadow hopper \nand misses, the shadow hopper can, as a reaction, \nteleport 30 feet away without provoking attacks of \nopportunity. The shadow hopper must begin and end \nthis movement in areas of dim light or darker. This is a \nteleportation effect."
+      }
+    ],
+    "lore": "Shadow hoppers are rabbit-like creatures with charcoal-\ncolored fur and vicious claws and teeth. Despite their \nterrifying appearance, shadow hoppers are generally \npeaceful and even quite playful. They spend the \nmajority of their lives in their harmless-looking forms, \nwhich usually look like cuter and smaller versions of \ntheir standard shapes. Shadow hoppers prefer the \ncompany of other intelligent creatures and often dwell near \nrural settlements. While in their innocuous forms, some \nshadow hoppers allow people to “adopt” them as pets, though \nthis usually ends in aggravation for that family, as shadow \nhoppers are inveterate tricksters.\nShadow hoppers enjoy playing pranks and causing general \nmischief: moving objects while no one is looking, taking small \nbites out of others’ food, telepathically whispering secrets to \nthose around them, and occasionally sabotaging electronic \ndevices. Their shenanigans are not typically meant to cause \nharm, but an overexcited shadow hopper can easily \nget carried away, especially when two or more \nwork together to incite chaos. Sometimes, \ngroups of shadow hoppers will gather to try to \ncause as much mischief and mayhem as they \ncan in one night. Largely, though, shadow \nhoppers tend to be solitary creatures and don’t like \nto settle in areas where another shadow hopper already lives.\nScholars argue whether shadow hoppers are originally \nfrom the First World or the Shadow Plane, as they exhibit \ntraits common to both fey and beings of shadow. Some \nbelieve shadow hoppers began their existence in one of these \nlocations and somehow migrated to the other before coming \nto the Material Plane. Most shadow hoppers, however, refuse \nto speculate on their origins.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/shadow-hopper-3.webp"
+  },
+  {
+    "name": "Wetzelt",
+    "family": "Wetzelt",
+    "cr": "4",
+    "xp": 1200,
+    "type": "Medium aberration (reptoid)",
+    "page": 61,
+    "source": "Threefold Conspiracy: Part 3",
+    "core": "CE Medium aberration (reptoid)\nInit +3; Senses darkvision 60 ft., low-light vision; \nPerception +10\nAura electromagnetic field (30 ft., DC 13)\nDEFENSE HP 50\nEAC 16; KAC 18\nFort +6; Ref +6; Will +5\nOFFENSE\nSpeed 40 ft.\nMelee claw +12 (1d6+9 S; critical bleed 1d4)\nOffensive Abilities penetrating strikes\nSTATISTICS\nStr +5; Dex +3; Con +1; Int -2; Wis +1; Cha –3\nSkills Athletics +15, Stealth +10, Survival +10\nLanguages  Reptoid (can’t speak any language)",
+    "abilities": [
+      {
+        "name": "Electromagnetic Field (Ex)",
+        "text": "A wetzelt generates an \nelectromagnetic field that disrupts technological \ndevices and constructs, and interferes with electronic \nsignals, such as those employed by comm units. Such \nsignals do not function within this area. When a \ncreature activates an item with charges within the area \nof effect, that object must succeed at a DC 13 Reflex \nsave or is drained of the charge and the action \nis lost. A technological construct that begins \nits turn in this area must succeed at a DC 13 \nReflex save or be staggered and unable to \nuse energy-based attacks for 1d3 rounds. \nA creature or object that succeeds at its \nsaving throw is immune to any wetzelt’s \nelectromagnetic field for 24 hours. \nEquipment held, manufactured, or used \nby reptoids is unaffected by a wetzelt \nelectromagnetic field."
+      },
+      {
+        "name": "Penetrating Strikes (Ex)",
+        "text": "A wetzelt’s claw \nattacks have the penetrating weapon special \nproperty, ignoring hardness up to the wetzelt’s \nCR (usually 4)."
+      }
+    ],
+    "lore": "Reptoids use their mastery of genetic engineering \nto create obedient, highly aggressive pets they \ncall wetzelts. The wetzelt is a hunter and \ntracker, able to swiftly follow prey. \nThe creature also generates an \nelectromagnetic field that \njams comm units and causes \nother powered items to fail \non discharge.\nWetzelts are strange in appearance. They possess four \nappendages like a humanoid, but they crawl on all fours, and \ntheir limbs project out from the side. As a result, the wetzelt \nlooks like it is walking on four arms, elbows sticking out. The \nwetzelt has scaly skin, glowing eyes, and a bulbous head with \na beak-like mouth and no visible ears or nose.\nThe horrifying truth about the wetzelt is that they are not \nmerely organisms grown in a lab. Each was once a reptoid, \nbefore being subjected to extensive biological manipulation. \nAlthough non-reptoid scholars theorize that this form is \na punishment reserved for reptoids who have betrayed \ntheir kind—perhaps by revealing reptoid secrets or simply \nabandoning their assignment to live within their new society, \nas many reptoids have been known to do—no one in the Pact \nWorlds knows for sure why some reptoids are transformed. \nIf reversing the transformation is possible, no one has yet \ndiscovered a reliable method.\nWetzelts left on their own hunt whatever prey they can \nfind. Their claws are engineered to shred through hard \nmaterial, so they freely ambush both solitary victims and \nvehicles with potential prey inside.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/wetzelt-3.webp"
+  },
+  {
+    "name": "Reptoid Host",
+    "family": "Reptoid Host",
+    "cr": "6",
+    "xp": 2400,
+    "type": "Medium humanoid (dycepskian, reptoid, shapechanger)",
+    "page": 55,
+    "source": "Threefold Conspiracy: Part 4",
+    "core": "N Medium humanoid (dycepskian, reptoid, shapechanger)\nInit +7; Senses low-light vision; Perception +14\nDEFENSE HP 80\nEAC 18; KAC 19\nFort +5; Ref +8; Will +9; +2 vs. poison\nDefensive Abilities evasion; Immunities mind-affecting effects\nWeaknesses vulnerable to remove affliction\nOFFENSE\nSpeed 40 ft.\nMelee claw +12 (1d6+8 S) or\nsurvival knife +14 (1d4+8 S)\nRanged corona laser pistol +14 (2d4+6 F; critical burn 1d4)\nOffensive Abilities debilitating trick, trick attack +3d8\nSTATISTICS\nStr +2; Dex +5; Con +1; Int +1; Wis +3; Cha +2\nSkills Acrobatics +19, Bluff +19, Culture +14, Disguise +19, \nSense Motive +14\nLanguages  Common, Reptoid\nOther Abilities  change shape (any specific humanoid), \nfungal mass mind, operative exploits (master of disguise \n[2/day, 60 minutes or 6 minutes, DC 16], uncanny \nshooter), specialization (spy)\nGear elite stationwear, corona laser pistol with 2 batteries \n(20 charges each), survival knife\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or circle (3–8)",
+    "abilities": [
+      {
+        "name": "Fungal Mass Mind (Ex)",
+        "text": "A creature with the dycepskian \nsubtype can communicate telepathically with another \nsuch creature within 100 feet, even if they don’t share a \ncommon language. In addition, if one creature with the \ndycepskian subtype is aware of a combatant, all members \nof the fungal mass mind within 100 feet are aware of it, \nand no member of the fungal mass mind can be surprised \nunless all members within range are surprised."
+      },
+      {
+        "name": "Vulnerable to Remove Affliction (Ex)",
+        "text": "A dycepskian host \nwho is targeted with remove affliction is staggered for \n1d4 rounds (no caster level check required)."
+      }
+    ],
+    "lore": "Dycepskians are a mysterious species of fungus that only \ngain sentience when they infest sapient hosts, completely \noverwriting their unfortunate victim’s mind. However, the \ndycepskian-infested host retains the original creature’s \nmemories and skills, making it difficult to notice the change. \nAn infested host can be recognized by yellowish-green \nveins visible around the eyes, though most dycepskians take \ngreat pains to hide such signs. Theories about the dycepskians’ \norigins and goals can be found in “The Mysterious Dycepskians” \non page 46.\nDYCEPSKIAN-INFESTED \nTEMPLATE (CR 3+)\nDycepskians can infest almost any living or undead creature \nwith a brain and a central nervous system. The creature \nretains its type and subtype, as well as any abilities it has \nfrom its species or class graft.\nSuggested Alignment: Neutral.\nTraits: Dycepskian subtype; immunity to mind-affecting \neffects; vulnerable to remove affliction (see stat block), Bluff  \nas a master skill; fungal mass mind (see stat block).",
+    "className": "Operative",
+    "artwork": "data/starfinder-art/threefold-conspiracy/reptoid-host-4.webp"
+  },
+  {
+    "name": "Keji Swarm",
+    "family": "Keji Swarm",
+    "cr": "10",
+    "xp": 9600,
+    "type": "Diminutive animal (swarm)",
+    "page": 56,
+    "source": "Threefold Conspiracy: Part 4",
+    "core": "N Diminutive animal (swarm)\nInit +8; Senses low-light vision; Perception +19\nDEFENSE HP 165\nEAC 23; KAC 25\nFort +14; Ref +14; Will +9\nDefensive Abilities  diffraction, swarm defenses; \nImmunities acid, swarm immunities\nOFFENSE\nSpeed fly 30 ft. (Ex, perfect)\nMelee swarm attack (1d10+10 A)\nRanged focused light +22 (2d10+10 F; critical burn 1d6)\nSpace 10 ft.; Reach 0 ft.\nOffensive Abilities  distraction (DC 17)\nSTATISTICS\nStr +0; Dex +8; Con +5; Int –2; Wis +3; Cha +0\nSkills Acrobatics +19 (+27 to fly), Disguise +24, Stealth +19\nOther Abilities  reflective mimicry\nECOLOGY\nEnvironment any air (Liavara)\nOrganization solitary, pair, or mirage (3—5)",
+    "abilities": [
+      {
+        "name": "Diffraction (Ex)",
+        "text": "A keji swarm can disperse the energy of \nlight-based attacks. It has resistance 10 that applies to any \ndamage from a laser weapon and effects with the light \ndescriptor. For 1 round after its resistance prevents it from \ntaking such damage, a keji swarm can use its focused light \nand reflective mimicry abilities as if it were in an area of \nbright light, regardless of the actual light level."
+      },
+      {
+        "name": "Focused Light (Ex)",
+        "text": "As a ranged attack, a keji swarm can \ncollect, focus, and redirect ambient light in a beam to \nstrike a single target within 60 feet. If the keji swarm \nis in an area of bright light, this attack deals 3d10+10 \ndamage; if the keji swarm is in an area of dim light, this \nattack deals 1d10+10 damage instead. A keji swarm \ncannot use this ability in an area of darkness."
+      },
+      {
+        "name": "Reflective Mimicry (Ex)",
+        "text": "A keji swarm can redirect light with \ngreat precision to construct a holographic illusion around \nitself (DC 17 Will to disbelieve). As a standard action, the \nkeji swarm can create a purely visual image of a creature \nor starship, which fills a 20-foot cube centered on the \nkeji swarm. The image automatically moves with the keji \nswarm and appears to react appropriately to damage. \nA keji swarm cannot use this ability in an area of \ndarkness, and the illusion is automatically dispersed \nwhen the keji swarm enters an area of darkness or \nis reduced to less than half its maximum Hit Points."
+      }
+    ],
+    "lore": "Many a sightseeing skiff drifting through the upper reaches \nof the Liavaran atmosphere has drawn close to what its \ncaptain thought was a peaceful oma, only to have the creature \ndissolve into a cloud of aggressive glimmering specks \nthat ravenously set upon the vessel. These multitudinous, \namoeba-like creatures are known collectively as a keji \nswarm. Each keji is surrounded by a transparent \nsilicate shell that can distort the passage of \nlight; working together, the swarm diverts \nphotons to construct holograms to camouflage \nthemselves as an innocuous-seeming creature \nor bit of debris. Once curious prey have drawn \nclose, the swarm ambushes, focusing light from each keji \ninto powerful beams like a magnifying glass before setting in \nto feed. Though keji swarms are relatively small, several can \nwork together to project starship-sized disguises.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/keji-swarm-4.webp"
+  },
+  {
+    "name": "Kriegakos",
+    "family": "Kriegakos",
+    "cr": "8",
+    "xp": 1800,
+    "type": "Medium animal",
+    "page": 57,
+    "source": "Threefold Conspiracy: Part 4",
+    "core": "LN Medium animal\nInit +6; Senses blindsense (vibration) 60 ft., low-light vision, \nsense through (blindsense [fog]) 60ft.; Perception +16\nDEFENSE HP 115\nEAC 20; KAC 21\nFort +9; Ref +13; Will +7\nDefensive Abilities  corrosive saliva (2d8 A, DC 18), evasion, \nunflankable; Immunities acid\nOFFENSE\nSpeed 20 ft., fly 40 ft. (Ex, average)\nMelee slam +17 (1d8+12 A & B; critical corrode 1d4)\nOffensive Abilities flyby attack (4d8 A), saliva shake (DC 18) \nSTATISTICS\nStr +4; Dex +6; Con +2; Int –4; Wis +2; Cha +0\nSkills Acrobatics +21, Athletics +16, Stealth +21, Survival +21\nECOLOGY\nEnvironment any air (Liavara)\nOrganization solitary, pair, or flock (6–12)",
+    "abilities": [
+      {
+        "name": "Corrosive Saliva (Ex)",
+        "text": "A kriegakos secretes \ncorrosive saliva from the dozens of \ndigestive pores along its body. \nA kriegakos automatically \ndeals 2d8 acid damage \nto a creature that it is \ngrappling at the start of \nthat creature’s turn. A creature that \nhits a kriegakos with an unarmed \nattack takes this acid damage (Reflex \nDC 18 half). The same amount of damage \nis also dealt to a melee weapon that strikes \na kriegakos, though the wielder can attempt a DC 18 \nReflex save to halve the damage."
+      },
+      {
+        "name": "Flyby Attack (Ex)",
+        "text": "As a full action, a kriegakos can fly up \nto its speed and make a single slam attack without \nprovoking an attack of opportunity from the target of \nthe attack. The kriegakos can move both before and \nafter the attack, but must fly at least 10 feet before the \nattack, and the total distance flown can’t be greater than \nthe kriegakos’s fly speed. The kriegakos can’t use this \nability to attack a foe that it is adjacent to at the start \nof its turn. Before making the attack, the kriegakos can \nattempt an Acrobatics check with a DC equal to 20 + \nthe target’s level or CR. If it succeeds at this check, the \ntarget is flat-footed to the kriegakos’s slam attack, and if \nthat attack hits, it deals an additional 4d8 acid damage."
+      },
+      {
+        "name": "Saliva Shake (Ex)",
+        "text": "As a standard action, a kriegakos can \nshake off its current layer of corrosive saliva, causing all \nadjacent creatures and objects (and all armor and other \nitems those creatures are wearing or holding) to take \n4d8 acid damage (Reflex DC 18 half). Carried or worn \ngear succeeds at this save if its wearer succeeds but \nfails if its wearer fails."
+      }
+    ],
+    "lore": "Soaring through the clouds of Liavara, kriegakoses are \nvaguely avian creatures that constantly ooze an endless \nsupply of highly acidic saliva from the many specialized pores \nin their skin. This secretion breaks down the steely rinds of \nthe floating reebadarus plants that are the kriegakos’s primary \nsource of sustenance, though it is also a potent deterrent \nagainst predators. A kriegakos’s body is covered in millions \nof hairlike proboscises capable of lapping up whatever their \nbody’s saliva dissolves. As a result, a kreigakos’s primary \nfeeding strategy is simply to slam itself into its prey. Its \nmembranous wings allow it to soar through the Liavaran \ngases, and the creature’s multiple visual sensors empower it \nto see in all directions at once.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/kriegakos-4.webp"
+  },
+  {
+    "name": "Needlehawk",
+    "family": "Needlehawk",
+    "cr": "3",
+    "xp": 800,
+    "type": "Tiny animal",
+    "page": 58,
+    "source": "Threefold Conspiracy: Part 4",
+    "core": "N Tiny animal\nInit +4; Senses low-light vision; Perception +13\nDEFENSE HP 34\nEAC 14; KAC 15\nFort +4; Ref +8; Will +2\nOFFENSE\nSpeed 20 ft., fly 40 ft. (Ex, perfect)\nMelee sting +7 (1d4+3 P plus needlehawk toxin)\nRanged needle launch +9 (1d4+3 P plus needlehawk toxin)\nSTATISTICS\nStr +0; Dex +4; Con +2; Int –3; Wis +1; Cha –2\nSkills Acrobatics +13 (+21 to fly), Stealth +13, Survival +8\nOther Abilities  active camouflage\nECOLOGY\nEnvironment warm and temperate forests\nOrganization solitary, pair, or prickle (3–12)",
+    "abilities": [
+      {
+        "name": "Active Camouflage (Ex)",
+        "text": "A needlehawk can adjust \nchromatophores in its exoskeleton to blend in with its \nsurroundings. When motionless or moving fewer than \n10 feet per round, it gains a +5 racial bonus to Stealth \nchecks to hide."
+      },
+      {
+        "name": "Needle Launch (Ex)",
+        "text": "As a ranged attack, a needlehawk \ncan launch a needle from its barbed tail with a range \nincrement of 30 feet."
+      },
+      {
+        "name": "Needlehawk Toxin",
+        "text": "Type poison (injury); Save Fortitude DC 14\nTrack Dexterity; Frequency 1/round for 4 rounds\nEffect progression track is Healthy—Sluggish—Stiffened—\nStaggered; no end state\nCure 1 save"
+      }
+    ],
+    "lore": "Winged arthropods from an unknown world (presumably in the \nVast), needlehawks are gifted with a sophisticated spinal cord \nand brain, making them intelligent and curious creatures that \ncan build complex nests and even open latches. These traits, \ncombined with their ability to fly and anesthetizing venom, \nmake them difficult pests to eliminate once a prickle finds a \nsteady food supply. While xenobiologists believe needlehawks \nare indigenous to a jungle ecosystem, the animals have been \nspotted across many worlds. Once established, needlehawks \nhunt insects, scavenge or steal food, and build their homes \nfrom whatever materials they can find—often tearing up \nvaluable cargo or disassembling machinery in the process.\nNeedlehawks reproduce asexually, but they produce \nlarger and healthier egg broods when all three sexes \ncontribute. Sticky egg clusters hatch into thousands of \nmite-sized young, which infest and devour any detritus as \nwell as each other. Eventually, a half-dozen or so young \ngrow large enough to climb onto their parents’ backs and \nlearn to survive through observation. While needlehawks \nhave no attachment to their miniscule hordes of young, \nthey are fiercely protective of their larger, nymph-stage \noffspring after they grow wings.\nNeedlehawks are especially sensitive to fungal \ndiseases, and dycepskians (page 55) sometimes infest \nthem to create organic drones enslaved to their alien \nhive mind. Infested needlehawks act as silent lookouts, \nspies, and guardians. As the dycepskian fungus requires \na sentient mind to develop self-awareness, infested \nneedlehawks retain animal-level cunning but react \nintuitively to the commands of higher-order dycepskian \nhosts. Conspiracy theorists speculate that dycepskians and \nneedlehawks originate from the same world, and that the \ncrustacean-like scavengers were the parasite’s original host.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/needlehawk-4.webp"
+  },
+  {
+    "name": "Night Hag",
+    "family": "Night Hag",
+    "cr": "9",
+    "xp": 6400,
+    "type": "Medium outsider (evil, extraplanar)",
+    "page": 59,
+    "source": "Threefold Conspiracy: Part 4",
+    "core": "NE Medium outsider (evil, extraplanar) \nInit +3; Senses darkvision 60 ft., detect alignment, detect \nmagic, detect tech; Perception +17\nDEFENSE HP 117\nEAC 21; KAC 22 \nFort +10; Ref +8; Will +12 \nDR 10/cold iron and magic; Immunities charm effects, cold, \ndisease, fear effects, fire, sleep; SR 19\nOFFENSE\nSpeed 30 ft.\nMelee claw +18 (3d4+13 S) or\nincapacitator +18 (3d4+13 nonlethal B; critical staggered \n[DC 18])\nRanged aphelion laser pistol +16 (3d4+9 F; critical burn 1d4)\nOffensive Abilities  dream haunting\nSpell-Like Abilities  (CL 9th; ranged +16) \n1/day—bestow curse (DC 20), deep slumber  (DC 20) \n3/day—inflict pain (DC 19), invisibility\nAt will—command (DC 18), magic missile\nAt will (with heartstone)—ethereal jaunt\nConstant— detect magic , detect tech\nSTATISTICS\nStr +4; Dex +3; Con +6; Int +2; Wis +2; Cha +2 \nSkills Bluff +22, Diplomacy +17, Disguise +17, Intimidate +17, \nMysticism +22, Sense Motive +17\nLanguages  Abyssal, Celestial, Common, Infernal\nOther Abilities  change shape (any humanoid), heartstone\nGear gold AbadarCorp travel suit, aphelion laser pistol with \n1 high-capacity battery (40 charges), incapacitator with \n1 battery (20 charges), heartstone\nECOLOGY\nEnvironment any evil-aligned plane \nOrganization solitary or coven (3 hags of any type)",
+    "abilities": [
+      {
+        "name": "Dream Haunting (Su)",
+        "text": "A night hag can visit the dreams of \nchaotic or evil targets by using her heartstone  to become \nethereal, then hovering over the creature. Once she \ndoes so, she rides on the victim’s back until dawn. The \nsleeper suffers tormenting dreams and takes 1 point of \nConstitution drain upon awakening."
+      },
+      {
+        "name": "Heartstone (Su)",
+        "text": "Every night hag owns a heartstone—a \nspecial gemstone worth at least 4,000 credits that she \nwears as a periapt. The heartstone  makes her immune to \ndiseases and grants her special powers, such as the ability \nto cast ethereal jaunt at will as a spell-like ability. Once \nper day, a night hag can trap the soul of a recently dead \ncreature within the heartstone (Will DC 23 negates); the \ncreature can’t have been dead more than 8 rounds, and \nonce its soul is trapped, it can’t be returned to life by any \nmeans (even miracle or wish). The soul can be freed only \nby destroying the heartstone or rendering it nonmagical, \nand a heartstone can hold only one soul at a time. A \nheartstone’s magic is fueled by the night hag’s spirit and \nproximity—once separated from its owner (or upon the \nnight hag’s death), a heartstone functions as a 9th-level \nworn magic item for only 24 hours before becoming a \nnonmagical gem again. A heartstone instantly cures \nany disease contracted by the wearer and provides a +2 \nenhancement bonus to all saving throws. A night hag that \nloses her heartstone is no longer immune to disease and \ncan no longer use ethereal jaunt until it is replaced."
+      }
+    ],
+    "lore": "Night hags trade in souls and revel in the grief they cause. \nThey prey on mortals who are in their most vulnerable state, \nfirst toying with victims by haunting their dreams night after \nnight. When the unfortunate mortal passes, the night hag \ntraps their soul within her heartstone, eventually transferring \nthe soul into another magical object that she can sell in the \ninfernal markets of the outer planes.\nNight hags vary in appearance, as they can resemble cruel, \nhorned versions of almost any humanoid species. They can be \nanywhere between 3 and 8 feet tall and weigh between 100 \nand 400 pounds.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/night-hag-4.webp"
+  },
+  {
+    "name": "Threshwolf",
+    "family": "Threshwolf",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Medium animal",
+    "page": 60,
+    "source": "Threefold Conspiracy: Part 4",
+    "core": "N Medium animal\nInit +5; Senses blindsense (scent) 30 ft., low-light vision; \nPerception +11\nDEFENSE HP 76\nEAC 15; KAC 17\nFort +9; Ref +9; Will +4\nDefensive Abilities  quills (1d4 P, DC 13); Immunities poison\nWeaknesses  vulnerable to sonic\nOFFENSE\nSpeed 40 ft.\nMelee bite +11 (1d6+8 P plus grab)\nOffensive Abilities  thresh (1d6+5 S)\nSTATISTICS\nStr +3; Dex +5; Con +2; Int –4; Wis +1; Cha –3\nSkills Athletics +11, Stealth +11, Survival +16\nECOLOGY\nEnvironment warm and temperate forests and mountains\nOrganization solitary, pair, or pack (5–10)",
+    "abilities": [
+      {
+        "name": "Quills (Ex)",
+        "text": "A threshwolf’s mane consists of sharp, glasslike \nhairs that protect its neck and shoulders. A creature \nattacking a threshwolf with a natural weapon, an \nunarmed strike, or melee weapon without reach must \nsucceed at a DC 13 Reflex saving throw or take 1d4 \npiercing damage as several of these sharp quills break \noff in their flesh. The attacking creature also gains the \noff-target condition until the beginning of its next turn \ndue to the pain and irritation."
+      },
+      {
+        "name": "Thresh (Ex)",
+        "text": "Whenever a threshwolf succeeds at a combat \nmaneuver to grapple or maintain a grapple, it can \nimmediately shake its mane as a swift action, raking a \ngrappled or pinned victim with razor-sharp quills and \ninflicting 1d6+5 slashing damage."
+      }
+    ],
+    "lore": "Hailing from an unknown world of fierce natural selection \n(presumably in the Vast), threshwolves are vicious \nmammalian predators. Though also gifted with teeth and \nclaws, these hunters’ most identifiable feature is a mane of \nglass-like fibers they use to gore prey and shred undergrowth. \nWhile predominantly carnivores, threshwolves also feed on \nfruit, vegetation, and fungus when available. When a pack \nclaims territory, they spend time carving a labyrinthine den \nwithin the thick, thorny undergrowth they favor. They raise \ntheir young communally, with the largest female taking the \nlead in most hunts. Packs develop complex social hierarchies \nand delineate labor much like ant colonies or formians, with \ndifferent members focused on hunting, patrolling territory, \nmaintaining the lair, or rearing young.\nSocial behavior and reasonable animal intelligence make \nthreshwolves easy to train, though the aggressive predators \nwill constantly test the resolve of their trainers with \nchallenges for dominance. Vesk colonies in the Vast \nhave experimented with truly domesticating \nthe alien beasts, yielding mixed results. \nThreshwolves can be bred for \nobedience, and the same genes \nthat control this behavior seem \nlinked to their iconic mane; more \napproachable and malleable \nthreshwolves develop finer quills \nthat cause minor irritation rather \nthan lacerations.\nXenobiologists have determined \nthat threshwolves originate from \nthe same world as needlehawks (page \n58), and the two likely shared biomes. \nMany believe needlehawks would \nscavenge what they could from threshwolf \nkills, provided that the small fliers could stay away \nfrom these larger predators’ jaws. Like needlehawks, \nthreshwolves are sometimes employed by dycepskians \n(page 55) as scouts connected to the fungal mass \nmind and as living containers to breed more of their \nmindless mycelium within.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/threshwolf-4.webp"
+  },
+  {
+    "name": "Zernivian",
+    "family": "Zernivian",
+    "cr": "9",
+    "xp": 6400,
+    "type": "Tiny aberration",
+    "page": 61,
+    "source": "Threefold Conspiracy: Part 4",
+    "core": "N Tiny aberration\nInit +6; Senses darkvision 60 ft., herbsight 60 ft., low-light \nvision; Perception +22\nDEFENSE HP 135\nEAC 22; KAC 23\nFort +8; Ref +10; Will +12\nImmunities disease\nOFFENSE\nSpeed 30 ft.\nMelee tongue +17 (1d6+12 A & B plus zernivian toxin; \ncritical stunned)\nMultiattack  4 tongues +11 (1d6+12 A & B plus zernivian \ntoxin; critical stunned) \nRanged acid spittle +19 (2d6+9 A plus zernivian toxin)\nSpace 2-1/2 ft.; Reach 0 ft. (5 ft. with tongue)\nOffensive Abilities  herbicide\nSTATISTICS\nStr +3; Dex +6; Con +0; Int +0; Wis +4; Cha +0\nSkills Disguise +17, Life Science +17, Sense Motive +17, \nStealth +22, Survival +22\nOther Abilities  animal puppeteer (DC 18), spaceflight \n(Survival)\nECOLOGY\nEnvironment any\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Acid Spittle (Ex)",
+        "text": "As a ranged attack, a zernivian can hurl a \nblob of acidic spittle with a maximum range of 30 feet."
+      },
+      {
+        "name": "Animal Puppeteer (Ex)",
+        "text": "As a full action, a zernivian can \ninsert itself into the body of an adjacent unconscious or \nhelpless Small animal with an Intelligence modifier no \ngreater than –4 (Fortitude DC 18 negates). While inside \nan animal in this way, the zernivian has total cover and \ntakes no actions of its own; however, it gains full control \nof the host animal’s actions. The zernivian can use its or \nits host’s saving throw bonuses (whichever are higher), \nits host’s extraordinary abilities, and its or its host’s \nnatural attacks. The zernivian remains in control of the \nanimal until it leaves the host’s body, which it can do \nas a full action; the host animal is then stunned for \n1 round but is otherwise unharmed."
+      },
+      {
+        "name": "Herbicide (Ex)",
+        "text": "Plant creatures and creatures \nwith the dycepskian subtype or the \nplantlike universal creature rule aren’t \nimmune to a zernivian’s toxin. When \nsuch creatures attempt a Fortitude \nsaving throw against zernivian toxin, \nthey must roll twice and use the worse result."
+      },
+      {
+        "name": "Herbsight (Ex)",
+        "text": "Zernivians have an \nextrasensory ability that enables them to \nrapidly seek out and find plant life. This ability functions \nas blindsight (scent), except a zernivian can only detect \nplant creatures and creatures with the dycepskian \nsubtype or the plantlike universal creature rule."
+      },
+      {
+        "name": "Zernivian Toxin",
+        "text": "Type poison (injury); Save Fortitude DC 18\nTrack Constitution; Frequency 1/round for 6 rounds\nCure 1 save"
+      }
+    ],
+    "lore": "Zernivians are a species of rodent-sized aberrations whose \nbodies are covered in grisly fur the color and texture of \nexposed arteries. Constantly driven to root out and consume \nintelligent plant creatures, zernivians stalk their prey by \ntaking over the bodies of harmless animals as a means of \ncamouflage. Once a zernivian locates a plant creature, it \nquickly emerges from the host animal and attacks, using \na combination of tongue lashings and a natural herbicide \nto take down its victim. Xenobiologists are unsure \nwhere the solitary zernivians originate from or even how \nthey reproduce.\nAlthough zernivians have become a problem on Ghorus \nPrime, the native ghorans are far from the zernivian’s \nfavorite food. That “honor” goes to the fungal dycepskians, \nwho do whatever they can to terminate these predators \non sight, as zernivians have the uncanny ability to sniff \nout dycepskians occupying even the most unlikely of \nhost bodies.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/zernivian-4.webp"
+  },
+  {
+    "name": "Dormakhabu",
+    "family": "Dormakhabu",
+    "cr": "11",
+    "xp": 12800,
+    "type": "Medium aberration (gray)",
+    "page": 55,
+    "source": "Threefold Conspiracy: Part 5",
+    "core": "N Medium aberration (gray)\nInit +0; Senses blindsense (scent) 60 ft., darkvision 120 ft.; \nPerception +20\nDEFENSE HP 180\nEAC 24; KAC 26\nFort +13; Ref +13; Will +12\nDefensive Abilities  phase\nWeaknesses  light blindness, vulnerable to sonic\nOFFENSE\nSpeed 40 ft., burrow 20 ft.\nMelee tentacle +23 (4d6+19 B plus grab) or  \nbite +23 (2d8+19 P; critical 2d6 bleed)\nRanged acidic spit +20 (3d8+11 A; critical 1d6 corrode)\nOffensive Abilities  telepathic howl (DC 18)\nSTATISTICS\nStr +8; Dex +1; Con +5; Int –3; Wis +3; Cha +0\nSkills Acrobatics +20, Athletics +25, Intimidate +20\nOther Abilities  tracking (scent)\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or pack (3–10)",
+    "abilities": [
+      {
+        "name": "Acidic Spit (Ex)",
+        "text": "As a ranged attack, a dormakhabu can \nspit a thin stream of acid from its mouth with a range \nincrement of 30 feet."
+      },
+      {
+        "name": "Phase (Su)",
+        "text": "Dormakhabus exist slightly out of phase with \nthe Material Plane. A dormakhabu can pass through \nwalls or material objects (but not corporeal \ncreatures), as long as it begins and ends its turn \noutside of any wall or obstacle. In addition, a \ndormakhabu always benefits from a 20% miss \nchance against attacks and effects targeting it \ndirectly and takes only half damage from area \neffects. Force effects, however, function normally \nagainst a dormakhabu."
+      },
+      {
+        "name": "Telepathic Howl (Ex)",
+        "text": "As a full action, a dormakhabu \ncan unleash a wave of telepathic \nenergy. All creatures within \n60 feet must succeed at a \nDC 17 Will save or become \nconfused for 1d4 rounds. \nCreatures with telepathy \nor limited telepathy \ntake a –2 penalty to \nthis saving throw. A \ndormakhabu can use this \nability every 1d4 rounds."
+      }
+    ],
+    "lore": "This six-legged beast resembles a \nslender alligator with three eyestalks \non top of its head and a ridge of bony plates running down \nits spine. Its front two limbs end in sturdy claws capable \nof digging through earth and stone. Under its eyestalks, a \ndormakhabu also has a long and powerful tentacle, which \nit uses to drag hapless creatures toward its wide mouth full \nof sharp teeth, located in the center of its torso. Due to the \ndormakhabu’s rubbery skin and ability to phase through \nsolid matter, many scholars theorize that this unusual \naberration originates from the same world or dimension \nas the aliens known as grays. Despite these similarities \nand possible shared origins, dormakhabus have not been \nreported to cooperate with the bulbous-headed humanoids. \nThe only evidence of the strife between the two species \ncomes from an unsubstantiated infosphere report in which \nan unnamed witness claimed to have been held captive by \ngrays in some kind of underground facility on an asteroid. \nThis person alleges to have seen a creature with a description \nmatching that of a dormakhabu burrow up from the stone \nfloor and unleash a terrifying psychic tremor that flooded \nthe minds of the grays and their captives alike.\nBeset by confusing and nightmarish visions, the witness \nwatched in horror as the dormakhabu spit acid on their \nincapacitated gray captors before rushing to grab an alien \nwith its tentacle and stuffing the unfortunate victim into its \nmaw. Thanks to the chaos, the witness said, they were able \nto escape with their life and memories intact. However, no \nsolid evidence for this story has been found.\nIf true, the question remains as to why or how  \na dormakhabu can track and hunt grays with \nsuch fervor. However, those who believe in the \nexistence of the grays are grateful to hear that \nthe mysterious infiltrators are not without \ntheir own natural predators.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/dormakhabu-5.webp"
+  },
+  {
+    "name": "Flying Viper Eel",
+    "family": "Flying Viper Eel",
+    "cr": "10",
+    "xp": 9600,
+    "type": "Tiny animal (swarm)",
+    "page": 56,
+    "source": "Threefold Conspiracy: Part 5",
+    "core": "N Tiny animal (swarm)\nInit +8; Senses blindsight (vibration) 60 ft., sightless; \nPerception +19\nDEFENSE HP 165\nEAC 23; KAC 25\nFort +14; Ref +14; Will +9\nDefensive Abilities  swarm defenses; Immunities swarm \nimmunities\nWeaknesses  vulnerable to fire\nOFFENSE\nSpeed 10 ft., fly 60 ft. (Ex, perfect)\nMelee swarm attack (1d10+10 P plus flying viper eel venom)\nSpace 10 ft.; Reach 0 ft.\nOffensive Abilities  distraction (DC 17)\nSTATISTICS\nStr +0; Dex +8; Con +5; Int –5; Wis +3; Cha +0\nSkills Acrobatics +24 (+32 to fly), Stealth +19, Survival +19\nECOLOGY\nEnvironment any air (Bretheda)\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Flying Viper Eel Venom",
+        "text": "Type poison (injury); Save Fortitude DC 17\nTrack Dexterity (special); Frequency 1/round for 6 rounds\nEffect progression track is Sluggish–Stiffened–Staggered–\nStaggered; the second staggered functions as an end \nstate.\nCure 2 consecutive saves"
+      }
+    ],
+    "lore": "Within the swirling clouds of Bretheda, the living float and \nthe dead sink, but usually not before a swarm of flying viper \neels can scavenge the bodies. A single flying viper eel looks to \nbe nothing more than a long, flat, serpentine creature with a \npointed snout, sharp teeth, no eyes, and gossamer-like strands \nflowing around its body. It stays buoyant with natural hydrogen \ngas bladders just under the skin along its spine. A flying viper \neel excretes this hydrogen in highly pressurized streams from \nminuscule orifices in order to navigate a gas giant’s clouds. \nIts enlarged, ribbon-like cilia function as sails, enabling the \nviper eel to ride air currents toward its next meal. \nInstinct has taught viper eels to work together \nas a single unit, traveling the skies of Bretheda as \none large swarm to better take down larger prey. \nFirst, they let their venom slow the target’s reactions, \nleaving it unable to fight back. The eels+ heightened \nsenses and agility allow them to detect potential \nsluggish victims hundreds of feet away, quickly \nchange direction, and rush toward the new \nsource of food. Though these aggressive swarms \nonce posed a substantial threat to Brethedan life, evolutionary \nfactors and encroaching civilization have forced them to act \nmore as scavengers.\nThrough their expertise in biotechnology, barathus have \ndeveloped organic devices to repel these flying eels—these \ndevices exude a strange-smelling musk and vibrate at a \nfrequency the viper eels find disturbing, but the \nresults are unpredictable. On the other hand, \nhaans hunt the creatures as easy game, \nusing their firespray to roast swarms of \nviper eels, while others catch the roasted \ncreatures in handmade nets before they plummet \ntoo deep into Bretheda’s atmosphere. Once prolific, \nviper eels are quickly becoming endangered, even \nas many swarms have taken to infesting floating \nplatforms at Bretheda’s surface and made their \nway to the gas giant’s moons, scavenging from trash \nbins and hunting other urban vermin.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/flying-viper-eel-5.webp"
+  },
+  {
+    "name": "Golem, Abysium",
+    "family": "Golem, Abysium",
+    "cr": "12",
+    "xp": 19200,
+    "type": "Large construct (magical, technological)",
+    "page": 57,
+    "source": "Threefold Conspiracy: Part 5",
+    "core": "N Large construct (magical, technological)\nInit +4; Senses darkvision 60ft., low-light vision; Perception +22\nAura radioactive (high, 10 ft., DC 22)\nDEFENSE HP 200\nEAC 26; KAC 28\nFort +12; Ref +12; Will +9\nDR 10/—; Immunities construct traits, electricity, magic\nOFFENSE\nSpeed 30 ft.\nMelee slam +26 (6d4+20 B; critical irradiate AR [DC 19])\nOffensive Abilities  berserk, breath weapon (30-ft. cone, \n13d6 F, DC 19, usable every 1d4 rounds)\nSpace 10 ft.; Reach 10 ft.\nSTATISTICS\nStr +8; Dex +4; Con —; Int —; Wis +1; Cha –2 \nSkills Intimidate +22\nOther Abilities  comm, mindless, unliving\nECOLOGY\nEnvironment any\nOrganization solitary or gang (2–4)",
+    "abilities": [
+      {
+        "name": "Berserk (Ex)",
+        "text": "When an abysium golem takes damage that \nreduces it to half its maximum Hit Points or fewer, it \nmust attempt a DC 18 Will saving throw. While at or \nbelow half HP, it must also attempt a DC 18 Will saving \nthrow whenever it takes additional damage. On a failure, \nthe golem goes berserk. While berserk, the golem \nuses its actions to make a full attack or to move and \nattack. If it can’t reach a creature, it attacks objects. \nThe golem can attempt a DC 18 Will save at the \nend of each of its turns to end the berserk state. If \nthe golem’s creator communicates with the golem \nto calm it (via comm unit or from within 60 feet) \nand succeeds at a DC 10 Charisma check, the \ngolem receives a +2 circumstance bonus to this \nsaving throw."
+      },
+      {
+        "name": "Comm (Ex)",
+        "text": "A golem can receive wireless \ncommunications (and thus commands from its \ncreator) at planetary range."
+      },
+      {
+        "name": "Magic Immunity (Ex)",
+        "text": "An abysium golem is immune to any \nspell or spell-like ability that allows spell resistance, \nunless the spell specifically lists constructs in its Targets \nentry. In addition, certain spells and effects function \ndifferently against the golem, as follows.\nDD  If targeted with remove radioactivity, the abysium \ngolem is slowed (as the slow spell) for 3 rounds (no \nsave), but if the caster also succeeds at a caster level \ncheck against the DC of the golem’s radioactive aura, \nthe golem is also flat-footed and off-target for the \nsame duration. \nDD  The irradiate spell ends any slow effect on the golem, \nand it regains a number of Hit Points depending on \nthe radiation level (2d8 for low, 4d8 for medium, 6d8 \nfor high, and 8d8 for severe). If the amount of healing \nwould cause the golem to exceed its maximum Hit \nPoints, it gains any excess as temporary Hit Points."
+      }
+    ],
+    "lore": "These golems are crafted from abysium, the blue-green \nglowing starmetal also known as feverstone. They are \ndangerous not only for their strength and ferocity, but also \nbecause of the radiation they emit at all times. Some believe \nthat abysium—and the golems made of it—are connected to \nthe Abyss, the nightmarish home of all demonkind.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/golem-abysium-5.webp"
+  },
+  {
+    "name": "Lawless One",
+    "family": "Lawless One",
+    "cr": "12",
+    "xp": 19200,
+    "type": "Medium outsider (extraplanar, chaotic, incorporeal)",
+    "page": 58,
+    "source": "Threefold Conspiracy: Part 5",
+    "core": "CN Medium outsider (extraplanar, chaotic, incorporeal)\nInit +5; Senses darkvision 60 ft.; Perception +22\nDEFENSE HP 170 RP 5\nEAC 25; KAC 26\nFort +11; Ref +13; Will +15\nDefensive Abilities  incorporeal, void adaptation; \nImmunities acid, cold, construct immunities\nWeaknesses  susceptible to order\nOFFENSE\nSpeed fly 30 ft. (Su, perfect)\nMelee entropic touch +20 (2d12+12 A; critical severe wound \n[DC 21])\nOffensive Abilities reality revisitation\nSpell-Like Abilities  (CL 12th; melee +20, ranged +22)\n1/day—baleful polymorph AA2 (4th level, DC 23), corrosive \nhaze (DC 23)\n3/day—arcane sight (DC 22), bestow curse (DC 22), dispel \nmagic, entropic grasp (DC 21)\nAt will—caustic conversion , invisibility (DC 20)\nSTATISTICS\nStr —; Dex +5; Con +0; Int +0; Wis +8; Cha +0\nSkills Acrobatics +27 (+35 to fly), Intimidate +22, Stealth +27\nLanguages  truespeech\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or anarchy (3 –6)",
+    "abilities": [
+      {
+        "name": "Reality Revisitation (Su)",
+        "text": "Whenever a creature succeeds at \nits initial saving throw against one of the lawless one’s \nspell-like abilities, the lawless one can spend 1 Resolve \nPoint as a reaction in an attempt to tweak reality in its \nfavor. The target creature must then reattempt its saving \nthrow against the spell-like ability at the start of its next \nturn. If it fails, apply the effects of the spell to the creature \nas if it had failed its initial saving throw."
+      },
+      {
+        "name": "Susceptible to Order (Su)",
+        "text": "A weapon affixed with an \naxiomatic weapon fusion bypasses a lawless one’s \nincorporeal defenses as if it were a ghost killer weapon."
+      }
+    ],
+    "lore": "Phantasmal creatures resembling inevitables, lawless ones \nare construct-like humanoids of spinning gears that brim with \nchaotic energy. However, their similarities to denizens \nof the lawful plane of Axis are merely physical. Where \ninevitables are charged with maintaining order, \nlawless ones seek the exact opposite, looking to \ncorrupt the rule of law, disrupt long-held class \nstructures, and destroy status quos. They do \nthis by targeting societal leaders, whether they \nbe duly elected government officials or self-made \ntitans of industry. When not on the attack, lawless ones \nbide their time, using their invisibility and incorporeality to \nstay hidden. After they strike (and usually kill) their targets, \nthey disappear without a trace, leading many to believe \ntheir victims were taken out by skilled assassins or other \nnon-supernatural threats.\nAs such, little is actually known about lawless ones, \nespecially regarding their origins. 25 years ago, an anonymous \nuser of a fringe infosphere community claimed that \nAbadarCorp unintentionally created the lawless ones after \ntrying to use blueprints somehow stolen from Axis to create \ntheir own inevitables, but the post was quickly expunged. The \nrumor still persists, however, despite AbadarCorp executives’ \nconstant denials.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/lawless-one-5.webp"
+  },
+  {
+    "name": "Obfuchsia",
+    "family": "Obfuchsia",
+    "cr": "12",
+    "xp": 19200,
+    "type": "Small plant",
+    "page": 59,
+    "source": "Threefold Conspiracy: Part 5",
+    "core": "CE Small plant\nInit +8; Senses blindsight (vibration) 120 ft., low-light \nvision; Perception +22\nAura silence (10 ft., DC 19)\nDEFENSE HP 180\nEAC 26; KAC 28\nFort +16; Ref +14; Will +11\nDefensive Abilities  camouflage, void adaptation; \nImmunities plant immunities\nWeaknesses  vulnerable to fire\nOFFENSE\nSpeed 40 ft., climb 30 ft.\nMelee bite +22 (2d8+17 P plus 1d8 A) or\ntendril +25 (3d6+17 B plus grab) \nSpace 5 ft.; Reach 5 ft. (10 ft. with tendril)\nSTATISTICS\nStr +5; Dex +8; Con +3; Int +4; Wis +4; Cha –2\nSkills Acrobatics +22, Athletics +22 (+30 to climb), \nStealth +27 (+37 when motionless)\nOther Abilities compression\nECOLOGY\nEnvironment any vacuum\nOrganization solitary or sprouting (2 –4)",
+    "abilities": [
+      {
+        "name": "Camouflage (Ex)",
+        "text": "An obfuchsia can alter the color and texture \nof its foliage to blend in with its environment. Whenever \nan obfuchsia remains motionless for 1 round, it gains a \n+10 bonus to Stealth checks (this bonus doesn’t stack \nwith invisibility or similar effects). If the \nobfuchsia moves more than 10 feet or \ntakes a hostile action (such as attacking), \nit loses this bonus until it once again \nspends 1 round remaining still."
+      },
+      {
+        "name": "Silence (Ex)",
+        "text": "An obfuchsia vibrates thin \nmembranes between its tendrils to \ncancel sound waves in an atmosphere, \ngenerating an aura of silence that lasts \nuntil the beginning of the obfuchsia’s next \nturn. Creatures within 10 feet, including \nthe obfuchsia, are deafened (Fort DC 19). \nSound-based sense-dependent effects, including \nblindsight (sound), cannot pass through the \nemanation. This aura of silence is not strong \nenough to stop sonic weapons, however, \nwhich function normally. If the obfuchsia \ncan't take actions, its aura is suppressed."
+      }
+    ],
+    "lore": "Suspected to be bioweapons engineered by an \nextinct species, obfuchsias are creatures with no motive \nbeyond slaughter and replication. Each specimen is a mass of \nthin, writhing tendrils wrapped around a thorny, acid-dripping \nmaw, all possessed of deadly cunning and a surprising capacity \nfor stealth. By aligning light-deflecting microstructures on \nthe feathery foliage that sprouts from its appendages, a \nstationary obfuchsia can make itself all but invisible against \nits surroundings. Further, the creature can counteract ambient \nsound waves by vibrating thin membranes between its tendrils, \nstifling the sounds of struggle as it tears into horrified victims. \nWithout proper sensors, a crew can easily find itself at the mercy \nof this utterly remorseless hunter. Fortunately, obfuchsias \nemanate trace levels of radiation that, while harmless, are still \ndetectable by radiation sweepers and similar devices.\nObfuchsias begin their lives as massive clouds of spores \nthat float dormant in space. Radiation from the engines of \npassing starships awakens them, prompting them to attach \nto the ship’s hull and germinate. They grow quickly and, when \nfully developed, infiltrate the vessel through the tiniest entry, \nsqueezing their malleable forms behind access panels and \nthrough ducts until they can pounce on prey. Once they have \nfed, obfuchsias again seek the void—where they explode into \nanother spore cloud to spread further across the galaxy.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/obfuchsia-5.webp"
+  },
+  {
+    "name": "Protean, Xiritix",
+    "family": "Protean, Xiritix",
+    "cr": "11",
+    "xp": 12800,
+    "type": "Large outsider (chaotic, extraplanar, protean,",
+    "page": 60,
+    "source": "Threefold Conspiracy: Part 5",
+    "core": "CN Large outsider (chaotic, extraplanar, protean, \nshapechanger)\nInit +5; Senses blindsense (vibration) 30 ft., darkvision \n60 ft.; Perception +25\nDEFENSE HP 170\nEAC 24; KAC 25\nFort +10; Ref +12; Will +14\nDefensive Abilities  amorphous, displacement ; DR 10/lawful; \nImmunities acid, polymorph; Resistances  electricity 10, \nsonic 10; SR 22\nOFFENSE\nSpeed 30 ft., fly 60 ft. (Su, perfect)\nMelee claw +20 (2d10+13 S) or\ntail +20 (3d4+13 B plus grab)\nRanged anomaly ray +22 (2d8+11 A plus driftflash [DC 20])\nSpace 10 ft.; Reach 10 ft.\nSpell-Like Abilities  (CL 11th)\nConstant— displacement\nSTATISTICS\nStr +2; Dex +5; Con +3; Int +0; Wis +1; Cha +8\nSkills Acrobatics +20 (+28 to fly), Disguise +20, Mysticism \n+25, Physical Science +20, Stealth +25\nLanguages  Abyssal, Protean; telepathy 100 ft.\nOther Abilities change shape (Small, Medium, or Large \nanimal, elemental, humanoid, magical beast, monstrous \nhumanoid, ooze, plant, or vermin)\nECOLOGY\nEnvironment any (Drift or Maelstrom)\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Anomaly Ray (Su)",
+        "text": "As a ranged attack, a xiritix can fire \na ray of destabilizing energy with a range increment \nof 60 feet. This natural weapon has the automatic \nweapon special property (maximum 6 targets). Once the \nprotean uses this ability, it can’t use its anomaly ray for \n1d4 rounds."
+      },
+      {
+        "name": "Driftflash (Su)",
+        "text": "A creature struck by a xiritix’s anomaly \nray must succeed at a DC 20 Fortitude saving throw or \nbe affected by a random effect, as determined on the \nfollowing table.\nD8 EFFECT\n1 The target is assaulted by the terrible smell of a rancid \npit of the Abyss and is sickened for 1d4 rounds.\n2 The target is enveloped by the cloying gloom of the \nShadow Plane and is shaken for 1d4 rounds.\n3 The target hears the whispers of the damned in Hell \nand is off-target for 1d4 rounds.\n4 The target is distracted by the comforting serenity of \nHeaven and is flat-footed for 1d4 rounds.\n5 The target is snared by wild vines from the First \nWorld and is entangled for 1d4 rounds.\n6 The target is subjected to the blinding light of the \nPositive Energy Plane and is blinded for 1d4 rounds.\n7 The target witnesses a vision of death from the \nBoneyard and is staggered for 1d4 rounds.\n8 The target is surrounded by swirls of erratic colors \nfrom the Maelstrom and is confused for 1d4 rounds."
+      }
+    ],
+    "lore": "Xiritixes are rare proteans created by a large section of the \nMaelstrom being pulled into the Drift, though some scholars \nbelieve they were once another species of proteans that \nmutated in the planar shift. These mercurial, serpentine \nbeings view the rest of the multiverse as boring and stagnant; \nthey seek to remedy this “problem” by inflicting the same \nplanar-mixing chaos that birthed them on whomever they \ncome across. Xiritixes usually maintain a facet of their original \nforms (such as a sinuous tail or colorful scales) when they \nchange shape, making them easy to spot even in disguise.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/protean-xiritix-5.webp"
+  },
+  {
+    "name": "Xanthos",
+    "family": "Xanthos",
+    "cr": "14",
+    "xp": 38400,
+    "type": "Huge magical beast",
+    "page": 61,
+    "source": "Threefold Conspiracy: Part 5",
+    "core": "N Huge magical beast\nInit +2; Senses darkvision 120 ft., low-light vision; \nPerception +25\nDEFENSE HP 235\nEAC 28; KAC 29\nFort +14; Ref +14; Will +17\nImmunities cold; Resistances  electricity 30, fire 30; SR 25\nOFFENSE\nSpeed 60 ft.\nMelee bite +26 (6d6+22 P) or\nhoof +26 (4d6+22 B)\nSpace 15 ft.; Reach 10 ft. \nSpell-Like Abilities  (CL 14th)\n1/day—teleport\n3/day—arcane eye\nAt will—life bubble\nSTATISTICS\nStr +8; Dex +2; Con +6; Int +1; Wis +4; Cha +1\nSkills Culture +30, Intimidate +25, Mysticism +30,  Physical \nScience +25, Sense Motive +30\nLanguages  Aklo, Common; telepathy \n5 ft.\nOther Abilities  exploit stellar conjunction\nGear industrial backpack, personal comm \nunit, spy drone (laser microphone), 4 \nbatteries (20 charges each)\nECOLOGY\nEnvironment any\nOrganization solitary or pair",
+    "abilities": [
+      {
+        "name": "Exploit Stellar Conjunction (Su)",
+        "text": "A xanthos can \nsense the alignment of stellar objects (asteroids, \ncomets, planets, and so on), which form conjunctions \nthat grant them magical travel. During \nthese conjunctions, the xanthos can \nuse their teleport spell-like ability as \ninterplanetary teleport  to reach any \nworld they have visited before, or as plane \nshift to reach any plane. These conjunctions \noccur at the GM’s discretion and usually \nremain viable for 10d10 hours, after which it \ncould be days, weeks, or even months before \nanother conjunction occurs."
+      }
+    ],
+    "lore": "The intimidating appearance of the robust half-equine, \nhalf-reptilian xanthos (plural xanthoi) belies their remarkable \nintellect and magical abilities. Created by a vanished race of \nplane-hopping aliens to serve as their mounts, xanthoi still \nexhibit the natural curiosity and teleporting capabilities of \ntheir absentee masters. Their capacity for effortless travel \nand their drive to observe, collect, and catalogue knowledge \ngive them a long history as field researchers, but the end of \nthe Gap marked a drastic shift in xanthos mindsets. While \nother species despaired at the collective loss of so much \nhistory, the xanthoi celebrate the Gap as the period of their \nmasters’ return. They believe their creators utilized powerful \nmagic or technology to compile all accumulated information \nin the universe, taking a large chunk of it with them when \nthey again departed at the end of the Gap. They celebrate \nthis erasure as an opportunity to learn anew, free from the \nmisconceptions of the past, and proselytize the inevitable \nreturn of their masters, whom they believe will bring about \na second Gap.\nUnderstanding that their masters have already \ncollected the “old knowings” that they and others have \ngathered throughout history, xanthoi now focus their \nacute observational skills on current events of all sorts. \nThey seek to understand and document everything from \npolitical upheavals and interstellar wars to fashion trends \nand technological advances. Grand celestial occurrences \nand the final scores of local sporting events captivate \nthem equally, and every moment of their \nwandering lives is recorded and uploaded into \nlocal infospheres. These firsthand accounts \noften gain popularity on social networks \nand news outlets, with the famed \nimpartiality of the xanthoi making \nthem ideal—if somewhat dry and \nover-technical—commentators.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/xanthos-5.webp"
+  },
+  {
+    "name": "Driftlure",
+    "family": "Driftlure",
+    "cr": "14",
+    "xp": 38400,
+    "type": "Huge outsider (extraplanar)",
+    "page": 55,
+    "source": "Threefold Conspiracy: Part 6",
+    "core": "CE Huge outsider (extraplanar) \nInit +25; Senses darkvision 60 ft., sense through (life) \n60 ft.; Perception +25\nDEFENSE HP 250\nEAC 28; KAC 30\nFort +18; Ref +16; Will +12\nDefensive Abilities  grisly armor, void adaptation\nOFFENSE\nSpeed 40 ft., climb 40 ft., fly 60 ft. (Su, perfect)\nMelee pincer +28 (4d6+22 P plus grab) \nMultiattack  4 pincers +22 (4d6+22 P plus grab)\nRanged fling body +28 (5d10+14 B plus off-kilter [DC 20])\nSpace 15 ft.; Reach 15 ft.\nOffensive Abilities call of the void (DC 22)\nSTATISTICS\nStr +8; Dex +3; Con +6; Int +2; Wis +3; Cha +4\nSkills Acrobatics +30, Athletics +25, Intimidate +25\nFeats Improved Combat Maneuver (grapple)\nECOLOGY\nEnvironment any (the Drift)\nOrganization solitary or pair",
+    "abilities": [
+      {
+        "name": "Call of the Void (Su)",
+        "text": "Once per day as a standard action, a \ndriftlure can psychically cause all creatures within a radius \nof 120 feet to be compelled to immediately seek exposure \nto the Drift by the most direct means available, such as \nan airlock (DC 22 Will negates). This effect penetrates \nall barriers, including starship hulls and force fields. An \naffected creature acts too hastily to use safety precautions \n(such as activating environmental protections), but any \nattempt to block the creature’s progress or convince it to \ntake an alternative action grants it a new saving throw \n(maximum one new attempt per round). The effect persists \nfor 1 hour, during which time the creature’s attempts \nto reach the Drift become more and more frantic. \nAn affected creature that reaches the Drift \nbecomes fascinated for 1d4 rounds, and \nthe effect ends. This ability has no \neffect on creatures not within the Drift."
+      },
+      {
+        "name": "Fling Body (Ex)",
+        "text": "Once per round as a \nstandard action, a driftlure can transfer \na creature ensnared in its cilia to a free \npincer and hurl it at a target up to \n60 ft. away as a ranged attack \nthat deals 5d10+14 bludgeoning \ndamage to both the target and \nthe flung creature. If a driftlure \nhits or throws a creature that is \nin zero-g with this attack, that \ncreature must succeed at a DC 20 \nReflex save or be knocked off-kilter. A driftlure must have \nat least 1 creature ensnared in its cilia to use this ability."
+      },
+      {
+        "name": "Grisly Armor (Ex)",
+        "text": "If a driftlure begins its turn grappling \na creature that is Large or smaller, it can attempt a \ngrapple combat maneuver as a move action to ensnare \nthe creature in the cilia that cover its shell. Alternatively, \nthe driftlure can use a swift action to ensnare a corpse \nwithin its reach. A creature ensnared in these cilia has the \ngrappled condition. A driftlure can have up to 4 Medium or \nsmaller creatures or corpses ensnared in its cilia at a time. \nIf a driftlure has at least 2 creatures or corpses ensnared \nin its cilia, it gains partial cover; if it has more, it gains \nnormal cover. Whenever an attack targeting the driftlure \nmisses due to its cover bonus, one creature or corpse \nensnared in its cilia is knocked free and deposited in an \nadjacent square. When encountered, a driftlure typically \nhas 2 Medium corpses already ensnared."
+      }
+    ],
+    "lore": "The coarse cilia that cover this large, pale crustacean undulate \nwith bioluminescence. A driftlure attacks by attaching to the \nhull of a starship, where it emits a powerful psychic blast, luring \nthe crew into space. The driftlure then collects the choicest \nspecimens (often still clawing for breath in the vacuum) and \nnestles them amongst its cilia as macabre decorations. Its \nmotivations remain unknown.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/driftlure-6.webp"
+  },
+  {
+    "name": "Elmeshra",
+    "family": "Elmeshra",
+    "cr": "7",
+    "xp": 3200,
+    "type": "Large animal (aquatic)",
+    "page": 56,
+    "source": "Threefold Conspiracy: Part 6",
+    "core": "N Large animal (aquatic)\nInit +2; Senses blindsight (heat) 60 ft., low-light vision; \nPerception +14\nDEFENSE HP 105\nEAC 19; KAC 21\nFort +11; Ref +11; Will +6\nResistances  fire 10\nWeaknesses  hot-blooded\nOFFENSE\nSpeed 40 ft., swim 40 ft.\nMelee bite +17 (2d6+12 P plus swallow whole) or\nclaw +17 (1d6+12 S)\nMultiattack  4 claws +11 (1d6+12 S)\nSpace 10 ft.; Reach 10 ft.\nOffensive Abilities  swallow whole (2d6+12 A, EAC 19, KAC \n17, 21 HP)\nSTATISTICS\nStr +5; Dex +2; Con +4; Int –4; Wis +1; Cha –2\nSkills Athletics +19 (+27 to swim)\nOther Abilities amphibious\nECOLOGY\nEnvironment temperate aquatic and marsh (Triaxus)\nOrganization solitary or pair",
+    "abilities": [
+      {
+        "name": "Hot-Blooded (Ex)",
+        "text": "All cold damage the elmeshra takes is \nnonlethal damage. Each time it takes cold damage, the \nelmeshra is staggered until the end of its next turn."
+      }
+    ],
+    "lore": "Elmeshras are large six-legged amphibians native to Triaxus. \nThey are omnivorous, eating fish, smaller aquatic animals, and \nfruit in equal quantity. While elmeshras might seem lethargic, \nfloating calmly with their eyes just above the surface, they \nare surprisingly quick to act, especially if provoked or when \na tempting bit of prey swims too close. Elmeshras tend to eat \nclose to their weight in food every day. They spawn in shallow \npools and marshes during Triaxus’s summer, and the handful \nthat survive to reach the winter hibernate through it, storing \nfertilized eggs to release as the weather improves. A typical \nelmeshra is over 12 feet long and weighs 3,000 pounds.\nBefore the Gap, it was common for dragons and \nrhyphorians to dig up the massive amphibians throughout \nthe winter. Their carcasses provided meat for lean winter \ndays, but also elmeshra oil—originally drained \nfrom the creature’s flesh and extracted \nchemically—which protected against \nfatal freezing. Triaxians no longer rely \non elmeshras for survival, but elmeshra \nsteaks are still considered a delicacy by \ncertain long-lived dragons, and  the oil is often \nused as an ingredient in high-end perfumes.\nOn Triaxus, hibernating elmeshras can \noccasionally be found buried in ice floes, \nbut it’s more common to find living versions \non other planets. The ease of shipping \nfrozen elmeshras makes them a common \nanimal attraction in zoos and a popular \nquarry in hunting expeditions across \nmany systems. However, outside of their \nnatural environment, elmeshras engage \nin frequent cycles of spawning that can \nrapidly cause ecological blight.\nElmeshra eggs are found clustered in \nspheres up to 10 feet in diameter and \nhatch based on the weather. When \nthey finally spring forth, hundreds \nof elmeshra spawn surge across \nland and sea alike. These spawn \nsometimes overwhelm larger animals, \nespecially those still adjusting to the \nchanging season.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/elmeshra-6.webp"
+  },
+  {
+    "name": "Gray Shell",
+    "family": "Gray Shell",
+    "cr": "13",
+    "xp": 25600,
+    "type": "Medium humanoid (gray)",
+    "page": 57,
+    "source": "Threefold Conspiracy: Part 6",
+    "core": "NE Medium humanoid (gray)\nInit +4; Senses darkvision 60 ft.; Perception +23\nDEFENSE HP 190\nEAC 26; KAC 27\nFort +12; Ref +12; Will +18\nDefensive Abilities  incorporeal rider\nWeaknesses vulnerable to acid\nOFFENSE\nSpeed 30 ft.\nMelee HFD pulse gauntlet +20 (5d6+14 B & So; critical \nknockdown)\nRanged LFD sonic rifle +22 (2d10+13 So; critical deafen [DC 21]) \nSpell-Like Abilities (CL 13th; ranged +22)\n1/day—dominate person  (DC 24), modify memory  (DC 24)\n3/day—confusion (DC 23), discern lies (DC 23), hold \nmonster (DC 23), mind probe (DC 23)\nAt will—deep slumber (DC 22), mind thrust (4th level, DC 22)\nSTATISTICS\nStr +1; Dex +4; Con –1; Int +8; Wis +1; Cha +6\nSkills Bluff +28, Disguise +28, Sense Motive +23\nLanguages  Aklo, Common; telepathy 100 ft.\nOther Abilities  concealing shell, partial phasing\nGear platinum AbadarCorp travel suit, HFD pulse gauntlet \nwith 1 battery (20 charges), LFD sonic rifle with 2 \nhigh-capacity batteries (40 charges each)\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or conspiracy (4–8)",
+    "abilities": [
+      {
+        "name": "Concealing Shell (Ex)",
+        "text": "A gray shell appears as a member \nof a humanoid or monstrous humanoid race, gaining a \n+10 racial bonus to Disguise checks to appear as that \ntype of creature. However, a creature that succeeds at \na DC 30 Medicine check when providing long-term care \nor long-term stability to a gray shell notices the strange \nhollowness of many of its internal organs."
+      },
+      {
+        "name": "Incorporeal Rider (Ex)",
+        "text": "When a gray shell is reduced to fewer \nthan half its Hit Points, its corporeal exterior falls away, \nrevealing the incorporeal gray-shaped animating \nforce within. The gray shell’s size is reduced to Small, \nit loses its vulnerability to acid and the ability to \nuse its gear, gains the incorporeal subtype, and gains a \nsupernatural fly speed of 30 with perfect maneuverability."
+      },
+      {
+        "name": "Partial Phasing (Su)",
+        "text": "The animating force within a gray \nshell can pull its body out of phase temporarily. A gray \nshell can pass through walls or material objects (but \nnot corporeal creatures) as long \nas it begins and ends its \nturn outside of any wall \nor obstacle."
+      }
+    ],
+    "lore": "As part of their continued efforts to observe other species, \na symposium of gray mysteriarchs collaborated to create \na clone controlled by a more loyal force than is typical, a \ncreature they call a gray shell. A gray shell has an exterior \nmade of partially living organic material but is animated \nby an incorporeal gray-shaped being drawn from whatever \nworld or dimension grays call home. These gray shells \ncan be produced to look like nearly any humanoid form \nin the galaxy and, like the clones grays can engineer, are \nable to speak languages and exhibit cultural knowledge \nappropriate to whatever area they are meant to infiltrate. \nHowever, to keen onlookers, a gray shell’s skin is too \nsmooth, their eyes slightly larger than normal for the \nspecies they are imitating.\nGray shells are still mostly experimental and haven’t seen \nmuch use outside of carefully monitored testing grounds.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/gray-shell-6.webp"
+  },
+  {
+    "name": "Guardian Rhino",
+    "family": "Guardian Rhino",
+    "cr": "14",
+    "xp": 38400,
+    "type": "Medium monstrous humanoid (shapechanger)",
+    "page": 58,
+    "source": "Threefold Conspiracy: Part 6",
+    "core": "LN Medium monstrous humanoid (shapechanger)\nInit +4; Senses blindsight (scent) 30 ft.; Perception +25\nDEFENSE HP 215\nEAC 27; KAC 28\nFort +12; Ref +14, Will +18\nDefensive Abilities magic warrior, regeneration 5 (fire and \nunholy); DR 10/–; Immune sleep, stunned; SR 25\nOFFENSE\nSpeed 30 ft.\nMelee unarmed strike +23 (6d6+20 B)\nMultiattack  4 unarmed strikes +18 (3d6+20 B)\nRanged magic ray +21 (5d4+14; see text)\nMystic Spells Known  (CL 14th)\n5th (3/day)—baleful polymorph (DC 24), crush skull (DC 24)\n4th (6/day)— cosmic eddy (DC 23), death ward, mystic \ncure, reincarnate\n3rd (at will)— bestow curse (DC 22), dispel magic\nOffensive Abilities  ferocious charge\nSTATISTICS\nStr +6; Dex +4; Con +3; Int +2; Wis +3; Cha +8\nSkills Athletics +25, Mysticism +30, Sense Motive +30, \nSurvival +25\nLanguages  Common; telepathy 30 ft.\nOther Abilities  change shape (rhino), park guardian\nECOLOGY\nEnvironment any ( Jatembe Park)\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Change Shape (Su)",
+        "text": "When in rhino form, Guardian Rhino’s size \nincreases to Large and his speed increases to 40 ft.; his \nunarmed strike damage changes to inflict bludgeoning \nand piercing damage and gains the critical effect \n2d6 bleed; he also gains the trample ability \n(4d6+22 B and P, DC 22)."
+      },
+      {
+        "name": "Magic Ray (Su)",
+        "text": "Guardian Rhino’s magic ray has a \nrange of 100 feet and a maximum of five range \nincrements, and does not provoke attacks of \nopportunity. Each time Guardian Rhino attacks \nwith his magic ray, he chooses whether the ray \ndeals acid, cold, electricity, fire, or sonic damage. \nWhen Guardian Rhino takes a full action to multiattack, \nhe can replace any number of his melee attacks with  \nmagic ray attacks that have an attack bonus of +16."
+      },
+      {
+        "name": "Magic Warrior (Ex)",
+        "text": "Guardian Rhino does not provoke attacks \nof opportunity when he casts spells."
+      },
+      {
+        "name": "Park Guardian (Sp)",
+        "text": "While within Jatembe Park, Guardian \nRhino can cast clairaudience/clairvoyance, commune with \nnature, and teleport as spell-like abilities at will (CL 14th). \nWhen he casts clairaudience/clairvoyance or teleport, the \nrange for these spells is anywhere within Jatembe Park."
+      }
+    ],
+    "lore": "Among the greatest of Absalom Station’s landmarks, Jatembe \nPark is known for its many oddities and is the subject of \ncountless ghost tales. Among these is the story of Guardian \nRhino, an ancient and immortal creature who is said to have \nlurked within the park since Absalom Station’s construction. \nLegend states that Guardian Rhino served Old-Mage Jatembe \non lost Golarion during the Age of Legends; he appears as a \npowerfully built man with dark umber skin, archaic clothing, \nand a ritual mask built from wood and bone to resemble a \nrhinoceros. Guardian Rhino is said to stalk the park at night, \npunishing the wicked. When trespassers defile the park or \nthreaten those who belong there, he punishes them with a \npowerful curse that transforms them into trees.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/guardian-rhino-6.webp"
+  },
+  {
+    "name": "Hungerer From The Dark",
+    "family": "Hungerer From The Dark",
+    "cr": "13",
+    "xp": 25600,
+    "type": "Large aberration",
+    "page": 59,
+    "source": "Threefold Conspiracy: Part 6",
+    "core": "CE Large aberration\nInit +4; Senses blindsight (thought) 30 ft., darkvision 60 ft.; \nPerception +23\nAura frightful presence (30 ft., DC 19)\nDEFENSE HP 225 RP 5\nEAC 27; KAC 29\nFort +15; Ref +15; Will +14\nDefensive Abilities  void adaptation; DR 10/—\nOFFENSE\nSpeed 30 ft., fly 60 ft. (Ex, average)\nMelee claws +27 (3d8+21 S; critical severe \nwound [DC 21] plus consume flesh) or \nhorns +27 (3d12+21 P; critical bleed 2d8) or\njaws +27 (3d10+21 P; critical wound [DC 21] \nplus consume flesh)\nSpace 10 ft.; Reach 10 ft.\nOffensive Abilities  predatory instincts\nSTATISTICS\nStr +8; Dex +4; Con +6; Int +0; Wis +2; Cha +3\nSkills Acrobatics +28, Athletics +23, Intimidate +23, \nStealth +23\nLanguages  Aklo\nOther Abilities  spaceflight (Acrobatics)\nECOLOGY\nEnvironment vacuum\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Consume Flesh (Ex)",
+        "text": "When a creature attempts a saving \nthrow against a hungerer from the dark’s wound or \nsevere wound critical effect and fails, the hungerer \nin the dark can spend 1 Resolve Point as a reaction to \nconsume the wounded body part. Upon doing so, the \nhungerer in the dark heals 9d8+6 points of damage. \nIf this healing exceeds the total amount of Hit Point \ndamage that the hungerer from the dark has taken, \nit also gains the benefits of a haste spell (CL 13th)."
+      },
+      {
+        "name": "Frightful Presence (Ex)",
+        "text": "When a creature fails a \nsaving throw against the hungerer from the \ndark’s frightful presence, the hungerer can spend \n1 Resolve Point as a reaction. If it does, the creature is \nalso paralyzed for 1 round."
+      },
+      {
+        "name": "Predatory Instincts (Ex)",
+        "text": "As a swift action, a hungerer from \nthe dark can designate any one humanoid or monstrous \nhumanoid as its prey. Against its prey, a hungerer from \nthe dark can multiattack, making a claws, horns, and jaws \nattack, each at a –6 penalty. If the hungerer rolls a natural \n19 on any of these attacks and hits, it applies its critical \nhit effect to the target, but does not roll damage twice \nand add the results together, nor does it double the static \ndamage bonus, as it would on a critical hit. A hungerer \nin the dark can only designate one target as its prey at \na time."
+      }
+    ],
+    "lore": "At home in the depths of space where starlight is but a memory, \ncreatures known as hungerers from the dark soar from world \nto world on bat-like wings, driven by their insatiable appetites \nfor humanoid flesh. While intelligent, these creatures are so \nspurred by their incessant cravings that they care little for \ntactics or subtlety, preferring violent ambushes that quickly \noverwhelm their prey.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/hungerer-from-the-dark-6.webp"
+  },
+  {
+    "name": "Memory Muck",
+    "family": "Memory Muck",
+    "cr": "9",
+    "xp": 6400,
+    "type": "Tiny ooze",
+    "page": 60,
+    "source": "Threefold Conspiracy: Part 6",
+    "core": "CN Tiny ooze\nInit +6; Senses blindsight (emotion) 60 ft., sightless; \nPerception +17\nDEFENSE HP 165\nEAC 19; KAC 21\nFort +13; Ref +9; Will +8\nImmunities ooze immunities\nWeaknesses  vulnerable to modify memory\nOFFENSE\nSpeed 20 ft., climb 20 ft.\nSpace 2-1/2 ft.; Reach 0 ft.\nMelee slam +21 (2d6+12 A plus memory residue [DC 16])\nSTATISTICS\nStr +3; Dex +6; Con +4; Int —; Wis +0; Cha +1\nOther Abilities compression, mindless,  recall\nECOLOGY\nEnvironment any\nOrganization solitary or story (2–5)",
+    "abilities": [
+      {
+        "name": "Memory Residue (Su)",
+        "text": "A memory muck’s strikes are \ncharged with hundreds of memory fragments from \ndozens of minds. A creature struck by a memory muck’s \nslam attack must succeed at a DC 16 Will saving throw \nor be overwhelmed by these sensations, becoming \nconfused for 1 round. During this time, attacks from \nthe memory muck that imparted this confusion don’t \ncause the confused target to automatically attack the \nmemory muck. This is a mind-affecting effect."
+      },
+      {
+        "name": "Recall (Su)",
+        "text": "As a move action, a memory muck can \nmomentarily slip through the Astral Plane to \nmaterialize in a creature’s space. The target must have \nan Intelligence score and be within the range of the \nmemory muck’s blindsight. As a reaction, the target \ncan attempt a DC 28 Bluff check to imagine false \nmemories, redirecting the memory muck to a random \nempty adjacent square; use the rules for missing with \na thrown weapon ( Starfinder Core Rulebook  245) \nto determine this square. This is a mind-affecting \nteleportation effect."
+      },
+      {
+        "name": "Vulnerable to Modify Memory (Su)",
+        "text": "A memory muck can be \ntargeted by modify memory  despite being mindless. If a \nmemory muck fails its saving throw against this spell, it \nis instantly destroyed."
+      }
+    ],
+    "lore": "When a creature’s memories are removed or altered, a faint \npsychic residue forms on the Astral Plane. Normally, such \nsmall deposits are of little note, eventually dissipating \nharmlessly. However, in places where minds are violated \nregularly (such as in the operating theaters of gray \nfacilities), this residue can build up and push its way onto \nthe Material Plane to form colorful, unthinking oozes known \nas memory mucks.\nThese tiny creatures often have an instinctive fear of \nthe beings whose memory-modifying magic or technology \ncreated them. Thanks to their size and composition, they \ncan easily hide in the shadows and even slip through small \ncracks in the walls to move between chambers like vermin. \nGrays, for example, take little notice of memory mucks, only \nexterminating those oozes that become a large nuisance or \ndamage abductees. \nOccasionally, a gray scientist will capture a handful of \nmemory mucks to study their formation and their connection \nto the Astral Plane, attempting to separate out a specific \ncreature’s memories with complex centrifuge-like machines. \nInvariably, this leads to the memory mucks’ destruction, \nleaving behind only a faint shimmering film of concentrated \npsychic energy that the grays have yet to find a use for, \nthough some believe it could be weaponized.\nThe clergy of certain deities (such as Eloritu, Talavet, and \nYaraesa) pay more attention to memory mucks, sometimes \ndeliberately seeking out what others would consider living \nwaste. They too believe that if these oozes are properly \nexamined, important historical facts can be gleaned from \ntheir makeup. Some fringe archaeologists even go so far as \nto use memory-altering magic on themselves while camped \nout at sites they are studying in the hopes of creating \nmemory mucks that are infused with the thoughts of the \narea’s previous inhabitants. These scholars believe they \ncan unlock important mysteries of the past in this way, but \nmany end up damaging their minds instead and ending up \nin sanatoriums. \nCertain mystics have theorized the existence of \na star-sized memory muck somewhere in the \nuniverse that holds those memories lost due \nto the Gap, and have spent their lives chasing \nrumors of this titanic ooze. Others scoff at  \nsuch obviously doomed endeavors, as most \ncalculations suggest the muck’s mass would cause \nit to collapse into a black hole.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/memory-muck-6.webp"
+  },
+  {
+    "name": "Spookfish Swarm",
+    "family": "Spookfish Swarm",
+    "cr": "16",
+    "xp": 76800,
+    "type": "Tiny undead (incorporeal, swarm)",
+    "page": 61,
+    "source": "Threefold Conspiracy: Part 6",
+    "core": "NE Tiny undead (incorporeal, swarm)\nInit +10; Senses blindsense (scent) 60 ft., darkvision 60 ft.; \nPerception +28\nDEFENSE HP 275\nEAC 30; KAC 32\nFort +18; Ref +18; Will +16\nDefensive Abilities  incorporeal, swarm defenses; \nImmunities undead immunities\nOFFENSE\nSpeed fly 40 ft. (Su, average)\nMelee swarm attack (3d10+15 C)\nSpace 20 ft.; Reach 0 ft.\nOffensive Abilities distraction (DC 22), whelming curse (DC 22)\nSTATISTICS\nStr –1; Dex +10; Con —; Int –4; Wis +7; Cha –2\nSkills Acrobatics +28, Stealth +28, Survival +28\nOther Abilities  unliving\nECOLOGY\nEnvironment warm land (Akiton)\nOrganization solitary or school (2–4)",
+    "abilities": [
+      {
+        "name": "Whelming Curse (Su)",
+        "text": "As a standard action, the spookfish \nswarm lashes out into a disorienting frenzy of flashing \nfins and ghostly currents around a creature within its \nspace. That creature must succeed at a DC 22 Will save \nor be afflicted by the curse of the depths (see below). A \ncreature that has a swim speed or that doesn’t need to \nbreathe gains a +2 circumstance bonus on this save."
+      },
+      {
+        "name": "Curse Of The Depths",
+        "text": "Type curse; Save Will DC 22\nEffect The victim feels as though they are standing in \nchest-high water, no matter their current environment. \nThe victim counts all terrain as difficult terrain and \nmust spend 20 feet of movement to move 5 feet (and \nthe victim can’t attempt to swim through this illusory \nwater). When the victim rolls a natural 1 on an attack \nroll, they feel as though they have been fully submerged \nin water and must hold their breath or begin drowning \n(regardless of the availability of breathable air or any \nequipment that would normally allow them to breathe \nunderwater); creatures that don’t need to breathe are \nimmune to this effect. At the start of each subsequent \nround, the victim can attempt a Will saving throw to end \nthe drowning effect of this curse. \nCure The victim must spend 1 week fully submerged \nunderwater; they can use equipment to breathe, but \nspending time in a submersible vehicle or domed \nunderwater facility or settlement does not meet \nthis requirement."
+      }
+    ],
+    "lore": "Explorers and wanderers sometimes return from their \nventures in the galaxy’s wild and lonely places with chilling \nghost stories or wondrous “big fish” tales. Prospectors \nand outlaws brave enough to travel the ancient seabed \nof Akiton’s arid Irkonian Sea sometimes come back with a \nbit of both. They speak of dreamlike beings that haunt the \nbarren gorges and desert flats, apparitions from the bottom \nof a prehistoric ocean who drift and swim through the air. \nThe most terrifying of these marine phantasms is known \nsimply as the spookfish; though individually tiny, they rise \nfrom the sand in bloodthirsty swarms of flashing scales \nand serrated teeth. Each spectral fish is dotted with false \neyespots along its flanks; this defensive camouflage has \nproven utterly disorienting to those hapless souls caught in \na spookfish swarm.\nAkitonian archaeologists have unearthed fossils of \ncreatures with a physiology that matches the spookfish, and \nsome speculate that the impact of a meteor evaporated the \nIrkonian Sea and obliterated the entire species in one fateful \ninstant. Some victims relate a strange curse inflicted by these \nswarming aquatic ghosts. Innocent travelers report feeling \nslowly engulfed by steadily rising (though unseen) water—as \nthough an entire spectral ocean was rising up in retribution.",
+    "artwork": "data/starfinder-art/threefold-conspiracy/spookfish-swarm-6.webp"
+  }
+]

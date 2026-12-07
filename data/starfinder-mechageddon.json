@@ -1,0 +1,151 @@
+[
+  {
+    "name": "Drakogor",
+    "family": "Drakogor",
+    "cr": "7",
+    "xp": 3200,
+    "type": "Gargantuan magical beast (colossus)",
+    "page": 158,
+    "source": "Mechageddon!: Enemies of Valor",
+    "core": "CE Gargantuan magical beast (colossus)\nInit +2; Senses darkvision 60 ft., low-light vision, sense the \nmasses; Perception +14\nAura frightful presence (120 ft., DC 14, shaken 2d4 rounds)\nDEFENSE HP 105\nEAC 19; KAC 21\nFort +11; Ref +11; Will +6 \nResistances  electricity 10, fire 10\nOFFENSE\nSpeed 80 ft.\nMelee bite +18 (2d6+12 P; critical burn 1d10) or \nclaw +18 (2d6+12 S; critical bleed 1d6) or \ntail slap +18 (2d6+12 B; critical knockdown)\nRanged particle laser blast +15 (2d6 F plus low \nradiation; critical burn 2d6; range 60 ft.)\nSpace 20 ft.; Reach 20 ft.\nOffensive Abilities  breath weapon (60-ft. cone, 8d6 \nE&F, Reflex DC 14 half, usable every 1d4 rounds), \nliving battery, roar (DC 14)\nSTATISTICS\nStr +5; Dex +2; Con +4; Int +0; Wis +0; Cha +0\nSkills Acrobatics +14, Athletics +19, Intimidate +14\nLanguages  Ancient Daimalkan \nOther Abilities demolish structures\nECOLOGY \nEnvironment any (Daimalko)\nOrganization solitary, pair",
+    "abilities": [
+      {
+        "name": "Living Battery (Ex)",
+        "text": "Drakogors recharge their breath \nweapons by consuming energy attacks. When a \ndrakogor takes at least 10 damage from any weapon \nthat targets its EAC, as a standard action on their next \nturn they redirect the energy into a breath weapon \ndealing the same type of damage as the attack."
+      },
+      {
+        "name": "Roar (Su)",
+        "text": "A drakogor’s roar creates unsettling \nvibrations. A drakogor roars as a standard action. \nCreatures within 300 feet must succeed at a \nDC 14 Fortitude save or become sickened for \n1d6 rounds. Creatures who are shaken from a \ndrakogor’s frightful presence are panicked for 1 \nround (no save). Once a creature has been exposed \nto a drakogor’s roar, it cannot be affected by any \ndrakogor’s roar for 24 hours. This is an emotion, \nfear, mind-affecting, and sense-dependent effect. \nOther drakogors are immune."
+      }
+    ],
+    "lore": "Drakogor sightings on Daimalko have increased in recent years, \nthough they were once believed to be a rare type of colossi. \nDrakogors have radioactive breath and grow spiked dorsal \nridges stretching from their necks to their twin tails, forming \nvestigial wings. The average drakogor stretches nearly 60 \nfeet from nose to tail and weighs more than a hundred tons, \nand is the median size among Daimalko’s colossi. Offworlders \nsometimes mistake them for dragons. Curiously, laboratory \ntests of drakogor tissue samples uncovered some draconic \ngenetic markers.\nDrakogors are powervores, feeding on radiation from \nDaimalko’s sun or ruined technomagical reactors left behind \nby the dead Ykarthan civilization. When gorged on energy, \ndrakogors are even more formidable.",
+    "artwork": "data/starfinder-art/mechageddon/drakogor.webp"
+  },
+  {
+    "name": "Gorged Drakogor",
+    "family": "Gorged Drakogor",
+    "cr": "22",
+    "xp": 614400,
+    "type": "Gargantuan magical beast (colossus)",
+    "page": 159,
+    "source": "Mechageddon!: Enemies of Valor",
+    "core": "CE Gargantuan magical beast (colossus)\nInit +7; Senses darkvision 60 ft., low-light \nvision, sense the masses; Perception +37\nAura frightful presence (120 ft., DC 26, \nshaken 2d4 rounds)\nDEFENSE HP 550\nEAC 38; KAC 40\nFort +24; Ref +24; Will +18\nImmunities fire, electricity\nOFFENSE\nSpeed 100 ft., fly 100 ft.\nMelee bite +37 (20d6+35 P; critical burn \n4d10) or \nclaw +37 (21d6+35 S; critical bleed 6d6) or\ntail slap +37 (21d6+35 B; critical knockdown)\nMultiattack  bite +34 (8d8+35 P), 2 claws +34 \n(8d8+35 S), tail slap +34 (8d8+35 B)\nRanged particle laser blast +34 (12d8+22 F plus \nsevere radiation; critical burn 6d6; range 120 ft.)\nSpace 20 ft.; Reach 20 ft.\nOffensive Abilities breath weapon (60-ft. cone, 23d6 \nE&F plus severe radiation, Reflex DC 26 half, usable \nevery 1d4 rounds), living battery, roar (DC 26)\nSTATISTICS\nStr +13; Dex +7; Con +10; Int +1; Wis +4; Cha +2\nSkills Acrobatics +37, Athletics +42, Intimidate +37\nLanguages  Ancient Daimalkan \nOther Abilities demolish structures",
+    "abilities": [],
+    "lore": "Drakogor sightings on Daimalko have increased in recent years, \nthough they were once believed to be a rare type of colossi. \nDrakogors have radioactive breath and grow spiked dorsal \nridges stretching from their necks to their twin tails, forming \nvestigial wings. The average drakogor stretches nearly 60 \nfeet from nose to tail and weighs more than a hundred tons, \nand is the median size among Daimalko’s colossi. Offworlders \nsometimes mistake them for dragons. Curiously, laboratory \ntests of drakogor tissue samples uncovered some draconic \ngenetic markers.\nDrakogors are powervores, feeding on radiation from \nDaimalko’s sun or ruined technomagical reactors left behind \nby the dead Ykarthan civilization. When gorged on energy, \ndrakogors are even more formidable.",
+    "artwork": "data/starfinder-art/mechageddon/drakogor.webp"
+  },
+  {
+    "name": "Kaarkog",
+    "family": "Kaarkog",
+    "cr": "4",
+    "xp": 1200,
+    "type": "Gargantuan magical beast (colossus)",
+    "page": 160,
+    "source": "Mechageddon!: Enemies of Valor",
+    "core": "NE Gargantuan magical beast (colossus)\nInit +1; Senses darkvision 60 ft., low-light vision, sense the \nmasses; Perception +10\nDEFENSE HP 50\nEAC 16; KAC 18\nFort +8; Ref +8; Will +3 \nDefensive Abilities  ferocity, spiked hide (2d6+9 P, DC 13); \nResistances cold 5, fire 5, sonic 5\nOFFENSE\nSpeed 30 ft., climb 30 ft.\nMelee gore +13 (1d6+9 P; critical knockdown) or \nslam +13 (1d6+9 B plus grab)\nSpace 20 ft.; Reach 20 ft. \nOffensive Abilities ferocious chargeAA2, spiked hide (2d6+9)\nSTATISTICS\nStr +5; Dex +1; Con +3; Int +0; Wis +0; Cha +0\nSkills Acrobatics +10, Athletics +15, Survival +10\nLanguages  Ancient Daimalkan\nOther Abilities demolish structures\nECOLOGY\nEnvironment any (Daimalko)\nOrganization solitary, pack (3–8)",
+    "abilities": [
+      {
+        "name": "Spiked Hide (Ex)",
+        "text": "A creature or mech dealing melee damage \nto a kaarkog must succeed at a DC 13 Reflex save or \ntake 1d6 piercing damage from the rocky protrusions in \nthe kaarkog’s hide. A creature or mech that begins its \nturn grappled by a kaarkog automatically takes 2d6+9 \npiercing damage."
+      }
+    ],
+    "lore": "Kaarkogs stand nearly 30 feet in height and weigh more \nthan 12 tons. They prefer mountainous terrain and easily \nclimb buildings and bridges inside settlements. Horns \ngrow from kaarkogs’ heads, and their tough hides form \nspikes and bumps that blend well into rocky terrain. \nKaarkogs travel in packs, wrestling and locking horns \nwith one another for dominance. \nKaarkog tissue samples suggest that they’re genetically \ncloser in relation to Daimalko’s mammals than any other \ncolossi type, a fact that sent Daimalko’s scientific community \ninto a frenzy of debate and competing research.\nSilverback kaarkogs roam high in the Shulith Mountains \nand petrified forests on Mount Zemistar’s lower slopes. Elders \nare larger, with silver ridges on their fur and spikes.",
+    "artwork": "data/starfinder-art/mechageddon/kaarkog.webp"
+  },
+  {
+    "name": "Silverback Kaarkog",
+    "family": "Silverback Kaarkog",
+    "cr": "20",
+    "xp": 307200,
+    "type": "Colossal magical beast (colossus)",
+    "page": 160,
+    "source": "Mechageddon!: Enemies of Valor",
+    "core": "NE Colossal magical beast (colossus)\nInit +6; Senses darkvision 60 ft., low-light vision, sense the \nmasses; Perception +39\nDEFENSE HP 465\nEAC 35; KAC 37\nFort +23; Ref +23; Will +17 \nDefensive Abilities  ferocity, spiked hide (8d6 P, DC 25); \nResistances  cold 30, fire 30, sonic 30\nOFFENSE\nSpeed 100 ft., climb 100 ft.\nMelee bite +35 (11d10+32 P) or\ngore +35 (11d10+32 P; critical \nknockdown) or \nslam +35 (11d10+32 B plus grab)\nMultiattack  bite +32 (8d6+32 P), 2 gores \n(8d6+32 P; critical knockdown), slam +32 \n(8d6+32 B plus grab)\nSpace 60 ft.; Reach 60 ft. \nOffensive Abilities  ferocious charge AA2 , primal \ndrums (DC 25), spiked hide (8d6+32 P), \ntrample (11d10+32 B, DC 25)\nSTATISTICS\nStr +12; Dex +6; Con +9; Int +3; Wis +5; Cha +4\nSkills Acrobatics +34, Athletics +39, Survival +34\nLanguages  Ancient Daimalkan\nOther Abilities demolish structures\nECOLOGY\nEnvironment any (Daimalko)\nOrganization solitary, pack (3–8)",
+    "abilities": [
+      {
+        "name": "Primal Drums (Su)",
+        "text": "As a standard action, a silverback \nkaarkog rears up on their hind legs and beats \ntheir chest, letting out a howl that shows off their \nimpressive fangs. Creatures within 100 feet who can \nsee or hear them must succeed at a DC 25 Will save \nor be shaken for 1d6 rounds. A creature cannot be \naffected by the same kaarkog’s primal drums for 24  hours. This is an emotion, fear, mind-affecting, \nand sense-dependent effect."
+      }
+    ],
+    "lore": "Kaarkogs stand nearly 30 feet in height and weigh more \nthan 12 tons. They prefer mountainous terrain and easily \nclimb buildings and bridges inside settlements. Horns \ngrow from kaarkogs’ heads, and their tough hides form \nspikes and bumps that blend well into rocky terrain. \nKaarkogs travel in packs, wrestling and locking horns \nwith one another for dominance. \nKaarkog tissue samples suggest that they’re genetically \ncloser in relation to Daimalko’s mammals than any other \ncolossi type, a fact that sent Daimalko’s scientific community \ninto a frenzy of debate and competing research.\nSilverback kaarkogs roam high in the Shulith Mountains \nand petrified forests on Mount Zemistar’s lower slopes. Elders \nare larger, with silver ridges on their fur and spikes.",
+    "artwork": "data/starfinder-art/mechageddon/kaarkog.webp"
+  },
+  {
+    "name": "Kasikarol",
+    "family": "Kasikarol",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Colossal magical beast (colossus)",
+    "page": 161,
+    "source": "Mechageddon!: Enemies of Valor",
+    "core": "NE Colossal magical beast (colossus)\nInit +0; Senses darkvision 60 ft., low-\nlight vision, sense the masses; \nPerception +16\nDEFENSE HP 150 \nEAC 20; KAC 22 \nFort +12; Ref +12; Will +7 \nOFFENSE\nSpeed 75 ft.\nMelee bite +20 (3d4+12 A & P; \ncritical wound) or \nclaw +20 (3d4+12 S) or \nslam +20 (3d4+12 B)\nMultiattack bite +14 (3d4+12 P), 2 \nclaws +14 (3d4+12 S)\nSpace 30 ft.; Reach 30 ft.\nOffensive Abilities  paralyzing gaze \n(60 ft., DC 16), rake\nSTATISTICS\nStr +4; Dex +0; Con +6; Int +2; Wis +0; \nCha +0 \nSkills Intimidate +21, Sense Motive +16, \nSurvival +16, Stealth +21\nLanguages  Ancient Daimalkan \nOther Abilities demolish structures, \nunrelenting gaze\nECOLOGY \nEnvironment any (Daimalko)\nOrganization solitary Kasikarol",
+    "abilities": [
+      {
+        "name": "Rake (Ex)",
+        "text": "As a standard action, a kasikarol makes \na single melee attack against a foe within reach. \nIf it hits, it deals damage normally and they can \nmake an additional melee attack using their full \nbonus against a foe that is adjacent to the first \nand also within reach. A kasikarol can only make \none additional attack per round with this ability \nand takes a –2 penalty to their Armor Class until \ntheir next turn. Kasikarols can only rake when \nusing their claw attacks."
+      },
+      {
+        "name": "Unrelenting Gaze (Su)",
+        "text": "A kasikarol has a powerful field \nof vision and ignores all penalties from soft cover \nand partial cover. As a move action, a kasikarol \nfocuses their third eye, allowing them to see any \ninvisible or ethereal objects or beings within their \nrange of vision as if they were normally visible."
+      }
+    ],
+    "lore": "Kasikarols are winged colossi with scissorlike claws \nand burning ocher eyes. As kasikarols age, their claws \ncontinue growing unless they grate them against \nrocks or buildings. Kasikarols produce acidic spittle \nthat imbues their bites with special potency, and their \narresting gaze has trapped many unfortunate mech \noperators in their cockpit, frozen in terror until the \nmoment wicked claws slice through the chassis.\nKasikarols are largely considered the most \ndangerous of the lesser colossi, soaring above \nexpansive territories that change depending on \nweather patterns and food sources. Kasikarols are \nluckily one of the least aggressive types, preferring \nstealth hunting behaviors and avoidance of larger \nfoes, including huzkars in mechs.\nMore powerful kasikarols nest among sheer cliff  \nfaces and ruins overlooking the dead marshes near \nDaimalko’s equator. Typically, only fledglings \nappear in the wastes close to New Valor.",
+    "artwork": "data/starfinder-art/mechageddon/kasikarol.webp"
+  },
+  {
+    "name": "Gnarefuroid",
+    "family": "Gnarefuroid",
+    "cr": "10",
+    "xp": 9600,
+    "type": "Gargantuan aberration",
+    "page": 162,
+    "source": "Mechageddon!: Enemies of Valor",
+    "core": "N Gargantuan aberration\nInit +3; Senses darkvision 120 ft.; Perception +19\nAura alien presence (120 ft., DC 17, sickened 2d4 \nrounds)\nDEFENSE HP 165 \nEAC 23; KAC 25\nFort +12; Ref +9; Will +14\nOFFENSE\nSpeed 30 ft., burrow 10 ft., climb 30 ft.\nMelee slam +22 (2d10+18 A&B plus vile residue \n[DC 17]) \nRanged gunk spray +19 (2d10+10 A&P plus vile \nresidue) or\npustule +19 (explode [15 ft., 2d8 A plus vile \nresidue])\nSpace 20 ft.; Reach 30 ft.\nOffensive Abilities engulf (3d4+18 A & B plus \nvile residue, DC 17)\nSTATISTICS\nStr +8; Dex +3; Con +5; Int –2; Wis +3; Cha –2\nSkills Athletics +24, Stealth +19 (+24 when in junkyards or \nlandfills)\nLanguages  Aklo (can’t speak); limited telepathy 60 ft.\nOther Abilities compression\nECOLOGY \nEnvironment any urban\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Gunk Spray (Ex)",
+        "text": "As a ranged attack, a gnarefuroid \nshoots a glob of residue mixed with detritus from \ntheir shell with a 80-foot range increment."
+      },
+      {
+        "name": "Pustule (Ex)",
+        "text": "As a full action, a gnarefuroid detaches a \nvolatile pustule from their outer membrane and hurls \nit up to 120 feet, where it detonates like a grenade."
+      },
+      {
+        "name": "Vile Residue (Ex)",
+        "text": "A gnarefuroid’s outer membrane \nexudes a caustic, sticky residue that binds their \nexternal shell and pre-digests their food. All the \ngnarefuroid’s melee and ranged attacks have \nthe entangle weapon special property, requiring \na DC 23 Acrobatics check or a DC 28 Strength \ncheck to escape. Any creature entangled by the \nresidue takes 2d4 acid damage per round, and \nis exposed to filth fever ( Core Rulebook  418, DC \n17). The protection provided by a mech prevents \nexposure, but any mech entangled by the residue \nmust spend 1 additional PP to use any special \nability. The residue dissolves after 2d4 rounds."
+      }
+    ],
+    "lore": "Considered to be the highest forms of junkyard life, \ngnarefuroids resemble gigantic inverted sea stars encased in \nshells of mismatched debris. The asymmetrical topography of \ntheir scrap shells provides gaps for their hundreds of sensory \ntentacles to poke out, each one lined with specialized organs \nfor seeing, smelling, tasting, hearing, or manipulating objects. \nA gnarefuroid moves via a system of hydraulics, powered by \ntheir own mucus residue mixed with a sludge of chemicals \nand waste accumulated from the surrounding environment. \nGnarefuroids might be mistaken for a roiling garbage landslide \nas they slither around their territory.\nGnarefuroids are solitary creatures that reproduce by coating \nobjects with a specialized residue that must be transported to \nanother location occupied by a different gnarefuroid, who can \nthen provide essential chemicals to spawn new young.\nThe creatures thrive on dissolved synthetics and chemical \nrunoff, sampling nutrients with highly sensitive taste sensors. \nSulfur compounds and scavenger slime resin are among their \nfavorite meals. Gnarefuroids collect mechanical scrap and \nother objects to add to their protective shells.\nGnarefuroids are naturally reclusive and only attack when \nthreatened, but their unpalatable habitat and odd appearance \ncause other species to fear them. Unusually aggressive \ngnarefuroids influenced by the extraplanar taint on Daimalko \noften attack salvagers combing the dumps found around \nsettlement outskirts.\nOccasionally, gnarefuroids communicate with trespassers \nrather than hiding or attacking. Particularly strong chemical \nsmells or interesting mechanical devices sometimes pique \ntheir interests, prompting a brief telepathic dialogue. \nConversations with gnarefuroids are always bizarre and \nrarely productive."
+  },
+  {
+    "name": "Rift Stinger",
+    "family": "Rift Stinger",
+    "cr": "—",
+    "xp": null,
+    "type": "Colossal construct (technological) — Tier 19",
+    "tier": "19",
+    "page": 164,
+    "source": "Mechageddon!: Enemies of Valor",
+    "core": "N Colossal construct (technological)\nInit +4; Senses blindsense (vibration) 30 ft., darkvision 120 \nft., low-light vision; Perception +28\nDEFENSE HP 340; SP 68\nEAC 33; KAC 35\nFort +20; Ref +20; Will +16\nHardness 9; Immunities construct immunities\nOFFENSE\nSpeed 40 ft.\nMelee buzzblade +32 (upper limb—11d8+21 S; critical bleed \n5d4) or \nstinger tail +32 (lower limb—11d6+21 P)\nRanged +29 acid dart rifle (frame—11d8+16 A; critical corrode \n5d4) or \nmissile battery +29 (frame—11d6+16 F&P)\nSpace 30 ft.; Reach 30 ft. \nOffensive Abilities cleave TR (2 PP), energized retort  TR (2 PP), \ninject acid (2 PP),  jam weapon TR (3 PP), kill engine TR \n(4 PP), sabotage power  TR (2 PP, DC 24), self-destruct \n(3+ PP), volley TR\nSTATISTICS\nStr +11; Dex +6; Con —; Int —; Wis +2; Cha +9\nSkills Acrobatics +28, Athletics +33, Intimidate +28\nOther Abilities ammo reserve  TR, operator (1), phase \n(2+ PP; Tech Revolution 108), Power Points (3 \ntotal; regains 2/turn, max 8), unliving, summon \nadditional operator (1 PP)",
+    "abilities": [
+      {
+        "name": "Inject Acid (2 PP)",
+        "text": "As a reaction, the stinger tail \nreleases acidic mist. If the target is a mech, the \nacid harms only the operators. The mist deals \n11d6 acid damage (DC 24 Reflex for half). \nOn a failure the target takes a –2 penalty to \nsight-based Perception checks for one round."
+      },
+      {
+        "name": "Operator",
+        "text": "The demon operator has one \nmove action, one reaction, and one \nstandard action each turn. It cannot \nuse more than two actions to move \neach turn, and it cannot use the same \nweapon or special ability more than \nonce per round unless otherwise \nnoted. If the main operator succeeds \nat the Summon Additional Operator \nability, then the mech has one \nmove action, one reaction, and two \nstandard actions each turn."
+      },
+      {
+        "name": "Self-destruct",
+        "text": "As a standard action, the \nmech can spend all its PP (minimum 3) \nto self-destruct, dealing 11d12 piercing \ndamage to itself and all targets within \na 60-foot radius (DC 24 Reflex save \nfor half). The self-destructing mech \nautomatically fails its own Reflex save."
+      },
+      {
+        "name": "Summon Additional Operator (1 PP)",
+        "text": "As a reaction, the \nmech attempts a DC 24 Will save to summon another \noperator. Maintaining the summon costs 1 PP and \nrequires a Will save each round (no action)."
+      }
+    ],
+    "lore": "First manufactured by Ersatz Movement under the \nsupervision of Terra Lynx, the rift stinger model is designed \nfor demonic possession. Originally conceived with Shivaska’s \nblessing, it’s only a matter of time until mortal manufacturers \nbegin utilizing this tech after its appearance on Daimalko.",
+    "artwork": "data/starfinder-art/mechageddon/rift-stinger.webp"
+  }
+]

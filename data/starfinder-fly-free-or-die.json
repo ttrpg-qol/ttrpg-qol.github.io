@@ -1,0 +1,864 @@
+[
+  {
+    "name": "Anacite Dustar",
+    "family": "Anacite Dustar",
+    "cr": "1",
+    "xp": 400,
+    "type": "Small construct (technological)",
+    "page": 57,
+    "source": "Fly Free or Die: We're No Heroes",
+    "core": "N Small construct (technological)\nInit +3; Senses darkvision 60 ft., low-light vision; Perception +10\nDEFENSE HP 17\nEAC 11; KAC 12\nFort +0; Ref +0; Will +2\nDefensive Abilities concealed weaponry;  Immunities\nconstruct immunities\nWeaknesses  light dependency\nOFFENSE\nSpeed 40 ft., climb 40 ft.\nMelee serrated edge +4 (1d4+1 S)\nRanged polishing laser +7 (1d4+1 F; burn 1d4)\nOffensive Abilities  innocuous trick\nSTATISTICS\nStr +0; Dex +4; Con —; Int +2; Wis +0; Cha +1\nSkills Acrobatics +5, Athletics +5 (+13 when climbing), Bluff \n+10, Disguise +10, Stealth +10\nLanguages  Common (can’t speak); shortwave 100 ft.\nOther Abilities  unliving\nECOLOGY\nEnvironment any (Aballon)\nOrganization solitary or flock (2–12)",
+    "abilities": [
+      {
+        "name": "Concealed Weaponry (Ex)",
+        "text": "An anacite dustar can project a \nwhirling and serrated edge around their circular frame \nand conceal their polishing laser within their carapace. \nWhen not in use, these weapons are hidden from sight. \nA creature unaware of the dustar’s concealed weaponry \nmust succeed at a DC 16 Perception check to notice them. \nThe anacite can deploy or retract one of these weapons as \na swift action or as part of making an attack or full attack \nwith it. The anacite can’t be disarmed of such a weapon, \nbut while deployed, the retractable weapon can be \nsundered as an item with a CR equal to the dustar’s CR."
+      },
+      {
+        "name": "Innocuous Trick (Ex)",
+        "text": "An anacite dustar looks like a simple \nhousecleaning tool, but is actually programmed to ambush \nintruders. As a full action, an anacite dustar can move up \nto their speed and then make an attack with one of \ntheir concealed weapons. After their movement, \nthe dustar can attempt a Bluff check opposed \nby their target’s Perception check; if the \ndustar is successful, their target is flat-footed \nagainst the attack and takes 1d4 \nadditional damage on a hit."
+      },
+      {
+        "name": "Light Dependency (Ex)",
+        "text": "An \nanacite dustar can acquire \npower from dim or brighter \nlight, and can store power generated in \nthis way. The dustar can operate in darkness \nfor 2 hours. After this time, the dustar gains the \nsickened condition until they return to an area of dim or \nbrighter light."
+      },
+      {
+        "name": "Polishing Laser (Ex)",
+        "text": "The anacite dustar’s pop-up laser is \nostensibly used to polish metals as the dustar goes about \ntheir rounds, but can be lethal. The polishing laser has a \nrange increment of 30 feet."
+      },
+      {
+        "name": "Shortwave (Ex)",
+        "text": "An anacite can communicate wirelessly. \nThis ability acts as telepathy, but only with other \ncreatures with the shortwave ability or constructs with \nthe technological subtype."
+      }
+    ],
+    "lore": "Anacites are truthful and peaceful by nature, but are \nsurprisingly capable of deception or violence when necessary, \nespecially when confronted by organic intruders from beyond \nAballon. To safeguard their businesses, factories, homes, and \npublic buildings, anacites developed the dustar.\nThese small constructs have domed shells and glide \nsilently across the floor on dozens of tiny legs concealed \nbeneath their carapace. Every day, they go about their work: \nsweeping floors and walls, sucking up dirt with tiny vacuums \nmounted on their underside, and disintegrating this debris in \na specialized internal chamber. They even polish glass, metal, \nand other materials with a simple pop-up laser—but every \nanacite dustar is also a hidden spy and potential assassin. \nTypically communicating with higher-ranking anacites, \nsuch as monitors (page 58) or ambassadors ( Starfinder \nAlien Archive 2  10), the dustar keeps an eye on non-anacite \nvisitors while pretending to be a simple cleaning robot. \nWhen intruders threaten to trespass into sensitive areas, the \ndustar doesn’t issue a warning, which would blow their cover. \nInstead, they inform other anacites of the danger, coordinate \nwith other dustars within communication range, and lay a trap \nto exterminate the threat."
+  },
+  {
+    "name": "Anacite Monitor",
+    "family": "Anacite Monitor",
+    "cr": "3",
+    "xp": 800,
+    "type": "Large construct (technological)",
+    "page": 58,
+    "source": "Fly Free or Die: We're No Heroes",
+    "core": "N Large construct (technological)\nInit +2; Senses darkvision 60 ft., low-light vision; \nPerception +13\nDEFENSE HP 40\nEAC 14; KAC 16\nFort +3; Ref +3; Will +0\nImmunities construct immunities\nWeaknesses  light dependency\nOFFENSE\nSpeed 40 ft, fly 60 ft. (Ex, perfect)\nMelee arm slash +9 (1d6+8 S)\nRanged electric ray +12 (1d4+3 E; critical arc 1d6)\nMultiattack  4 electric rays +6 (1d4+3 E; critical arc 1d6)\nSpace 10 ft.; Reach 10 ft.\nSTATISTICS\nStr +5; Dex +2; Con —; Int +1; Wis +1; Cha +0\nSkills Acrobatics +8 (+16 to fly), Intimidate +8, Stealth +13\nLanguages  Common; shortwave 120 ft.\nOther Abilities  chameleon circuit, unliving\nECOLOGY\nEnvironment any (Aballon)\nOrganization solitary, pair, or squadron (3–6)",
+    "abilities": [
+      {
+        "name": "Chameleon Circuit (Ex)",
+        "text": "An anacite monitor can fade into \nthe background by assuming the colors around them. \nWhen an anacite monitor remains stationary for 1 round, \nthey gain a +10 circumstance bonus to Stealth checks. If \nthey take any action, they lose this bonus until they once \nagain spend 1 round remaining stationary."
+      },
+      {
+        "name": "Electric Ray (Ex)",
+        "text": "An anacite monitor can fire electric rays \nfrom the pods on the side of their head. These rays have \na range increment of 60 feet."
+      },
+      {
+        "name": "Light Dependency (Ex)",
+        "text": "An anacite monitor can acquire \npower from dim or brighter light, and can store power \ngenerated in this way. The monitor can operate in \ndarkness for 2 hours. After this time, the monitor gains \nthe sickened condition until they return to an area of dim \nor brighter light."
+      },
+      {
+        "name": "Shortwave (Ex)",
+        "text": "An anacite can communicate wirelessly. \nThis acts as telepathy, but only with other creatures \nwith the shortwave ability or constructs with the \ntechnological subtype."
+      }
+    ],
+    "lore": "Monitors are one of the many specialized forms of intelligent \nanacites. They provide unobtrusive security wherever \nanacites anticipate physical violence but also desire to \navoid an overt display of force. It is not unusual for anacite \nambassadors (Starfinder Alien Archive 2 10) to be assigned \na pair of monitors as guards, for example, and anacite \nfacilities with a large number of non-anacite visitors or \nemployees—such as the Horse Eye Orbital Plate—are home \nto many of these silent, nearly-invisible warriors. A single \nmonitor is often given authority over security in a given \nfacility; there, they maintain shortwave communication with \nnearby anacites, extending the monitor’s surveillance range \nand ability to observe threats. If necessary, the monitor can \neven direct nearby anacites to intercept security threats.\nAn anacite monitor is mantis-like in shape, with two \ndelicate-looking wings, six long legs, and a distinctive \ntriangular head. Although they have the same unusual \neye pattern that all anacites share, the monitor is further \nequipped with rotating pods on the side of their head, \neach armed with a deadly electric ray. Despite their \nlarge size, they are also surprisingly agile, with \ntwo powerful forelegs that end in slashing edges. \nA monitor’s natural armor is burnished red, but \nthrough the use of their chameleon circuits, the \nanacite monitor can adopt any color or hue, \nmaking them surprisingly stealthy."
+  },
+  {
+    "name": "Drift Leech",
+    "family": "Drift Leech",
+    "cr": "1/3",
+    "xp": 135,
+    "type": "Small magical beast",
+    "page": 59,
+    "source": "Fly Free or Die: We're No Heroes",
+    "core": "N Small magical beast\nInit +1; Senses darkvision 60 ft., low-light vision; \nPerception +7\nAura tech trouble (60 ft.)\nDEFENSE HP 6 \nEAC 11; KAC 11\nFort +2; Ref +4; Will –2\nDefensive Abilities heal self, void adaptation;  Immunities \nelectricity\nOFFENSE\nSpeed 20 ft., climb 20 ft.\nMelee maw +5 (1d4 P)\nRanged power discharge +2 (1d4 E critical arc 1)\nSTATISTICS\nStr +0; Dex +1; Con +3; Int –4; Wis +0; Cha –1\nSkills Athletics +3 (+11 to climb), Intimidate +3, Stealth +3, \nSurvival +7\nECOLOGY\nEnvironment the Drift\nOrganization nest (3–12), or colony (13-20)",
+    "abilities": [
+      {
+        "name": "Heal Self (Ex)",
+        "text": "Once per day, as a standard action, a \ndrift leech can expend energy it has siphoned from \nstarships or other technology to restore 1d4+1 Hit \nPoints to itself."
+      },
+      {
+        "name": "Power Discharge (Ex)",
+        "text": "A drift leech can lob a ball \nof energy-infused mucus at its foes. This is a \nranged attack with a range increment \nof 30 feet that targets EAC and has \nthe arc 1 critical hit effect."
+      },
+      {
+        "name": "Tech Trouble (Ex)",
+        "text": "Drift leeches have \na negative effect on technology in \nclose proximity to them. Attacks \nusing weapons without the \nanalog trait take a –1 penalty to \nattack and damage rolls. Armor with \nenvironmental protections expends 1 hour of \nthat protection every round it’s within the leech’s aura. \nPiloting checks attempted for starships or vehicles \nwithin the aura take a –1 penalty. The bonus granted by \nany technological item to a skill check decreases by 1. \nThe effects of multiple tech trouble auras do not stack."
+      }
+    ],
+    "lore": "Drift leeches are the parasites of space travel and a bane \nto all technology that comes near them. Their origins are \nunknown, but they’ve become an increasingly common \nnuisance for Drift travelers. Most believe drift leeches were \nsucked into the Drift from some far-off place, but now \nthese creatures thrive in their new environment, spreading \nthroughout the Drift and menacing every vessel in it. \nThese giant red slugs measure more than 3 feet long and \nhave circular suctioning maws equipped with hundreds of \ntiny, razor-sharp teeth. Incredibly hardy, they can spend \nmonths floating through space waiting for a ship to pass by \nand become their next meal. Once attached to a starship hull, \nthese pesky vermin siphon energy from the vessel and store \nit for reproduction. If allowed to siphon too much energy, \na drift leech terrorizes a starship—life support systems fail, \nengines cease to function, and the vessel becomes mere \ndebris floating through the Drift. To make matters worse, \nDrift leeches produce an energy-draining field that interferes \nwith advanced weapons and armor, so they’re especially \nhard to scrape off a starship hull, even once they are found.\nDrift leeches show no signs of intelligence, and live only \nto feed and multiply. They reproduce asexually via fission. \nAs these parasites siphon energy over several weeks, they \ngrow until they’ve doubled in size; they then split in half, \nbecoming two parasites instead of one, and the process \nbegins anew."
+  },
+  {
+    "name": "Drift Mote",
+    "family": "Drift Mote",
+    "cr": "1/2",
+    "xp": 200,
+    "type": "Tiny outsider (extraplanar)",
+    "page": 60,
+    "source": "Fly Free or Die: We're No Heroes",
+    "core": "N Tiny outsider (extraplanar)\nInit +3; Senses darkvision 60 ft.; Perception +4\nDEFENSE HP 11\nEAC 9; KAC 10\nFort +0; Ref +2; Will +3\nDefensive Abilities  void adaptation; Immunities electricity\nOFFENSE\nSpeed fly 60 ft. (Su, perfect)\nRanged electrical discharge +3 (1d4 E)\nSpace 2-1/2 ft.; Reach 0 ft.\nOffensive Abilities jolting cascade (15-ft. cone, 2d8 E, DC 11)\nSpell-Like Abilities  (CL 1st)\nAt will—dancing lights , daze (DC 13)\nSTATISTICS\nStr –3; Dex +3; Con +1; Int –3; Wis +2; Cha +0\nSkills Acrobatics +9 (+17 to fly), Stealth +9 \nOther Abilities tech phase\nECOLOGY\nEnvironment the Drift\nOrganization solitary or dance (3-5)",
+    "abilities": [
+      {
+        "name": "Electrical Discharge (Su)",
+        "text": "As a ranged attack, a Drift mote \ncan unleash an electrical blast with a range of 30 feet at \na single target. This attack has the first arc 1d3 weapon \nspecial property ( Starfinder Armory  28)."
+      },
+      {
+        "name": "Jolting Cascade (Su)",
+        "text": "Once per day, a Drift mote can create \na wave of dangerous electricity in a 15-foot cone that \ndeals 2d8 electricity damage. Creatures in the area of \neffect can attempt a DC 11 Reflex save for half damage."
+      },
+      {
+        "name": "Tech Phase (Su)",
+        "text": "Drift motes can pass through material \nobjects (but not corporeal creatures) that contain \nmostly technological components. For instance, a Drift \nmote can enter a starship through the controls of an \nairlock door, but couldn’t pass through a solid steel \nbulkhead. The Drift mote must begin and end its turn \noutside of any object."
+      }
+    ],
+    "lore": "Like the other natives of the strange hyperspace plane of \nthe Drift ( Starfinder Alien Archive 3  24), Drift motes aren’t \nwell understood. Many planar scholars believe they were \ncreated when parts of the Plane of Air were pulled into the \nDrift and mutated by unknown energies. However, some \nreligious sages proclaim that Drift motes are the stray, cast-\noff thoughts of the goddess Triune given some form of life by \nstrange planar energies.\nWhatever their origin, Drift motes are tiny balls of \nelectrical energy that flit aimlessly through the Drift until \nthey sense passing starships. Instinctively attracted to the \nelectrical currents within most vessels, a Drift mote enters a \nship through its sensors or other technological components. \nOnce inside a ship, a Drift mote moves haphazardly through \nthe ship’s rooms and corridors, bouncing off walls, floors, and \nceilings. As it travels, its random bursts of electrical energy \noften damage sensitive equipment or start fires. A Drift \nmote can be captured within a conductive cage surrounded \nby plastic, but most crews settle for destroying such a pest \nbefore it causes too much havoc. However, a Drift mote \ndefends itself if attacked, unleashing a dangerous wave \nof jolting energy. Those familiar with Drift motes know to \nground themselves as well as possible before confronting \none to protect themselves from the electrical discharge.\nTravelers in the Drift have reported seeing Drift motes \nthat are much bigger than the norm, some the size of small \nstarships, but these stories have been dismissed as either \ntall tales, the consequences of drunkenness, or the result of \nsimply spending too much time in the Drift.\nSkills\n Acrobatics +9 (+17 to fly), Stealth +9 \n mostly technological components. For instance, a Drift \nmote can enter a starship through the controls of an \nairlock door, but couldn’t pass through a solid steel \nbulkhead. The Drift mote must begin and end its turn \noutside of any object."
+  },
+  {
+    "name": "Hobbe Hound",
+    "family": "Hobbe Hound",
+    "cr": "2",
+    "xp": 600,
+    "type": "Medium animal",
+    "page": 61,
+    "source": "Fly Free or Die: We're No Heroes",
+    "core": "N Medium animal\nInit +2; Senses blindsense (scent) 30 ft., low-light vision; \nPerception +7\nDEFENSE HP 24\nEAC 13; KAC 15\nFort +6; Ref +6; Will +1\nResistances fire 5\nWeaknesses chemical intolerance\nOFFENSE\nSpeed 40 ft.\nMelee bite +10 (1d6+5 P plus grab; critical bleed 1d4)\nOffensive Abilities worry (DC 11)\nSTATISTICS\nStr +4; Dex +2; Con +1; Int –4; Wis +0; Cha –1\nSkills Acrobatics +7, Athletics +7, Stealth +12\nOther Abilities  skin secretions\nECOLOGY\nEnvironment any\nOrganization solitary, pair, pack (3–6), or hunting party (2–4 \nplus 2–12 hobgoblin troopers AA2 )",
+    "abilities": [
+      {
+        "name": "Chemical Intolerance (Ex)",
+        "text": "Due to generations of \nexperimentation, a hobbe hound’s blood is a \ncocktail of unstable chemicals that \nreacts unpredictably to certain \npharmaceuticals. When a hobbe hound \nis injected with a medicinal (usually \nrequiring a successful melee attack \nagainst its KAC by a foe), it immediately \ntakes an amount of damage equal to 1d6 \n× the medicinal’s tier, in addition to \nthe medicinal’s usual effects."
+      },
+      {
+        "name": "Skin Secretions (Ex)",
+        "text": "A hobbe hound’s skin \nreleases an oily residue that makes it \ndifficult to keep hold of or trap. A hobbe hound \ngains a +4 circumstance bonus to Acrobatics \nchecks to escape."
+      },
+      {
+        "name": "Worry (Ex)",
+        "text": "As a reaction, when a hobbe hound \nsuccessfully grabs a Medium or smaller creature \nwith its bite attack, it can violently shake the \ngrabbed creature. A creature shaken in this \nway gains the off-target condition for 1d3+1 \nrounds. The creature can reduce this time to \n1 round by succeeding at a DC 11 Fortitude \nsaving throw."
+      }
+    ],
+    "lore": "Though hobbe hounds vaguely resemble \ncanines, they are actually a species \nof large, blunt-nosed rodents \ndescended from creatures known \nas “goblin dogs” on lost Golarion. Long ago, hobgoblins \n(Starfinder Alien Archive 2  76) used alchemy and selective \nbreeding to fashion their smaller cousins’ pets into sturdier \nand more ferocious stock for their warbands. The modern \nhobbe hound stands 4 feet tall at the shoulder and is 200 \npounds of solid muscle. Most hobbe hounds are bred and \ntrained to have vicious temperaments and to be loyal to only \ntheir hobgoblin keepers.\nWhile many hobgoblin societies—including the Gideron \nAuthority (Starfinder Near Space  82)—rely more on electronic \nmeans of surveillance and protection, hobbe hounds continue \nto be used in fighting rings and as recreational hunting \nanimals. In addition, these fiercely loyal beasts have found \nroles in certain hobgoblin military units, guarding posts \nand tracking down deserters in places where technology is \nunreliable. Some hobgoblin researchers have tried to apply \nvarious cybernetic enhancements to hobbe hounds, but the \ncreatures’ physiology often rejects such implants. This has \nled to a counterculture movement among fringe hobgoblins \nwho believe that hobgoblins should return to their pure roots \nand reject all forms of artificial enhancements."
+  },
+  {
+    "name": "Glaiad",
+    "family": "Glaiad",
+    "cr": "6",
+    "xp": 2400,
+    "type": "Medium fey",
+    "page": 58,
+    "source": "Fly Free or Die: Merchants of the Void",
+    "core": "CN Medium fey\nInit +3; Senses low-light vision; Perception +13\nDEFENSE HP 75\nEAC 17; KAC 18\nFort +7; Ref +7; Will +9\nDefensive Abilities  void adaptation; DR 5/cold iron; \nImmunities cold\nWeaknesses  ring dependent\nOFFENSE\nSpeed 30 ft.; particle step\nMelee iceblade +9 (1d8+6 C & S)\nRanged ice shards +11 (1d10+6 C & P; critical bleed 1d6)\nSpell-Like Abilities  (CL 6th; melee +9)\n1/day—daze monster (DC 18), song of the \ncosmosCOM (DC 18)\n3/day—charm person (DC 17), life bubble, mystic \ncure (1st level)\nAt will—dancing lights , hazardCOM (DC 16, cold \nonly)\nOffensive Abilities  storm of shards (20-ft. burst, \n7d6 C, DC 16, usable every 1d4 rounds)\nSTATISTICS\nStr +0; Dex +3; Con +0; Int +1; Wis +2; \nCha +5\nSkills Diplomacy +13, Life Science +18, \nSurvival +13\nLanguages  Common, Sylvan\nOther Abilities particle mastery\nECOLOGY\nEnvironment space (planetary rings)\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Ice Shards (Su)",
+        "text": "As a ranged attack, \na glaiad can magically conjure and \nfling sharp shards of ice with a range \nincrement of 40 feet. On a critical hit, a \nshard also deals 1d6 bleed damage."
+      },
+      {
+        "name": "Particle Mastery (Su)",
+        "text": "A glaiad creates \ntemporary areas of gravity along their \nbonded ring system. As a standard \naction, a glaiad can control the \ncomposition of the rings within 1,000 \nfeet of them, creating a surface solid \nenough to walk upon or dispersing \nthe particles. They can also \ndetermine the strength of gravity \nrelative to the rings in the affected \narea. These effects last until the glaiad \nleaves the area or spends another \nstandard action to change them."
+      },
+      {
+        "name": "Particle Step (Su)",
+        "text": "As a standard action, a glaiad can \nteleport to any other particle of their ring system within \nsight as long as the destination particle is at least the \nsize of the glaiad’s space. They can’t take any other \ncreatures with them, but they can teleport objects \nthey’re currently carrying."
+      },
+      {
+        "name": "Ring Dependent (Su)",
+        "text": "A glaiad is mystically bonded to the \nrings of a single planet or moon and must never travel \nfurther from those rings than the surface of the planet \nthey orbit; if they do, they immediately become sickened. \nA glaiad that remains out of range of their rings gains 1 \nnegative level for each day they remain separated. A \nglaiad can forge a new bond with a new ring system \nby performing a 24-hour ritual while in physical \ncontact with the new ring system."
+      },
+      {
+        "name": "Storm of Shards (Su)",
+        "text": "A glaiad can gather and \nhurl razor shards of ice from their ring system \nin a 20-foot burst at a range of 100 feet as a \nstandard action. Each creature within the area \ntakes 7d6 cold damage (Reflex DC 16 half). \nThe glaiad must wait 1d4 rounds for the \nparticles of the ring system to disperse and \nredistribute before creating another storm \nof shards."
+      }
+    ],
+    "lore": "A glaiad belongs to the nymph family: fey \nwith deep intrinsic bonds to a particular \nfeature of nature. Ancient legends \ntold only of dryads, naiads, and similar \ncreatures tied to terrestrial features—but \nin those days, few knew of the nymphs \nwho forged their bonds not with a single \ntree or river, but with the glorious ring \nsystems surrounding a distant planet \nor moon. Like most nymphs, glaiads \nfiercely protect their bonded ring \nsystems, defending them at all costs. \nThis position has drawn some glaiads into \ndiplomatic contact with other peoples while \nworking to preserve their homes; however, others \nhave become embittered and violent, feeling that’s \ntheir only recourse against unbridled disruption of their \nbonded planets.\nAlthough it might seem difficult—if not \nimpossible—for a single creature to look after \nsomething that stretches for thousands \nof miles, a glaiad’s bond with their ring \ngrants them the ability to teleport from \none particle in it to another in a matter of \nseconds, allowing them a wide range of movement."
+  },
+  {
+    "name": "Holofang",
+    "family": "Holofang",
+    "cr": "4",
+    "xp": 1200,
+    "type": "Large magical beast (aquatic)",
+    "page": 59,
+    "source": "Fly Free or Die: Merchants of the Void",
+    "core": "N Large magical beast (aquatic)\nInit +1; Senses darkvision 60 ft., low-light vision, tentacular \neye; Perception +15\nDEFENSE HP 50\nEAC 16; KAC 18\nFort +8; Ref +8; Will +3\nDefensive Abilities  hardened carapace; Resistances  cold 10\nWeaknesses  photosensitive eye\nOFFENSE\nSpeed 10 ft., climb 10 ft., swim 20 ft.\nMelee bite +13 (1d6+9 P plus swallow whole) or\npseudopod +11 (1d4+9 B)\nSpace 10 ft.; Reach 10 ft.\nOffensive Abilities  cavernous maw, holographic lure, \nswallow whole (1d6+9 B, EAC 16, KAC 14, 12 HP)\nSTATISTICS\nStr +5; Dex +1; Con +3; Int —1; Wis +0; Cha +0\nSkills Athletics +15, Stealth +10, Survival +10\nLanguages  Common (can’t speak any language)\nOther Abilities amphibious, water breathing\nECOLOGY\nEnvironment aquatic (Gaskar III)\nOrganization solitary, bed (2–8), or carpet (9–20)",
+    "abilities": [
+      {
+        "name": "Cavernous Maw (Ex)",
+        "text": "A holofang can open or close its \nmaw as a move action and can make bite attacks \nor use its holographic lure ability only if its maw is \nopen. If the holofang grapples or pins a \ncreature with its swallow whole ability, \nits maw closes and remains closed for \nas long as the creature is swallowed. \nIf a swallowed creature climbs out \nof the holofang, the maw reopens."
+      },
+      {
+        "name": "Hardened Carapace (Su)",
+        "text": "A \nholofang gains DR 10/— when \nits maw is closed. This DR also \napplies against attacks made \nby creatures the holofang has \nswallowed who attempt to cut \ntheir way out."
+      },
+      {
+        "name": "Holographic Lure (Su)",
+        "text": "As a move \naction, a holofang submerged \nunderwater that has its maw \nopen can project a visual \nhologram and minor sounds, as \na 2nd-level casting of holographic \nimage (DC 13) with a range of 100 \nfeet and limited to no more than 10 \nfeet beyond the water’s surface."
+      },
+      {
+        "name": "Photosensitive Eye (Su)",
+        "text": "When a creature \nscores a hit with a laser weapon on the holofang while \nthe holofang’s maw is open, the attack is a critical hit, \nand the holofang is both blinded and unable to use its \nholographic lure ability until the end of its next turn."
+      },
+      {
+        "name": "Tentacular Eye (Ex)",
+        "text": "When a holofang’s maw is shut, its \nsingle eye is trapped inside its mouth, granting the \ncreature the blinded condition."
+      }
+    ],
+    "lore": "A holofang is a large, amphibious, mollusk-like creature \ncovered in a hinged carapace as dense as tempered steel with \nmassive, interlocking teeth lining the inside. When it opens \nits maw, the holofang reveals a retractable pseudopod used \nfor locomotion topped by an orb of membranous tissue that \npulses with light. Known as a holofang’s eye—for granting \nthe creature sight—this appendage contains thousands of \nnanoscale photopolymers that absorb and refract sunlight \nto project holographic images. Hundreds of microphonic cilia \nrim the eye, allowing the holofang to replicate simple sounds. \nTo lure prey toward its vice-like jaws, a holofang projects \nillusions of drowning creatures or partially buried treasure \nnear the water’s surface while it lurks silently underneath. \nNative to Gaskar III but occasionally found on other worlds, \nholofangs feed on amphibians, reptiles, and leaping eels \nfound in the rocky lowlands and river valleys of their home \nplanet but prefer the prolonged sustenance provided by the \ncarcasses of humanoid creatures.\nAn adult holofang measures about 10 feet in diameter and \nweighs almost half a ton."
+  },
+  {
+    "name": "Yrgytchee",
+    "family": "Yrgytchee",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Small monstrous humanoid",
+    "page": 61,
+    "source": "Fly Free or Die: Merchants of the Void",
+    "core": "CN Small monstrous humanoid\nInit +5; Senses darkvision 60 ft.; Perception +11\nDEFENSE HP 65\nEAC 16; KAC 17\nFort +4; Ref +8; Will +8\nDefensive Abilities  gravitic deflection\nOFFENSE\nSpeed 30 ft.\nMelee tactical starknife +11 (1d4+7 P)\nRanged thunderstrike sonic rifle +13 (1d10+5 E, critical \ndeafen [DC 15])\nOffensive Abilities  untethered mass\nSTATISTICS\nStr +2; Dex +5; Con +2; Int +1; Wis +0; Cha +3\nSkills Bluff +16, Culture +11, Diplomacy +11, Life Science +16, \nStealth +16\nLanguages  Common, Gytchean\nGear d-suit I, tactical starknife, thunderstrike sonic rifle \nwith 1 high-capacity battery (40 charges)\nECOLOGY\nEnvironment any (Yrgytch)\nOrganization solitary, pair, or chatter (3–6)",
+    "abilities": [
+      {
+        "name": "Gravitic Deflection (Ex)",
+        "text": "An yrgytchee instinctively warps \ngravity around them to divert danger. They gain a \n+2 racial bonus to their AC against melee attacks and \nranged kinetic attacks if they aren’t flat-footed."
+      },
+      {
+        "name": "Untethered Mass (Ex)",
+        "text": "As a move action, an yrgytchee can \ntemporarily disrupt the connection between a creature \nwithin 30 feet and the dominant local gravity field \naffecting it. The creature gains the off-kilter condition \nuntil the beginning of the yrgytchee’s next turn or until it \ntakes a move action to reorient itself."
+      }
+    ],
+    "lore": "Natives of the high-gravity paradise planet \nYrgytch (page 62), yrgytchees have an affinity \nfor technology and welcome off-worlders to \nthe numerous resorts and retreats they operate \non the long, pristine beaches of their world. These quick, \nfeathered humanoids stand about 4 feet tall on average and \nhave long, crocodilian snouts. While often whimsical and jovial, \nyrgytchees become deadly serious when discussing their \nplanet’s high gravity or when someone recommends they leave \nit for other opportunities. They have a deep reverence for the \nunusually powerful gravity of their small world, explaining only \nthat they must never abandon their planet nor misuse its gift.\nYrgytchees have risen to prominence on their world only \nwithin the past few millennia. Evolution or ascendancy from \na native species seems unlikely, and yrgytchees, with no \nfoundational or etiological myths to explain their origins, \nassume their beginnings must somehow tie to the mystical \nconnection they all bear with Yrgytch. Records of a prior \ncomplex civilization on the planet are present yet scant, \nthough yrgytchees do their best to distract visitors from \ninvestigating such traces too thoroughly.\nMost yrgytchees affiliate themselves with one of several \ngreat cabals that hold both economic and political power \nacross the planet. Expulsion from one of these cabals occurs \nmore often than the government would like to admit, creating \na small but vocal exile population of restless and stateless \nyrgytchees, who in response turn to activities ranging from \nplanetary exploration to anarchist sabotage. However, no \nyrgytchee is ever exiled from the planet as punishment; those \nfew who leave Yrgytch willingly become labeled as apostates, \nnever to return to their home planet for fear of discovery and \nswift execution."
+  },
+  {
+    "name": "Abynthic",
+    "family": "Abynthic",
+    "cr": "7",
+    "xp": 3200,
+    "type": "Colossal animal (aquatic)",
+    "page": 55,
+    "source": "Fly Free or Die: Professional Courtesy",
+    "core": "N Colossal animal (aquatic)\nInit +2; Senses darkvision 60 ft., low-light vision; \nPerception +14\nDEFENSE HP 112\nEAC 19; KAC 21; +4 vs. attacks of opportunity\nFort +11; Ref +11; Will +6\nDefensive Abilities flexible; DR 5/piercing; Resistances cold 5\nOFFENSE\nSpeed swim 60 ft.\nMelee slam +17 (2d6+12 B)\nMultiattack bite +17 (1d6+12 P plus swallow whole), 3 tail \nswipes +17 (1d6+12 B)\nSpace 30 ft.; Reach 30 ft.\nOffensive Abilities swallow whole (2d6+12 B, EAC 19, KAC 17, \n28 HP)\nSTATISTICS\nStr +5; Dex +2; Con +4; Int –4; Wis +0; Cha +0\nSkills Acrobatics + 14, Athletics +19 (+27 to swim), Stealth +14\nOther Abilities water breathing\nECOLOGY\nEnvironment any water (Entha)\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Flexible (Ex)",
+        "text": "An abynthic can contort itself surprisingly well \nfor its enormous size. An abynthic gains a +4 bonus to its \nAC against attacks of opportunity."
+      }
+    ],
+    "lore": "Measuring up to 100 feet from their eel-like jaws to their \nfour-part tails and weighing hundreds of tons, abynthics are \namong the largest and most formidable creatures found in \nthe seas of Entha (page 62). While they’re swimming on \nlong migratory patterns that circumnavigate the planet’s \nfull circumference twice a year, their segmented tails cleave \ntogether and function as one powerful limb that propels them \nthrough the depths. Abynthics are incredibly flexible for \ntheir size and can use their tails individually to attack with \ndevastating effect when they happen across a worthy meal.\nThese carnivorous giants attack their prey by first ramming \ninto it with their massive jaws, then clamping down with \nenormous pressure and bringing their flexible tails to bear. When \nthey’ve appropriately subdued and tenderized a creature, they \nswallow it whole. \nAbynthics are constantly on the move and have no established \nhunting grounds. Often, their travel takes them through \nsmaller ecosystems, where their voracious appetites can leave \ndevastation in their wake, upsetting an area’s fragile balance. On \nEntha, the only refuges from these massive creatures are the \nmagical reefs that supernaturally decrease the surrounding water \npressure; abynthics are adapted to the high pressure of the deep \nsea and fare poorly in shallow and low-pressure environments.\nMany other worlds contain creatures that closely resemble \nabynthics, though most have notable differences in their number \nof tails or diet; some are even herbivorous. Sapient species study, \nfear, or even worship these mysterious beings wherever they \nappear—but nothing is known about their reproductive cycle. \nSome posit that the massive creatures are effectively immortal, \ndropped fully formed into the seas by some divine entity, as no \nabynthic young, eggs, or decaying remains have ever been found. \nThe leviathans can be killed, however, and powerful mercenaries \nregularly mount expeditions to hunt abynthics. These poachers \nprimarily want the creatures’ uniquely strong jaws, which are \nsometimes incorporated into deep-sea submersibles to help \nthem withstand enormous pressure."
+  },
+  {
+    "name": "Aglian Collective",
+    "family": "Aglian Collective",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Tiny animal (swarm)",
+    "page": 56,
+    "source": "Fly Free or Die: Professional Courtesy",
+    "core": "CN Tiny animal (swarm)\nInit +5; Senses darkvision 60 ft., low-light vision; \nPerception +11\nDEFENSE HP 65\nEAC 17; KAC 18\nFort +6; Ref +6; Will +8\nDefensive Abilities  swarm defenses; Immunities swarm \nimmunities; Resistances  cold 5; SR 16\nWeaknesses  vulnerable to electricity\nOFFENSE\nSpeed swim 40 ft.\nMelee swarm attack (1d4+5 P)\nSpace 10 ft.; Reach 0 ft.\nSTATISTICS\nStr +0; Dex +5; Con +2; Int +2; Wis +3; Cha +1\nSkills Acrobatics +16, Athletics +11 (+19 to swim)\nLanguages  Aglian, Common; telepathy 60 ft.\nOther Abilities  dominant concepts, water breathing\nECOLOGY\nEnvironment any water\nOrganization solitary or intellection (6–12)",
+    "abilities": [
+      {
+        "name": "Dominant Concepts (Ex)",
+        "text": "Each aglian collective has three \ndifferent dominant concepts drawn from its collective \nmembers; examples are described below. These concepts \ndetermine the aglian collective’s personality, form its \nname, and affect its statistics. When other aglians are \npresent, the collective can take a full action to change any \nof its dominant concepts, though no concept can repeat. \nThis stat block represents a school with no concepts \napplied to it. At the GM’s discretion, aglian collectives can \nhave other dominant concepts with varying effects.\nAnger: Melee attack damage increases by one die size.\nCharity: Alignment changes to CG.\nCuriosity: Culture and Life Science are master skills.\nFear: +10-foot bonus to swim speed.\nHope: Can reroll one d20 roll. This can be used only once \nper day, no matter how many times the collective \nchanges its component concepts.\nLove: Diplomacy and Medicine are master skills.\nMistrust: +1 bonus to KAC."
+      }
+    ],
+    "lore": "Each of these tiny eel-like natives of the aquatic world of \nEntha (page 62) has a limited individual consciousness focused \naround a single idea—usually a broad theoretical concept but \nsometimes a specific object or action like coral, bedrock, \nswim, or search. An aglian’s coloration varies based on \nthe content and complexity of their particular thought, \nfrom dull gray for those that concentrate on narrow concepts to \nrainbow hues for those that embody curiosity or truth.\nWhile individual aglians can function in perfunctory \nways, they are usually found in schools, telepathically \nlinking with each other like neurons in a brain to form a new \nconsciousness. EJ Corp scientists have dismissed the species \nas nonsapient, but the large schools in which most aglians \nspend their time are indeed sapient. Each member contributes \nand receives each other’s concept, building a collective yet \nindividual personhood for each aglian in the school. \nWhen aglians reproduce, two or more parents contribute \ngenetic material, and the offspring, called an elver, has an \nequal chance to embody either the same concept as a parent \nor an entirely new thought resulting from the experiences \nof each. In this way, the aglian population of Entha has \ngrown to embody extremely specific and refined concepts. \nTheir recent interactions with EJ Corp employees, however \nlimited and scattered, have already begun to produce \nelvers that embody concepts like wonder, dismissal, \nand greed."
+  },
+  {
+    "name": "Augerwing",
+    "family": "Augerwing",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Medium animal",
+    "page": 57,
+    "source": "Fly Free or Die: Professional Courtesy",
+    "core": "N Medium animal\nInit +5; Senses low-light vision; Perception +16\nDEFENSE HP 70\nEAC 17; KAC 19\nFort +7; Ref +9; Will +4\nOFFENSE\nSpeed 20 ft., fly 50 ft. (Ex, perfect), swim 10 ft.\nMelee beak +11 (1d6+8 P) or \ntalon +9 (1d8+8 S; critical 1d4 bleed)\nRanged enzyme jet +14 (1d10+5 A plus embalming enzymes)\nOffensive Abilities  impale\nSTATISTICS\nStr +3; Dex +5; Con +2; Int –4; Wis +0; Cha +0\nSkills Acrobatics +16 (+24 to fly), Athletics +11 (+19 to swim)\nECOLOGY\nEnvironment  any land or sky\nOrganization  solitary, pair, quiver (3–10), flight (11–30)",
+    "abilities": [
+      {
+        "name": "Enzyme Jet (Ex)",
+        "text": "As a ranged attack, an augerwing can \nopen its beak pores to spray high-pressure streams \nof ink-like enzymes with a maximum range of 30 feet \nand no range increment. This attack has the unwieldy \nweapon special property and can be used only every \n1d4+1 rounds."
+      },
+      {
+        "name": "Impale (Ex)",
+        "text": "An augerwing can perform a spiraling dive to \ndrive its beak into prey. When the augerwing performs \na charge and deals damage, if the result of the attack \nrolls meets or exceeds the target’s KAC + 4, the \naugerwing’s beak pierces the target’s body; if the \ntarget is Medium or smaller, it is also grappled. \nThe augerwing can keep its beak embedded in \nthe target if it succeeds at further grapple \ncombat maneuvers as normal; it receives \na +4 racial bonus to these attacks. A \ncreature can pull out the augerwing’s \nbeak (and remove the grappled \ncondition) with a successful \nAcrobatics check to escape or \ngrapple combat maneuver as normal for the \ncondition. A creature impaled in this way is exposed \nto embalming enzymes (see above) at the start of \nits turn."
+      },
+      {
+        "name": "Embalming Enzymes",
+        "text": "Type poison (injury)\nTrack Dexterity (special); Frequency  1/minute for 10 \nminutes\nEffect  progression track is Healthy—Sluggish—Stiffened—\nStaggered—Immobile\nCure 2 consecutive saves"
+      }
+    ],
+    "lore": "An augerwing is a tall, lean bird with two sets of wings and \neight legs. Its long, sinuous, rasp-covered beak splits into \nmultiple sections, each of which sports numerous pores. \nColored bright yellow or red, each augerwing’s beak displays \na pattern of spots unique to that individual. An augerwing \nhas eight spindly legs and two sets of wings with muted \nbrown, gray, and white plumage, keeping its secondary \nwingspan close to its body when not in use. By switching \nbetween wing pairs while flying, an augerwing moves \nthrough the air in a hypnotic, twisting spiral pattern that \nhas endeared Pharasmin cultures to this strange avian. \nWhen hunting, an augerwing approaches its prey in a \nrapid, spinning dive. Strong muscular and skeletal structures \nhelp the bird muster the power to drill into their target’s \nflesh. It then continues to twist and stab, injecting fixative \nenzymes into its prey to limit mobility. \nGroups of augerwings use large animal carcasses as nests \nand lay their tiny eggs inside the corpse’s bones; after the \neggs have hatched, these hollowed-out bones resemble \nflutes and can fetch a high price. The birds have spread \nthroughout Near Space and have mostly \nresisted domestication efforts."
+  },
+  {
+    "name": "Detonation Ooze",
+    "family": "Detonation Ooze",
+    "cr": "9",
+    "xp": 6400,
+    "type": "Large ooze",
+    "page": 58,
+    "source": "Fly Free or Die: Professional Courtesy",
+    "core": "N Large ooze\nInit +3; Senses blindsight (vibration) 60 ft., sightless; \nPerception +17\nDEFENSE HP 145\nEAC 22; KAC 24\nFort +13; Ref +9; Will +6\nImmunities ooze immunities\nOFFENSE\nSpeed 20 ft.\nMelee pseudopod +21 (1d10+13 B plus 1d10 F)\nSpace 10 ft.; Reach 5 ft.\nOffensive Abilities  detonation, engulf (2d10+13 B, DC 16)\nSTATISTICS\nStr +4; Dex +3; Con +6; Int —; Wis +0; Cha –2\nOther Abilities  unstable expansion\nECOLOGY\nEnvironment any urban (manufacturing plants)\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Detonation (Ex)",
+        "text": "When the detonation ooze is reduced to \n0 HP, the destabilized chemicals that make up its body \ntrigger a violent explosion. The ooze detonates \nin a 20-foot burst, dealing 2d10+13 fire damage (Reflex \nDC 16 half) to creatures within the radius, including \nthose currently engulfed.\nThe explosion can’t be prevented entirely, but the \ndamage can be mitigated. If at least 30 points of cold \ndamage are dealt to the ooze over the course of the \nencounter, the volatile chemicals cool and partially \nstabilize, making the final detonation instead deal only \n1d10+13 fire damage (Reflex DC 16 half)."
+      },
+      {
+        "name": "Unstable Expansion (Ex)",
+        "text": "A detonation ooze is made of \nhighly unstable chemical compounds that begin to break \ndown as the ooze takes damage. As a reaction when a \ndetonation ooze is reduced to 100 HP, its size increases \nto Huge. When it expands, it can attempt to engulf any \nMedium or smaller creature in the new squares it grows to \noccupy; it can't grow to occupy squares that are occupied \nby Large or larger creatures, and if there is no room for \nthe ooze to expand, unstable expansion fails. The process \nrepeats when the detonation ooze is reduced to 50 HP, \nexcept that its size increases to Gargantuan if it was \nalready Huge, or Huge if it was still Large."
+      }
+    ],
+    "lore": "Factories across the galaxy pump out thousands upon \nthousands of tons of industrial waste every day as they seek \nto fuel the rapid technological consumption of spacefaring \nworlds. The question of what to do with that waste remains a \nconstant concern; more unscrupulous facilities simply \ndump the chemical remnants resulting from industrial \nprocessing. Sometimes, complex interactions within \nthe runoff from munitions factories lead to the \nformation of a detonation ooze, a highly volatile \nslurry of industrial waste given its own strange semblance \nof life. \nWhen its chemical makeup is stable, a typical detonation \nooze is about 12 feet across and weighs anywhere from 800 \npounds to 2 tons, depending on the amount \nof the trace metallic compounds in its mass. \nThe ooze’s weight remains the same even as it \nexpands, leading to what some survivors have \ndescribed as a runny consistency the larger the \nooze gets. Accompanied by the occasional small \nexplosion from within its amorphous body, a \ndetonation ooze is an unmistakable danger.\nDetonation oozes have proven to be a deadly \nand consistent threat to industrial workers and \nwaste cleanup crews near the factories where \nthey spawn. When one is spotted, \nfreelance hazard teams are often sent in \nto deal with the problem, hopefully with \nadequate protection."
+  },
+  {
+    "name": "Gammenore",
+    "family": "Gammenore",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Large magical beast (cold)",
+    "page": 59,
+    "source": "Fly Free or Die: Professional Courtesy",
+    "core": "N Large magical beast (cold)\nInit +2; Senses darkvision 60 ft., low-light vision; \nPerception +16\nDEFENSE HP 128\nEAC 20; KAC 22\nFort +12; Ref +10; Will +9\nDefensive Abilities  shell of ice (60 fire); Immunities cold; \nResistances  fire 10\nWeaknesses  vulnerable to fire\nOFFENSE\nSpeed 40 ft., climb 20 ft.\nMelee pincer +20 (3d4+14 S plus grab; critical bleed 1d4)\nSpace 10 ft.; Reach 10 ft.\nOffensive Abilities  thermokinesis (100 ft., 6d8 C or F plus \nstaggered, DC 16, usable every 1d4 rounds)\nSTATISTICS\nStr +6; Dex +2; Con +4; Int –3; Wis +3; Cha –2\nSkills Acrobatics +16, Athletics +21, Stealth \n+16 (+24 in snow or icy terrain)\nECOLOGY\nEnvironment any cold (Triaxus)\nOrganization solitary, pair, cluster \n(3–9)",
+    "abilities": [
+      {
+        "name": "Shell of Ice (Su)",
+        "text": "Much of a \ngammenore’s carapace is \nencased in a thick layer of \nice that helps regulate the \ncreature’s body temperature, \ngranting it resistance 10 to \nfire. The shell can absorb \nup to 60 fire damage before \nmelting. Once the shell \nmelts, the gammenore takes \na –2 penalty to its AC and \nloses its resistance to fire. A \ngammenore can reconstitute a \nmelted shell by spending time in areas \nof intense cold. This process takes 2 \nhours in a cold environment, 3d10+8 minutes \nin areas of severe cold, and 1d10 minutes in \nareas of extreme cold."
+      },
+      {
+        "name": "Thermokinesis (Su)",
+        "text": "Once every 1d4 rounds, \na gammenore can drastically raise or lower the body \ntemperature of another creature. It can target either a \ncreature within 100 feet as a standard action or one it \nhas just struck with its pincer as a reaction. In either \ncase, the target takes 6d8 cold or fire damage and is \nstaggered for 1 round; a successful DC 16 Fortitude save \nhalves the damage and negates the staggered effect.\n  4,800"
+      }
+    ],
+    "lore": "Sparse ancient records note that gammenores were once \nrarely seen outside of Triaxus’s long winters, but these \ngiant, blue, ice-armored crabs now range across the planet’s \nwild areas regardless of season. The creatures have been \nable to expand their habitat thanks to their thermokinesis \nability: gammenores can supernaturally modulate their own \ninternal temperature or that of creatures nearby. This ability \nallows gammenores to freeze or boil prey at will, though \nmost prefer ice-coated meals.\nGammenores seem attracted to extreme temperatures. \nIn remote areas, the usually solitary beasts are found \nscuttling around commercial refrigeration units or hot \nsprings. Settlements close to mating sites must contend \nwith crustaceans breaking into such locations to lay their \neggs. This is a serious threat, and most communities have \nanti-gammenore security protocols in place.\nThe creatures migrate yearly toward Triaxus’s poles or the \nequator in clattering hordes. Populous cities accommodate \ntheir passage with arched roadways or creative architecture, \nbut sometimes security forces need to intervene. Some \ncommunities make their arrival a festival, with thrill seekers \nattempting to stay ahead of a gammenore cluster as it \ncharges through the streets."
+  },
+  {
+    "name": "Giant Jelly",
+    "family": "Giant Jelly",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Huge animal (aquatic)",
+    "page": 60,
+    "source": "Fly Free or Die: Professional Courtesy",
+    "core": "N Huge animal (aquatic)\nInit +2; Senses darkvision 120 ft., low-light vision; \nPerception +11\nDEFENSE HP 70\nEAC 17; KAC 19\nFort +9; Ref +9; Will +4\nDefensive Abilities  amorphous, lenticular lattice \nResistances  cold 5\nWeaknesses  vulnerable to slashing\nOFFENSE\nSpeed swim 40 ft.\nMelee slam +11 (1d6+10 B; critical stunned)\nRanged sonic pulse +14 (1d6+5 So; critical stunned)\nSpace 15 ft.; Reach 15 ft.\nSTATISTICS\nStr +5; Dex +2; Con +3; Int –4; Wis +0; Cha +2\nSkills Athletics +11 (+19 to swim), Acrobatics +11, Stealth +16\nOther Abilities water breathing\nECOLOGY\nEnvironment any water (Entha)\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Lenticular Lattice (Ex)",
+        "text": "A giant jelly can supernaturally \nmanipulate its hexagonal lattice to reflect light in \nconfusing ways. It has concealment against all attacks \noriginating within 30 feet."
+      },
+      {
+        "name": "Sonic Pulse (Ex)",
+        "text": "As a standard action, a giant jelly can form \nitself into a large concave disc and emit sudden, violent \nvibrations as a ranged attack with a range increment of \n60 feet that targets EAC. This attack doesn't provoke \nattacks of opportunity."
+      }
+    ],
+    "lore": "Deep in the seas of Entha (page 62) float giant jellies: massive, \namorphous creatures composed of a thin fleshy material \nstretched across a hexagonal lattice. These strange magical \nbeasts undulate through the waves in a constantly changing \npattern, like a loose sail carried by the wind, making their \nmovement and intention hard to predict. In addition to this \nconstant undulation, the giant jelly can twist and flex its \nframework to produce confusing visual effects, making it \ndifficult to target.\nWhen not drifting silently while on the hunt for food, giant \njellies sometimes tense and flex their entire form to emit \nintermittent percussive pulses, creating deep, arrhythmic \nbass thumps. The purpose of these noises is unknown, though \nxenobiologists hypothesize the jellies might use these sounds \nto establish territory or scare off competitors.\nWhile much of a giant jelly’s diet consists of microscopic \norganisms, the creature evolved long ago to also prey on—and \ndefend itself against—much larger creatures. It can move with \nastonishing speed, slamming into creatures to stun them, \nbut can also focus its sonic waves into a damaging blast of \nsound that is especially devastating underwater. \nOnce it has incapacitated its prey, a giant \njelly slowly wraps itself around its victim, \ntwisting into a tight spiral and digesting \nits meal over the course of days or \neven weeks.\nAt the end of a giant jelly’s life cycle, \nit stops consuming organic material \nand focuses instead on absorbing magic-\ninfused minerals from the seabed. Gradually, \nthe hexagonal lattice holding the jelly together \nbegins to break down, and each of its thousands of \ncomponent hexagons becomes a new, tiny protojelly. \nTypically, other deep-sea creatures quickly consume \nthis mass of protojellies, but any that escape predation \nwill grow to full size over the course of a few months."
+  },
+  {
+    "name": "Hivehead",
+    "family": "Hivehead",
+    "cr": "7",
+    "xp": 3200,
+    "type": "Medium monstrous humanoid",
+    "page": 61,
+    "source": "Fly Free or Die: Professional Courtesy",
+    "core": "N Medium monstrous humanoid\nInit +5; Senses blindsense (thought) 60 ft., darkvision \n60 ft.; Perception +14\nDEFENSE HP 105\nEAC 19; KAC 21\nFort +9; Ref +11; Will +8\nImmunities mind-affecting effects\nOFFENSE\nSpeed 30 ft. \nMelee slam +15 (1d8+11 B)\nOffensive Abilities  stingswarm (15-ft. cone, 1d6+7 P plus \nneurotoxic venom, DC 15)\nSpell-Like Abilities  (CL 7th)\n1/day—mind thrust (3rd level, DC 16)\nSTATISTICS\nStr +4; Dex +5; Con +0; Int +2; Wis +0; Cha –4 \nSkills Stealth +14\nECOLOGY\nEnvironment any \nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Stingswarm (Ex)",
+        "text": "As a standard action, a hivehead can exhale \na swarm of neuralwasp drones in a 15-foot cone. Each \ncreature in the cone takes 1d6+7 piercing damage (Reflex \nDC 15 half) and is subjected to neurotoxic venom. \nNEUROTOXIC VENOM\nType poison (injury); Save Fortitude DC 15\nTrack Dexterity (special); Frequency 1/round for 4 rounds\nEffect progression track is Healthy—Staggered—Paralyzed; \nno end state\nCure 1 save"
+      }
+    ],
+    "lore": "No one knows exactly where the dangerous pests called \nneuralwasps come from. Theories vary wildly, speculating \nthat they’re a mutant offshoot of the Swarm or the result \nof a mad apiarist’s experiments in arcane crossbreeding \n(and everything in between). However, those attacked by a \nneuralwasp are less concerned about their origin than their \nparalytic sting, as these carnivorous insects usually attack \nsentient creatures for one of two reasons: to feed on their \nflesh or to build a living hive, called a hivehead.\nThe creation of a hivehead is a horrifying affair. The drones \nswarm over a paralyzed victim and coat the victim’s head \nwith a waxy saliva, leaving only small openings for the victim \nto breathe through. The material dries over the course of a \nfew minutes while the victim is still conscious, after which \nthe neuralwasp queen takes residence inside their skull. The \nqueen psychically assumes control of the host’s senses and \nmotor functions while slowly consuming the host’s brain, \ntransforming it into a kind of royal jelly to feed her eggs. \nAs this happens, the unfortunate victim stumbles about, \nattacking anyone who would try to disturb the queen.\nFor 1 week after a queen takes over, the victim can still \nbe saved, though potential rescuers must fight off dozens of \nneuralwasps and the hivehead themself. If the host can be \nsubdued, the queen can be removed with careful surgery or \npowerful magic, though victims can take months to recover \nfrom the loss of brain tissue, and some are never the same \nagain. After that week, however, the infestation is permanent, \nas the host’s brain has been almost completely dissolved. \nThe body still lives and must eat and sleep as normal, but \nthe queen is fully in control of its actions. A hivehead can \nlive for years as its queen lays eggs to strengthen her swarm, \neventually birthing a new queen who then leaves to take over \na new host."
+  },
+  {
+    "name": "Anacite Sentry",
+    "family": "Anacite Sentry",
+    "cr": "3",
+    "xp": 800,
+    "type": "Tiny construct (technological)",
+    "page": 55,
+    "source": "Fly Free or Die: The White Glove",
+    "core": "LN Tiny construct (technological)\nInit +4; Senses darkvision 60 ft., low-light vision; \nPerception +13\nDEFENSE HP 30\nEAC 14; KAC 15\nFort +0; Ref +2; Will +4\nDefensive Abilities  chameleon circuit, integrated weapons; \nImmunities construct immunities\nWeaknesses  sunlight dependency\nOFFENSE\nSpeed fly 40 ft. (Ex, perfect)\nMelee slam +6 (1d4+1 B)\nRanged integrated frost subduer +9 (1d3+3 C nonlethal; \ncritical staggered)\nOffensive Abilities  combined blast\nSTATISTICS\nStr –2; Dex +4; Con —; Int +1; Wis +2; Cha +0\nSkills Acrobatics +13, Computers +13, Engineering +8, \nSense Motive +8, Stealth +13\nLanguages  Common; shortwave 100 ft.\nOther Abilities  remote alert, unliving\nGear frost subduerAR with 2 batteries (20 charges each)\nECOLOGY\nEnvironment any (Aballon)\nOrganization solitary, trio, or brigade (4–9)",
+    "abilities": [
+      {
+        "name": "Chameleon Circuit (Ex)",
+        "text": "An anacite sentry can fade into the \nbackground by assuming the colors around it. When an \nanacite sentry remains stationary for 1 round, it gains \na +10 circumstance bonus to Stealth checks. If it \ntakes any action, it loses this bonus until it once again \nspends 1 round remaining stationary."
+      },
+      {
+        "name": "Combined Blast (Ex)",
+        "text": "An anacite sentry can ready an action to \nfire its ranged weapon at the same time and at the same \ntarget as another anacite sentry within 10 feet. If at \nleast two anacite sentries delay in this manner, the \nmain sentry anacite can unleash a single powerful \nshot as a full action. Each attacking sentry makes \na ranged attack roll against the target’s EAC. If any of \nthe attack rolls hit, the target takes 1d4+3 nonlethal cold \ndamage per attacking anacite sentry. This is treated as a \nsingle attack for the purposes of energy resistance and \ncritical hits. If all the attacks hit, the target must succeed at \na DC 14 Fortitude save or be staggered for 1 round."
+      },
+      {
+        "name": "Remote Alert (Ex)",
+        "text": "Using wireless signals, an anacite sentry \ncan activate a technological alarm system within 100 feet \nas a standard action. For example, it could set off an \nalarm keyed to a door or a security system that will sound \nthroughout a facility. It can’t activate magical alarms, nor \ncan it activate traps or hazards this way. If the system the \nsentry is attempting to activate has been disabled, this \nability fails."
+      },
+      {
+        "name": "Shortwave (Ex)",
+        "text": "Anacites can communicate wirelessly. This \nacts as telepathy, but only with other creatures with this \nability or constructs with the technological subtype."
+      },
+      {
+        "name": "Sunlight Dependency (Ex)",
+        "text": "Anacites are solar-powered \nconstructs, although they can function at reduced \ncapacity away from light. In areas of darkness, they gain \nthe sickened condition."
+      }
+    ],
+    "lore": "Anacite sentries are small, sentient constructs with spheroid \nbodies and metal-feathered wings. Due to their small size and \nchameleon circuits, these anacites are adept at blending into \ntheir surroundings. Although physically unimposing on their \nown, they’re highly cooperative and pose a threat in groups.\nThe vast majority of anacite sentries are adherents of \nThose Who Wait, viewing their guard duties as a personal and \nprivate version of their eventual purpose."
+  },
+  {
+    "name": "Fuhlgeist",
+    "family": "Fuhlgeist",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Medium outsider (incorporeal)",
+    "page": 56,
+    "source": "Fly Free or Die: The White Glove",
+    "core": "CE Medium outsider (incorporeal)\nInit +6; Senses darkvision 60 ft., blindsight (emotion) 30 ft.; \nPerception +16\nDEFENSE HP 110\nEAC 20; KAC 21\nFort +7; Ref +7; Will +13\nDefensive Abilities incorporeal; Immune mind-affecting effects\nOFFENSE\nSpeed fly 30 ft. (Su, perfect)\nMelee slam +18 (2d6+8 B plus inflame passions [DC 18])\nSTATISTICS\nStr —; Dex +6; Con +0; Int +2; Wis +0; Cha +4 \nSkills Acrobatics +16 (+24 to fly), Bluff +21, Mysticism +16, \nSense Motive +21, Stealth +21 \nLanguages  Common, Gnome; telepathy 100 ft.\nECOLOGY\nEnvironment any\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Inflame Passions (Su)",
+        "text": "A creature hit by a fuhlgeist’s slam \nmust succeed at a DC 18 Will saving throw or experience \nan overwhelming emotion (chosen by the fuhlgeist). A \nsingle creature can be under only one affect at a time. \nThis is a mind-affecting emotion effect.\nAnger: The victim is overcome with irrational rage and is \nflat-footed for 1d4+1 rounds.\nDespair: The victim is gripped by a terrible sadness and \nis fatigued for 1d4+1 rounds.\nFear: The victim is consumed by inexplicable dread and \nis shaken for 1d4+1 rounds.\nJealousy: The victim becomes envious of everyone they \nsee and is sickened for 1d4+1 rounds.\nRemorse: The victim is nearly paralyzed by guilt and has \ntheir speeds reduced to 10 feet for 1d4+1 rounds."
+      }
+    ],
+    "lore": "Strong emotions have subtle psychic effects on the \nEthereal Plane, the ghostly realm that serves as a \nbuffer between the Material Plane and the Shadow \nPlane. When an excess of negative emotions occurs \nin one place, it sometimes leaves an impression in \nthe ether that gains a rudimentary form of sentience, \nresulting in a creature known as a fuhlgeist. Though it \nhas no true form and no soul—it’s more a mass of spiritstuff  \nand ectoplasm than anything else—it believes itself to be a \nfull, living creature. Gripped by raw, shifting emotions, this \noutsider can manifest on the Material Plane to lash out at \nthose nearby. Such an occurrence is often mistaken as a \nhaunting, and though fuhlgeists and ghosts have much in \ncommon, the former can’t be banished by divine means. \nOn the other hand, once a fuhlgeist has been destroyed, it \ndoesn’t rejuvenate like a ghost does, and there’s no need to \ndiscover the tragic story behind its creation (which would \nbe a difficult task, as a fuhlgeist’s speech patterns are often \ndisjointed and erratic).\nThe “emotion crystals” mined by the fey moyishuus \n(page 59) sometimes attract fuhlgeists like candle \nflames attract moths. Indeed, the Veyvilla system has \nthe highest recorded fuhlgeist sightings in the known \ngalaxy. The moyishuu government has no clear plans on \nhow to prevent future incursions and unfortunately tends \nto hush up the most grievous cases of injuries caused by \nthese hostile outsiders."
+  },
+  {
+    "name": "Lovelorn",
+    "family": "Lovelorn",
+    "cr": "4",
+    "xp": 1200,
+    "type": "Tiny undead",
+    "page": 57,
+    "source": "Fly Free or Die: The White Glove",
+    "core": "CE Tiny undead\nInit +3; Senses blindsense (life) 60 ft., darkvision 60 ft.; \nPerception +10\nDEFENSE HP 43\nEAC 15; KAC 16\nFort +3; Ref +3; Will +9\nImmunities undead immunities\nOFFENSE\nSpeed 30 ft., climb 30 ft.\nMelee bite +6 (1d4+4 P plus cynic’s bite [DC 15]; critical \n1d6 bleed)\nSpace 2-1/2 ft.; Reach 0 ft.\nSpell-Like Abilities (CL 4th)\n1/day—animate dead\n3/day—fear (1st level, DC 16), hold portal, lesser confusion\n(DC 16), puncture veilCOM\nAt will—ghost sound (DC 15), hazardCOM (DC 15), \ntoken spell\nSTATISTICS\nStr +1; Dex +3; Con —; Int –1; Wis +1; Cha +5\nSkills Athletics +10 (+18 to climb), Sense Motive +15, \nStealth +15\nLanguages  Common (can’t speak)\nOther Abilities  gloom (DC 20), unliving\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or tragedy (3–6 plus 2–12 occult \nzombies)",
+    "abilities": [
+      {
+        "name": "Cynic’s Bite (Su)",
+        "text": "A living creature bitten by a lovelorn \nmust succeed at a DC 15 Will saving throw or gain \nthe fatigued condition and become unable to \nbenefit from morale bonuses for 1d4+1 rounds. \nThis is a mind-affecting emotion curse effect."
+      },
+      {
+        "name": "Gloom (Su)",
+        "text": "After 5 days, a lair claimed by a lovelorn grows \ncold, dark, and stale and causes unnatural, thorny vines \nto grow. This acts as a constant holographic terrain  (Will \nDC 20) with a caster level equal to the lovelorn’s CR. \nLovelorns typically use this ability to conceal entrances \nto their lairs, but also to make their domains appear \ndepressing and grim. A lovelorn can maintain only one \ngloom at a time, and while within its gloom, the save DCs \nof the lovelorn’s spell-like abilities increases by 1."
+      }
+    ],
+    "lore": "The spiderlike lovelorn is an undead creature with legs of \nexposed bone and an abdomen that resembles a massive \nheart. A lovelorn is created from the soul of someone who \ndied when their love took a tragic turn, such as a rejected \nsuitor who died tragically or the victim of a murderous affair. \nInstead of passing on, the spirit fixates on its body’s heart, \nanimating the dead organ and causing it to burst forth from \nthe corpse in the form of a monstrous lovelorn.\nA lovelorn feeds on sorrow and misery rather than flesh \nand blood, and its mere presence in an area corrupts the \nsurrounding environment. A newly spawned lovelorn often \nstarts off hunting old lovers, but will continue to lurk nearby \nto seed continued misfortune and contempt in a community, \nfeasting ravenously upon the resulting anger and sadness. \nIts size and stealthiness often allow a lovelorn to remain \nundetected for years, and one might even haunt \na family for generations."
+  },
+  {
+    "name": "Midships Mimic",
+    "family": "Midships Mimic",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Large aberration (shapechanger)",
+    "page": 58,
+    "source": "Fly Free or Die: The White Glove",
+    "core": "N Large aberration (shapechanger)\nInit +2; Senses darkvision 60 ft.; Perception +16\nDEFENSE HP 125\nEAC 20; KAC 22\nFort +12; Ref +10; Will +7\nOFFENSE\nSpeed 10 ft.\nMelee slam +19 (3d4+14 B plus grab)\nRanged coolant spray +16 (2d8+8 C)\nSpecial Attacks  constrict (3d4+14 B)\nSTATISTICS\nStr +6; Dex +2; Con +4; Int +0; Wis +1; Cha +0\nSkills Computers +16, Disguise +21 (+31 to mimic a starship \npart), Engineering +16\nLanguages  Common\nOther Abilities  mimic starship part\nECOLOGY\nEnvironment any (starship)\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Constrict (Ex)",
+        "text": "When a midships mimic successfully renews \na grapple or pin against a creature, it automatically deals \n3d4+14 bludgeoning damage to that creature."
+      },
+      {
+        "name": "Coolant Spray (Ex)",
+        "text": "As a ranged attack, a midships mimic can \nspray nearby foes with the coolant-like substance that \nruns naturally throughout its body. This attack has a \nrange of 20 feet and the blast special property."
+      },
+      {
+        "name": "Mimic Starship Part (Ex)",
+        "text": "As a full action, a midships mimic \ncan assume the general shape of a mechanism or part \nof an internal system of a Medium or larger starship. \nA midships mimic can use Disguise to impersonate \nsuch a mechanism, as if it were disguising itself as a \ncreature of its own type and size category; it gains a \n+10 racial bonus to its Disguise check to do so. If the \nmidships mimic is near a functioning part of the starship \nsystem (such as a vessel’s engines or power core) that \nit is mimicking, it can digest and replace the complex \nmachinery over the course of 24 hours. During this \ntime, the system is treated as if it has the glitching \ncritical damage condition, but when the midships mimic \nis finished, the system functions as normal. Afterward, \neach time that system gains a critical damage condition, \nthe midships mimic loses 40 Hit Points; removing that \ncritical damage condition fully heals the creature. If an \nintegrated midships mimic is reduced to 0 Hit Points, the \nsystem it has replaced immediately gains the wrecked \ncritical damage condition, but can be repaired normally; \nsee the critical damage effect table on page 321 of the \nStarfinder Core Rulebook  for a list of starship systems \nthat can be affected. Each starship system can sustain \none midships mimic at a time."
+      }
+    ],
+    "lore": "Tales from Lost Golarion’s past speak of shapechanging \naberrations posing as treasure chests in crumbling \ndungeons to prey on adventurers. Many \nbelieve that the creatures called \nmidships mimics are descended \nfrom those creatures, as \nthey can perform similar \nfeats of masquerade. \nHowever, a midships mimic \ncan integrate itself into a starship’s system, \nseamlessly replacing vital components and \nfeeding off the ship’s power. Even when \ndiscovered, many crews opt to leave a \nmidships mimic undisturbed, knowing that \ndestroying the creature will leave the system \ndecidedly damaged.\nGiven enough time however, a midships mimic \nmight reproduce, with offspring consuming more \nand more of a starship until its most vital systems \nare more aberration than machine. This leaves the \nvessel in a precarious situation, for if any \nof the midships mimics leave \nor are killed, the ship would \nbecome an essentially useless \nfloating wreck."
+  },
+  {
+    "name": "Moyishuu",
+    "family": "Moyishuu",
+    "cr": "7",
+    "xp": 3200,
+    "type": "Medium fey",
+    "page": 59,
+    "source": "Fly Free or Die: The White Glove",
+    "core": "CN Medium fey\nInit +6; Senses blindsense (emotion) 10 ft., low-light vision; \nPerception +14\nDEFENSE HP 98\nEAC 19; KAC 20\nFort +6; Ref +8; Will +10\nOFFENSE\nSpeed 30 ft.\nMelee tactical knife +13 (2d4+7 B)\nRanged advanced semi-auto pistol +15 (2d6+7 P)\nSpecial Attacks  soulfeel (joy, DC 17)\nSTATISTICS\nStr +0; Dex +2; Con +0; Int +4; Wis +1; Cha +5\nSkills Bluff +19, \nComputers +14, Culture +14, Diplomacy +19, \nPhysical Science +19, Sense Motive +19\nLanguages  Castrovelian, Common, \nDwarven, Gnome\nOther Abilities envoy improvisations \n(get ’em, inspiring oration COM, quick \ninspiring boost)\nGear silver AbadarCorp travel suit, \nadvanced semi-auto pistol with 25 \nsmall arm rounds, tactical knife\nECOLOGY\nEnvironment any (Veyvilla-6)\nOrganization solitary, pair, or choir \n(3–12)",
+    "abilities": [
+      {
+        "name": "Soulfeel (Su)",
+        "text": "A moyishuu is \nconnected to a single dominant \nemotion that not only affects their \npersonality, but also grants them \na unique ability. The moyishuu \ncan use this ability as a standard \naction, and they can’t use it again \nuntil they take a 10-minute rest to \nregain Stamina Points. The moyishuu \nchooses their soulfeel after taking a \nfull night’s rest. Each soulfeel ability is a \nmind-affecting enchantment effect with a \nrange of 30 feet. A successful Will saving \nthrow negates the effect. The three most \ncommon soulfeels are fury, joy and sorrow \n(all three are detailed below).\nFury: The moyishuu provokes intense \nrage in a target, causing it to \nlose its concentration. The \ntarget is off-target for 1 round. \nJoy: The moyishuu overwhelms the target with a sense \nof joy and exultation, compelling it to dance about. \nThe target must move at least 10 feet during \nits next turn. \nSorrow: The moyishuu forces the target \nto dwell on its past mistakes and \nmisfortunes. The target is unable \nto take a swift action during its \nnext turn."
+      }
+    ],
+    "lore": "The origins of the fey people known \nas moyishuus are as mysterious as their \ntightly restricted method of harvesting \nsensations on their home world. They emerged \nin the wake of the post-Gap planar terraforming \nof Veyvilla-6 (see Side Jobs on page 38 for more \ninformation) with inexplicable insight into the \nplanet’s mineable emotions, and they quickly \nset up a monopoly on the substance, as well as \noversight of all mining on the planet. \nUpon waking each day, a moyishuu chooses \na dominant emotion that influences their \npersonality and that they can project onto \nothers with their soulfeel ability. While two \nmoyishuus’ soulfeels might tap into the same \nemotion, they individualize it in as many ways \nas they can; for example, joy might manifest as \nmischievous glee, kind benevolence, or even \nsadistic pleasure.\nMoyishuus are humanoids with brightly \ncolored skin and darker natural markings across \ntheir forearms and shins. They have long, \npointed ears and crystalline hair. A typical \nmoyishuu is between 5-1/2 and 6 feet tall, \nweighs about 135 pounds, and has an average \nlifespan of over 200 years."
+  },
+  {
+    "name": "Robot, Security",
+    "family": "Robot, Security",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Medium construct (technological)",
+    "page": 60,
+    "source": "Fly Free or Die: The White Glove",
+    "core": "N Medium construct (technological)\nInit +5; Senses darkvision 60 ft., low-light vision; \nPerception +11\nDEFENSE HP 65\nEAC 17; KAC 21\nFort +5; Ref +7; Will +2\nDefensive Abilities  integrated weapons, prism shield; \nImmunities construct immunities\nWeaknesses  vulnerable to critical hits, vulnerable to \nelectricity\nOFFENSE\nSpeed 30 ft.\nMelee slam +12 (1d6+8 B; critical staggered)\nRanged integrated advanced numbing beam +15 (1d8+5 C \nnonlethal; critical staggered)\nOffensive Abilities  shardspray\nSTATISTICS\nStr +3; Dex +5; Con —; Int +1; Wis +2; Cha +0\nSkills Acrobatics +16, Athletics +11, Intimidate +11\nLanguages  Common\nOther Abilities  unliving\nGear advanced numbing beam AR, prism shield\nECOLOGY\nEnvironment any urban\nOrganization solitary, pair, or gleaming (3–8)",
+    "abilities": [
+      {
+        "name": "Integrated Weapons (Ex)",
+        "text": "A luminance-class security \nrobot’s weapon and shield are integrated into its frame \nand can’t be disarmed."
+      },
+      {
+        "name": "Prism Shield (Ex)",
+        "text": "A luminance-class security robot’s \nintegrated shield is made of rare starmetals and gems in \nan energy matrix. As a move action, the luminance-class \nsecurity robot can align its shield against a specific \nenemy it is observing to gain a +2 bonus to EAC and \nKAC against that enemy until the start of its next turn. \nOnce per day as a reaction, when the robot has its \nshield aligned against a specific enemy and that enemy \ntargets the robot with a ranged attack that deals energy \ndamage, the robot can reflect that attack back at its \nsource; the attacker rolls the attack normally, but the \nresult is compared to the attacker’s EAC, damaging them \non a hit. This ability cannot be used against area effects."
+      },
+      {
+        "name": "Shardspray (Ex)",
+        "text": "As a full action, a luminance-class security \nrobot can expel a 15-foot cone of sharp gem shards. All \ncreatures within the cone take 2d6 piercing damage and \n1 bleed damage. A successful Reflex save (DC 14) halves \nthe damage and avoids the bleeding condition."
+      }
+    ],
+    "lore": "Kalistocrats consider ownership of a luminance-class \nsecurity robot to be a status symbol, using them to \nguard homes, businesses, and other important locations. \nThough some view the expensive materials required for the \nrobots’ construction as unnecessarily extravagant, devout \nKalistocrats believe that the more credits one invests in these \nrobots, the better they perform their duties, and they add \ntheir own personal touches to the robots they commission. \nLuminance-class security robots are intelligent but highly \ndeferential, and the Kalistocracy jealously guards the secrets \nof their manufacture. \nA character trained in Engineering can remove the weapon \nand components from a destroyed luminance-class security \nrobot with 10 minutes of work. Sometimes the starmetals and \ngems removed from these robots have substantial resale value."
+  },
+  {
+    "name": "Void Slime",
+    "family": "Void Slime",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Medium ooze",
+    "page": 61,
+    "source": "Fly Free or Die: The White Glove",
+    "core": "N Medium ooze\nInit +3; Senses blindsight (life) 60 ft., sightless; \nPerception +11\nDEFENSE HP 65\nEAC 17; KAC 19\nFort +9; Ref +5; Will +2\nImmunities cold, disease, ooze immunities; Resistances\nfire 5; SR 16\nWeaknesses  susceptible to salt water\nOFFENSE\nSpeed 20 ft., climb 20 ft.\nMelee slam +14 (1d6+7 B; critical dispel)\nSTATISTICS\nStr +2; Dex +3; Con +5; Int —; Wis +1; Cha +0\nSkills Athletics +11\nOther Abilities  deaf, mindless, no breath\nECOLOGY\nEnvironment any\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Deaf (Ex)",
+        "text": "A void slime can’t attempt Perception checks \nto listen and is immune to effects that rely on hearing \nto function."
+      },
+      {
+        "name": "Dispel (Ex)",
+        "text": "On a critical hit, a void slime’s slam attack \ngains the effects of a dispelling  weapon fusion, treating \nthe void slime’s CR as the slam’s item level."
+      },
+      {
+        "name": "Susceptible to Salt Water (Ex)",
+        "text": "A splash of salt water \ndeals 1d6 damage to a void slime, and full immersion \nin salt water deals 4d6 damage per round."
+      }
+    ],
+    "lore": "When an akata ( Starfinder Alien Archive 2  8) infects \na humanoid with its foul method of reproduction, it \ntypically results in a host called a void zombie ( Alien \nArchive 2  8) which gestates a larval akata in its rotting \nform for several weeks before once again dying. However, if \nthe void death—the disease that grows a latent akata larva \nin one’s system—claims a creature who lacks the nutrients \nnecessary to feed the larva, the gestating creature might \ntrigger a period of hibernation prematurely. This usually \ntransforms the host’s corpse into a slurry of noqual shards, \ngrisly flesh, and larva paste known as a void slime. This \nmisbegotten, half-living form is a thing of insatiable \nhunger and constant pain.\nWhile a void slime would be dangerous enough \nwith resistances similar to those of an akata, shards of \nnoqual—the starmetal that usually makes up an akata’s \nhibernating cocoon—jut from the ooze’s surface \nat irregular angles. These fragments provide a \nvoid slime with a measure of protection against \nmagic and grant its reaching pseudopods the \npossibility of dispelling magic from those it strikes. Luckily \nfor those with the knowledge to take advantage, a void \nslime also shares an akata’s susceptibility to salt water. \nBoth treasure hunters and xenobiologists are fascinated \nwith void slimes, albeit for different reasons. The fortune \nseekers want only to harvest a void slime’s precious \nnoqual, while scientists wish to study the process by which \nit—and similarly, an akata—creates the starmetal with its \nunusual biology. Of course, the danger of either task lies in \nthe fact that seeking rare void slimes often means coming \ninto contact with packs of akatas, risking infection with \nvoid death in the process."
+  },
+  {
+    "name": "Barro",
+    "family": "Barro",
+    "cr": "1/3",
+    "xp": 135,
+    "type": "Diminutive vermin",
+    "page": 57,
+    "source": "Fly Free or Die: Crash and Burn",
+    "core": "N Diminutive vermin \nInit +1; Senses blindsense (vibration) 30 ft., darkvision \n60 ft.; Perception +3\nDEFENSE HP 6\nEAC 10; KAC 12\nFort +3; Ref +1; Will +0\nDR 5/—\nOFFENSE\nSpeed 20 ft., burrow 5 ft., climb 20 ft.\nMelee bite +4 (1d6 P)\nSpace 1 ft.; Reach 0 ft.\nOffensive Abilities  scuttle\nSTATISTICS\nStr +0; Dex +3; Con +1; Int —; Wis +0; Cha –3\nSkills Acrobatics +3, Athletics +3 (+11 to climb), Stealth +7\nOther Abilities  mindless\nECOLOGY\nEnvironment any (urban)\nOrganization infestation (6–20) or swarm (21–100)",
+    "abilities": [
+      {
+        "name": "Scuttle (Ex)",
+        "text": "As a full action, a barro can move up to twice \nits speed, passing through a single enemy’s square and \nmaking a melee attack against that enemy. When it \ndoes so, it attempts an Acrobatics check with a +8 racial \nbonus (DC = 20 + the CR or level of the enemy whose \nsquare it passes through). On a success, the targeted \nenemy can’t make an attack of opportunity against \nthe barro."
+      }
+    ],
+    "lore": "The nocturnal, wingless barros have six legs, two antennae, and \ntwo large compound eyes that protrude from their small heads. \nBarros are scavenging omnivores and can be found anywhere, \nbut they favor dirty urban environments due to the abundance \nof food to scavenge and dark places to lay their eggs. \nThe presence of a single barro implies the existence of \nseveral, possibly even dozens, more lurking in walls and under \nfloors. They can be hard to spot and harder to exterminate due \nto their tough exoskeletons and their preference to hide from \nlarger creatures rather than attack them. However, under \ncertain circumstances, barros have been known to attack in \nsmall groups or even to swarm. Such swarms can appear in \ndevastated and abandoned urban areas, especially in places \nwhere food and bodies have been left to rot.\nFemale barros lay clutches of eggs in small, obscure spaces \nwhere the young can flourish in secret, such as cracks in \na building’s foundation or a corner of a little-used cabinet; \nsome barros might choose the toe of a boot in a closet or a \nhard-to-reach pouch. Eggs hatch in less than a day, and the \nyoung feast on any particles of nourishment they can find. \nThey reach maturity after another day. Over the course of a \nbarro’s short life span (no more than a year), females can lay six \nto eight clutches of eggs."
+  },
+  {
+    "name": "Genereaver",
+    "family": "Genereaver",
+    "cr": "10",
+    "xp": 9600,
+    "type": "Small aberration",
+    "page": 58,
+    "source": "Fly Free or Die: Crash and Burn",
+    "core": "N Small aberration\nInit +5; Senses darkvision 60 ft.; Perception +24\nDEFENSE HP 150\nEAC 23; KAC 24\nFort +9; Ref +9; Will +15 \nDefensive Abilities genetic reconstruction\nWeaknesses electricity, electrophoresis\nOFFENSE\nSpeed 30 ft.\nMelee claw +20 (2d8+18 S plus poison; critical wound [DC 19])\nRanged helicase barb +20 (2d8+18 A & P; critical wound \n[DC 19]) \nOffensive Abilities breath weapon (90-ft. line, 10d6 A, \nReflex DC 19 half, usable every 1d4 rounds)\nSTATISTICS\nStr +8; Dex +5; Con +3; Int –1; Wis +2; Cha +0\nSkills Acrobatics +19, Athletics +24, Stealth +19, Survival +24\nECOLOGY\nEnvironment any \nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Electrophoresis (Ex)",
+        "text": "When a genereaver takes 20 or more \nelectricity damage from a single effect, it must succeed \nat a DC 19 Fortitude save or be stunned until the end of \nits next turn."
+      },
+      {
+        "name": "Genetic Reconstruction (Ex)",
+        "text": "A genereaver can concentrate \nto heal itself 1 Hit Point every minute. When a genereaver \nis reduced to 0 Hit Points, it doesn’t die and instead \nis restored to 1 HP at the beginning of its next turn. A \ngenereaver affected by an affliction (such as poison or \nradiation) loses these benefits and can be killed."
+      },
+      {
+        "name": "Helicase Barb (Ex)",
+        "text": "A genereaver has a barb tethered to \nits arm by a thin yet durable strand and can launch this \nbarb as a thrown weapon with a 60-foot range and \nno range increment; if the barb hits, it attaches to the \ntarget and exposes the target to genetic transfer. While \nthe barb and tether is attached, the genereaver gains \nregeneration 10 (any affliction) and a +2 circumstance \nbonus to attack the target; it can use the reposition \ncombat maneuver as if the target was within reach, and \nthe target cannot move further than 60 ft. from the \ngenereaver. The tether can be targeted with a sunder \ncombat maneuver and has hardness 5 and 15 HP. The \ngenereaver can retract the barb and tether as a swift \naction or grow a replacement barb and tether in 1 round."
+      },
+      {
+        "name": "Genetic Transfer",
+        "text": "Type poison (injury); Save Fortitude DC 19\nTrack Constitution; Frequency 1/round until cured\nCure removing the barb (standard action and a \nsuccessful DC 24 Athletics or Medicine check) or \nbreaking the tether (see above)"
+      }
+    ],
+    "lore": "Synthetic monsters concocted through genetic \nexperimentation in EJ Corp laboratories, genereavers \nare tenacious killers deployed as unstoppable \nassassins. Every genereaver has programmed gaps \nin its genetic code that correspond to the DNA of the \ngenereaver’s intended victim. In perpetual misery and \npain, the genereaver instinctively hunts its prey, hoping to \ndrain its DNA to cure its own wretched condition. The research \nand genetic manipulation required to create the genereaver \nprogram is illegal throughout most of the Pact Worlds and \nNear Space, but EJ Corp skirts the law by doing most of their \nwork in remote science facilities in the Vast."
+  },
+  {
+    "name": "Kaa-Leki",
+    "family": "Kaa-Leki",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Medium humanoid (kaa-leki, plantlike)",
+    "page": 59,
+    "source": "Fly Free or Die: Crash and Burn",
+    "core": "NG Medium humanoid (kaa-leki, plantlike)\nInit +9; Senses low-light vision, sense through (vision \n[crystal only]); Perception +17\nDEFENSE HP 115\nEAC 20; KAC 21\nFort +7; Ref +10; Will +11\nDefensive Abilities evasion, uncanny agility\nOFFENSE\nSpeed 40 ft., climb 30 ft., swim 30 ft.\nMelee tactical knife +15 (2d4+10 S)\nRanged lattice resonant pistol +17 (1d6+8 So; critical \ndeafen [DC 18])\nOffensive Abilities  debilitating trick, evaluate \nconstruct (+8), terrain attack, trick attack \n+4d8, triple attack\nSTATISTICS\nStr +2; Dex +6; Con +0; Int +2; Wis +4; \nCha +0\nSkills Acrobatics +22, Athletics +22 \n(+30 to climb, +30 to swim), \nEngineering +21, Life Science +17, \nPhysical Science +17\nLanguages  Common, Hawanni\nOther Abilities  no breath, operative \nexploits (sure-footed), plantlike, \nspecialization (daredevil)\nGear advanced lashunta tempweave \n(brown force field, jump jets), lattice \nresonant pistol AR with 2 high-capacity \nbatteries (40 charges each), tactical \nknife, bonding epoxy, titanium \nalloy cable line (50 ft.), gear clamp, \nindustrial backpack\nECOLOGY\nEnvironment any (Hawanna)\nOrganization solitary or reaper crew \n(2–5)",
+    "abilities": [
+      {
+        "name": "Evaluate Construct (Ex)",
+        "text": "As a move \naction, a kaa-leki can attempt a \nPerception check against a construct \nit can see (DC = 15 + 1-1/2 × the \nconstruct’s CR). On a success, the \nkaa-leki’s next successful attack against \nthat construct made before the end of \ntheir next turn deals an additional amount \nof damage equal to twice their Wisdom \nmodifier; this extra damage bypasses \nall DR.\n4,800"
+      }
+    ],
+    "lore": "As composites of flesh, bone, and moss, \nkaa-lekis are striking figures that stand \n7 feet tall on average. Kaa-lekis are \ntripodal humanoids with patches of \nblue-green moss that grow naturally on \ntheir skin; these dense clumps luminesce \ninvoluntarily (but faintly) when the kaa-leki \nexperiences strong emotions. The kaa-leki \nhome world is the corpse of a titanic organic \ncrystalline creature called Hawanna (see \npage 62), but their legends claim they \noriginated elsewhere. Kaa -lekis have \nlearned to handle the strange and \nhostile crystal constructs that roam \nHawanna’s surface, but the true \nhistory of the constructs is lost to \nthe Gap.\nKaa-leki society centers around \nsmall, semi-nomadic family groups and \nextended kin networks. The role of each \nfamily member is passed on through \ngenerations, though some may be given \na different task if they show an affinity \nfor it. One of the most important of these \nroles is that of “reaper.” Reapers venture \ninto the crystal caverns of Hawanna to \nharvest the crystals used to craft the sonic \nweapons that are the bulk of their world’s \nexports. This usually puts the reapers in \nthe path of Hawanna’s roaming constructs, \nmaking it a dangerous job for only the bravest \nkaa-lekis. To increase their chance of survival, \nreapers must undergo months of intensive \ntraining before being allowed to undertake \nsuch missions."
+  },
+  {
+    "name": "Liquid Arsenate",
+    "family": "Liquid Arsenate",
+    "cr": "7",
+    "xp": 3200,
+    "type": "Small ooze",
+    "page": 60,
+    "source": "Fly Free or Die: Crash and Burn",
+    "core": "N Small ooze\nInit +4; Senses blindsight (vibration) 60 ft., sightless; \nPerception +14\nDEFENSE HP 108\nEAC 19; KAC 21\nFort +11; Ref +7; Will +4 \nImmunities electricity, ooze immunities \nWeaknesses  vulnerable to cold\nOFFENSE\nSpeed 30 ft., climb 30 ft.\nMelee pseudopod +17 (1d8+11 B plus concentrated arsenic \n[DC 17])\nMultiattack  3 pseudopods +11 (1d8+11 B plus concentrated \narsenic [DC 17])\nSpace 5 ft.; Reach 5 ft. (10 ft. with pseudopod) \nOffensive Abilities  mindless\nSTATISTICS\nStr +5; Dex +4; Con +2; Int —; Wis +1; Cha –3\nSkills Athletics +14 (+22 to climb), Stealth +19\nECOLOGY\nEnvironment any underground or urban\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Concentrated Arsenic (Ex)",
+        "text": "A liquid arensate’s pseudopod \ninflicts a concentrated dose of the poison arsenic \n(Starfinder Armory  133). Though the DC is still 17, the \npoison type becomes injury, the onset time becomes \nimmediate, and the frequency becomes 1/round for \n4 rounds. The concentrated arsenic produced by \nmore powerful liquid arsenates might have a \nhigher save DC."
+      }
+    ],
+    "lore": "When technomancers and other chemical engineers \nexperiment with concentrating poisons into \nspells and hybrid weapons, sometimes the \nresulting magical waste product becomes infused \nwith life, resulting in an ooze known as liquid \narsenate. A churning mass of noxious \nmagical waste, a liquid arsenate mindlessly seeks out living \ncreatures to poison. The ooze doesn’t consume any corpses \nit leaves behind; most biochemists posit that liquid arsenate \nmaintains its cohesion through magic alone.\nSome unscrupulous techno-alchemists intentionally create \nthese oozes or seek them out to harvest the concentrated \narsenic that forms on their surfaces. Unfortunately, such \nendeavors work better in theory than in practice, as a \ncaptured liquid arsenate is more likely to turn on its keepers \nthan remain docile. Black-market poisoners constantly look \nfor ways to safely contain liquid arsenates without diluting \ntheir poison, but so far, none have been able to devise a \nreliable method of captivity. It’s a popular opinion among \nthose who favor harsh justice that liquid arsenate farmers \nwho end up bludgeoned and poisoned by the dangerous \noozes more than deserve their fate.\nOn average, a liquid arsenate is about 3 feet in diameter and \nno more than half a foot thick at the middle. It has a silvery \nsheen and occasionally forms crystalline striations along its \nsurface, though these are quickly subsumed into the ooze \nproper. Despite its small size, a liquid arsenate can stretch \nits pseudopods to surprising lengths, though this elasticity \nis rendered quite brittle when introduced to below-freezing \ntemperatures. As such, savvy ooze hunters know to arm \nthemselves with cryo-based weapons if they think they might \nencounter a liquid arsenate."
+  },
+  {
+    "name": "Troop, Electrovore Colony",
+    "family": "Troop, Electrovore Colony",
+    "cr": "9",
+    "xp": 6400,
+    "type": "Small magical beast (troop; Starfinder Adventure Path #21:",
+    "page": 61,
+    "source": "Fly Free or Die: Crash and Burn",
+    "core": "N Small magical beast (troop; Starfinder Adventure Path #21: \nHuskworld 60)\nInit +8; Senses darkvision 60 ft., low-light vision; \nPerception +17\nDEFENSE HP 165 RP 4\nEAC 22; KAC 24\nFort +13; Ref +13; Will +8 \nDefensive Abilities troop defenses; Immunities electricity, \ntroop immunities\nOFFENSE\nSpeed 30 ft., fly 30 ft. (Ex, average)\nMelee troop attack (1d10+13 B)\nSpace 20 ft.; Reach 5 ft.\nOffensive Abilities electrical field\nSTATISTICS\nStr +4; Dex +6; Con +3; Int –4; Wis +2; Cha –1\nSkills Acrobatics +22, Athletics +17, Stealth +17, Survival +17\nECOLOGY\nEnvironment any \nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Electrical Field (Ex)",
+        "text": "On its turn, an electrovore colony can \nspend 1 Resolve Point to energize its troop attack with \nelectricity. When it does, its reach increases to 10 feet for 1 \nround and its troop attack deals bludgeoning and electricity \ndamage. A creature that takes electricity damage from \nthis attack must succeed at a DC 16 Reflex save or be \nstaggered for 1 round."
+      },
+      {
+        "name": "Troop Attack (Ex)",
+        "text": "A troop doesn’t make standard \nmelee attacks. Instead, it deals automatic damage to \nany creature within its reach or whose space it \noccupies at the end of its turn. A troop threatens \nall creatures within its reach or within its area \nand resolves attacks of opportunity by dealing \nautomatic troop damage to any foe in reach that \nprovokes an attack of opportunity. An electrovore \ncolony is still limited to making one such \nattack per round. An electrovore colony \ncan perform grapple and sunder combat \nmaneuvers, but no other combat maneuvers."
+      },
+      {
+        "name": "Troop Defenses (Ex)",
+        "text": "A troop takes half damage \nfrom attacks that affect a single target (such as a shot \nfrom a semi-auto pistol). A troop is immune to effects \nthat target a specific number of creatures (including \nsingle-target spells and multiple-target spells such as haste). \nA troop takes half again as much damage (+50%) from \neffects that affect all targets in an area, such as grenades, \nblast and explode weapons, and many evocation spells. A \ntroop takes normal damage from an attack or effect that \naffects multiple targets (including lines and fully automatic \nmode attacks). For the purposes of the automatic weapon \nspecial property, a troop counts as five targets."
+      },
+      {
+        "name": "Troop Immunities (Ex)",
+        "text": "Troops are immune to the flanking, \npinned, prone, staggered, and stunned conditions, unless \nthe effect specifies that it works against swarms or troops. \nA troop can’t be subject to combat maneuvers unless \nit’s affected by area effects that include such effects. A \ntroop reduced to 0 Hit Points breaks up and is effectively \ndestroyed, though individual members of it might survive."
+      }
+    ],
+    "lore": "Electrovores (Starfinder Alien Archive 44) breed rapidly, quickly \noverwhelming starships or space stations if left unchecked. \nOrdinarily these skittish creatures hide in a starship’s crawlspaces \nand fight only in self-defense, but a colony that lives without \nharassment for a prolonged time may eventually come to think \nof its regular feeding area as its territory. Because starship power \ncores and maintenance areas are often close, confined spaces, \ncolonies discovered there often fill all available space, defending \ntheir home in a single, writhing unit."
+  },
+  {
+    "name": "Calaphidion",
+    "family": "Calaphidion",
+    "cr": "—",
+    "xp": null,
+    "type": "Small starship animal — Tier 1",
+    "tier": "1",
+    "page": 57,
+    "source": "Fly Free or Die: Merchants of the Void",
+    "core": "N Small starship animal\nSpeed 10; Maneuverability  perfect (turn 0)\nAC 16; TL 16\nHP 35; DT 0; CT 7\nShields basic 30 (forward 8, port 7, starboard 7, aft 8)\nAttack (Forward)  gore (2d8; 1 hex)\nAttack (Turret)  expel chaff (3d4; 5 hexes)\nPower Core calaphidion heart (90 PCU); Drift Engine none; \nSystems basic computer, basic medium-range sensors, \nmk 4 armor, mk 4 defenses; Expansion Bays  none\nModifiers +2 Computers (sensors only)\nOther Abilities  herd attack, living starship, void adaptation\nCREW ACTIONS\nGunner (1 action) gunnery +5 (1st level)\nPilot (1 action) Piloting +9 (1 rank)\nScience Officer (1 action) Computers +7 (1 rank)\nECOLOGY\nEnvironment any vacuum\nOrganization solitary, herd (2–20), or infestation (21–60)",
+    "abilities": [
+      {
+        "name": "Expel Chaff (Ex)",
+        "text": "A calaphidion can expel chaff from its \ncarapace in an attack that flies up to 5 hexes. This \nweapon has the point (+10) special property."
+      },
+      {
+        "name": "Gore (Ex)",
+        "text": "A calaphidion has a pair of hard, chitinous horns \nextending from the sides of its head, and it can use \nthem in combat. It can make a horn attack only against \na target that’s in an adjacent hex. This attack has the \nbroad arc special property."
+      },
+      {
+        "name": "Herd Attack (Ex)",
+        "text": "Calaphidions are herd animals with strong \ninstincts for group survival. A calaphidion gains a +1 \ncircumstance bonus to gunnery checks whenever at \nleast one other calaphidion is within 2 hexes."
+      },
+      {
+        "name": "Living Starship (Ex)",
+        "text": "A calaphidion is a living creature so \nimmense that it functions as a starship (and \nthus engages only in starship combat). It \nhas no crew, but it can still take gunner, \npilot, and science officer actions using \nthe skill bonuses, ranks, and level \nlisted above. Modifiers for its size, \nspeed, and maneuverability have \nalready been factored into \nits statistics. Use the table below when the calaphidion \ntakes critical damage. A calaphidion’s heart can’t gain \nthe wrecked condition.\nD% System Effect\n1–30 Circulatory system  Condition applies to  \nall gunner actions\n31–60 Nervous system  Condition applies to  \nall pilot actions\n61–90 Senses Condition applies to \nall science officer actions\n91–100 Heart Condition applies to \nall actions"
+      }
+    ],
+    "lore": "Calaphidions thrive in the mostly empty space between \nplanets. Photosynthetic cells cover the bulbous bodies of \nthese livestock creatures, collecting solar energy even from \nfar-distant suns that then combines with their diet of dust and \nice to sustain them indefinitely. They reproduce quickly, and \ndespite their otherwise insectile anatomy, they give birth to \nlive young, which can lead to widespread infestations in areas \nwith particularly favorable conditions. \nCalaphidions typically spend the majority of their lives \ngrazing on comets, icy asteroids, and planetary rings, most \noften ignoring and being ignored by other spacefaring \ncreatures and vessels. The only creatures with any interest in \ncalaphidions typically intend to eat them—either interstellar \npredators or those raising the creatures for the purpose of \nconsuming them. \nThough calaphidions have no more intelligence than \nany other animals, they have strong herd instincts. Unless \ncarefully placated, they attack any non-calaphidion creature \nor vessel that acts aggressively toward them. They fight \nas a group, working to surround and tear apart their prey. \nCalaphidion farmers welcome and cultivate this aggressively \ndefensive behavior, as it helps to protect their herds."
+  },
+  {
+    "name": "Shard Diver",
+    "family": "Shard Diver",
+    "cr": "—",
+    "xp": null,
+    "type": "Small starship magical beast — Tier 1",
+    "tier": "1",
+    "page": 60,
+    "source": "Fly Free or Die: Merchants of the Void",
+    "core": "CN Small starship magical beast\nSpeed 10; Maneuverability  good (turn 1)\nAC 16; TL 13\nHP 32; DT—; CT 6\nAttack (Forward)  horn (1d4 plus ramming NS and starmetal \ninfusion; 1 hex)\nAttack (Port)  spine (1d4 plus starmetal infusion; 1 hex)\nAttack (Starboard) spine (1d4 plus starmetal infusion; 1 hex)\nOther Abilities living starship, ride the lightning, spaceflight, \nstarmetal infusion, stormborn, void adaptation\nCREW ACTIONS\nEngineer (1 action)  Engineering +5 (1 rank)\nGunner (1 action) gunnery +5 (1 rank)\nPiloting (1 action)  Piloting +11 (1 rank)\nECOLOGY\nEnvironment any gas giant (Vesk-5)\nOrganization solitary or pod (2-4)",
+    "abilities": [
+      {
+        "name": "Living Starship",
+        "text": "A shard diver is a spacefaring magical beast \nthat functions as a starship (and engages only in starship \ncombat). It has no crew, but it can still take engineer, \ngunner, and pilot actions using the bonuses, level, and \nranks listed above. Use the following table to determine \nthe effects when a shard diver takes critical damage. \nD% System Effect\n1–30 Biometal protrusions Randomly determine one arc \ncontaining weapons; condition \napplies to all gunner actions \nusing weapons in that arc.\n31–60 Storm sacs Condition applies to pilot \nactions.\n61–90 Heart Condition applies to all engineer \nactions except patching or \nrepairing the heart.\n91–100 Brain* During the next round, each \nof the creature’s actions has a \n25% chance of failure.\n* The brain doesn’t gain critical damage conditions."
+      },
+      {
+        "name": "Ride the Lightning",
+        "text": "If the shard diver starts its piloting \nphase inside the hexes of a vortex storm hazard (page 30), \nthe shard diver gains a +2 circumstance bonus to \nits Piloting checks and moves as if it had perfect \nmaneuverability (turn 0) instead of good."
+      },
+      {
+        "name": "Starmetal Infusion",
+        "text": "When making a horn or spine attack, \nbefore the attack is rolled, the shard diver rolls 1d4 to \ndetermine the starmetal infusing the attack, applying the \neffect from the table below. \nD8 Starmetal Effect\n1 Abysium Attack gains the irradiate (low) \nweapon special property.\n2 Adamantine Attack deals an additional 1 \ndamage if successful.\n3 Djezet Attack gains the teleportation SOM\nweapon special property.\n4 Inubrix Attack ignores shields."
+      },
+      {
+        "name": "Stormborn",
+        "text": "The shard diver is immune to damage and effects \nfrom weapons with the EMP or vortex weapon special \nproperties as well as to vortex storm hazards (page 30)."
+      }
+    ],
+    "lore": "Shard divers hunt in the swirling chaos of gas giants, feeding \nupon starmetals and precious minerals ejected from such \nplanets’ cores. Extremely territorial, they attack competition \non sight. The jagged biometal protrusions on their heads \nand necks serve as their primary methods of defense, and \nthey propel themselves via bulbous storm sacs that radiate \nelectromagnetic pulses along their elongated bodies. Shard \ndrivers typically weigh 30 tons and measure 120 feet long."
+  },
+  {
+    "name": "Ghigorda",
+    "family": "Ghigorda",
+    "cr": "18",
+    "xp": 153600,
+    "type": "Colossal magical beast",
+    "page": 55,
+    "source": "Fly Free or Die: The Gilded Cage",
+    "core": "CE Colossal magical beast\nInit +5; Senses blindsense (thought) 120 ft., \ndarkvision 120 ft., low-light vision; Perception +31\nDEFENSE HP 380\nEAC 32; KAC 34 \nFort +21; Ref +21; Will +16 \nResistances cold 25, fire 25 \nOFFENSE\nSpeed 120 ft., swim 80 ft.\nMelee slam +32 (13d6+29 B) or \nfeeding tongue +32 (5d8+29 P) \nMultiattack 4 feeding tongues +26 (5d8+29 P) \nSpace 60 ft.; Reach 30 ft. \nOffensive Abilities demolish structures, laser storm (60-ft. \nburst, 10d10+15 F, DC 23, usable every 1d6 rounds)\nSTATISTICS\nStr +11; Dex +6; Con +8; Int +4; Wis +5; Cha +5 \nSkills Athletics +36 (+44 to swim), Intimidate +31, \nSurvival +31 \nLanguages Ancient Daimalkan, Common\nOther Abilities water breathing\nECOLOGY\nEnvironment any (Daimalko) \nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Demolish Structures (Ex)",
+        "text": "A ghigorda’s \nmelee attacks ignore the hardness of \nstructures not made of adamantine alloy \nor a harder material. Against structures \nmade of such materials, a ghigorda’s melee \nattacks ignore half the hardness."
+      },
+      {
+        "name": "Feeding Tongue (Ex)",
+        "text": "When a ghigorda attacks \nwith a feeding tongue and hits a target’s\nKAC +4, it grapples the target and pulls them adjacent to \nthe ghigorda; this movement doesn’t provoke attacks of \nopportunity. The ghigorda doesn’t need to have a limb free \nto perform or maintain this grapple and may have up \nto 3 targets grappled at any time. The ghigorda can \nmaintain all grapples it has with the same attacks \nas a move action on subsequent rounds."
+      },
+      {
+        "name": "Laser Storm (Su)",
+        "text": "As a standard action, a ghigorda \ncan channel energy through its shimmering scales \nto fill a 60-foot burst around it with intense beams \nof light. Each creature in the area takes 10d10+15 \nfire damage and is blinded for 1d6 rounds. A \ncreature that succeeds at a DC 23 Reflex \nsave takes half damage and reduces \nthe blinded condition to 1 round. A \nghigorda can use this ability every \n1d6 rounds."
+      }
+    ],
+    "lore": "Ghigordas are one of the various types of gargantuan \nmonsters that roam the desolate surface of Daimalko, \ncollectively known as colossi. These toad-like colossi are \ncovered in glistening aquatic scales that can focus energy and \ndirect it outward in a storm of superheated lasers. Ghigordas’ \nmouths can open quite wide, revealing eight sinuous “feeding \ntongues” each tipped with a biting maw. The beasts use \nthese feeding tongues to restrain and rip apart their victims. \nMany who study ghigordas theorize that they are among the \nearliest species of colossi.\nGhigordas, much like other colossi on Daimalko, excel \nat delivering widespread violence and destruction. Unlike \nthe kyokors that often target and attack high-population \nsettlements, ghigordas are undiscerning in their attacks, \nand even small gatherings are not safe from them. They’re \nso violently hungry that they attempt to consume any living \ncreatures they come across and often are even willing to fight \nother colossi for food."
+  },
+  {
+    "name": "Oni, Tsabagu",
+    "family": "Oni, Tsabagu",
+    "cr": "10",
+    "xp": 9600,
+    "type": "Large outsider (native, oni, shapechanger)",
+    "page": 56,
+    "source": "Fly Free or Die: The Gilded Cage",
+    "core": "LE Large outsider (native, oni, shapechanger)\nInit +3; Senses darkvision 60 ft., low-light vision; \nPerception +19\nDEFENSE HP 165\nEAC 23; KAC 25\nFort +14; Ref +12; Will +9\nDefensive Abilities  dying vengeance (8 damage), \nregeneration 5 (acid or fire); Resistances  cold 10\nOFFENSE\nSpeed 40 ft.\nMelee white star flare axe +23 (3d10+18 E & F; critical \nburn 1d10) or\nslam +23 (2d10+18 B)\nRanged combat rifle +20 (3d8+10 P) or\nfrag grenade IV +20 (explode [15 ft., 6d6 P, DC 17])\nSpace 10 ft.; Reach 10 ft.\nOffensive Abilities tsabagu onslaught\nSpell-Like Abilities (CL 10th)\n1/day—fear (4th-level, DC 18), resistant armor\nSTATISTICS\nStr +8; Dex +3; Con +5; Int –1; Wis +2; Cha +0\nSkills Athletics +24, Intimidate +19, Survival +19\nLanguages Common, Shobhad\nOther Abilities change shape (Medium or Large monstrous \nhumanoid), multiarmed (4)\nGear warleader shobhad harnessAR, white star flare \naxeAR with 2 batteries (20 charges each), combat \nrifle with 24 longarm rounds, 2 frag grenades IV\nECOLOGY\nEnvironment any\nOrganization solitary or raiding party (1 plus 3–15 \nshobhads)",
+    "abilities": [
+      {
+        "name": "Dying Vengeance (Ex)",
+        "text": "When a tsabagu is reduced to 0 \nHit Points, it can make a single melee attack as a reaction. \nIf this attack is against the creature that dealt the \ndamage that reduced the oni to 0 Hit Points but misses, \nthe oni still deals an amount of damage equal to the oni’s \nStrength modifier."
+      },
+      {
+        "name": "Tsabagu Onslaught (Ex)",
+        "text": "When a tsabagu makes a full \nattack, they can make up to three attacks instead of \ntwo attacks. The oni takes a –6 penalty to these attacks \ninstead of a –4 penalty."
+      }
+    ],
+    "lore": "Tsabagu oni come into being when a malicious spirit \nsuccessfully incarnates into a shobhad. In their \nnatural form, they’re four-armed humanoids with \nblue skin and a dramatic brow ridge over their one \nbaleful eye. Their powerful jaws are decorated by a \npair of black tusks. \nShobhad culture greatly idolizes strength, and so \ntsabagus often quickly rise to positions of leadership or \ngreat influence. These exalted oni often set about raiding \nsurrounding settlements to recruit more shobhads into their \never-growing fighting forces. The only authority tsabagus are \nwilling to defer to is that of even stronger oni.\nWhile tsabagus with power and influence are undoubtedly \nterrors on Akiton, those that make it off-world can become \nthreats to entire systems. These tsabagus can end up leading \nruthless mercenary companies or space pirate crews. Their \nlust for violence and domination is never satisfied, and attacks \nfrom such gangs rarely leave any survivors."
+  },
+  {
+    "name": "Spewer",
+    "family": "Spewer",
+    "cr": "10",
+    "xp": 9600,
+    "type": "Medium undead",
+    "page": 57,
+    "source": "Fly Free or Die: The Gilded Cage",
+    "core": "N Medium undead\nInit +5; Senses darkvision 60 ft.; Perception +19\nDEFENSE HP 170\nEAC 20; KAC 22\nFort +13; Ref +13; Will +9\nDefensive Abilities  pustule explosion (10 A); Immunities \nundead immunities; Resistances  acid 10\nWeaknesses  vulnerable to electricity\nOFFENSE\nSpeed 40 ft., climb 30 ft.\nMelee slam +22 (2d10+18 B)\nRanged chemical spitball +19 (2d10+10 A)\nOffensive Abilities  breath weapon (30-ft. cone, 11d6 A plus \nsickened, DC 18, usable every 1d4 rounds)\nSTATISTICS\nStr +8; Dex +5; Con —; Int —; Wis +2; Cha +1 \nSkills Athletics +19 (+27 to climb)\nOther Abilities  mindless, unliving\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or retch (3–6)",
+    "abilities": [
+      {
+        "name": "Breath Weapon (Ex)",
+        "text": "A creature that fails its saving throw \nagainst a spewer’s breath weapon is also sickened for \n1 round."
+      },
+      {
+        "name": "Chemical Spitball (Ex)",
+        "text": "As a ranged attack, a spewer can \ndischarge a glob of acid with a range increment of 30 feet."
+      },
+      {
+        "name": "Pustule Explosion (Ex)",
+        "text": "When a spewer is struck by an \nattack that deals bludgeoning, piercing, or slashing \ndamage, all creatures within 5 feet take 10 \nacid damage."
+      }
+    ],
+    "lore": "A spewer is an undead corpse coursing with chemicals \nthat form bulging pustules on the surface of its skin. The cause of \nthis undead’s physiology is in fact its animating force: implanted \nhybrid augmentations that have taken over the recipient’s body \nupon their death. The chemicals that course through a spewer’s \nbody allows it to convert just about any material into more fuel \nfor its implants. The undead can disgorge a concentrated glob \nof this chemical acid or shower its prey in a torrent of the vile \nsubstance. Witnessing a spewer dislodge a wave of vomit only \nto then eat the remains of its bile-covered victim is a sight few \nrecover from. Should a spewer be unable to feed, it falls into a \nkind of torpor until it is disturbed; those who create spewers use \nthis quirk as a means to control them.\nMost scholars believe the first spewers arose from \nindividuals who perished while testing experimental biotech. \nAccording to records, nefarious necromancers have devised \nprocesses of purposefully creating spewers to use as shock \ntroops or unsubtle assassins."
+  },
+  {
+    "name": "Tattoo Guardian",
+    "family": "Tattoo Guardian",
+    "cr": "11",
+    "xp": 12800,
+    "type": "Medium construct (magical)",
+    "page": 58,
+    "source": "Fly Free or Die: The Gilded Cage",
+    "core": "N Medium construct (magical)\nInit +5; Senses darkvision 60 ft., low-light vision; \nPerception +25\nDEFENSE HP 180\nEAC 24; KAC 26\nFort +11; Ref +11; Will +8\nDefensive Abilities  ink interception; Immunities construct \nimmunities\nOFFENSE\nSpeed 30 ft., fly 30 ft. (Su, average)\nMelee slam +24 (4d6+19 B)\nSTATISTICS\nStr +8; Dex +5; Con —; Int +0; Wis +3; Cha +0\nSkills Acrobatics +20, Athletics +20, Stealth +20\nLanguages  Common, one other language determined by its \ncreator (can’t speak any language)\nOther Abilities  alternate forms, bonded guardian, \ncompression\nECOLOGY\nEnvironment any\nOrganization solitary or pair",
+    "abilities": [
+      {
+        "name": "Alternate Forms (Ex)",
+        "text": "A tattoo guardian has two forms: active \nand passive. As a move action, the wearer of a tattoo \nguardian can alternate between these forms. In either \nform, a tattoo guardian can be repaired with spells and \neffects that repair constructs or objects.\nActive Form: While active, a tattoo guardian becomes a \nphysical creature made entirely of ink, compelled to \nprotect its wearer. It gains the ink interception ability. \nIf a tattoo guardian is ever more than 100 feet from its \nwearer, it immediately reverts to passive form. A tattoo \nguardian that is reduced to 0 Hit Points explodes in a \n5-ft. radius burst of slippery ink, immediately reverts \nto passive form, regains 1 Hit Point, and can’t reenter \nactive form for 24 hours. Enemies in the area of the ink \nexplosion must attempt a DC 18 Reflex save or fall prone \nand become blinded for 1 round.\nPassive Form: While passive, a tattoo guardian resides on \nits wearer’s body as a tattoo. It functions as a magic \nitem that cannot be disarmed or sundered. Attempts \nto identify a tattoo guardian in passive form have a –10 \ncircumstance penalty. While the guardian is in passive \nform, its wearer gains a +1 circumstance bonus to AC \nand Will saving throws. Additionally, a damaged tattoo \nguardian in passive form regains lost Hit Points at a rate \nof 5 per hour."
+      },
+      {
+        "name": "Bonded Guardian (Ex)",
+        "text": "A tattoo guardian shares a bond with \na single sapient creature, who is referred to as its wearer. \nThis bond cannot be removed or transferred. If a tattoo \nguardian’s wearer dies, the construct is destroyed."
+      },
+      {
+        "name": "Ink Interception (Su)",
+        "text": "As a reaction when its wearer is \ntargeted by an attack or spell that would deal damage, \nan active tattoo guardian within 10 \nfeet of its wearer can expel a wave of \nink to intercept the blow. Damage that \nwould be dealt to the wearer’s Hit \nPoints by the triggering effect \nis instead split evenly between \nthe wearer and the tattoo guardian; \nother effects of the attack or spell affect \nthe wearer as normal."
+      }
+    ],
+    "lore": "Magical tattoos capable of leaping off their wearer’s \nflesh and coming alive (see page 53), tattoo guardians are \nunwavering warriors attuned to their wearer’s life force. \nFirst developed by tattoo artists eager only to improve \ntheir art, tattoo guardians were swiftly copied by \nless scrupulous individuals. As long as the \nwearer lives, a tattoo guardian can’t be \nstolen or permanently destroyed. Most \ntattoo guardians are created in the \nimage of animals, celestials, \ndragons, fiends, magical \nbeasts, or meaningful symbols, \nbut they use the same statistics \nregardless of appearance."
+  },
+  {
+    "name": "Ursolha",
+    "family": "Ursolha",
+    "cr": "15",
+    "xp": 51200,
+    "type": "Large aberration",
+    "page": 59,
+    "source": "Fly Free or Die: The Gilded Cage",
+    "core": "CN Large aberration\nInit +2; Senses darkvision 60 ft. Perception +25\nDEFENSE HP 235\nEAC 28; KAC 29 \nFort +13; Ref +11; Will +20\nDefensive Abilities  protective tablets, unflankable, void \nadaptation; SR 26\nOFFENSE\nSpeed fly 50 ft. (Su, perfect)\nMelee slam +24 (5d8+20 B)\nRanged eye beam +22 (4d6+15 E plus dazzled [DC 23])\nSpace 10 ft.; Reach 10 ft.\nSpell-Like Abilities (CL 15th) \n1/day—greater dispel magic, waves of fatigue\n3/day—confusion (DC 24), cosmic eddy (DC 24), mind thrust\n(4th-level, DC 24), overload systems (DC 24)\nAt will—charm monster (DC 23), mystic cure (3rd-level)\nSTATISTICS\nStr +5; Dex +2; Con +7; Int +9; Wis +5; Cha +3\nSkills Acrobatics +26 (+34 to fly), Life Science +22, \nMysticism +31, Physical Science +22, Sense Motive +22\nLanguages Abyssal, Celestial, Common, Infernal, Ursolhan; \ntelepathy 100 ft.\nOther Abilities constructed (Starfinder Alien Archive 151), \nsynthetic (Alien Archive 151)\nECOLOGY\nEnvironment any\nOrganization solitary or pair",
+    "abilities": [
+      {
+        "name": "Eye Beam (Ex)",
+        "text": "As a ranged attack, an ursolha can \nfire a beam of electricity with a range \nincrement of 100 feet. A target hit \nby this attack must succeed at a DC \n23 Reflex save or be dazzled for \n1 round."
+      },
+      {
+        "name": "Protective Tablets (Ex)",
+        "text": "As \na reaction to taking \nenergy damage, an ursolha can gain resistance 10 against \nthat damage type that lasts until the beginning of the \nursolha’s next turn. This resistance applies to the damage \nthat triggered the reaction. An ursolha cannot use this ability \nif they are grabbed."
+      }
+    ],
+    "lore": "The construct-like floating obelisks known as ursolhas usually \nstand around 15 feet tall and weigh several dozen tons. Each \nof the four sides of their bodies have a vertical row of three \nglowing, circular eyes. A mass of twitching tentacles protrudes \nfrom their base, much like an aberrant cephalopod, though they \ngenerally don’t use these for locomotion. Scattered strange \ntablets covered in indecipherable glowing runes orbit about \nthem and can absorb energy attacks. Despite their appearance, \nan ursolha is a living being, though some of their traits lead \nmany scholars to believe they are partially synthetic, much \nin the same way as androids. Their coloration can range from \nsandy browns to stone grays.\nThere have been only a handful of reports of ursolha \nencounters, and no two of these rendezvous have been the \nsame. Ursolhas have been reported digging up artifacts, \nharvesting fruit, pouring over data slates, dissecting \nliving creatures, and performing a wide array of other \nactivities. They’ve both worked peacefully with \nindividuals and attacked others on sight. No one is \ncertain what drives ursolhas, and while they are \nclearly intelligent beings capable of understanding \na number of languages, they rarely speak anything \nother than their own tongue, Ursolhan, which has \nproven difficult to translate. \nSome xenolinguists who \nhave spent extended periods \nstudying the rare language \nhave reported being plagued \nwith terrible nightmares and \nwaking visions."
+  },
+  {
+    "name": "Veshred",
+    "family": "Veshred",
+    "cr": "9",
+    "xp": 6400,
+    "type": "Medium aberration",
+    "page": 60,
+    "source": "Fly Free or Die: The Gilded Cage",
+    "core": "N Medium aberration\nInit +3; Senses blindsight (heat) 60 ft., sightless; Perception +17\nDEFENSE HP 145\nEAC 22; KAC 24\nFort +11; Ref +11; Will +10 \nDefensive Abilities  void adaptation; DR 5/adamantine\nOFFENSE\nSpeed 40 ft., climb 20 ft.\nMelee bite +21 (2d10+15 P; critical bleed 2d4) or \nclaw +21 (2d10+15 S)\nOffensive Abilities  pounce\nSTATISTICS\nStr +6; Dex +3; Con +4; Int –3; Wis +2; Cha +0\nSkills Acrobatics +17, Athletics +22 (+30 when jumping), \nStealth +17\nOther Abilities  powerful leap\nECOLOGY\nEnvironment any\nOrganization solitary, pair, pack (3–12), or brood (13–30)",
+    "abilities": [
+      {
+        "name": "Pounce (Ex)",
+        "text": "When a veshred charges, it can also make a \nfull attack."
+      },
+      {
+        "name": "Powerful Leap (Ex)",
+        "text": "When attempting an Athletics check \nto jump, a veshred is always considered to have taken a \nrunning start."
+      },
+      {
+        "name": "Thermal Plating (Ex)",
+        "text": "Veshreds are covered in dense \noverlapping plates that detect thermal energy, allowing \nthem to sense heat signatures within 60 feet. While these \nprotective plates are lowered, they sit flush against the \nveshred’s body, granting the veshred DR 5/adamantine. \nWhile these plates are raised, the veshred’s ability to \ndetect thermal energy is greatly improved, increasing the \nrange of their blindsight to 1 mile. A veshred can raise or \nlower their thermal plates as a move action."
+      }
+    ],
+    "lore": "Veshreds are voracious, pack-hunting predators adapted \nto life in the void of space. Found throughout the universe, \nthey’re particularly common in regions where asteroids \nand planetoids are clustered in close proximity, such as the \nDiaspora and the rings of Preluria. \nStocky quadrupeds with a hunched body and powerful \nhind legs, veshreds are adept leapers and climbers. Their \neyeless heads are split by a massive mouth lined with rows \nof serrated teeth that cause terrible wounds. A veshred’s \nback is covered in tough, overlapping plates that detect, \nabsorb, and metabolize thermal radiation, enabling veshreds \nto sense heat and consume external energy to sustain \nthemselves without the need for food. When prey is scarce, \nveshreds raise these plates into a frill that covers much of \ntheir body; this greatly extends the distance at which they \ncan detect thermal radiation and enables them to sense prey \nup to a mile away.\nVeshreds are perpetually ravenous, driven by an urge to \nconsume vast quantities of flesh, and they will eat until they \nbecome so bloated they can barely move. Veshreds have \nonly one gender and don’t need to mate to reproduce; \nonce sufficiently fed, any veshred can lay a clutch of \n3–5 large, scaled eggs, which they then cover in a \nmound of regurgitated food and soon abandon. \nUpon hatching, the veshred young consume this \nhalf-digested food and form a new pack with \ntheir clutchmates. \nVeshreds hunt and live in packs of three \nto 12, typically formed by the joining of two \nto three clutches of juvenile veshreds. \nDetermined and clever, they’re capable \nof advanced problem-solving and are \nknown to set ambushes, bait larger \npredators with feigned weakness, \nand wait out hidden prey for weeks \nat a time. Rarely, a powerful veshred \nunites multiple packs into a group \ncalled a brood. \nA typical veshred stands 3 feet tall and \nweighs 300 pounds."
+  },
+  {
+    "name": "Yurei",
+    "family": "Yurei",
+    "cr": "12",
+    "xp": 19200,
+    "type": "Medium undead",
+    "page": 61,
+    "source": "Fly Free or Die: The Gilded Cage",
+    "core": "NE Medium undead\nInit +8; Senses darkvision 60 ft.; Perception +22\nDEFENSE HP 170\nEAC 25; KAC 26\nFort +11; Ref +11; Will +17\nImmunities undead immunities\nOFFENSE\nSpeed 40 ft.; spider climb\nMelee painful grasp +21 (2d12+12 C plus pain [DC 21])\nOffensive Abilities  face of death (DC 21)\nSpell-Like Abilities (CL 12th)\n1/day—dimension door, fear (4th-level, DC 23)\n3/day—bestow curse (DC 22), displacement , holographic \nimage (3rd-level, DC 22), nightmare (DC 22; Starfinder \nAdventure Path #10: The Diaspora Strain  52)\nAt will—ghost sound (DC 19), invisibility\nSTATISTICS\nStr +0; Dex +8; Con —; Int +2; Wis +4; Cha +5\nSkills Acrobatics +27, Intimidate +22, Stealth +27\nOther Abilities  haunted focus, unliving\nECOLOGY\nEnvironment any\nOrganization solitary or haunt (1 yurei plus 2–4 ghosts AA2 )",
+    "abilities": [
+      {
+        "name": "Face of Death (Su)",
+        "text": "As a full action, a yurei can expose its face \nto a single adjacent creature. That creature must succeed \nat a DC 21 Will save or be stunned for 1d6 rounds. A target \nthat is stunned must also succeed at a DC 21 Fortitude \nsave or immediately be reduced to 0 Hit Points and \nbegin dying (the target doesn’t lose any Stamina Points it \nmight have had). A target that succeeds at the initial saving \nthrow is immune to that particular yurei’s face of death \nability for 24 hours. This is a mind-affecting fear effect, \nand the secondary effect is a death effect."
+      },
+      {
+        "name": "Haunted Focus (Su)",
+        "text": "Each yurei has a bond with an object \nthat was significant to it in life, such as a datapad or \ncomm unit. As long as a yurei and its focus are both on the \nsame plane of existence, a yurei can observe its focus, as \nper clairaudience/clairvoyance; travel to its focus, as per \ninterplanetary teleport; and use any of its spell-like abilities \nas if it was in the same space as its focus, all regardless of \ndistance."
+      },
+      {
+        "name": "Painful Grasp (Su)",
+        "text": "A creature that takes damage from a \nyurei’s painful grasp attack must succeed at a DC 21 Will \nsaving throw or take a –2 penalty to ability checks, attack \nrolls, and skill checks for 1 round. This is a pain effect."
+      }
+    ],
+    "lore": "Yurei are formed from the spirits of those who died in the \nthroes of betrayal, whether by a lover, parent, or other close \nrelation. They relentlessly stalk their betrayers, terrorizing \nthem with horrific nightmares before painfully drawing the \nwarmth from their victims with their terribly burnt hands.\nA yurei rarely finds peace after taking revenge, often \nmistaking a different subject as the focus of its wrath. While \nthere are tales of people who calmed a yurei’s rage, too often \nthese creatures can only be put to rest through violence."
+  }
+]

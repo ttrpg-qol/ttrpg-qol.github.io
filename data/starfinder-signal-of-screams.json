@@ -1,0 +1,518 @@
+[
+  {
+    "name": "Crate Fiend",
+    "family": "Crate Fiend",
+    "cr": "3",
+    "xp": 800,
+    "type": "Medium vermin",
+    "page": 55,
+    "source": "Signal of Screams: The Diaspora Strain",
+    "core": "N Medium vermin\nInit +2; Senses blindsense (vibration) 60 ft., darkvision 60 ft.; \nPerception +8\nDEFENSE HP  30\nEAC 15; KAC 17\nFort +7; Ref +5; Will +2\nDefensive Abilities crate shell; Resistances acid 5\nOFFENSE\nSpeed 20 ft. (40 ft. outside crate shell)\nMelee bite +11 (1d6+7 A & P; critical corrode 1d4) or\nclaw +11 (1d6+7 S and grab)\nRanged acid blast +9 (explode [5 ft., 1d6+1 A plus 1d4 corrode, \nDC 12])\nOffensive Abilities explosive death\nSTATISTICS\nStr +2; Dex +1; Con +4; Int —; Wis +0; Cha –3\nSkills Athletics +8, Stealth +13\nOther Abilities compression, mindless\nECOLOGY\nEnvironment any urban or land (Taekah III)\nOrganization solitary, pair, or rack (3–5)",
+    "abilities": [
+      {
+        "name": "Acid Blast (Ex)",
+        "text": "As a standard action, a crate fiend can launch \nan acid blast with a range increment of 20 feet."
+      },
+      {
+        "name": "Crate Shell (Ex)",
+        "text": "A crate fiend dwells within a container as if \nit were the creature’s shell. While inside its container and \nmotionless, a crate fiend appears to be the container. As \na move action, a crate \nfiend can partially \nor fully withdraw into \nits shell. If it partially \nwithdraws, it gains partial cover but \ntakes a –2 penalty to attack rolls and \ncan move at only half speed. While fully \nwithdrawn, the fiend can neither \nmove nor attack but has total \ncover. The container has \nAC 10, hardness 10, and 22 \nHit Points. The fiend has a \n–2 penalty to AC in a container that has \nthe broken condition. If the container is \ndestroyed, the penalty increases to \n–4. A crate fiend can adapt to a \nnew container in 1 hour."
+      },
+      {
+        "name": "Explosive Death (Ex)",
+        "text": "When a crate \nfiend dies, as no action on \nits part, it makes an acid \nblast attack. The attack’s \npoint of origin must \nbe adjacent to the \ncreature’s space."
+      }
+    ],
+    "lore": "Crate fiends, properly called taekahbs, are bizarre arthropods \nthat originated on Taekah III, a habitable world in the Vast. \nOn this planet, these soft-shelled scavengers seek homes \nin the cast-off shells of larger native gastropods or nodules \nof volcanic pumice the taekahbs hollow out with their acid. \nCrate fiends breed quickly, laying hidden caches of eggs that \nare scented so other crate fiends find and fertilize them.\nWhen they migrated offworld, no doubt due to careless \nsmugglers or foolish zoologists, crate fiends found homes in \nthe maintenance tunnels and ventilation systems of starships \nand space stations, as well as in the nooks and crannies of \nindustrialized settlements. Discarded shipping containers \nproved to be fine homes for them, earning the taekahbs their \ncommon name, since they can use such abodes to hide in \nplain sight. These beasts prefer to eat refuse and carrion, and \nthey avoid discovery and confrontation. However, larger crate \nfiends have been known to kill and consume dockworkers and \nunlucky passersby.",
+    "artwork": "data/starfinder-art/signal-of-screams/crate-fiend-1.webp"
+  },
+  {
+    "name": "Gloomwing",
+    "family": "Gloomwing",
+    "cr": "4",
+    "xp": 1200,
+    "type": "Large outsider (extraplanar)",
+    "page": 56,
+    "source": "Signal of Screams: The Diaspora Strain",
+    "core": "N Large outsider (extraplanar)\nInit +5; Senses darkvision 60 ft.; Perception +10\nDEFENSE HP 50\nEAC 16; KAC 18\nFort +6; Ref +8; Will +3\nOFFENSE\nSpeed 10 ft., fly 40 ft. (Ex, average)\nMelee bite +13 (1d6+6 P)\nSpace 10 ft.; Reach 5 ft.\nOffensive Abilities confusion, implant, pheromones\nSTATISTICS\nStr +2; Dex +5; Con +2; Int –4; Wis +0; Cha +0\nSkills Acrobatics +15, Stealth +10\nECOLOGY\nEnvironment any land or sky (Shadow Plane)\nOrganization solitary or pair",
+    "abilities": [
+      {
+        "name": "Confusion (Su)",
+        "text": "The shifting patterns on a gloomwing’s wings \nare hypnotic. A creature that starts its turn able to see the \ngloomwing must succeed at a DC 13 Will saving throw or \nbecome confused for 1 round. A creature can avoid looking \ndirectly at the gloomwing to gain a +4 bonus to the saving \nthrow. However, doing so causes the creature to treat the \ngloomwing as if it has concealment (20% miss chance). \nGloomwings and tenebrous worms are immune to this \neffect. This is a mind-affecting, sense-dependent effect."
+      },
+      {
+        "name": "Implant (Su)",
+        "text": "As a full action, a gloomwing can lay eggs \nin a Small or larger helpless living creature. The target \ncreature contracts tenebrous gestation (see below)."
+      },
+      {
+        "name": "Pheromones (Su)",
+        "text": "Starting on the round after a gloomwing \nbecomes agitated (typically the second round of combat), \nthe creature exudes an invisible cloud of weakening \npheromones that creates a musky scent. Living creatures \nother than gloomwings and tenebrous worms within this \n30-foot aura must succeed at a DC 13 Fortitude saving \nthrow or become fatigued for 1 hour."
+      },
+      {
+        "name": "Tenebrous Gestation",
+        "text": "Type disease (injury); Save Fortitude DC 13\nTrack physical (special); \nFrequency 1/day\nEffect no latent state; if the \nvictim dies, 1d4 young \ntenebrous worms emerge \n4d6 hours later and devour the \ncorpse completely.\nCure 2 consecutive saves; the \neggs can also be removed with a \nsuccessful DC 13 Medicine check that \ntakes 1 hour or if the victim is targeted \nby remove affliction."
+      }
+    ],
+    "lore": "Gloomwings are mothlike predators native \nto the Shadow Plane known to slip through \nthe barrier with the Material Plane in \nplaces where the barrier is thin. Their bizarrely \npatterned wings can cause confusion in \nonlookers, even within the dimly lit, shadowy \nplaces where they rest. Gloomwings also \nhave a distinct, musky scent. If a gloomwing \nbecomes stressed, it releases its pheromone-\nladen musk, causing lethargy in other living \ncreatures. The scent also attracts other \ngloomwings and their larvae, known as tenebrous worms \n(see page 59).\nThe chitin on a gloomwing’s mandibles and head has a \npearlescent quality, especially in normal and bright light. Some \njewelers and mystics value this material. With a successful \nDC 21 Survival check that takes 10 minutes, a character can \nharvest 1d4 pieces of chitin, each worth 500 credits.",
+    "artwork": "data/starfinder-art/signal-of-screams/gloomwing-1.webp"
+  },
+  {
+    "name": "Reklan",
+    "family": "Reklan",
+    "cr": "7",
+    "xp": 3200,
+    "type": "Small magical beast",
+    "page": 57,
+    "source": "Signal of Screams: The Diaspora Strain",
+    "core": "N Small magical beast\nInit +5; Senses blindsense (thought) 120 ft., darkvision 60 ft., \nlow-light vision; Perception +14\nDEFENSE HP  110\nEAC 19; KAC 21\nFort +9; Ref +11; Will +7\nOFFENSE\nSpeed 40 ft., climb 40 ft., fly 40 ft. (Su, average), swim 40 ft.\nMelee spiny tentacle +18 (2d8+7 P) or\n bite +18 (2d6+11 P)\nRanged spine barrage +18 (2d8+7 P)\nSTATISTICS\nStr +4; Dex +5; Con +2; Int –3; Wis +1; Cha +0\nSkills Acrobatics +14, Athletics +14 (+22 to climb or swim), \nStealth +19\nOther Abilities compression, habitable field\nECOLOGY\nEnvironment any (Diaspora)\nOrganization solitary or mating \nknot (2–7)",
+    "abilities": [
+      {
+        "name": "Habitable Field (Su)",
+        "text": "A reklan \ngenerates a magical field \nthat makes its surroundings \nhabitable. This field extends in a \nspherical spread 1,200 feet from \nthe reklan. Within this field, the \nreklan and other creatures \nare affected as if by the life \nbubble spell."
+      },
+      {
+        "name": "Spine Barrage (Ex)",
+        "text": "A reklan \ncan fling its tail spines with a \nrange increment of 60 feet."
+      }
+    ],
+    "lore": "Reklans are the result of an ancient \nsarcesian attempt to make the \nDiaspora more habitable through \nmagical engineering. In one sense, \nthe attempt succeeded—each reklan can \nmagically provide a habitat comfortable to most \nPact Worlds species in otherwise lifeless conditions. \nHowever, reklans turned on their creators. A reklan that \nsenses a nearby sapient being immediately begins hunting \nit, stopping only when seriously wounded or killed, or when \nthe intruder has been devoured.\nEach reklan has two long, tentacular tails studded with \nbony spines similar to the creature’s teeth. The reklan usually \nkeeps these tails rolled up, but in combat, it lashes out with \nthem, flicking detachable spines like darts. A reklan also has \ntwo sets of smaller front tentacles linked by webs of skin, \nwhich it flaps like wings. These tentacles attach just behind the \nreklan’s fanged mouth. A typical reklan is only 3 feet long with \nits tails coiled. Most weigh around 90 pounds, and their spongy \nflesh allows them to squeeze through tiny spaces.\nReklans are native to the Diaspora, where they inhabit ruins \nthey keep empty with their own hunting. They can also fly \nthrough vacuum in their magical bubbles. These creatures are \nusually found alone, although—because each reklan is capable \nof producing eggs and fertilizing the eggs of other reklans—\nthey occasionally gather in small groups to mate.\nOver the centuries, reklans have spread throughout the \nPact Worlds and beyond, thanks to starfarers who use them \nas portable life-support systems. If kept carefully contained \nand unable to sense thought, a reklan is content to hibernate \nindefinitely, allowing captors to harness the beast’s aura. Such \narrangements are dangerous, though, since a reklan that breaks \ncontainment inevitably stalks its captors, stealthily moving \nthrough ventilation shafts and behind bulkheads to slaughter \nits prey with cunning efficiency.",
+    "artwork": "data/starfinder-art/signal-of-screams/reklan-1.webp"
+  },
+  {
+    "name": "Robot, Mining",
+    "family": "Robot, Mining",
+    "cr": "9",
+    "xp": 6400,
+    "type": "Large construct (technological)",
+    "page": 58,
+    "source": "Signal of Screams: The Diaspora Strain",
+    "core": "N Large construct (technological)\nInit +4; Senses darkvision 60 ft., low-light vision;  \nPerception +17\nDEFENSE HP 145\nEAC 20; KAC 22\nFort +10; Ref +8; Will +6\nDefensive Abilities integrated weapons, nanite repair; \nImmunities construct immunities; Resistances acid 5,  \nfire 10\nWeaknesses vulnerable to critical hits, vulnerable to \nelectricity\nOFFENSE\nSpeed 30 ft., burrow 10 ft.\nMelee drill +20 (3d4+14 P; critical bleed 2d4) or\nintegrated andesite magma blade +20 (2d8+15 F & S; \ncritical wound [DC 16])\nRanged integrated LFD screamer +17 (2d10+9 So; critical \ndeafen [DC 16])\nSpace 10 ft.; Reach 10 ft.\nSTATISTICS\nStr +6; Dex +4; Con —; Int –2; Wis +3; Cha –3\nSkills Profession (miner) +17\nLanguages Common (can’t speak)\nOther Abilities rock tunneler, unliving\nGear andesite magma bladeAR with 3 high-capacity batteries \n(40 charges each), LFD screamer with 2 super-capacity \nbatteries (80 charges each)\nECOLOGY\nEnvironment any underground\nOrganization solitary, pair, or shift (3–5)",
+    "abilities": [
+      {
+        "name": "Nanite Repair (Ex)",
+        "text": "A mining robot’s nanites heal it, restoring \na number of Hit Points per hour equal to its CR (9 Hit \nPoints per hour for most mining robots). Once per day as \na full action, a mining robot can restore 4d8 Hit Points to \nitself or any touched construct with \nthe technological subtype."
+      },
+      {
+        "name": "Rock Tunneler (Ex)",
+        "text": "A mining robot \ncan burrow through stone at half \nspeed, and it can choose to leave \ntunnels when it burrows."
+      }
+    ],
+    "lore": "Mining robots are far from exotic, but \nneither are they common since they \nare expensive tools. Such automatons \nallow mining companies to harvest ore \nand minerals from dangerous locales, \nsuch as airless asteroids and planets \nwith high tectonic activity. A mining \nrobot has an integrated drill arm, a \ncutting arm, and finer manipulators that \nallow it to sort through the rubble it \ncreates. A typical model also has built-in \nharmonic resonators to soften earth and \nstone, making it easier for the robot to \nburrow into the ground. Construction and \nterraforming enterprises employ similar \nmodels of these industrial robots.\nThe dwarven mining corporation Ulrikka \nClanholdings is known to make the best \nmining robots the galaxy has to offer. Outfitted \nwith sturdy magma blades, these constructs can slice \nthrough rock like a heated knife cuts through butter. Ulrikka \nsells the robots to other mining outfits as a profitable side \noperation. The company sells at a premium, and tight \ncontracts ensure a purchaser’s intended usage doesn’t \nconflict with Ulrikka interests. Occasionally, warriors and \ngladiators with a flair for the dramatic purchase a defunct \nmining robot and strip off the drill for use as an \nexotic and deadly weapon.",
+    "artwork": "data/starfinder-art/signal-of-screams/robot-mining-1.webp"
+  },
+  {
+    "name": "Tenebrous Worm",
+    "family": "Tenebrous Worm",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Medium outsider (extraplanar)",
+    "page": 59,
+    "source": "Signal of Screams: The Diaspora Strain",
+    "core": "N Medium outsider (extraplanar)\nInit +3; Senses darkvision 60 ft.; Perception +16\nDEFENSE HP 125\nEAC 20; KAC 22\nFort +12; Ref +10; Will +7\nDefensive Abilities poisonous bristles; Immunities acid\nOFFENSE\nSpeed 20 ft.\nMelee bite +17 (1d8+11 P plus shadow acid; critical \ncorrode 1d6)\nSTATISTICS\nStr +3; Dex +3; Con +6; Int –4; Wis +0; Cha –2\nSkills Stealth +16\nECOLOGY\nEnvironment any land (Shadow Plane)\nOrganization solitary, pair, swarm (3–6)",
+    "abilities": [
+      {
+        "name": "Poisonous Bristles (Su)",
+        "text": "Bristles of shadow extend from \nbetween the tenebrous worm’s armored plates. Each time \na creature within 10 feet of the worm attacks it, several \nof these bristles reactively shoot off at the attacker. The \nattacker must succeed at a DC 16 Reflex save or take \n1d4 piercing damage and be exposed to tenebrous worm \npoison (see below). An attacker that strikes the worm with \nan unarmed strike or grapples the worm is automatically \ndamaged and exposed to the poison."
+      },
+      {
+        "name": "Shadow Acid (Su)",
+        "text": "A tenebrous worm’s bite delivers a \nmystical acid that dissolves organic matter into \nwisps of shadow. In dim light, this acid deals \n3d6 acid damage. In normal light, it deals 2d6 \nacid damage. In bright light or darkness, it \ndeals 1d6 acid damage."
+      },
+      {
+        "name": "Tenebrous Worm Poison",
+        "text": "Type poison (injury); Save Fortitude DC 16\nTrack Dexterity (special); \nFrequency 1/round for 6 rounds\nEffect progression track is Healthy—\nSluggish—Stiffened—Staggered—Immobile;  \nno end state.\nCure 2 consecutive saves\nA tenebrous worm is the larval stage of the \ngloomwing (see page 56), but this young \ncreature is more dangerous than the \nadult. When young hatch from the eggs a \ngloomwing lays in an unfortunate victim, \nthe strongest among the hatchlings \nsometimes kills and eats its siblings. Other \ntimes, the larvae remain together in a pack or \nscatter into the surrounding environment to hunt."
+      }
+    ],
+    "lore": "Tenebrous worms crave flesh, and they eat it in whatever form \nthey find, it’s already carrion or living prey they’ve hunted down.\nA tenebrous worm’s belly is pale to the point of translucence, \nand its organs churn with shadowy fluids visible through its \nsegmented carapace. As the worm grows, these liquids mix and \npartially solidify, poking out between the creature’s plates to \nform poisonous bristles. A similar substance fills a reservoir \nnear its mandibles, but this substance turns flesh to shadow \nthat the worm consumes to supplement its diet of meat.\nWhen a tenebrous worm has fed enough, it finds a hiding \nplace where it can spin a cocoon of shadowy silk. This chrysalis \nabsorbs surrounding light, reducing nonmagical bright and \nnormal light to dim light in a radius of 20 feet. A tenebrous \nworm transforms inside the cocoon, emerging after several \ndays as a gloomwing. The cocoon’s remains, tattered gray \nsheets of silk, lose their light-absorbing properties.",
+    "artwork": "data/starfinder-art/signal-of-screams/tenebrous-worm-1.webp"
+  },
+  {
+    "name": "Velstrac, Cantor",
+    "family": "Velstrac, Cantor",
+    "cr": "9",
+    "xp": 6400,
+    "type": "Small outsider (evil, extraplanar, lawful, velstrac)",
+    "page": 60,
+    "source": "Signal of Screams: The Diaspora Strain",
+    "core": "LE Small outsider (evil, extraplanar, lawful, velstrac)\nInit +6; Senses darkvision 60 ft.; Perception +17\nDEFENSE HP 120\nEAC 21; KAC 22\nFort +8; Ref +10; Will +12\nDefensive Abilities regeneration 5 (good or silver); DR 5/good \nor silver; Immunities cold\nOFFENSE\nSpeed 30 ft.\nMelee claw +18 (2d6+9 S plus lingering touch)\nOffensive Abilities unnerving gaze (30 ft., DC 18), waking \nnightmare\nSpell-Like Abilities (CL 9th)\n1/day—nightmare (DC 20), shadow body (see page 52)\n3/day—paranoia (DC 19; see page 52)\nAt will—lesser confusion (DC 18)\nSTATISTICS\nStr +0; Dex +6; Con +2; Int +1; Wis +4; Cha +3\nSkills Acrobatics +22, Bluff +17, Mysticism +17, Stealth +17\nLanguages Common, Infernal; telepathy 100 ft.\nECOLOGY\nEnvironment any (Shadow Plane)\nOrganization solitary, pair, expedition (3–6)",
+    "abilities": [
+      {
+        "name": "Lingering Touch (Su)",
+        "text": "A creature that takes damage from a \nvelstrac cantor’s claw must succeed at a DC 18 Will saving \nthrow or the pain lingers in its mind, dealing 1d4 additional \ndamage (2d4 if the cantor scored a critical hit) at the start \nof each of its turns for 1 minute. At the end of each of its \nturns, the target can attempt another saving throw to \nend this effect. Each of the cantor’s additional successful \nattacks against a creature suffering this effect extends \nthe duration by 1 round. Any form of magical healing ends \nthis effect immediately. This is a mind-affecting effect."
+      },
+      {
+        "name": "Unnerving Gaze (Su)",
+        "text": "A cantor’s appearance causes shock \nand sympathetic pain. A creature that fails its save against \nthis mind-affecting fear effect is shaken for 1 round."
+      },
+      {
+        "name": "Waking Nightmare (Su)",
+        "text": "Once per minute as a full action, a \ncantor can mouth a soundless scream to create an illusory \ndouble of itself that is Large and even more horrifying. \nCreatures within 30 feet of and able to see the cantor \nmust succeed at a DC 18 Will saving throw or believe this \nillusory double to be real. At the same moment, the cantor \nbecomes invisible (as per greater invisibility). These effects \nlast as long as at least one creature believes the illusion, \nbut no longer than 1 minute. Both effects also end if the \ncantor is ever more than 30 feet away from the illusion \nat the end of its turn. The illusion appears to attack each \nround on the cantor’s turn, and the cantor usually attacks \nthe same target, gaining the benefits of both invisibility \nand stealth. After a creature attacks the illusion, the \ncreature can attempt another save to disbelieve the effect. \nA creature exposed to this effect is immune to the same \ncantor’s waking nightmare for 24 hours."
+      }
+    ],
+    "lore": "Only about 3 feet tall and weighing no more than 50 \npounds, a cantor resembles a human child or halfling whose \nskin has been flayed, exposing the underlying musculature and \nconnective tissue. Rather than being a bloody mess, however, \nits flesh is dull and gray. A cantor’s glossy black eyes burn red \nwhen the creature becomes violent or uses its vile powers.\nA cantor velstrac is a fiend that uses its horrific appearance \nas a weapon. It considers itself to be an instrument in an \nongoing effort to help mortals accept the velstrac notion of \nreality—that pain is a tool of self-exploration and development. \nCantors pursue this end through subterfuge and by aiding \nother velstracs as scouts.",
+    "artwork": "data/starfinder-art/signal-of-screams/velstrac-cantor-1.webp"
+  },
+  {
+    "name": "Void Ooze",
+    "family": "Void Ooze",
+    "cr": "7",
+    "xp": 3200,
+    "type": "Medium ooze",
+    "page": 61,
+    "source": "Signal of Screams: The Diaspora Strain",
+    "core": "N Medium ooze\nInit +2; Senses blindsight (vibration) 60 ft., sightless; \nPerception +14\nAura shadow siphon (20 ft.)\nDEFENSE HP 105\nEAC 19; KAC 21\nFort +11; Ref +7; Will +4\nDefensive Abilities void adaptation; Immunities ooze \nimmunities; Resistances cold 5\nOFFENSE\nSpeed 20 ft., climb 20 ft.\nMelee pseudopod +17 (1d6+11 B plus 1d6 cold and  \nnumb senses)\nSTATISTICS\nStr +4; Dex +2; Con +5; Int —; Wis +0; Cha –3\nSkills Stealth +19\nOther Abilities mindless, split\nECOLOGY\nEnvironment any (Shadow Plane)\nOrganization solitary, pair, or gloom (3–6)",
+    "abilities": [
+      {
+        "name": "Numb Senses (Su)",
+        "text": "When a void ooze \nhits with a pseudopod attack, the \ntarget must succeed at a DC 15 \nFortitude saving throw or its senses \nare shrouded for 1 round as if the \ncreature were in a dark void. The \ntarget is blinded and deafened, \nas well as unable to smell, \ntaste, and feel subtle sensations. A \ntarget’s blindsense and blindsight are also \nineffective for the duration."
+      },
+      {
+        "name": "Shadow Siphon (Su)",
+        "text": "Nonmagical bright or normal \nlight within 20 feet of a void ooze is reduced to \ndim light. If a dying creature in this aura \nloses a Resolve Point or spends any \nResolve Points to stabilize, the \nooze regains 10 Hit Points. If a \ncreature dies in the aura, the \nooze regains 10 Hit Points. \nIf the ooze enters the space \nof a dead creature, the \ncreature’s body disintegrates \ninto fine black ash and the \nooze regains 10 Hit Points."
+      },
+      {
+        "name": "Split (Ex)",
+        "text": "If a void ooze would \nregain more Hit Points from \nits shadow siphon ability than its \nHit Point maximum, it instead splits into \ntwo identical oozes, each with Hit Points equal \nto half the original’s current total plus half the Hit \nPoints the original ooze would have regained."
+      }
+    ],
+    "lore": "Void oozes originate from the lightless depths of outer space \non the Shadow Plane. They are drawn to open interplanar \nportals and to areas where the barriers between dimensions \nare weak. Life, especially when coupled with warmth, attracts \nthese creatures like the stench of death attracts carrion birds. \nThe oozes feed on the subtle negative energy surrounding the \ndying and recently dead, using that energy to reproduce.\nThese creatures can hibernate indefinitely, and they are \ninured to outer space and airless environments. Because \nof these traits, void oozes can be found almost anywhere. \nExplorers have encountered them on planets (habitable or not), \nasteroids, and spacedocks. The oozes have also been found \naboard vessels that have traveled in the darkest regions of \nspace, where the oozes attached themselves to the hull of a \npassing starship.",
+    "artwork": "data/starfinder-art/signal-of-screams/void-ooze-1.webp"
+  },
+  {
+    "name": "Creeping Shade",
+    "family": "Creeping Shade",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Medium outsider (incorporeal)",
+    "page": 55,
+    "source": "Signal of Screams: The Penumbra Protocol",
+    "core": "NE Medium outsider (incorporeal)\nInit +6; Senses darkvision 60 ft.; Perception +16\nDEFENSE HP 112\nEAC 20; KAC 21\nFort +9; Ref +7; Will +11\nDefensive Abilities  incorporeal\nOFFENSE\nSpeed 15 ft., climb 15 ft.\nMelee incorporeal touch +18 (1d12+8 C; critical inhabit)\nOffensive Abilities gloom spores, inhabit (DC 18)\nSTATISTICS\nStr —; Dex +6; Con +3; Int –3; Wis +2; Cha +0\nSkills Athletics +16, Stealth +21, Survival +16\nFeats Spring Attack\nECOLOGY\nEnvironment any (Shadow Plane)\nOrganization solitary or garden (2–7)",
+    "abilities": [
+      {
+        "name": "Gloom Spores (Su)",
+        "text": "A creature affected by a creeping shade’s \ninhabit ability risks being poisoned by gloom spores when \nthe creeping shade leaves its body. For every round \npast the first that a creeping shade has inhabited a \ncreature’s body, the creature takes a cumulative –1 \npenalty to the saving throw to resist the poison."
+      },
+      {
+        "name": "Inhabit (Su)",
+        "text": "When a creeping shade scores a critical \nhit on a living creature, it enters that creature’s \nspace (this doesn’t provoke an attack of opportunity) \nand merges with the creature’s body for 1d6+1 \nrounds. The creeping shade doesn’t control the \ncreature it inhabits, but does make the creature \nfeel an overwhelming sense of melancholy. An \ninhabited creature can’t benefit \nfrom morale bonuses. Every \nround after the first, an \ninhabited creature can \nattempt a DC 18 Fortitude \nsave to eject the creeping \nshade from its body. In \naddition, a creeping shade \ncan inhabit an adjacent, unconscious \nliving creature as a full action if that \ncreature fails a DC 18 Fortitude save. \nWhen a creeping shade leaves an \ninhabited creature’s body (either if it is \nejected or if the duration of the ability \nends), it appears in an \nadjacent square of its \nchoosing and regains \n5d8 Hit Points, and \nthe affected creature is \nsubjected to gloom spores."
+      },
+      {
+        "name": "Gloom Spores",
+        "text": "Type poison (contact); Save Fortitude DC 18\nTrack Wisdom (special); Frequency 1/minute for 6 minutes \nEffect progression track is Healthy—Weakened—Impaired—\nConfused—Comatose—Comatose. The second comatose \nfunctions as an end state.\nCure 1 save"
+      }
+    ],
+    "lore": "Creeping shades are incorporeal, plantlike creatures \noriginating on the Shadow Plane. A creeping shade lies in wait \nto strike at passing prey with its incorporeal touch, attempting \nto inhabit the creature and infect it with gloom spores. The \nvictim usually falls comatose a few minutes later, after which \nit is killed by nearby predators, leaving the corpse behind to \nfertilize nearby plant life, including the creeping shade.",
+    "artwork": "data/starfinder-art/signal-of-screams/creeping-shade-2.webp"
+  },
+  {
+    "name": "Ihonva",
+    "family": "Ihonva",
+    "cr": "4",
+    "xp": 1200,
+    "type": "Medium monstrous humanoid",
+    "page": 56,
+    "source": "Signal of Screams: The Penumbra Protocol",
+    "core": "NE Medium monstrous humanoid\nInit +0; Perception +10\nDEFENSE HP 50\nEAC 16; KAC 18\nFort +8; Ref +6; Will +5\nResistances  fire 5\nOFFENSE\nSpeed 30 ft.\nMelee slam +13 (1d6+7 S plus grab)\nRanged static arc pistol +10 (1d6+2 E; critical arc 2)\nOffensive Abilities  implant young\nSTATISTICS\nStr +3; Dex +0; Con +5; Int –1; Wis +1; Cha –1\nSkills Athletics +15, Stealth +10, Survival +10\nLanguages  Common, Ihonva\nGear static arc pistol with 3 batteries (20 charges each)\nECOLOGY\nEnvironment warm desert (Verces)\nOrganization solitary, pair, raid (3–12), or tribe (20+)",
+    "abilities": [
+      {
+        "name": "Implant Young (Ex)",
+        "text": "As a standard action, an ihonva can lick a \ngrappled or helpless creature to expose it to ihonva infestation."
+      },
+      {
+        "name": "Ihonva Infestation",
+        "text": "Type disease (injury); Save Fortitude DC 13\nTrack physical; Frequency 1/day\nEffect Ihonva young emerge after 7 days, or 1 day after a \nvictim dies, whichever results in more time.\nCure 2 consecutive saves\nIhonvas are native to the blistering deserts of Fullbright."
+      }
+    ],
+    "lore": "Although these infamous humanoids call themselves ihonvas, \na collective term for their race and their nation of federated \ntribes, most of Verces’s population knows ihonvas by another, \nsinister name: skin-stitchers. An ihonva is a wormlike being \nwith a chitinous shell, usually dusty yellow or red to match \nits environment. For appendages, an ihonva has flexible \ntentacles that, like its tail, separate into multiple parts and \nallow fine manipulation. A single, outsized eye shaped much \nlike a sideways hourglass dominates an ihonva’s face, the \npupil a colored horizontal line across the glossy-black cornea. \nBelow the eye, several feet of trunk end in a circle of teeth. \nThis trunk serves as the ihonva’s only orifice, used for feeding, \nexcretion, and mating.\nIhonva reproduction begins with both partners exchanging \ngametes through their snouts in a practice they call “the \nlong kiss.” Each ihonva stores the resulting zygotes until an \nappropriate host—preferably another intelligent humanoid—is \ncaptured and immobilized. The would-be-parent ihonva licks \nthe host’s eyes and other mucous membranes, creating a bridge \nfor the zygotes to enter the host’s bloodstream, where they act \nas parasites. Ihonva parents stake hosts out in the desert to \nallow their flesh to wither and cure, and to prevent magic or \nmedical treatment from removing the young. The larval infants \ngrow rapidly in size, sickening and eventually killing their host. \nWhen the baby ihonvas are mature enough, they exit through \nexisting openings. Newborns battle until the strongest drives \nthe others away. The winner then claims the host’s skin as a \ntrophy, flaying it with the overlarge teeth that only neonatal \nihonvas have. When this victor returns to ihonva society, other \nihonvas fashion this “birth-skin” into ceremonial clothing.\nCitizens of the Ring of Nations leave ihonvas alone despite \ntheir brutal mating habits. Ihonvas have a fearsome reputation \nand prey mostly on members of the Outlaw \nKingdoms, rarely killing sapients for reasons \nother than self-defense or breeding. Some \nihonva tribes even engage in trade, and \na few have settled for using non-\nsapients as hosts, to the horror \nof their kind.\nAn ihonva stands 6 feet tall \nand weighs 350 pounds. They \nreach maturity at about 10 years \nand have a natural lifespan of 50 years.",
+    "artwork": "data/starfinder-art/signal-of-screams/ihonva-2.webp"
+  },
+  {
+    "name": "Niaq",
+    "family": "Niaq",
+    "cr": "6",
+    "xp": 2400,
+    "type": "Large magical beast",
+    "page": 57,
+    "source": "Signal of Screams: The Penumbra Protocol",
+    "core": "N Large magical beast\nInit +3; Senses blindsight (heat) 360 ft., sightless; \nPerception +13\nDEFENSE HP 90\nEAC 18; KAC 20\nFort +8; Ref +10; Will +7\nResistances  cold 10\nOFFENSE\nSpeed 20 ft., fly 90 ft. (Ex, average)\nMelee feeding lance +17 (1d8+11 P plus infection)\nRanged quill volley +15 (2d6+6 P plus infection)\nSpace 10 ft.; Reach 10 ft.\nSTATISTICS\nStr +5; Dex +3; Con +2; Int –3; Wis +1; Cha –1\nSkills Acrobatics +13, Stealth +18, Survival +13\nECOLOGY\nEnvironment any cold (Verces)\nOrganization solitary, pair, or wing (3–5)",
+    "abilities": [
+      {
+        "name": "Infection (Ex)",
+        "text": "A creature injured by a niaq’s feeding lance \nor quills is exposed to niaq virus."
+      },
+      {
+        "name": "Niaq Virus",
+        "text": "Type disease (injury); Save Fortitude DC 14\nTrack physical (see below); Frequency 1/round\nEffect progression track is Confused—Weakened—\nDebilitated—Immobile; victim experiences intense \neuphoria and bizarre hallucinations throughout \nthe infection. An immobile victim also gains cold \nresistance 10 and slows the frequency to 1/day.\nSpecial When victims reach the end state, their blood \ncan be used to infect others with the virus, or it can be \ntreated to become an addictive but noninfectious drug \ncalled niaqui.\nCure 2 consecutive saves\nNIAQUI LEVEL 6\nDrug Price 3,500\nType drug (ingested or injury); Save Fortitude DC 15; \nAddiction DC 19 (mental and physical)\nTrack Wisdom; Effect euphoria, hallucinations, and cold \nresistance 10 for 1 hour"
+      }
+    ],
+    "lore": "Niaqs hunt in the frigid wastes of Verces’s Darkside, soaring \nsilently through snowy skies. Shaped like a pterodactyl, a \nniaq is white with a network of black-blooded veins that \nextend across its body. Instead of eyes, the creature \nhas a mane of cilia that sense minute variations in \ntemperature, allowing it to distinguish heat signatures \nof prey and the nearby topography. For a mouth, the creature \nhas a feeding lance, which is a tight cylinder of long, hollow \nquills. Each of a niaq’s wings has a fringe of similar but shorter \nquills that the creature can launch as projectiles with a flick of \na wing.\nThe feeding lance and quills can infect prey with a virus \nthat lives symbiotically within the niaq. Victims diseased in \nthis manner suffer hallucinogenic effects, which make them \nnot only easy prey for the niaq, but living factories for the \nnatural drug the virus produces. Genetic differences between \nniaqs and their prey allow a feeding niaq to experience the \neuphoria the drug produces in prey, since the niaq is immune \nto the effect of the virus in its own system. A niaq therefore \ncarries prey back to its lair, usually a cave or hollow in the \nDarkside’s ice and snow. Niaqs \nkeep prey alive and immobilized, \nsipping the drug-laced blood \nfrom their victims’ bloodstream, \nearning niaqs their local nickname \nof “sippers.” \nThe drug the niaq virus produces \nis called niaqui. Illegal due to its \nmanufacturing method, this drug is \nfound in black markets throughout the \nPact Worlds. Criminal syndicates kidnap \nvictims and infect them, turning them \ninto production hosts. The drug dealers \nthen purify extracted fluids to kill the \nvirus and ensure clients can become \naddicted but can’t produce the \ndrug themselves.",
+    "artwork": "data/starfinder-art/signal-of-screams/niaq-2.webp"
+  },
+  {
+    "name": "Robot, Security",
+    "family": "Robot, Security",
+    "cr": "10",
+    "xp": 9600,
+    "type": "Large construct (technological)",
+    "page": 58,
+    "source": "Signal of Screams: The Penumbra Protocol",
+    "core": "N Large construct (technological)\nInit +5; Senses darkvision 60 ft., low-light vision; \nPerception +19\nDEFENSE HP 165 \nEAC 23; KAC 25 \nFort +10; Ref +10; Will +7\nDefensive Abilities  integrated weapons, nanite repair; \nImmunities construct immunities\nWeaknesses  vulnerable to critical hits, vulnerable \nto electricity\nOFFENSE\nSpeed 40 ft.\nMelee slam +22 (2d10+18)\nRanged integrated yellow star plasma rifle +19 (2d10+10 \nE & F; burn 1d8)\nSpace 10 ft.; Reach 10 ft.\nOffensive Abilities  hardware acceleration\nSTATISTICS\nStr +8; Dex +5; Con —; Int +3; Wis +0; Cha +0 \nSkills Computers +19, Intimidate +24, Stealth +19 \nLanguages  Common\nOther Abilities  unliving \nGear integrated yellow star plasma rifle with 1 high-\ncapacity battery (40 charges)\nECOLOGY\nEnvironment any urban\nOrganization solitary, pair, or force (3–5)",
+    "abilities": [
+      {
+        "name": "Hardware Acceleration (Ex)",
+        "text": "Once per day as a \nswift action, a terminator-class security robot \ncan over-clock its processors to gain greater \nspeed than other security robot models for a \nnumber of rounds equal to half its CR (5 rounds \nfor most terminator-class security robots). \nThis extra speed has several benefits: When \nmaking a full attack, the robot can also take \na separate move action in order to move. \nThis movement can occur before, after, or \nbetween the attacks from the full attack, but \nall movement must occur at the same time. In \naddition, the robot’s land speed increases to 70 \nfeet. This ability functions as a haste effect."
+      },
+      {
+        "name": "Nanite Repair (Ex)",
+        "text": "A terminator-class security robot’s \nnanites heal it, restoring a number of Hit Points per \nhour equal to its CR (10 Hit Points per hour for most \nterminator-class security robots). Once per day as a full \naction, a terminator-class security robot can restore 5d8 \nHit Points to itself or any touched construct with the \ntechnological subtype."
+      }
+    ],
+    "lore": "Favored by wealthy corporations and government-funded \nsecurity firms, the expensive terminator-class security robots \nare equipped with weapons that are more robust than those \nof their patrol-class counterparts, as well as specialized \nprocessors that allow them to gain a boost of speed. \nTerminator-class security robots are humanoid in appearance, \nbut much larger. They are bipedal and typically stand 8 to \n12 feet tall, though some manufacturers are known to create \nquadrupedal versions of this construct. Most terminator-\nclass security robots have smooth, ovoid heads, with a single \ncamera lens serving as the construct’s visual sensor.",
+    "artwork": "data/starfinder-art/signal-of-screams/robot-security-2.webp"
+  },
+  {
+    "name": "Shadow Mastiff",
+    "family": "Shadow Mastiff",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Medium outsider (evil, extraplanar)",
+    "page": 59,
+    "source": "Signal of Screams: The Penumbra Protocol",
+    "core": "NE Medium outsider (evil, extraplanar)\nInit +2; Senses darkvision 60 ft.; Perception +11\nDEFENSE HP 70 \nEAC 17; KAC 19 \nFort +7; Ref +7; Will +6\nDefensive Abilities  shadow blend\nOFFENSE\nSpeed 50 ft.\nMelee bite +15 (1d6+10 P & C plus trip) or \ntail slap +15 (1d4+10 B)\nOffensive Abilities  bay\nSTATISTICS\nStr +5; Dex +2; Con +3; Int –3; Wis +0; Cha +1\nSkills Acrobatics +11, Athletics +11, Stealth +16 (+20 when \nnot in bright light)\nLanguages  Common, Shadowtongue (can’t speak \nany language)\nECOLOGY\nEnvironment any (Shadow Plane)\nOrganization solitary, pair, or pack (3–8)",
+    "abilities": [
+      {
+        "name": "Bay (Su)",
+        "text": "When a shadow mastiff howls or barks, every \ncreature within a 300-foot spread except evil outsiders \nmust succeed at a DC 15 Will save or become panicked \nfor 1d4 rounds. This is a sense-dependent, mind-affecting \nfear effect. Whether a creature succeeds at the save or \nnot, it can’t be affect by the same shadow mastiff’s bay \nfor 24 hours."
+      },
+      {
+        "name": "Shadow Blend (Su)",
+        "text": "In any condition of illumination other \nthan bright light, a shadow mastiff disappears into the \nshadows, giving it concealment (50% miss chance). A \nshadow mastiff can suspend or resume this ability as \na swift action. In addition, a shadow mastiff gains a +4 \nracial bonus to Stealth checks while in any condition of \nillumination other than bright light, and it can hide even \nif it is observed or lacks cover."
+      },
+      {
+        "name": "Trip (Ex)",
+        "text": "In addition to dealing the listed damage, if a \nshadow mastiff hits with its bite attack and the attack \nroll result equals or exceeds the target’s KAC + 4, the \nshadow mastiff also automatically trips the foe (this \ntakes no action)."
+      }
+    ],
+    "lore": "Native to dimly lit areas of the Shadow Plane, these  ferocious \nand alien-yet-familiar beasts often inspire a primal terror \nin those who witness them in drug-fueled nightmares and \nvisions of that dimension.\nThough they are commonly known as shadow mastiffs, \nthese creatures have little in common with actual \ncanines except for their appearance, and shadow mastiffs \nencountered outside of the Pact Worlds might bear a closer \nresemblance to local predatory beasts. Shadow mastiffs \ndiscover new hunting grounds when power-hungry or \ncorrupt mortals summon them, or when mystical and \ntechnomagical rituals tear the veil that separates their world \nfrom the Material Plane.",
+    "artwork": "data/starfinder-art/signal-of-screams/shadow-mastiff-2.webp"
+  },
+  {
+    "name": "Svartalfar",
+    "family": "Svartalfar",
+    "cr": "9",
+    "xp": 6400,
+    "type": "Medium fey (extraplanar)",
+    "page": 60,
+    "source": "Signal of Screams: The Penumbra Protocol",
+    "core": "LE Medium fey (extraplanar)\nInit +9; Senses darkvision 120 ft., low-light vision; \nPerception +18\nDEFENSE HP 135 \nEAC 22; KAC 23 \nFort +8; Ref +11; Will +12\nDefensive Abilities  evasion, uncanny agility\nDR 10/cold iron; Resistances  cold 10, electricity 10; SR 20\nWeaknesses  light blindness\nOFFENSE\nSpeed 50 ft.\nMelee tactical knife +17 (1d4+10 S)\nRanged advanced shirren-eye rifle +19 \n(2d10+9 P) or \naphelion laser pistol +19 (3d4+9 F; critical \nburn 1d4) or \nflash grenade II +19 (explode [10 ft., \nblinded 1d4 rounds, DC 18])\nOffensive Abilities  bane, \ndebilitating trick, spell strike, \ntrick attack +5d8, triple attack\nSvartalfar Spell-Like Abilities  (CL \n9th; melee +17) \n1/day–entropic grasp (DC 18), \ngreater invisibility  \nSTATISTICS\nStr +1; Dex +6; Con +3; Int +4; Wis \n+2; Cha +3 \nSkills Acrobatics +23, Intimidate +18, \nMysticism +18, Sleight of Hand \n+23, Stealth +23\nLanguages  Common, Elven, \nShadowtongue, Vercite\nOther Abilities  operative exploits \n(cloaking field, debilitating sniper)\nGear d-suit III, advanced shirren-\neye rifle with 20 sniper rounds, \naphelion laser pistol with 2 \nhigh-capacity batteries (40 \ncharges each), flash grenades II \n(2), tactical knife, credstick (1,200 \ncredits)\nECOLOGY \nEnvironment any (Shadow Plane)\nOrganization solitary, pair, cabal \n(3–10), or clan (11–30)",
+    "abilities": [
+      {
+        "name": "Bane (Su)",
+        "text": "Once per day as a swift action, \na svartalfar can imbue one of its weapons \nwith the bane weapon fusion. It must select \none creature type (and subtype, if choosing \nhumanoid or outsider) when it uses this ability. \nThis lasts for 1 hour. This ability functions only \nwhile the svartalfar wields the weapon."
+      },
+      {
+        "name": "Spell Strike (Su)",
+        "text": "As a swift action after hitting \nwith a melee weapon, a svartalfar can cast \nand deliver its entropic grasp spell-like ability \nto affect the target’s armor, if it hasn’t already \ncast it yet that day. If the spell is cast in this \nway, its duration is an additional 6 rounds."
+      }
+    ],
+    "lore": "Exiled aeons ago from the First World for \nunspeakable crimes against other fey, svartalfars \nfled to the Shadow Plane. When Triune bestowed \nDrift technology to the universe, svartalfars \nchanneled their vengeful energies away from the \nfey who expelled them to focus on an inscrutable \nendgame spanning both the galaxy and the \nplanes. Many of these calculating killers have \nrealized that the universal currencies of money \nand power can advance their race further than can \nthe arcane knowledge they once sought as payment for \ntheir services.",
+    "className": "Operative",
+    "artwork": "data/starfinder-art/signal-of-screams/svartalfar-2.webp"
+  },
+  {
+    "name": "Velstrac, Sexton",
+    "family": "Velstrac, Sexton",
+    "cr": "11",
+    "xp": 12800,
+    "type": "Medium outsider (evil, extraplanar, lawful, velstrac)",
+    "page": 61,
+    "source": "Signal of Screams: The Penumbra Protocol",
+    "core": "LE Medium outsider (evil, extraplanar, lawful, velstrac)\nInit +5; Senses darkvision 60 ft., see in darkness; \nPerception +20\nDEFENSE  HP 175\nEAC 24; KAC 26 \nFort +15; Ref +13; Will +10 \nDefensive Abilities  integrated weapons, regeneration 5 \n(good or silver); Immunities cold; SR 22\nWeaknesses  pain dependency, vulnerable to fire\nOFFENSE\nSpeed 30 ft.\nMelee integrated penitent shadow chains +24 (5d4+14 C; \ncritical bind)\nRanged shadow spine +21 (3d8+11 C; critical staggered [DC 18])\nSpace 5 ft.; Reach 5 ft. (10 ft. with penitent shadow chains)\nOffensive Abilities  create darkness, unnerving gaze (30 ft., \nDC 18)\nSTATISTICS\nStr +3; Dex +5; Con +3; Int +0; Wis +1; Cha +8\nSkills Acrobatics +20, Athletics +20, Intimidate +25\nLanguages  Common, Infernal; telepathy 100 ft.\nGear integrated penitent shadow chains AR\nECOLOGY\nEnvironment any (Plane of Shadow)\nOrganization solitary, pair, escort (1d4 plus 1 \nvelstrac of lower CR), or entourage (2d6 plus 1 \nvelstrac of higher CR)",
+    "abilities": [
+      {
+        "name": "Pain Dependency (Ex)",
+        "text": "A sexton is addicted to pain. If it \ndoesn’t take damage every 4 hours, it gains the sickened \nand fatigued conditions until the next time it takes \ndamage."
+      },
+      {
+        "name": "Shadow Spine (Su)",
+        "text": "As a ranged attack, a sexton can fire \nthe spines of solidified shadowstuff that protrude \nfrom its back at its foes. This attack has a range \nincrement of 40 feet and a maximum range of 200 feet."
+      },
+      {
+        "name": "Unnerving Gaze (Su)",
+        "text": "A creature that views a sexton’s visage \nis beset by visions of torment. A creature that fails a DC \n18 Will saving throw against this gaze is panicked by 1d4 \nrounds as horrifying images and sounds flood its mind. \nThis is a mind-affecting fear effect. Whether a creature \nsucceeds at the save or not, it can’t be affected by the \npanicking effect of a sexton’s unnerving gaze for 24 \nhours. However, every round after the first that a creature \nis within range of a sexton’s gaze, it is racked by phantom \npains and must succeed at a DC 18 Fortitude save or be \nnauseated for 1 round. This is a mind-affecting pain effect."
+      }
+    ],
+    "lore": "Tall and muscular in appearance, a sexton has an additional \npair of arms that look like they have been sewn onto the \nsexton’s elongated torso. A sexton’s pallid, bloodless flesh \nis icy cold to the touch and marred with ritual scarification. \nNanocarbon chains weave in and out of a sexton’s skin and \nwrap around its limbs, and razor-sharp spines of frozen \nshadowstuff protrude from its back. \nEven compared to other velstracs, sextons are rabid fanatics, \nexisting only to experience pain and carry out the orders of \nmore powerful velstracs. They are completely addicted to the \nact of receiving pain, and they become nearly useless if such \nexperiences are unavailable. Pain pleases a sexton best if it \nis delivered by another being, but a sexton will harm itself to \nreceive a needed fix if no other options are available.",
+    "artwork": "data/starfinder-art/signal-of-screams/velstrac-sexton-2.webp"
+  },
+  {
+    "name": "Plague Ooze",
+    "family": "Plague Ooze",
+    "cr": "7",
+    "xp": 3200,
+    "type": "Large ooze",
+    "page": 55,
+    "source": "Signal of Screams: Heart of Night",
+    "core": "N Large ooze\nInit +2; Senses blindsight (vibration) 60 ft., sightless; \nPerception +14\nAura sickening cloud (20 ft., DC 15)\nDEFENSE HP 117\nEAC 18; KAC 20\nFort +11; Ref +7; Will +4\nImmunities ooze immunities\nWeaknesses vulnerable to remove a ffliction \nOFFENSE\nSpeed 30 ft., climb 30 ft.\nMelee slam +17 (2d6+11 B plus ooze plague)\nRanged plague spore +15 (2d8+7 B plus ooze plague)\nSpace 10 ft.; Reach  10 ft.\nOffensive Abilities  ooze plague, trample (2d6+11 B plus \nooze plague, DC 15)\nSTATISTICS\nStr +4; Dex +2; Con +5; Int —; Wis +0; Cha –4\nOther Abilities  mindless\nECOLOGY\nEnvironment any (Aucturn)\nOrganization solitary, pair, or epidemic (3–6)",
+    "abilities": [
+      {
+        "name": "Ooze Plague (Ex)",
+        "text": "Contact with a plague ooze can cause an \naffliction called ooze plague."
+      },
+      {
+        "name": "Plague Spore (Ex)",
+        "text": "A plague ooze ca n fling plague spores, \nwhich are bits of disease-ridden matter, with a range \nincrement of 20 feet."
+      },
+      {
+        "name": "Sickening Cloud (Ex)",
+        "text": "A creature that fails the save against \nthe aura becomes sickened for 1 round. A creature that \nremains sickened in this way for 2 consecutive rounds \nbecomes fatigued."
+      },
+      {
+        "name": "Vulnerable to Remove A ffliction (Ex)",
+        "text": "If a plague ooze is \nthe target of a remove a ffliction spell, the ooze takes \n7d10 damage and loses its ooze plague and plague spore \nabilities for 1d4+1 rounds. With a successful Fortitude \nsaving throw, the ooze halves the damage and regains its \nabilities after only 1 round."
+      },
+      {
+        "name": "Ooze Plague",
+        "text": "Type disease (contact or injury); Save Fortitude DC 15 \nTrack mental and physical (special); Frequency 1/day \nEffect A creature that has this disease, even in its latent \nstate, is contagious and can transmit the ooze plague \nthrough contact with others; the victim takes all \npenalties from progressing on the physical and mental \ndisease tracks; at the impaired state and beyond, \npenalties from the weakened state become permanent \nuntil the victim bene fits from a remove a ffliction or \nrestoration spell; death from this disease causes the \ncorpse to transform into a plague ooze 24 hours later.\nCure 2 consecutive saves"
+      }
+    ],
+    "lore": "A plague ooze is disease given predatory form. Such oozes \nlive in the wilds of Aucturn, but rumor holds that cultists \nof Urgathoa created and released the first specimens. What \nthese creators intended might never be understood, but they \nensured the creatures’ propagation. Not only can plague oozes \nconvert Aucturn’s fleshy substances into more of their kind, \nbut they can also hunt other life forms to spread ooze plague. \nWithout an immediate cure, victims without symptoms \nbecome carriers who, absent quarantine, infect others. \nProliferation of plague oozes then continues as \na ghastly epidemic, even long after the \nsource ooze was destroyed. Because \nof this mode of procreation, plague \noozes have been found on \nworlds far out into the Vast.",
+    "artwork": "data/starfinder-art/signal-of-screams/plague-ooze-3.webp"
+  },
+  {
+    "name": "Giant, Shadow",
+    "family": "Giant, Shadow",
+    "cr": "13",
+    "xp": 25600,
+    "type": "Large humanoid (extraplanar, giant)",
+    "page": 56,
+    "source": "Signal of Screams: Heart of Night",
+    "core": "LE Large humanoid (extraplanar, giant)\nInit +3; Senses darkvision 120 ft., low-light vision; \nPerception +28\nDEFENSE HP  227\nEAC 27; KAC 29\nFort +17; Ref +12; Will +15\nDefensive Abilities shadow cloak; Immunities  ability \ndamage, ability drain, cold, negative levels\nOFFENSE\nSpeed 30 ft.\nMelee ecclesiastic shadow chains +26 (9d4+21 C plus \nenergy drain; critical bind)\nRanged tomb-class  void rifle +23 (2d10+13 C; critical \nsuffocate [DC 19]) or\nhurled debris +23 (6d6+13 B plus energy drain)\nSpace 10 ft.; Reach  10 ft. (15 ft. with shadow chains)\nOffensive Abilities crush (3d12+21 B), energy drain (1 level, \nDC 19)\nSTATISTICS\nStr +8; Dex +3; Con +6; Int +0; Wis +4; Cha +0\nSkills Athletics +23, Intimidate +28, Stealth +23\nFeats Deadly Aim, Improved Combat Maneuver (bull rush)\nLanguages Common, Shadowtongue\nGear superior iridishell, ecclesiastic shadow chainsAR, tomb-\nclass void rifleAR with 1 high-capacity battery (40 charges)\nECOLOGY\nEnvironment any (Shadow Plane)\nOrganization solitary, gang (2–5), family (6–13 plus 1 shadow \ngiant mystic and 1 shadow giant soldier), or company \n(14–33 plus 1 shadow giant soldier)",
+    "abilities": [
+      {
+        "name": "Energy Drain (Su)",
+        "text": "A shadow giant in flicts its energy \ndrain attack no more than once per round via it s first \nsuccessful melee attack or via hurl debris."
+      },
+      {
+        "name": "Hurl Debris (Ex)",
+        "text": "See page 62 of Star finder Alien Archive 2 ."
+      },
+      {
+        "name": "Shadow Cloak (Su)",
+        "text": "As a move action in any illumination \nother than direct sunlight, a shadow giant can cloak \nitself in moving shadows that grant it concealment \n(20% miss chance) for 1d6+6 rounds. It can use this \nability three times per day."
+      }
+    ],
+    "lore": "Members of an ancient species that has long \ninhabited the Shadow Plane, shadow giants \nare laconic and tend keep to themselves. They \nemerge from obscurity rarely and only to gather \nvictims for sacrifice in profane rites. These \nelaborate religious ceremonies are \nled by shamans on stepped obsidian \npyramids and inevitably conclude in \na bacchanal of bloody sacrifice. An \naverage shadow giant stands 15 \nfeet tall and weighs 2,400 pounds. \nMost have gray skin and pale hair. \nBy tapping into ancient \nagreements, beings with connections \nto the Shadow Plane can bind shadow \ngiants to certain tasks. Often set upon \nenemies, used as shock troops in wider conflicts, or \ntasked to guard important places, shadow giants find these \npacts a source of comfort, and, driven by pride and a sense of \nduty, they doggedly strive to complete their contracts.",
+    "artwork": "data/starfinder-art/signal-of-screams/giant-shadow-3.webp"
+  },
+  {
+    "name": "Kayal",
+    "family": "Kayal",
+    "cr": "7",
+    "xp": 3200,
+    "type": "Medium outsider (native)",
+    "page": 57,
+    "source": "Signal of Screams: Heart of Night",
+    "core": "N Medium outsider (native)\nInit +7; Senses darkvision 60 ft., low-light vision; \nPerception +15\nDEFENSE HP  100\nEAC 19; KAC 20\nFort +6; Ref +9; Will +10\nDefensive Abilities evasion, shadow blending, uncanny \nagility; Resistances  cold 5, electricity 5\nOFFENSE\nSpeed 40 ft.\nMelee tactical knife +15 (2d4+8 S)\nRanged red star plasma pistol +13 (1d8+7 E & F; critical \nburn 1d8) or \ntriple focus ri fle +13 (3d4+7 F; critical burn 2d4)\nOffensive Abilities  debilitating trick, trick attack \n+4d8\nKayal Spell-Like Abilities  (CL 7th)\n1/day—disguise self (humanoid only)\nSTATISTICS\nStr +1; Dex +5; Con +1; Int +4; Wis +0; Cha +2\nSkills Acrobatics +20, Bluff 20, Mysticis m +15, \nSleight of Hand +15, Stealth +20, \nSurviva l +15\nLanguages  Common, Shadowtongue\nOther Abilities  operative exploits (bleeding \nshot, cloaking field), specialization \n(ghost)\nGear d-suit II, red star plasma \npistol with 2 batteries \n(20 charges each), \ntriple focus ri fleAR \nwith 1 high-capacity \nbattery (40 charges), \ntactical knife\nECOLOGY\nEnvironment any (Shadow Plane)\nOrganization solitary, hunting party (2–6), or \ncollective (7–20)",
+    "abilities": [
+      {
+        "name": "Shadow Blending  (Su)",
+        "text": "Attacks against a kayal in \ndim light have a 50% miss chance instead of \nthe normal 20% miss chance. This ability does \nnot grant total concealment; it just increases \nthe miss chance."
+      }
+    ],
+    "lore": "Also known as fetchlings, kayals are descendants of \nhumans trapped on the Shadow Plane millennia ago. The \nambient essence of shadow has long since permeated \ntheir forms, making them their own unique species. \nTheir time spent without direct access to light has \nleft them bleached of color. Dark, pale, \nor gray of skin tone, with white or pitch-\nblack hair and yellow eyes, kayals have \ntall, lithe bodies that seem to blend in \nand out of darkness effortlessl . Some \nkayals are said to be able to command \nthe shadows themselves, manipulating \ntheir appearance or using them as a \nconduit to travel across space and even \nbetween the planes.\nKayals have spent hundreds of \ncenturies dealing with creatures native \nto the Shadow Plane, which requires \na certain amount of moral ambiguity. \nAs a result, they have made \ndeals and agreements with \ncreatures that most other \nspecies would consider \ndangerous or evil. For \nkayals, these agreements were a matter of simple \nsurvival—the pragmatic decision is always the \nright one, even if it involves shaking hands with \nthose others might consider to be monsters.\nKayals on the Material Plane tend to conceal \ntheir appearances with hooded cloaks or masks, \neven though they are not sensitive to bright \nlight. These kayals hide themselves either out \nof fear of prejudice from those who had bad \ndealings with their ancestors or because they \nare embarking on nefarious deeds and don’t \nwish to be recognized by local authorities.",
+    "className": "Operative",
+    "artwork": "data/starfinder-art/signal-of-screams/kayal-3.webp"
+  },
+  {
+    "name": "Mementor",
+    "family": "Mementor",
+    "cr": "13",
+    "xp": 25600,
+    "type": "Medium fey (extraplanar)",
+    "page": 58,
+    "source": "Signal of Screams: Heart of Night",
+    "core": "NE Medium fey (extraplanar)\nInit +6; Senses  darkvision 60 ft., low-light vision; \nPerception +23\nDEFENSE HP 190\nEAC 26; KAC 27\nFort +14; Ref +14; Will +16\nOFFENSE\nSpeed 30 ft., fly 90 ft. (Ex, average)\nMelee claws +21 (4d6+16 S and memory theft; critical \nconfuse AR [DC 21])\nSpell-Like Abilities  (CL 13th)\n1/day—greater synaptic pulse (DC 24), modify memory  \n(DC 24)\n3/day—confusion (DC 23), discern lies  (DC 23), \nhaste, mind probe  (DC 23)\nAt will—hologram memory  (DC 22), mind thrust (3rd level, \nDC 22)\nSTATISTICS\nStr +3; Dex +6; Con +0; Int +3; Wis +5; Cha +4\nSkills Acrobatics +23, Bluff 28, Culture +23, Sense \nMotive +28, Stealth +28\nLanguages  Common, First Speech; truespeech\nECOLOGY\nEnvironment any (Shadow Plane)\nOrganization solitary or convocation (2–4)",
+    "abilities": [
+      {
+        "name": "Memory Theft (Su)",
+        "text": "A creature that takes damage from \na mementor’s claws must succeed at a DC 21 Will \nsave or suffer memory loss that takes the form of a \ncumulative –1 penalty to Intelligence-, Wisdom-, \nand Charisma-based ability checks and skill \nchecks, as well as to the DCs of spells \nand special abilities based on those \nability scores. If this penalty ever reduces \na spellcaster’s key ability score modi fier to +0 \nor lower, the spellcaster can no longer cast their \nhighest level of spells. When the penalty reduces \na creature’s ability modi fier in any affected ability \nscore to –5, the creature is immediately a ffected as if \nby the feeblemind  spell. A creature that doesn’t arrive at \nthe feeblemind  stage can recover from the penalty as if \neach –1 increment were a temporary negative level. The \nrestoration spell works on each –1 increment as if it were \na permanent negative level, but psychic surgery  can \ncure the entire penalty at once. Mindless creatures are \nimmune to this effect."
+      }
+    ],
+    "lore": "Skeletally slim, a mementor is like a humanoid mantis with \nchitin of various hues. The creature also has mantis-like \nwings, which it drones, shimmers, and vibrates in specific\npatterns to create its confusion spell-like ability, and which \nit snaps to create its greater synaptic pulse.\nMementors are fey embodiments of the horrors of \nmemory loss. They consume memories, causing lasting \namnesia in their victims. Such prey can end up in a \npermanent state of infantile wonder, fear, or bewilderment.\nThough fey, mementors are native to the Shadow Plane \nand tied to Count Ranalc, one of the Eldest. Some scholars \nbelieve they manifested from the count’s fear of or rage at \nbeing forgotten. Others say mementors arose as a byproduct \nof the Gap. Unscrupulous corporations and governments \nemploy mementors as memory assassins to wipe knowledge \nfrom targets without killing them. Mementors of this sort \noften work with a team of mortal mercenaries.\nA mementor stands 6 feet tall but weighs just 100 pounds.",
+    "artwork": "data/starfinder-art/signal-of-screams/mementor-3.webp"
+  },
+  {
+    "name": "Shodrav",
+    "family": "Shodrav",
+    "cr": "11",
+    "xp": 12800,
+    "type": "Large outsider (evil, extraplanar)",
+    "page": 59,
+    "source": "Signal of Screams: Heart of Night",
+    "core": "NE Large outsider (evil, extraplanar)\nInit +3; Senses darkvision 60 ft., low-light vision, \nplanar sight; Perception  +20\nDEFENSE HP 180\nEAC 24; KAC 26\nFort +13; Ref +13; Will +12 \nWeaknesses light blindness\nOFFENSE\nSpeed 40 ft.\nMelee bite +24 (4d6+19 P) or\nshadow tendril +22 (see text; 3d8+11 P; critical \nbleed 2d6)\nSpace 10 ft.; Reach  10 ft. (50 ft. with shadow tendril)\nOffensive Abilities  create darkness, shadow jaunt,  \nsurprise action\nSTATISTICS\nStr +8; Dex +3; Con +5; Int –3; Wis +2; Cha –1\nSkills Athletics +20, Stealth +25\nLanguages  Aklo\nECOLOGY\nEnvironment any (Shadow Plane)\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Planar Sight (Su)",
+        "text": "A shodrav can see \nfrom the Shadow Plane into any \ncoterminous plane, and \nvice versa."
+      },
+      {
+        "name": "Shadow Jaunt (Su)",
+        "text": "A \nshodrav can move from \nthe Shadow Plane to any \ncoterminous plane, and \nvice versa, using 10 feet \nof movement."
+      },
+      {
+        "name": "Shadow Tendril (Su)",
+        "text": "A \nshodrav’s shadow tendril \ntargets EAC."
+      },
+      {
+        "name": "Surprise Action (Ex)",
+        "text": "A \nshodrav that can act during \na surprise round can take its \nfull round of actions.\nA shodrav resembles a bizarre \ntheropod with three oval \neyes and long flaps of skin \ndangling to each side of its \nfanged mouth. Countless \ntendrils of semitangible shadow \nweave through the shodrav’s pallid body, \nleaving tubular openings like the burrowing \nof worms through flesh. These tendrils can cause similar \nwounds in a shodrav’s prey, sucking away life force before the \nshodrav devours the flesh\nWhile prey bleeds from wounds dealt by a shodrav’s tendrils, \nanyone looking through such a wound from either the Material \nPlane or the Shadow Plane sees the corresponding area on the \nopposite plane. These bizarre openings remain should a victim \ndie from its injuries. Unscrupulous scholars and Kuthite zealots \nseek corpses that bear these windows to the Shadow Plane, \nharvesting the affected parts to c eate magic items."
+      }
+    ],
+    "lore": "Native to the Shadow Plane, shodravs distort the \nboundary between their home plane and other planes when \nthey continuously inhabit areas where the Shadow Plane \nborders another. As the barrier thins, other creatures might \ninadvertently cross between the planes. In time, the veil can \ncease to exist altogether, with the Plane of Shadow’s features \noverwriting those of the corresponding area on the bordering \nplane. Older and stronger shodravs can affect greater areas, \nbut only rarely an area wider than a large structure.\nShodravs prefer prey from the Material Plane, and often \nmake lairs in Shadow Plane regions that border it, remaining \nuntil their native territories have displaced the Material \nPlane counterparts. Before the transformation is complete, \na shodrav’s hidden presence can be inferred by mysterious \ndisappearances or the unexplained presence of other \ncreatures from the Shadow Plane. If a shodrav leaves its \nlair for an extended time, the region slowly returns \nto normal as the dimensional barriers re-form.\nThe average shodrav is 8 feet tall and 15 feet \nlong, counting its tail. It weighs 750 pounds.",
+    "artwork": "data/starfinder-art/signal-of-screams/shodrav-3.webp"
+  },
+  {
+    "name": "Velstrac, Heretic",
+    "family": "Velstrac, Heretic",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Medium outsider (evil, extraplanar, lawful, velstrac)",
+    "page": 60,
+    "source": "Signal of Screams: Heart of Night",
+    "core": "LE Medium outsider (evil, extraplanar, lawful, velstrac)\nInit +2; Senses darkvision 60 ft.; Perception  +16\nDEFENSE HP  125\nEAC 20; KAC 22\nFort +10; Ref +10; Will +9\nDefensive Abilities integrated weapons,  regeneration 5 \n(good or silver); DR  2/—; Immunities cold\nOFFENSE\nSpeed 50 ft.\nMelee integrated singer velstra c flenser +20 (2d6+14 S & \nSo; critical 1d8 bleed)\nRanged integrated aphelion laser ri fle +17 (3d6+8 F; critical \n1d6 burn)\nOffensive Abilities  unnerving gaze (30 ft., DC 16)\nSTATISTICS\nStr +6; Dex +2; Con +4; Int +0; Wis +0; Cha +0\nSkills Athletics +21, Intimidate +16, Stealth +16\nLanguages  Common, Infernal\nGear aphelion laser ri fle with 2 high-capacity batteries \n(40 charges each), singer velstra c flenserAA2 with 2 \nbatteries (20 charges each); Augmentations  accelerated \ndatajack, mk 2 dermal plating, respiration compounder, \nstandard speed suspension, vocal modulator\nECOLOGY\nEnvironment any (Shadow Plane)\nOrganization section (2–5), squad (6-12), or platoon (13-25)",
+    "abilities": [
+      {
+        "name": "Unnerving Gaze (Su)",
+        "text": "A heretic’s visage causes viewers \nto doubt all of their most deeply held convictions. A \ncreature that fails a DC 16 Will saving throw against \nthis gaze is confused for 1 round. This is a mind-\naff cting eff ct."
+      }
+    ],
+    "lore": "From a distance, heretic velstracs resemble humanoids \nenhanced with cybernetic weapons and other augmentations, \nbut a closer look removes all doubt about the nature of these \noutsiders. Their cybernetics seem to twist their flesh, even \nsplitting it open in places to expose muscle and bone. Most \nheretics have dark leather plates sutured onto their flesh  \nwhile pitted iron masks with holes for eyes are \nriveted onto their faces. Heretics integrate their \nweapons into their bodies; usually, one arm is \nreplaced by a velstrac flense , and a laser rifle is \nattached to a shoulder on an articulated chassis, \nallowing the weapon to pivot in all directions. \nTo other velstracs, heretics are seen as crude \nbutchers lacking finesse and subtlety. Heretics \nconsider the consensual exchange of pain to be \nthe weakest form of torture and despise it for its lack \nof true danger, preferring to engage in what they refer \nto as “vital combat” with their victims. It is rare to find a \nheretic on its own, as they tend to form close-knit bands that \nseek out intruders to the Shadow Plane and deliver righteous \npain unto them.\nOnce every few centuries, a velstrac demagogue reveals \nthemself to a platoon of heretics and charges them with a vital \n“holy mission” that involves the outsiders traveling to a world \non the Material Plane and cleansing it of all life. These targets \naren’t chosen randomly; they are usually ones inhabited by \nsentient creatures whose souls are mostly stained with \ncorruption and whose deaths will create more velstracs.",
+    "artwork": "data/starfinder-art/signal-of-screams/velstrac-heretic-3.webp"
+  },
+  {
+    "name": "Vespers Hound",
+    "family": "Vespers Hound",
+    "cr": "10",
+    "xp": 9600,
+    "type": "Medium outsider (extraplanar)",
+    "page": 61,
+    "source": "Signal of Screams: Heart of Night",
+    "core": "LE Medium outsider (extraplanar)\nInit +5; Senses blindsight (vibration) 6 0 ft.; Perception  +19\nDEFENSE HP  165\nEAC 23; KAC 25\nFort +12; Ref +12; Will +11\nDefensive Abilities faceless, regeneration 5 (good or silver); \nImmunities cold\nOFFENSE\nSpeed 30 ft.\nMelee claw +23 (2d10+18 P; critical 1d6 bleed)\nOffensive Abilities  prison of chains\nSTATISTICS\nStr +8; Dex +5; Con +2; Int +0; Wis +0; Cha +3\nSkills Acrobatics +19, Athletics +24, Intimidate +19, \nStealth +24\nLanguages  Common, Infernal (can’t speak any language)\nOther Abilities slip through the shadows\nECOLOGY\nEnvironment any (Shadow Plane)\nOrganization solitary or clutch (2–5)",
+    "abilities": [
+      {
+        "name": "Faceless (Ex)",
+        "text": "A vespers hound has no discernible facial \nfeatures. It is immune to sense-dependent e ffects, as \nwell as effects that target standard senses, such as \ngaze attacks."
+      },
+      {
+        "name": "Prison of Chains (Su)",
+        "text": "As a standard action, a vespers hound \ncan attempt to trap a single creature within 30 feet by \nlashing out with the length of chain that makes up its \nspine. The target must succeed at a DC 19 Re flex saving \nthrow or become entangled and knocked prone. At \nthe beginning of each round the target is entangled, \nthe chains try to strangle the target, dealing 2d8 \nbludgeoning damage. A trapped victim can \nattempt a DC 30 Acrobatics check to end the \nentangled condition. Alternatively, an adjacent \nally can pull the chains off he victim with \na full action that requires no check. The \nvespers hound can’t move more than 30 feet \nfrom a target it entangles in this way until the \ntrapped victim escapes or is set free, or \nuntil the vespers hound releases the \nvictim as a move action."
+      },
+      {
+        "name": "Slip through the Shadows (Su)",
+        "text": "As a standard \naction, a vespers \nhound can travel \nbetween \nshadows, as dimension door . The vespers hound must \nbegin and end this movement in areas of dim light or \ndarker, and it cannot bring any other creatures with it. It \ncan jump a total of 100 feet per day; this amount can be \nsplit among many jumps, but each jump less than 10 feet \ncounts as a 10-foot jump for the purpose of this total."
+      }
+    ],
+    "lore": "No one is sure what these Shadow Plane beasts originally \nlooked like before velstracs began to surgically alter, breed, \nand train them, giving them the name “vespers hounds.” Some \nthink velstracs removed the creatures’ faces and grafted on \na fifth limb, but stranger creatures have been noted to thrive \non distant worlds and unusual planar environments. However, \nmost scholars agree that the length of spiked chain that runs \nalong a vespers hound’s back and seems to serve as its spine \nis definitely a velstrac addition. Those who witness a vespers \nhound extending that chain to envelop a nearby victim (and \nsurvive to tell the tale) are doubly certain about this theory.\nInstinctively able to sniff out places where corruption and \nsuffering have taken root, vespers hounds are sometimes \nused by velstracs as tracking beasts and faithful pets. Their \npresence seems to exacerbate dormant shadow corruption \nfestering within mortals, and though vespers hounds don’t \nneed to eat, they seem to enjoy tearing into such mortals’ \nflesh. A vespers hound is approximately 5 feet long, stands \nabout 3 feet high at the shoulder, and weighs 140 pounds.",
+    "artwork": "data/starfinder-art/signal-of-screams/vespers-hound-3.webp"
+  }
+]

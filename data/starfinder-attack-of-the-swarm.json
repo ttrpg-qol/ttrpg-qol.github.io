@@ -1,0 +1,965 @@
+[
+  {
+    "name": "Kaion",
+    "family": "Kaion",
+    "cr": "2",
+    "xp": 600,
+    "type": "Small animal",
+    "page": 55,
+    "source": "Attack of the Swarm!: Fate of the Fifth",
+    "core": "N Small animal\nInit +4; Senses blindsense (electromagnetism) 60 ft., low-\nlight vision; Perception +7\nDEFENSE HP 25\nEAC 12; KAC 16\nFort +5; Ref +7; Will +1\nDefensive Abilities void adaptation\nOFFENSE\nSpeed 10 ft., fly 60 ft. (Ex, perfect)\nMelee radula +7 (1d6+3 S) or\nslam +7 (1d4+3 B plus grab)\nRanged sclerite +10 (1d6+2 P plus entangled)\nSpace 5 ft.; Reach 5 ft. (10 ft. with slam)\nOffensive Abilities polarity pulse\nSTATISTICS\nStr +1; Dex +4; Con +2; Int –4; Wis +0; Cha –2\nSkills Athletics +7, Acrobatics +7 (+15 to fly)\nOther Abilities magnetic levitation\nECOLOGY\nEnvironment mountains, urban, or vacuum (Diaspora)\nOrganization solitary, pair, or pod (3–6)",
+    "abilities": [
+      {
+        "name": "Magnetic Levitation (Ex)",
+        "text": "A kaion can fly in a vacuum. \nHowever, this flight is limited to within 60 feet of a planet \nor asteroid’s surface or a nearby metallic structure, such \nas a steel railing or a starship’s hull."
+      },
+      {
+        "name": "Polarity Pulse (Ex)",
+        "text": "As a standard action, a kaion can release \na magnetic pulse in a 60-foot-radius spread. Each creature \nin that area wielding metallic weapons, wearing metallic \narmor, or entangled by a kaion’s sclerites must succeed \nat a DC 13 Reflex save or be pulled up to 30 feet toward \nthe kaion, or double that on a failure by 5 or more. If a \ncreature is affected only because of an object it holds, it \ncan drop the object as a free action to cease being pulled. \nUnsecured metallic objects in the area are automatically \npulled 60 feet toward the kaion. Being pulled toward a \nkaion doesn’t provoke attacks of opportunity."
+      },
+      {
+        "name": "Sclerite (Ex)",
+        "text": "A kaion can fire a sclerite with a range \nincrement of 60 feet. The sclerite lodges in or sticks to the \ntarget on a hit, causing the target to become entangled as \nlong as the sclerite remains. An entangled creature can \nremove a sclerite as a move action by succeeding at a DC \n13 Athletics or Acrobatics check."
+      }
+    ],
+    "lore": "Well-known pests of the seas of Nisis, the River Between, \nand the Diaspora, kaions float in space and water in search \nof minerals and flesh. These creatures house chemosynthetic \nbacteria within their chambered shells, which produce energy \nfrom various inorganic minerals the kaion scrapes up with \nits radula and then excrete metallic impurities as a metabolic \nbyproduct. The alloys accumulate in the kaion’s shell as well \nas in the numerous metallic sclerites that cover the kaion’s \nmany tentacles and two long arms. Not only do these deposits \nprotect the kaion’s soft tissues, but they also produce powerful \nmagnetic fields that respond to the kaion’s bioelectric impulses, \noften visible in the expanding and contracting field lines of \nmetallic dust adhering to the creature’s shell.\nThough their symbiotes provide much of a kaion’s energy \nneeds, kaions require organic proteins in order to mature and to \nproduce gametes. They obtain this resource from live prey using \na characteristic hunting technique. By creating a magnetic \ngradient down its arms, a kaion can detach and accelerate \none of its sclerites to railgun speeds. These projectiles lodge \nin targets, where they can subsequently be reeled back via \nmagnetic attraction, bringing prey with them. Pods of kaions \ncooperate to bring down larger prey, with younger kaions firing \nsclerites and older, higher-status individuals reeling the prey \nin to feed on.\nThough kaions are native to the Diaspora, they have since \nspread to other worlds as stowaways on ice haulers and other \nstarships. They can now be found grinding away on mines and \nconstruction sites from Akiton to Triaxus."
+  },
+  {
+    "name": "Nanobot Mimic",
+    "family": "Nanobot Mimic",
+    "cr": "3",
+    "xp": 800,
+    "type": "Fine construct (swarm, technological)",
+    "page": 56,
+    "source": "Attack of the Swarm!: Fate of the Fifth",
+    "core": "N Fine construct (swarm, technological)\nInit +4; Senses darkvision 60 ft., low-light vision; \nPerception +5\nDEFENSE HP 40\nEAC 15; KAC 15\nFort +3; Ref +3; Will +0\nDefensive Abilities swarm defenses\nImmunities construct immunities, swarm immunities\nOFFENSE\nSpeed 30 ft., fly 30 ft. (Ex, perfect)\nMelee swarm attack (1d4+5 P)\nSpace 10 ft.; Reach 0 ft.\nOffensive Abilities distraction (DC 12), metal morass\nSTATISTICS\nStr +2; Dex +4; Con —; Int +0; Wis +1; Cha –1\nSkills Acrobatics +10 (+18 to fly), Disguise +5 (+15 to mimic an \nobject), Stealth +5\nOther Abilities mimic object\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or team (3–9)",
+    "abilities": [
+      {
+        "name": "Metal Morass (Ex)",
+        "text": "A nanobot mimic surrounds foes it \nshares a space with, making it hard for them to escape. \nA creature that starts its turn in the same space as a \nnanobot mimic must succeed at a DC 12 Reflex save or \nbecome entangled for 1 round."
+      },
+      {
+        "name": "Mimic Object (Ex)",
+        "text": "A nanobot mimic can observe and \nregister into internal memory a \nnumber of technological \nitems equal to its CR. \nA given registered object can weigh no more than 2 bulk. \nAs a full action, the mimic can arrange itself into one item \nit has registered, taking on the appearance of that item \nbut not its function. While in this form, the nanobot mimic \nloses its swarm defenses and swarm immunities, has EAC \nand KAC 10, gains a +10 bonus to Disguise checks, and has \nhardness equal to 5 + its CR. A mimic in object form can \nassume its swarm form as a move action or a reaction to \ntaking damage."
+      }
+    ],
+    "lore": "Rumored to be the invention of a malicious roboticist, nanobot \nmimics take the appearance of technological objects, using the \ndeception to launch surprise attacks. Each mimic is a swarm of \nnanobots that interlock to imitate an item. When a would-be \nlooter picks up the nanobot mimic, the construct dissolves into \na dark and silvery cloud of its component nanobots. These then \nswarm the victim, hindering and attempting to disassemble it.\nNanobot mimics are often quasi-legal. They see some licensed \nuse as security. However, criminals use these constructs far \nmore often, since they serve as fine traps for investigators. \nClever scofflaws make mimics look like illegal objects to draw \nattention. When a detective noses into an area and finds the \nmimic, the creature not only attacks and makes the target more \nvulnerable to other attacks, but can also dispose of the body.\nThe constructs have a penchant for escaping confinement, \nthough, especially after they take significant damage, causing \ntheir programming to become faulty. When free of the control of \nanother being, such mimics still follow their (possibly impaired) \ndirectives. Intermittently, the mimic takes the shape of various \nobjects it sees other creatures using. It then, without real \nintent, attacks anyone who picks up the false object. A number \nof bizarre “murders” on Absalom Station turned out to \nbe the doings of an escaped nanobot mimic."
+  },
+  {
+    "name": "Statikete",
+    "family": "Statikete",
+    "cr": "15",
+    "xp": 51200,
+    "type": "Gargantuan magical beast",
+    "page": 57,
+    "source": "Attack of the Swarm!: Fate of the Fifth",
+    "core": "N Gargantuan magical beast \nInit +9; Senses blindsense (electromagnetism) 60 ft., \ndarkvision 60 ft., low-light vision; Perception +26\nDEFENSE HP 275 RP 6\nEAC 29; KAC 31\nFort +17; Ref +19; Will +15\nDefensive Abilities electricity absorption, void adaptation; \nImmunities electricity\nWeaknesses electrical feeder\nOFFENSE\nSpeed 40 ft., fly 120 ft. (Su, perfect)\nMelee bite +26 (8d6+20 E & P; critical energy discharge) \nRanged shock blast +29 (5d8+15 E; critical stunned)\nSpace 20 ft.; Reach 15 ft.\nSTATISTICS\nStr +5; Dex +9; Con +7; Int –3; Wis +0; Cha –2\nSkills Acrobatics +31 (+39 to fly), Athletics +26\nECOLOGY\nEnvironment any\nOrganization solitary or pair\nOther Abilities spaceflight",
+    "abilities": [
+      {
+        "name": "Electricity Absorption (Ex)",
+        "text": "Whenever a statikete's \nelectricity immunity prevents it from taking damage, it \nregains 1 Resolve Point."
+      },
+      {
+        "name": "Electrical Feeder (Ex)",
+        "text": "A statikete \nreduced to 0 Resolve Points loses \naccess to its shock blast attack, and its \nbite attack deals half damage and \ndeals only piercing damage."
+      },
+      {
+        "name": "Energy Discharge (Ex)",
+        "text": "When a \nstatikete scores a critical hit with \nits bite attack, the target and all \ntechnological objects the target \nholds or carries are affected as if \nas by the discharge spell. If any \ntarget is affected by this effect, \nthe statikete regains 1 Resolve \nPoint."
+      },
+      {
+        "name": "Shock Blast (Ex)",
+        "text": "A statikete can \nspend 1 Resolve Point to fire its \nshock blast as an attack with a range \nincrement of 120 feet."
+      }
+    ],
+    "lore": "Lurking in the shadows of \nspace, especially among \ndebris such as the asteroids of the \nDiaspora, statiketes are lamprey-\nlike creatures that drain electricity \nand use it to fire powerful shock blasts at foes. \nThey can attach to passing starships, and they pose a grave \ndanger to crews.\nA typical statikete is about 20 feet long. Its body, which \nhas heavy crystalline and metallic elements, weighs about \n15 tons.\nAlthough a statikete doesn’t function as a starship, its \nbody and skeleton can be fitted to serve as a starship frame."
+  },
+  {
+    "name": "Swarm Convecyte",
+    "family": "Swarm Convecyte",
+    "cr": "2",
+    "xp": 600,
+    "type": "Large monstrous humanoid",
+    "page": 58,
+    "source": "Attack of the Swarm!: Fate of the Fifth",
+    "core": "CE Large monstrous humanoid\nInit +1; Senses blindsense (vibration) 30 ft., darkvision \n60 ft.; Perception +7\nDEFENSE HP 30\nEAC 13; KAC 15\nFort +6; Ref +4; Will +3\nDefensive Abilities Swarm mind; Immunities acid, \nfear effects\nOFFENSE\nSpeed 30 ft.\nMelee slam +11 (1d6+4 B)\nSpace 10 ft.; Reach 5 ft.\nOffensive Abilities acid burst (2d4+4 A, DC 11)\nSTATISTICS\nStr +2; Dex +1; Con +4; Int +0; Wis +0; Cha +0\nSkills Acrobatics +7, Athletics +12, Survival +7\nLanguages  Shirren; telepathy 100 ft.\nOther Abilities  Swarm carrier\nECOLOGY\nEnvironment any\nOrganization solitary or troop (2–5 plus 2 Medium-sized \nSwarm creatures for each convecyte)",
+    "abilities": [
+      {
+        "name": "Acid Burst (Ex)",
+        "text": "When a convecyte dies, its protective \nplates crack and explode, showering an area with their \nacidic contents. Every creature within a 20-foot burst \n(including those within the convecyte) takes 2d4+4 acid \ndamage (Reflex DC 11 half)."
+      },
+      {
+        "name": "Swarm Carrier (Ex)",
+        "text": "A convecyte can carry a number of \ncreatures under its chitinous layers, giving each creature \nDR 10/— and full cover from attacks while they rest \ninside, though such creatures can’t act while inside a \nconvecyte. A convecyte can carry four Small or two \nMedium creatures this way and can deposit them in \nadjacent squares as a swift action."
+      },
+      {
+        "name": "Swarm Mind (Ex)",
+        "text": "Members of the Swarm are bound \ntogether into a singular hive mind by a blend of \nexuded pheromones, imperceptible movements of \nantennae and limbs, electrostatic fields, and telepathic \ncommunication. All Swarm creatures with 30 feet of \neach other are in constant communication; if one is \naware of a threat, all are. (Such awareness can spread \nalong a “chain” of Swarm creatures under appropriate \ncircumstances, potentially alerting distant Swarm \ncreatures). In addition, once per round when within 30 \nfeet of another Swarm creature, a Swarm creature can \nroll twice and take the better result on a saving throw \nagainst a mind-affecting effect."
+      }
+    ],
+    "lore": "A swarm convecyte has several interlocking plates \nof rigid chitin that run along its back and sides. \nUnderneath these plates are hollow cavities that a \nconvecyte can use to hide and transport smaller \ncreatures. An acidic fluid runs through its plates, \nproviding a last-minute bit of defense in the \nevent that the convecyte is killed in battle, \nthough it could be considered a liability \nif the creatures it is protecting aren’t also \nimmune to acid. \nThe remainder of a convecyte’s body is \ndedicated to generating enough energy for the \ncreature to be able to heft these plates around \nand carry passengers. As such, a convecyte \nneeds to consume twice as many calories per \nday as another creature of its size, making \nits body warm to the touch and elevating the \ntemperature within its body cavities to nearly \n90° F. The Swarm use convecytes to transport \nother Swarm creatures into battle, but only on \nplanets where the terrain isn’t too difficult.\nA Swarm convecyte is about 12 feet long and \nstands about 8 feet at its shoulder."
+  },
+  {
+    "name": "Swarm Dredger",
+    "family": "Swarm Dredger",
+    "cr": "1/2",
+    "xp": 200,
+    "type": "Small monstrous humanoid",
+    "page": 59,
+    "source": "Attack of the Swarm!: Fate of the Fifth",
+    "core": "CE Small monstrous humanoid\nInit +2; Senses blindsense (vibration) 60 ft., darkvision \n60 ft.; Perception +4\nDEFENSE HP 13\nEAC 10; KAC 12\nFort +2; Ref +4; Will +2\nDefensive Abilities  Swarm mind; Immunities acid, \nfear effects\nOFFENSE\nSpeed 30 ft., burrow 20 ft.\nMelee attach +7 or\nclaw +7 (1d6+3)\nSTATISTICS\nStr +3; Dex +2; Con +1; Int +1; Wis +0; Cha +0\nSkills Acrobatics +9, Athletics +4, Stealth +4\nLanguages  Shirren (can’t speak); telepathy 100 ft.\nECOLOGY\nEnvironment any\nOrganization pair or pack (3–12)",
+    "abilities": [
+      {
+        "name": "Swarm Mind (Ex)",
+        "text": "Members of the Swarm are bound \ntogether into a singular hive mind by a blend of \nexuded pheromones, imperceptible movements of \nantennae and limbs, electrostatic fields, and telepathic \ncommunication. All Swarm creatures with 30 feet of \neach other are in constant communication; if one is \naware of a threat, all are. (Such awareness can spread \nalong a “chain” of Swarm creatures under \nappropriate circumstances, potentially \nalerting distant Swarm \ncreatures). In addition, \nonce per round when within \n30 feet of another Swarm \ncreature, a Swarm creature can \nroll twice and take the better \nresult on a saving throw against a \nmind-affecting effect."
+      }
+    ],
+    "lore": "Among the more insectile Swarm \ncomponents, these creatures each \nhave a swept-back, segmented \ncarapace and a set of \nthree mandibles covered \nin hooked barbs. A Swarm \ndredger uses these barbs to \nfirmly attach itself to its foe and \nthen cuts into the prey’s flesh with one of its \nclaws. It can also use these claws to burrow through \nclay, dirt, or mud. Though a Swarm dredger’s head is \ndifferent from its Swarm brethren, it does have segmented \nvisual organs at the base of its “neck” protected by ridges \nin its carapace. It can see in the dark with these eyes and \nit bristles with hundreds of tiny, nearly invisible setae that \nsense vibrations in the nearby air.\nThe Swarm uses dredgers like mobile tools, digging \ntrenches to divert rivers and streams, creating shafts \nto important resources collected by other Swarm, and \nburrowing behind enemy lines to cause chaos for larger \nSwarm components to take advantage of. Swarm dredgers \nnever act alone, and a large enough pack of them can \nquickly alter the terrain of a battlefield, forming furrows \nand dugouts to hinder anyone attempting to use land-based \nvehicles against the Swarm.\nA typical Swarm dredger is approximately 3 feet long and \nhas a black, red, and orange carapace."
+  },
+  {
+    "name": "Swarm Fleetfury",
+    "family": "Swarm Fleetfury",
+    "cr": "—",
+    "xp": null,
+    "type": "Tiny starship monstrous humanoid · Tier 1/3",
+    "page": 60,
+    "source": "Attack of the Swarm!: Fate of the Fifth",
+    "core": "CE Tiny starship monstrous humanoid\nSpeed 12; Maneuverability  good (turn 1)\nAC 15; TL 15\nHP 35; DT —; CT 7\nShields none\nAttack (Forward)  light torpedo launcher (2d8)\nPower Core Micron Light (50 PCU); Drift Engine none; \nSystems basic short-range sensors, basic computer, mk 2 \narmor, mk 2 defenses; Expansion Bays  none\nModifiers +2 Computers (sensors only)\nOther Abilities  fleet mind, living starship, void adaptation\nCREW ACTIONS\nPilot Computers +7 (1 rank), Piloting +8 (1 rank)\nGunner gunnery +5 (1st level)\nECOLOGY\nEnvironment any vacuum\nOrganization pair or wing (3–6)",
+    "abilities": [
+      {
+        "name": "Fleet Mind (Ex)",
+        "text": "Like the individual Swarm components, \nSwarm starships are bound together into a singular \nhive mind through a blend of radio, quantum, and \ntelepathic communication. All Swarm starships within \n10 hexes of each other are in constant communication; \nif one is aware of a threat, all are. (Such awareness \ncan spread along a “chain” of Swarm starships under \nappropriate circumstances, potentially alerting distant \nSwarm vessels.) Swarm vessels can also communicate \ntelepathically with all Swarm creatures within 10 hexes."
+      },
+      {
+        "name": "Living Starship (Ex)",
+        "text": "A fleetfury is a \ncollection of symbiotic creatures so \nlarge that it functions as a starship \n(and thus engages in only starship combat). A network \nof connected brains commands these bioengineered \nSwarm components that act as a unified organism. This \nnetwork allows the fleetfury to take crew actions using \nthe skill bonuses, ranks, and level listed in Crew Actions \nabove. Modifiers for the fleetfury’s size, speed, and \nmaneuverability are already factored into its statistics. \nCritical damage to life support instead damages this \nnetwork of brains, with the critical effect applying \nto gunnery checks, in addition to any penalties from \nweapons array critical damage. Critical damage to crew \nhas no effect on a fleetfury, due to the adaptability of its \ncomponents."
+      }
+    ],
+    "lore": "Swarm fleetfuries are composed of several living \nbioengineered components crafted into the shape of a small, \nmaneuverable starship. Like the members of the Swarm, \nfleetfuries have the ability to telepathically communicate \nwith all other Swarm starships, acting with a single purpose \nwithout the need for a central command ship. Fleetfuries \nare often used as weapons of terror, deployed in massive \nnumbers separated into individual wings to overwhelm and \ndemoralize enemies.\nAn individual fleetfury isn’t particularly well equipped or \nwell armored for an extended battle. Its only weapon is an \norganic torpedo launcher, which a fleetfury can fire only five \ntimes before it loses its offensive capabilities. At that point, \na fleetfury usually abandons combat, as another group of \nvessels closes in. A Swarm armada usually launches wave \nafter wave of fleetfuries at the start of massive space battles, \nknowing that most of them will be destroyed in the fracas, \nthough at great cost to their foes.",
+    "tier": "1/3"
+  },
+  {
+    "name": "Swarm Vorphoma",
+    "family": "Swarm Vorphoma",
+    "cr": "1",
+    "xp": 400,
+    "type": "Medium monstrous humanoid",
+    "page": 61,
+    "source": "Attack of the Swarm!: Fate of the Fifth",
+    "core": "CE Medium monstrous humanoid\nInit +4; Senses darkvision 60 ft.; Perception +5\nDEFENSE HP 16\nEAC 10; KAC 11\nFort +3; Ref +3; Will +4\nDefensive Abilities  Swarm mind; Immunities acid, \nfear effects\nOFFENSE\nSpeed 30 ft., fly 30 ft. (Ex, average)\nMelee bite +3 (1d4+2 P) or\nclaw +3 (1d6+2 S) \nRanged arm barb +5 (1d4+1 P plus venom)\nSpell-Like Abilities  (CL 1st)\n1/day—fear (1st level, DC 14), lesser confusion  \n(DC 14)\n0 (at will)—daze (DC 13), ghost sound (DC 13)\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or pack (3–5)",
+    "abilities": [
+      {
+        "name": "Arm Barb (Ex)",
+        "text": "As a ranged attack, a vorphoma can \nshoot a finger-sized barb from one of its arms with \na range increment of 60 feet. A vorphoma can shoot \na total of 8 barbs before it must take 10 minutes to \nregrow them."
+      },
+      {
+        "name": "Swarm Mind (Ex)",
+        "text": "Members of the Swarm are bound \ntogether into a singular hive mind by a blend of exuded \npheromones, imperceptible movements of antennae \nand limbs, electrostatic fields, and telepathic \ncommunication. All Swarm creatures with 30 feet \nof each other are in constant communication; if \none is aware of a threat, all are. (Such awareness \ncan spread along a “chain” of Swarm creatures \nunder appropriate circumstances, potentially \nalerting distant Swarm creatures). In addition, \nonce per round when within 30 feet of another \nSwarm creature, a Swarm creature can roll twice \nand take the better result on a saving throw \nagainst a mind-affecting effect."
+      },
+      {
+        "name": "Venom (Ex)",
+        "text": "A living creature that takes damage \nfrom an arm barb must succeed at a DC 12 \nFortitude save or be sickened for 1d3 rounds."
+      }
+    ],
+    "lore": "Swarm vorphomas resemble humanoid stick insects with \npiercing mandibles. They can eject the spines growing \nfrom their arms as dangerous ranged projectiles. These \nbarbs are coated with a numbing enzyme that slows \na living creature’s reactions. Vorphomas also have \nthe ability to fly and can mentally sow fear and \nconfusion in the minds of their enemies. With \nmulti-segmented bodies of dark mottled chitin, vorphomas \nare innately stealthy.\nA vorphoma often operates alone, in pairs, or in small \npacks of five or fewer. They are usually sent behind enemy \nlines to terrorize and soften up the Swarm’s foes before \nlarger units begin their assault. A vorphoma instinctively \ntargets the weakest-looking enemies with its spell-like \nabilities from the shadows or from heights that are difficult \nto reach. If it is spotted, it then begins flinging its arm \nbarbs at its prey. It resorts to melee combat only when it \nruns out of ammunition, descending from the skies to bite \nravenously or claw at its chosen enemies. \nA typical Swarm vorphoma is approximately 5-1/2 feet \ntall, though its lanky form and its wings often make it \nseem taller."
+  },
+  {
+    "name": "Feeder Fungus",
+    "family": "Feeder Fungus",
+    "cr": "4",
+    "xp": 1200,
+    "type": "Medium plant",
+    "page": 55,
+    "source": "Attack of the Swarm!: The Last Refuge",
+    "core": "N Medium plant\nInit +1; Senses blindsense (vibration) 30 ft., low-light vision; \nPerception +10\nAura narcotic spores (30 ft., DC 15) \nDEFENSE HP 52 \nEAC 16; KAC 18\nFort +8; Ref +6; Will +3\nImmunities plant immunities \nWeaknesses vulnerable to fire \nOFFENSE\nSpeed 10 ft., climb 10 ft.\nMelee tendril +12 (1d6+9 B plus grab) \nRanged fungal pod +9 (1d6+4 B; critical stunned) \nSpace 5 ft.; Reach 5 ft. (10 ft. with tendril)\nSTATISTICS\nStr +5; Dex +1; Con +3; Int –4; Wis +1; Cha –3\nSkills Stealth +15, Survival +10\nECOLOGY \nEnvironment any temperate and warm land\nOrganization solitary or clutch (1 adult and 1–4 juveniles)",
+    "abilities": [
+      {
+        "name": "Fungal Pod (Ex)",
+        "text": "Every 1d4 rounds, a feeder fungus can \nlaunch a fungal pod at a target within 30 feet. A critical \nhit delivers a concentrated blast of the feeder fungus’s \nnarcotic spores, stunning the target for 1 round."
+      },
+      {
+        "name": "Narcotic Spores (Ex)",
+        "text": "A feeder fungus constantly emits a cloud \nof nearly invisible narcotic spores. A living creature that \nbreathes in this aura must succeed at a DC 15 Fortitude \nsave or be staggered for 1 round. This is a poison effect. \nEnvironmental protections, such as those found in most \narmor, negate this effect."
+      }
+    ],
+    "lore": "This ambulatory fungus resembles a very thick lichen, with \nshoots of long, coiled, fernlike tendrils at the center of its mass. \nShorter stalks end in hand-sized pods, which dispense clouds of \nfine spores. While the feeder fungus has limited mobility, it is \nnonetheless an effective ambush predator. The spores it releases \nhave a narcotic effect on most creatures, and once a victim is \naffected, the fungus extends tendrils to grab and throttle its \nprey. The corpses of its prey provide the fungus with food as \nwell as their means of propagation: once a feeder fungus has \naccumulated more than it needs to subsist, it produces a special \npod it implants in a hollowed-out corpse, which develops into a \nnew feeder fungus. Feeder fungi are repelled by the spores of \nother feeder fungi, a biological mechanism that encourages a \nyounger fungus to disperse. Newly spawned fungi are smaller \nthan mature specimens and have shorter tendrils, which they \nuse for more rapid movement; such fungi are usually CR 2 and \nSmall with a 30-foot speed and a 5-foot reach. These mobility \ntendrils grow into grasping tendrils after the fungus has made \nits first kill, using its prey to fuel its growth into adult size. \nThe feeder fungus’s narcotic spores can be used to synthesize \nmedical-grade tier 2 sedatives. A character can harvest a \nsingle spore pod from a helpless or dead feeder fungus with a \nsuccessful DC 22 Medicine or DC 27 Survival check. This pod \nis worth 3,000 credits and contains enough material (treat as \nvirtual UPBs that can be used only to craft sedatives) to create \n5 doses of sedative."
+  },
+  {
+    "name": "Jakkerant",
+    "family": "Jakkerant",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Small magical beast (aquatic)",
+    "page": 56,
+    "source": "Attack of the Swarm!: The Last Refuge",
+    "core": "N Small magical beast (aquatic)\nInit +5; Senses darkvision 60 ft., low-light vision; \nPerception +11\nDEFENSE HP 70\nEAC 17; KAC 19\nFort +9; Ref +9; Will +4\nResistances acid 5\nOFFENSE\nSpeed 20 ft., swim 60 ft.\nMelee tentacle +13 (1d6+8 P plus grab) \nRanged caustic jet +15 (1d6+5 A & P; critical corrode 1d6)\nOffensive Abilities digesting grab\nSTATISTICS\nStr +3; Dex +5; Con +0; Int –3; Wis +2; Cha –1\nSkills Athletics +11, Stealth +11, Survival +11\nOther Abilities amphibious, hide in plain sight\nECOLOGY\nEnvironment any land or water (Utraneus)\nOrganization solitary, pair, or assault (3–12)",
+    "abilities": [
+      {
+        "name": "Caustic Jet (Ex)",
+        "text": "As a standard action, a jakkerant can spray \na line of caustic liquid made up of seawater and digestive \nfluids. This attack has a range of 40 feet and the line \nweapon special property. Absent water, the jakkerant \ncan use this attack only once every 6 hours. However, \nif in or within reach of water, the jakkerant can take a \nmove action to ingest enough water to recharge this \nability immediately."
+      },
+      {
+        "name": "Digesting Grab (Ex)",
+        "text": "Whenever a jakkerant uses its tentacle \nto maintain a grab, the damage changes to 2d6+8 A & P \nand has the corrode (1d6) critical hit effect."
+      },
+      {
+        "name": "Hide in Plain Sight (Ex)",
+        "text": "As a move action, a jakkerant that \nremains still can change its internal chromatophores and \nskin texture so that its coloration and texture matches its \nsurroundings, allowing it to attempt to hide without cover \nor concealment."
+      }
+    ],
+    "lore": "Jakkerants, also known as javelin squids, are among the \nmost dangerous and feared ambush predators of Utraneus. \nA jakkerant has an arrowhead-shaped mantle and head. \nAlthough its skin is normally a pale brownish color, through \nmanipulation of chromatophores in its skin, a jakkerant \ncan change its skin color. Aggressive jakkerants oscillate \ncoloration in a variety of red or violet hues. Seven eyes ring \nthe base of its head, with tentacles twice the length \nof its body descending from between each eye. A \nhard, chitinous material similar in appearance to \nmother-of-pearl forms a point at the creature’s \nrear, and smaller spikes run from that tip, down \nbetween each eye and along the tentacles, ending \nin long, pearly spikes. Each tentacle also has a tiny \nlamprey-like mouth, concealed by the tentacle-spike. \nThese orifices are used to slough meat off a target’s bones \nand fire lethal jets of acidic water. A typical jakkerant is \n3-1/2 feet long and weighs 50 pounds.\nDespite their small size, jakkerants are powerful \nhunters and scavengers. Lone jakkerants are willing \nto attack creatures much larger than themselves, and \ngroups take on multiple prey at once. Though they \nprefer moving in the water, jakkerants are able to \nbreathe air and move awkwardly on land by perching \nthemselves upright on several of their tentacles. Like \nother squid-like creatures, jakkerants have a simple \ninternal chitinous pen or blade that helps the body \nkeep its shape out of the water. Radial parts of this \npen form the jakkerant’s mantle spikes.\nJakkerants spend most of their life traveling alone or \nin pairs known as “flankers.” They occasionally form \nlarger groups to hunt bigger or more numerous \nprey and to mate. These groups use coloration \nchanges to communicate."
+  },
+  {
+    "name": "Muotta",
+    "family": "Muotta",
+    "cr": "2",
+    "xp": 600,
+    "type": "Small animal",
+    "page": 57,
+    "source": "Attack of the Swarm!: The Last Refuge",
+    "core": "N Small animal\nInit +4; Senses darkvision 60 ft., low-light vision; \nPerception +12 \nDEFENSE HP 23\nEAC 13; KAC 14\nFort +3; Ref +3; Will +5\nDefensive Abilities  evasion; Resistances  sonic 5 \nOFFENSE\nSpeed 20 ft., fly 50 ft. (Ex, average), swim 10 ft.\nMelee talon +8 (1d4+3 S)\nOffensive Abilities  dive bomb\nSTATISTICS\nStr +1; Dex +4; Con +0; Int –4; Wis +2; Cha +0\nSkills Acrobatics +12, Athletics +7 (+15 to swim), Sleight of \nHand +12, Stealth +7, Survival +7\nECOLOGY \nEnvironment any sky (Utraneus)\nOrganization solitary, pair, or flock (2–8)",
+    "abilities": [
+      {
+        "name": "Dive Bomb (Ex)",
+        "text": "As a full action, a muotta in flight can move \nup to double its fly speed and make one attack at any \npoint in its movement. The muotta takes a –2 penalty \nto the attack roll, but the movement doesn’t provoke \nan attack of opportunity from the target of the attack. \nAlternatively, the muotta can attempt a Sleight of Hand \ncheck to pick a target’s pocket instead of making \nan attack. If successful, the muotta can steal \na single item of light or negligible bulk that is \neasily accessible on the target’s body but not \nwielded by the target."
+      }
+    ],
+    "lore": "Muottas are the descendants of a species of harmless \nbirds from Suskillon that were transplanted to the colony \non Utraneus to aid with the colonists’ early attempts to \nfoster normal soil farming in Utraneus’s rocky landscape. \nDue to their altered diet and other various environmental \nconditions in this new landscape, the species evolved over \nthe centuries to become the ill -regarded avian pests they \nare today.\nMuottas are squat birds with small heads on long necks, \npointy, short-toothed beaks, and tails with a broad fan. \nThese birds have four wings; the smaller set sprouting \nfrom where its short legs connect to its body. Their \nwebbed feet have sharp, grasping talons, and their plumage \nis usually a dingy white with spots of gray. While not sapient, \nmuottas do have rudimentary problem-solving abilities, as \nwell as an attraction to shiny objects.\nMuottas feed on small aquatic organisms, from fish to \nshellfish to large algae. Near settlements, they have rapidly \nadapted to scavenge for both food and nesting materials. \nTheir relative intelligence, territorial nature, and acquisitive \ntendencies make them the bane of Utraneus’s colonists, as \nthey routinely steal vital components and attempt to nest in \ncritical locations such as communications towers. Inventing \nmuotta-repelling devices and systems has become a cottage \nindustry in New Grakka.\nTypically, the largest muotta in a flock is female. Always \nterritorial, muottas become particularly defensive when they \nhave flightless hatchlings in their nests, doing their utmost to \ndrive off intruders. Adult muottas in a flock alternate between \ngathering food to regurgitate for the hatchlings and guarding \nthe vicinity of the nest. After approximately 3 months, the \nhatchlings grow their flight plumage, learn to fly, and join the \nflock in gathering food and claiming territory. Young muottas \ndisperse after about a year, with males attempting to impress \npotential mates by building mock nests out of any brightly \ncolored or reflective material they can find. Sometimes \ncooperative female siblings prove more successful in finding \nfood and holding territory than lone muottas and become \nsister-leaders of their own flocks."
+  },
+  {
+    "name": "Scrap-Bot",
+    "family": "Scrap-Bot",
+    "cr": "1/2",
+    "xp": 200,
+    "type": "Medium construct (technological)",
+    "page": 58,
+    "source": "Attack of the Swarm!: The Last Refuge",
+    "core": "CN Medium construct (technological)\nInit +3; Senses  darkvision 60 ft., low-light vision; \nPerception  +4\nDEFENSE  HP 13\nEAC 10; KAC 12\nFort +0; Ref +0; Will –2\nImmunities  construct immunities\nWeaknesses vulnerable to critical hits, vulnerable to \nelectricity\nOFFENSE\nSpeed 20 ft.\nMelee slam +6 (1d6+2 B)\nRanged  tactical semi-auto pistol +6 (1d6 P)\nSTATISTICS\nStr +2; Dex +3; Con —; Int +1; Wis +0; Cha +0\nSkills Acrobatics +4, Computers +4\nLanguages  Common\nOther Abilities  base frame, unliving\nGear tactical semi-auto pistol with 18 small  \narm rounds\nECOLOGY\nEnvironment  any urban\nOrganization  solitary, pair, or gang (3–12)",
+    "abilities": [
+      {
+        "name": "Base Frame (Ex)",
+        "text": "Each scrap-bot has a base \nframe determined by its original function, \nas follows.\nAssembly: An assembly scrap-bot has \nan integrated engineering tool kit. It \nalso has Engineering +9.\nCompanion : A companion scrap-\nbot has Diplomacy +4 and Sense \nMotive +9.\nDelivery: A delivery \nscrap-bot is Small and \nhas an extraordinary \nfly speed of 30 \nfeet with average \nmaneuverability. \nIt also has a storage \narea that can hold up to 3 bulk.\nDomestic: A domestic scrap-bot has integrated \ncleaning systems that allow it to clean items in \na 1-foot cube each round. It can reverse cleaning \nfunctions to soil a similar area in the same time.\nSecurity : A security scrap-bot has a pulsecaster \npistol and the integrated weapons universal \ncreature rule. It can make ranged attacks with \na +7 attack bonus. The security scrap-bot \nalso has Intimidate +4."
+      }
+    ],
+    "lore": "When a consumer-grade robot breaks down, malfunctions, \nor becomes obsolete, it might be sent to the nearest \nrecycling center or trash heap. If the owner fails to use \nproper shutdown procedures prior to disposal, automated \nself-preservation subroutines sometimes kick in before the \nmachine’s destruction, prompting it to escape its fate. With \nno home to return to, these cast-off robots subsist in the \ndark corners of cities, space stations, and massive starships \nacross the galaxy. Collectively known as scrap-bots, they \ncome in endless shapes and styles, but they share a drive \nto continue existing and mistrust of the civilization that \ndiscarded them.\nScrap-bots that find one another band together for security, \nliving in packs that search for useful tech to replace their \nmalfunctioning components. Dirty, rusting, and cobbled \ntogether from mismatched parts, most scrap-bots are \nseen as little more than pests that other members of \nsociety ignore. This social condition makes \nscrap-bots ideal informants and lookouts \nfor criminals, who buy their loyalty \nwith parts and fresh batteries. \nWilling to perform almost any \ntask for such pay, scrap-bots have \nan uncanny devotion to each \nother. In their optical sensors, \nthe galaxy has two kinds of \nbeings. That divide is between \nscrap-bots and “users”—those \nwho make, use, and dispose of \ntechnology without care. Scrap-\nbots are prone to distrust all \nusers, although other outcasts \nhave an easier time earning \nscrap-bot trust and respect.\nIn combat, individual scrap-bots \npose little threat and prefer to flee \nor acquiesce to an aggressor rather \nthan face destruction. However, \nas their numbers grow, so does their \nboldness. Presented with an opportunity \nposing minimal risk, a scrap-bot gang might \nresort to assault, burglary, and robbery to \nacquire what the group needs.\nThe scrap-bots presented here are only \nan array of several possibilities. Different \nconfigurations and combinations of those \ndesigns exist. Mightier scrap-bots might \nalso be found in industrial areas in \ndecline, such as the abandoned refineries \nof Akiton."
+  },
+  {
+    "name": "Swarm Antecursor",
+    "family": "Swarm Antecursor",
+    "cr": "3",
+    "xp": 800,
+    "type": "Small monstrous humanoid",
+    "page": 59,
+    "source": "Attack of the Swarm!: The Last Refuge",
+    "core": "CE Small monstrous humanoid\nInit +4; Senses blindsense (vibration) 30 ft., darkvision \n60 ft.; Perception +13\nDEFENSE HP 33 \nEAC 14; KAC 15\nFort +2; Ref +4; Will +8\nDefensive Abilities  Swarm mind; Immunities acid, \nfear effects\nOFFENSE\nSpeed 30 ft., fly 45 ft. (Ex, average)\nMelee claw +8 (1d4+4 S) \nRanged stinger +10 (1d4+3 P plus paralytic neurotoxin) \nSTATISTICS\nStr +1; Dex +4; Con +0; Int +1; Wis +2; Cha –2\nSkills Acrobatics +13, Athletics +8, \nLife Science +8, Physical \nScience +8, Stealth +13\nLanguages  Shirren; telepathy 300 ft.\nOther Abilities  tracking (blindsense)\nECOLOGY \nEnvironment any \nOrganization solitary or advance (2–5)",
+    "abilities": [
+      {
+        "name": "Stinger (Ex)",
+        "text": "As a ranged attack, a Swarm antecursor can \nlaunch a poisoned stinger from its tail with a range \nincrement of 50 feet. Each stinger is coated \nwith a paralytic neurotoxin (see below)."
+      },
+      {
+        "name": "Swarm Mind (Ex)",
+        "text": "Members of the Swarm \nare bound together into a singular \nhive mind by a blend of exuded pheromones, \nimperceptible movements of antennae and limbs, \nelectrostatic fields, and telepathic communication. \nAll Swarm creatures with 30 feet of each other are in \nconstant communication; if one is aware of a threat, \nall are. (Such awareness can spread along a “chain” of \nSwarm creatures under appropriate circumstances, \npotentially alerting distant Swarm creatures). In \naddition, once per round when within 30 feet \nof another Swarm creature, a Swarm creature \ncan roll twice and take the better result on a \nsaving throw against a mind -affecting effect."
+      },
+      {
+        "name": "Paralytic Neurotoxin",
+        "text": "Type poison (injury); Save Fortitude DC 14\nTrack Dexterity; Frequency 1/round for 4 rounds\nCure 2 consecutive \nsaves"
+      }
+    ],
+    "lore": "A Swarm antecursor’s lithe \nbody bears two pairs of large \nwings and oversized compound \neyes. The creature’s scorpion-like tail keeps it stable in flight \nand can launch an organic stinger at foes. An antecursor is \nfrequently dull green and brown with matte-gray wings, but \nthose scouting urban areas are sometimes gray, with iridescent \nmarkings resembling electric lights. \nAntecursors often form the first wave of any Swarm \nonslaught, infiltrating target worlds and gathering intelligence \nto send back to the hive mind. Swift and stealthy, they avoid \nengaging opponents; if attacked, they use their neurotoxin to \nincapacitate enemies so they can escape. Antecursors usually \nappear to be alone, but due to their long-range telepathy, \nattacking one often means several more antecursors will soon \narrive as backup. Antecursors are somewhat more intelligent \nthan most Swarm components, and thanks to the hive mind’s \nshared memories, they can capably operate in nearly any \nplanetary environment even if they haven’t have experienced \nit firsthand."
+  },
+  {
+    "name": "Swarm Nauphage",
+    "family": "Swarm Nauphage",
+    "cr": "2",
+    "xp": 600,
+    "type": "Medium monstrous humanoid",
+    "page": 60,
+    "source": "Attack of the Swarm!: The Last Refuge",
+    "core": "CE Medium monstrous humanoid\nInit +1; Senses blindsense (vibration) 30 ft., darkvision 60 ft.; \nPerception +12\nDEFENSE HP 23 \nEAC 13; KAC 14\nFort +3; Ref +3; Will +5\nDefensive Abilities Swarm mind; Immunities acid, fear effects \nOFFENSE\nSpeed 25 ft., climb 10 ft.\nMelee claw +9 (1d4+6 S) \nRanged adhesive cannon +7 (1d4+2 E plus entangle)\nSTATISTICS\nStr +4; Dex +1; Con +2; Int +1; Wis +0; Cha –3\nSkills Athletics +7, Computers +12, Engineering +12, Stealth +7\nLanguages  Shirren, telepathy 100 ft. \nOther Abilities  organic rig, storage sac\nECOLOGY \nEnvironment any \nOrganization pair or team (3–5)",
+    "abilities": [
+      {
+        "name": "Adhesive Cannon (Ex)",
+        "text": "As a ranged attack, a nauphage \ncan fire blobs of electrically charged glue with a range \nincrement of 30 feet. In addition to taking damage, a \ncreature struck with this glue is entangled for 1d4 rounds; \nsuch a creature can escape with a successful DC 18 \nAcrobatics check or a DC 13 Strength check attempted \nas a standard action. This weapon can’t be disarmed and \nproduces its own ammunition, so it never runs out."
+      },
+      {
+        "name": "Organic Rig (Ex)",
+        "text": "One of the nauphage’s arms ends in \nslender appendages that can be configured to perform \na variety of tasks. A nauphage always counts as having \nthe appropriate tool or basic kit for any Computers or \nEngineering check it attempts."
+      },
+      {
+        "name": "Storage Sac (Ex)",
+        "text": "A nauphage can store up to 2 cubic feet of \nitems weighing no more than 4 bulk in total in a storage \nsac. It can transfer a single object between its sac and a \nclaw as a swift action."
+      },
+      {
+        "name": "Swarm Mind (Ex)",
+        "text": "Members of the Swarm are bound \ntogether into a singular hive mind by a blend of exuded \npheromones, imperceptible movements of antennae and \nlimbs, electrostatic fields, and telepathic communication. \nAll Swarm creatures with 30 feet of each other are in \nconstant communication; if one is aware of a threat, all \nare. (Such awareness can spread along a “chain” of Swarm \ncreatures under appropriate circumstances, potentially \nalerting distant Swarm creatures). In addition, once per \nround when within 30 feet of another Swarm creature, a \nSwarm creature can roll twice and take the better result \non a saving throw against a mind-affecting effect."
+      }
+    ],
+    "lore": "A Swarm nauphage is a sturdy insectile creature with a \nbulbous body supported by three legs. One of the nauphage’s \ntwo arms ends in a series of thin digits that functions as \nan organic tool kit, while the other features a vicious \nclaw onto which an organic ranged weapon is \ngrafted. This gun fires an electrically charged \nadhesive. A translucent membrane on a \nnauphage’s torso serves as a handy storage \nsac that the creature can access with ease.\nWhile the Swarm solely uses organic \nbiotechnology, the creatures often have to deal \nwith other species’ technology as they seek to \ndevour those worlds. Nauphages provide the Swarm with \ntechnical and logistical support when simply smashing the \ntroublesome tech in question isn’t tactically sound. Adept at \nhacking and disassembling computers and other equipment, \nnauphages allow other Swarm components to bypass doors, \nturrets, and other technological hazards."
+  },
+  {
+    "name": "Swarm Revulsor",
+    "family": "Swarm Revulsor",
+    "cr": "4",
+    "xp": 1200,
+    "type": "Medium monstrous humanoid",
+    "page": 61,
+    "source": "Attack of the Swarm!: The Last Refuge",
+    "core": "CE Medium monstrous humanoid\nInit +5; Senses blindsense (vibration) 30 ft., darkvision 60 ft.; \nPerception +10\nDEFENSE HP 50 \nEAC 16; KAC 18\nFort +6; Ref +8; Will +5\nDefensive Abilities  Swarm mind, regeneration 5 (fire); \nImmunities acid, fear effects \nOFFENSE\nSpeed 40 ft., climb 10 ft.\nMelee claw +13 (1d6+7 S) \nOffensive Abilities  ear-splitting shriek (30 -ft. cone, 4d6 So \nplus deafen, DC 13), ferocity\nSTATISTICS\nStr +3; Dex +5; Con +1; Int –1; Wis +1; Cha –3\nSkills Acrobatics +15, Athletics +10, Intimidate +10\nLanguages  Shirren, telepathy 100 ft.\nECOLOGY \nEnvironment any \nOrganization solitary, pair, or squad (3–7)",
+    "abilities": [
+      {
+        "name": "Ear-Splitting Shriek (Ex)",
+        "text": "As a standard action, a Swarm \nrevulsor can let out a shriek that can split eardrums and \ndisrupt other auditory receptors. Each creature within a \n30-foot cone takes 4d6 sonic damage (Reflex DC 13 half) \nand is deafened for 1d4 minutes (Fortitude DC 13 \nnegates). This shriek also ignores 4 hardness \nwhen damaging objects."
+      },
+      {
+        "name": "Swarm Mind (Ex)",
+        "text": "Members of the Swarm are \nbound together into a singular hive mind by \na blend of exuded pheromones, imperceptible \nmovements of antennae and limbs, electrostatic \nfields, and telepathic communication. All Swarm \ncreatures with 30 feet of each other are in constant \ncommunication; if one is aware of a threat, all are. \n(Such awareness can spread along a “chain” of Swarm \ncreatures under appropriate circumstances, potentially \nalerting distant Swarm creatures). In addition, once per \nround when within 30 feet of another Swarm creature, a \nSwarm creature can roll twice and take the better result \non a saving throw against a mind-affecting effect."
+      }
+    ],
+    "lore": "Swarm revulsors move in rapid bounds on two abnormally \nlong lower legs. Their upper limbs end in vicious claws, while \ntheir small middle limbs are used to carry objects and assist in \nclimbing when necessary. Their thick necks contain powerful \nvocal cords and highly compressed air sacs. Revulsors can \noften be found on the front lines of a Swarm advance, pushing \nback enemies with their ear-splitting shrieks. They also heal \nquickly and fight savagely until they or their opponents \nare destroyed. Revulsors almost never withdraw from combat \nunless compelled by the hive mind, which is very rare.\nRevulsors are usually more brightly colored than other \nSwarm components, as if daring enemies to target them \nexclusively, which helps stealthier components move to \nflanking positions. Revulsor carapaces also contain swatches \nof ultraviolet pigmentation, which some scholars believe \nwere first developed to intimidate a long-lost enemy species \nthat could see such colors. The few revulsors that manage to \nsurvive a campaign undergo an organic process that increases \nthe bright and ultraviolet shades on their carapaces. Other, \nsmaller components instinctively defer to such revulsors, who \nare given honored places at the forefront of the next battle."
+  },
+  {
+    "name": "Songtwisted",
+    "family": "Songtwisted",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Medium humanoid (shirren)",
+    "page": 55,
+    "source": "Attack of the Swarm!: Huskworld",
+    "core": "LE Medium humanoid (shirren)\nInit +3; Senses  blindsense (life or vibration) 30 ft.; \nPerception  +11\nDEFENSE HP 60\nEAC 17; KAC 18\nFort +6; Ref +6; Will +6\nDR 5/good and piercing\nOFFENSE\nSpeed 30 ft., climb 30 ft., spider climb\nMelee bite +10 (1d4+7 P)\nRanged frostbite-class zero pistol +12 (1d6+5 C; critical \nstaggered [DC 15])\nOffensive Abilities overload (DC 15), target tracking\nSpell-Like Abilities (CL 5th)\n1/day—mind thrust (2nd level; DC 15)\nSTATISTICS\nStr +2; Dex +3; Con +1; Int +5; Wis –1; Cha +0\nSkills Acrobatics +11 (+17 to escape), Bluff +16, Computers +16, \nDisguise +11, Engineering +16\nLanguages Common, Infernal, Shirren; limited telepathy 30 ft., \nsong share 100 ft.\nOther Abilities artificial intelligence (exocortex), backward \nlimbs, communalism, custom rig (armor upgrade), mechanic \ntricks (neural shunt, overload weapon) remote hack (DC 15)\nGear d-suit I (custom rig), frostbite-class zero pistol with 2 \nbatteries (20 charges each)\nECOLOGY\nEnvironment Vharrine\nOrganization solitary or incursion (2–7)",
+    "abilities": [
+      {
+        "name": "Backward Limbs (Su)",
+        "text": "A songtwisted is able to bend its body \nin unusual ways, gaining a +6 racial bonus to Acrobatics \nchecks to escape. However, any time a songtwisted isn’t \nfocusing on their movement, their limbs twist in unnatural \narrangements on their own. Another creature can \nnotice the effort required to keep the twisting in check \nwith a successful Sense Motive check (DC = 10 + the \nsongtwisted’s Bluff modifier)."
+      },
+      {
+        "name": "Song Share (Su)",
+        "text": "A songtwisted can communicate to other \nsongtwisted within 100 feet as if both have telepathy."
+      }
+    ],
+    "lore": "Vharrine (see page 62) is a planet with an internal signal, and \nthose near it might start to hear that signal not only through \nmonitoring devices, but also in their thoughts and dreams. The \nsong has caused some to reconsider what might be possible \nwithout the limits of conventional morality. While heeding this \ndark muse, such listeners develop new magical abilities and \nlearn how to reshape themselves. These \"songtwisted\" beings \nwork together to spread Vharrine’s song throughout the galaxy.",
+    "className": "Mechanic"
+  },
+  {
+    "name": "Swarm Altipheron",
+    "family": "Swarm Altipheron",
+    "cr": "—",
+    "xp": null,
+    "type": "Medium starship monstrous humanoid · Tier 3",
+    "page": 56,
+    "source": "Attack of the Swarm!: Huskworld",
+    "core": "CE Medium starship monstrous humanoid\nSpeed 10; Maneuverability  average (turn 2) \nAC 16; TL 14\nHP 70; DT —; CT 14\nShields basic shields 30 (forward 9, port 7, starboard 7, aft 7)\nAttack (Forward)  particle beam (8d6; 20 hexes)\nAttack (Aft)  micromissile battery (2d6; 20 hexes)\nAttack (Turret)  light particle beam (3d6; 10 hexes), light \nparticle beam (3d6; 10 hexes)\nPower Core Pulse Red (175 PCU); Drift Engine none; \nSystems budget short-range sensors, mk 1 defenses, mk \n1 trinode computer, mk 3 armor; Expansion Bays cargo \nholds (5)\nModifiers +1 to any 3 checks per round\nOther Abilities  fleet mind, living starship, void adaptation\nCREW ACTIONS\nEngineer (1 action)  Engineering +8 (3 ranks)\nGunner (2 actions) gunnery +7 (3rd level)\nPilot Piloting +10 (3 ranks)\nECOLOGY\nEnvironment any vacuum\nOrganization solitary, pair, or clutch (3–8)",
+    "abilities": [
+      {
+        "name": "Fleet Mind (Ex)",
+        "text": "Like individual Swarm components, \nSwarm starships are bound together into a singular \nhive mind through a blend of radio, quantum, and \ntelepathic communication. All Swarm starships within \n10 hexes of each other are in constant communication; \nif one is aware of a threat, all are. (Such awareness \ncan spread along a “chain” of Swarm starships under \nappropriate circumstances, potentially alerting distant \nSwarm vessels.) Swarm vessels can also communicate \ntelepathically with all Swarm creatures within 10 hexes."
+      },
+      {
+        "name": "Living Starship (Ex)",
+        "text": "An altipheron is a colony of symbiotic \ncreatures so immense that it functions as a starship (and \nthus engages in only starship combat). Three central brains \n(represented as a trinode computer) command a host of \nbioengineered Swarm components that act as a unified \norganism. These brains allow the altipheron to take crew \nactions using the skill bonuses, ranks, and level listed in \nCrew Actions above. Modifiers for the altipheron’s size, \nspeed, and maneuverability are already factored into its \nstatistics. Critical damage to life support instead damages \nthe central brains, with the listed effect applying to \ngunnery actions in addition to any penalties from weapons \narray critical damage. Critical damage to crew has no effect \non an altipheron, due to the adaptability of its components."
+      }
+    ],
+    "lore": "Altipherons form a major component of many Swarm fleets. \nThey are better armed and armored than Swarm fleetfuries, \nbut smaller than the mighty dreadlancers. Altipherons are \nquick to construct and require a relatively small output of \nresources, allowing the Swarm to launch a large number of \nthese starships in a brief period of time.\nAltipherons are picket ships in function; they are often \ndeployed in orbit around a planet the Swarm is devouring, \nrepelling outsiders who might try to liberate the world \nbefore it can be consumed. Their fleet mind ability provides \nthem unparalleled teamwork, meaning a detachment of \naltipherons is often as dangerous as a larger ship, if not more \nso. Occasionally, altipherons are used as troop transports, \ncramming many Swarm components into their cargo holds.\nAltipherons lack any Drift capabilities of their own. When \nthe Swarm prepares to move to a new system, altipherons \nare simply incorporated into larger vessels, ready to be \ndeployed at the next target.",
+    "tier": "3"
+  },
+  {
+    "name": "Swarm Effigene",
+    "family": "Swarm Effigene",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Medium monstrous humanoid",
+    "page": 57,
+    "source": "Attack of the Swarm!: Huskworld",
+    "core": "CE Medium monstrous humanoid\nInit +3; Senses blindsense (vibration) 30 ft., darkvision 60 ft.; \nPerception +16\nDEFENSE HP 63\nEAC 17; KAC 18\nFort +4; Ref +6; Will +10\nDefensive Abilities Swarm mind; Immunities acid, fear effects\nOFFENSE\nSpeed 40 ft., climb 30 ft.\nMelee bioelectric talon +11 (1d4+7 E & S)\nRanged bioelectric arc +13 (1d4+5 E; critical arc 1d4)\nOffensive Abilities  invigorate Swarm\nSTATISTICS\nStr +2; Dex +3; Con +1; Int +5; Wis +1; Cha –1\nSkills Engineering +11, Life Science +16, Medicine +16, \nMysticism +11, Physical Science +11\nLanguages  Shirren (can’t speak); telepathy 100 ft.\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or team (3–6)",
+    "abilities": [
+      {
+        "name": "Bioelectric Arc (Ex)",
+        "text": "As a ranged attack, an effigene \ncan unleash a blast of electrical energy with a range \nincrement of 30 feet."
+      },
+      {
+        "name": "Invigorate Swarm (Ex)",
+        "text": "As a standard action, an effigene \ncan manipulate the bioelectrical energy of an allied \nSwarm creature within 30 feet to cause unexpected \nmovement. That creature can immediately take a \nguarded step or move up to its speed."
+      },
+      {
+        "name": "Swarm Mind (Ex)",
+        "text": "Members of the Swarm are bound \ntogether into a singular hive mind by a blend of exuded \npheromones, imperceptible movements of antennae and \nlimbs, electrostatic fields, and telepathic communication. \nAll Swarm creatures within 30 feet of each other are in \nconstant communication; if one is aware of a threat, all \nare. (Such awareness can spread along a “chain” of Swarm \ncreatures under appropriate circumstances, potentially \nalerting distant Swarm creatures). In addition, once per \nround when within 30 feet of another Swarm creature, a \nSwarm creature can roll twice and take the better result \non a saving throw against a mind-affecting effect."
+      }
+    ],
+    "lore": "The Swarm relies solely on biomechanical elements \ncomposed of living Swarm components, and these systems \nmust be designed, constructed, and maintained. While \nindividual components (including the larger Swarm structures \nand starships) seem to be fashioned through the will of the \nhive mind, effigenes are the Swarm’s bioengineers and medics, \ntasked with repairing and preserving these components. \nEffigenes, who are among the most intelligent of Swarm \ncomponents, are stationed on worlds the Swarm have already \nconquered to oversee the biomachines used to drain a planet \nof its resources. Able to produce and manipulate bioelectric \npulses, effigenes aren’t helpless, and they can employ this \nelectricity in combat to grant their allies bursts of speed or \nas a deadly weapon.\nA Swarm effigene is taller and slighter of build than a \ncorrovox, with dexterous, jointed talons that channel the \nbioelectric impulses they create. This monstrous humanoid \nalso has four compound eyes spaced evenly across its face. \nUnlike most Swarm creatures, an effigene has \nno visible mouth and communicates solely \nthrough telepathy."
+  },
+  {
+    "name": "Swarm Escutchide",
+    "family": "Swarm Escutchide",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Medium monstrous humanoid",
+    "page": 58,
+    "source": "Attack of the Swarm!: Huskworld",
+    "core": "CE Medium monstrous humanoid\nInit +1; Senses blindsense (vibration) 30 ft., darkvision 60 ft.; \nPerception +11\nDEFENSE HP 66\nEAC 18; KAC 20\nFort +9; Ref +6; Will +6\nDefensive Abilities  Swarm mind; Immunities acid, fear \neffects\nOFFENSE\nSpeed 30 ft., fly 20 ft. (Ex, average)\nMelee gore +15 (1d6+10 P plus pummel)\nSTATISTICS\nStr +5; Dex +1; Con +3; Int +0; Wis +1; Cha –1\nSkills Acrobatics +11, Athletics +16, \nIntimidate +11\nFeats Stand Still\nLanguages  Shirren; telepathy 100 ft.\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or pack (3–6)",
+    "abilities": [
+      {
+        "name": "Pummel (Ex)",
+        "text": "When a Swarm escutchide hits with its gore \nattack, it deals normal damage. If the attack roll result \nequals or exceeds the target’s KAC + 4, the escutchide \ncan either knock the target prone or move the target 5 \nfeet in any direction."
+      },
+      {
+        "name": "Swarm Mind (Ex)",
+        "text": "Members of the Swarm are bound \ntogether into a singular hive mind by a blend of \nexuded pheromones, imperceptible movements of \nantennae and limbs, electrostatic fields, and telepathic \ncommunication. All Swarm creatures within 30 \nfeet of each other are in constant communication; \nif one is aware of a threat, \nall are. (Such awareness \ncan spread along a “chain” of \nSwarm creatures under appropriate \ncircumstances, potentially alerting distant \nSwarm creatures). In addition, once per round when \nwithin 30 feet of another Swarm creature, a Swarm \ncreature can roll twice and take the better result on a \nsaving throw against a mind-affecting effect."
+      }
+    ],
+    "lore": "Among the innumerable components found within the \nSwarm, escutchides are rarely seen by members of other \nspecies, as they are almost never deployed as part of the \nSwarm’s invasion forces. The primary function of Swarm \nescutchides is to protect locations where the Swarm has \nestablished a persistent presence, such as Swarm \nnesting sites, segments of the Swarm undergoing \ntransitions or repairs, or large-scale construction and \nmining efforts. When partnered with other components, \nescutchides take up defensive positions and do their best \nto stop encroaching enemies, leaving the other Swarm \ncomponents free to complete their tasks or attack with \nranged weapons.\nSwarm escutchides are broad, sturdy creatures, and \nindividuals stand about 8 feet high and weigh half a ton. \nAn escutchide’s most distinctive feature is the large horn \nprotruding from its head, often as long as half the creature’s \noverall length. It uses this prominent horn to run through \nand knock down foes. Thanks to sets of large wings, \nescutchides are also surprisingly capable fliers, and more \nthan one invading enemy has met a nightmarish end when \na pack of Swarm escutchides dropped down upon them \nfrom above."
+  },
+  {
+    "name": "Thermophilic Ooze",
+    "family": "Thermophilic Ooze",
+    "cr": "3",
+    "xp": 800,
+    "type": "Small ooze (fire)",
+    "page": 59,
+    "source": "Attack of the Swarm!: Huskworld",
+    "core": "N Small ooze (fire)\nInit +2; Senses  blindsight (vibration) 30 ft., sightless; \nPerception  +8\nDEFENSE HP 41\nEAC 14; KAC 16\nFort +6; Ref +0; Will –1\nImmunities acid, fire, ooze immunities\nWeaknesses  cold\nOFFENSE\nSpeed 20 ft., climb 20 ft., swim 20 ft.\nMelee pseudopod +11 (1d6+4 B; critical corrode 1d6)\nSTATISTICS\nStr +1; Dex +2; Con +4; Int —; Wis +0; Cha –3\nOther Abilities  compression, environmental reactivity, \nmindless, no breath\nECOLOGY\nEnvironment any warm\nOrganization solitary, cluster (2–5), or colony (6–30)",
+    "abilities": [
+      {
+        "name": "Environmental Reactivity (Ex)",
+        "text": "Though they aren’t harmed \nby acid or fire, thermophilic oozes react to such energies. \nWhenever a thermophilic ooze’s fire immunity prevents \nit from taking fire damage from an attack, it increases \nall of its speeds by 20 feet until the end of its next \nturn. Whenever a thermophilic ooze’s acid immunity \nprevents it from taking acid damage form an attack, it \nbriefly becomes more dangerous; its pseudopod attack \ndeals an additional 1d6 acid damage until the end of its \nnext turn."
+      }
+    ],
+    "lore": "Evolving from colonies of bacteria native to undersea volcanic \nvents, thermophilic oozes are adapted to some of nature’s \nharshest and most inhospitable environments. On worlds with \nlow amounts of tectonic movement and consistent volcanic \nactivity, such bacteria can grow over the course of millennia, \njoining together into larger and larger forms. Eventually, \nthese creatures gain enough cohesion to leave their fiery, \ncorrosive homes, driven by a hunger for organic prey. \nWith their amorphous bodies and immunity to fire \nand acid, thermophilic oozes have almost limitless \naccess to places other creatures dare not tread, \ngiving them zones of safety from which they can \nhunt. Thermophilic oozes can consume and gain \nsustenance from any organic matter, but many of \nthem seem to prefer to chase down living creatures over \nimmobile plants.\nIn addition to providing a safe haven, a thermophilic \nooze’s warm and corrosive home environments are \nnecessary to the creature’s long-term survival. When \ndeprived of the acidity and heat of their homes for an \nextended period of time, the creatures need to eat more and \nmore with each passing day. This makes them more aggressive \nwhen encountered outside of their native environments—such \nas those that hitch an unintended ride on an excavator or \ndeep-sea submarine.\nThermophilic oozes are a particular nuisance near the \nplanet Ilemchuuva’s underwater volcanic vents and mining \nsites. Local bolidas take great pleasure in exterminating them \nen masse, considering them to be a form of dangerous vermin. \nBolida miners pass around stories of thermophilic ooze \ninfestations left unchecked, leading to the loss of valuable \nequipment and, far more importantly, fellow workers.\nWhen outside of its preferred environment, a thermophilic \nooze tends to take the shape of a flattened sphere roughly 3 \nfeet across, though it can squeeze itself through quite small \nopenings given enough time. A thermophilic ooze weighs \napproximately 300 pounds."
+  },
+  {
+    "name": "Troop, Swarm Dredger",
+    "family": "Troop, Swarm Dredger",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Small monstrous humanoid (troop)",
+    "page": 60,
+    "source": "Attack of the Swarm!: Huskworld",
+    "core": "CE Small monstrous humanoid (troop)\nInit +4; Senses blindsense (vibration) 30 ft., darkvision 60 ft.; \nPerception +15\nDEFENSE HP 70\nEAC 17; KAC 19 \nFort +7; Ref +9; Will +6 \nDefensive Abilities Swarm mind, troop defenses; Immunities \nacid, fear effects, troop immunities\nOFFENSE\nSpeed 30 ft., burrow 20 ft.\nMelee troop attack (1d4+8 S plus cling [DC 13])\nSpace 20 ft.; Reach 5 ft.\nSTATISTICS\nStr +5; Dex +4; Con +3; Int +0; Wis +1; Cha –2\nSkills Acrobatics +11, Athletics +11, Stealth +11\nLanguages  Shirren (can’t speak); telepathy 100 ft.\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or throng (3–6)",
+    "abilities": [
+      {
+        "name": "Cling (Ex)",
+        "text": "Each creature that takes damage from a dredger \ntroop’s troop attack must succeed at a DC 13 Reflex save \nor gain the flat-footed and off-target conditions until \nthe end of the troop’s next turn as dredgers cling to the \ntarget’s body, throwing off their aim and balance."
+      },
+      {
+        "name": "Swarm Mind (Ex)",
+        "text": "Members of the Swarm are bound \ntogether into a singular hive mind by a blend of \nexuded pheromones, imperceptible movements of \nantennae and limbs, electrostatic fields, and telepathic \ncommunication. All Swarm creatures within 30 feet \nof each other are in constant communication; if one is \naware of a threat, all are. (Such awareness can spread \nalong a “chain” of Swarm creatures under appropriate \ncircumstances, potentially alerting distant Swarm \ncreatures). In addition, once per round when within 30 \nfeet of another Swarm creature, a Swarm creature can \nroll twice and take the better result on a saving throw \nagainst a mind-affecting effect."
+      },
+      {
+        "name": "Troop Attack (Ex)",
+        "text": "The creature doesn’t make standard melee attacks. Instead, \nit deals automatic damage to any creature within its reach \nor whose space it occupies at the end of its turn, with no \nattack roll needed. A troop threatens all creatures within its \nreach or within its area and resolves attacks of opportunity \nby dealing automatic troop damage to any foe in reach that \nprovokes an attack of opportunity. A troop is still limited to \nmaking one such attack per round unless stated otherwise. A \ntroop can perform grapple and sunder combat maneuvers, but \nno other combat maneuvers, unless the troop’s description \nstates otherwise."
+      },
+      {
+        "name": "Troop Defenses (Ex)",
+        "text": "Troops take damage from attacks \ndifferently depending on how the \nattack targets them.\nA troop takes half damage from \nattacks that effect a single target (such \nas shot from a semi-auto pistol). A troop is \nimmune to effects that target a specific number \nof creatures (including single-target spells and \nmultiple-target spells such as haste).\nA troop takes half again as much damage (+50%) \nfrom effects that affect all targets in an area, such \nas grenades, blast and explode weapons, and many evocation \nspells.\nA troop takes normal damage from an attack or effect that \naffects multiple targets (including lines and fully automatic \nmode attacks). For the purposes of the automatic weapon \nspecial property, a troop counts as five targets. For example, \nif an automatic attack is made using 12 rounds of ammunition, \nthe attack affects a maximum of six targets, so it can damage \na troop normally. However, if two other targets are closer \nto the attacker than the troop, they must be attacked first, \nleaving only four attacks to target the troop, so the troop \ntakes no damage."
+      },
+      {
+        "name": "Troop Immunities (Ex)",
+        "text": "Troops are immune to the following effects, unless the effect \nspecifies it works against swarms or troops.\nD Pinned, prone, staggered, and stunned.\nD Combat maneuvers—a troop can’t be subject to combat \nmaneuvers, unless it’s affected by area effects that include \nsuch effects or the troop’s description says otherwise.\nD Flanking—troops are unflankable.\nD Dying—a troop reduced to 0 Hit Points breaks up and is \neffectively destroyed, though individual members of it \nmight survive."
+      }
+    ],
+    "lore": "Thanks to their hive-mind intelligence, Swarm components \norganize easily into troop formations, becoming all the \ndeadlier. The above stat block represents a group of dredgers, \nwhich are used by the Swarm en masse for digging trenches \nand burrowing behind enemy lines to cause remarkable \namounts of chaos. More information about Swarm dredgers \ncan be found on page 59 of Starfinder Adventure Path #19: \nFate of the Fifth ."
+  },
+  {
+    "name": "Ashypsozoan",
+    "family": "Ashypsozoan",
+    "cr": "10",
+    "xp": 9600,
+    "type": "Large aberration",
+    "page": 55,
+    "source": "Attack of the Swarm!: The Forever Reliquary",
+    "core": "N Large aberration\nInit +3; Senses blindsight (heat or vibration) 120 ft., \nsightless; Perception +19\nDEFENSE HP 165\nEAC 23; KAC 25\nFort +12; Ref +12; Will +11\nDefensive Abilities  amorphous, bioelectric growth, \nunflankable; Immunities cold, electricity, paralysis, \npolymorph, stunning\nWeaknesses fire\nOFFENSE\nSpeed 10 ft., burrow 30 ft., fly 30 ft. (Ex, average; functions \nin vacuum)\nMelee tentacle +22 (2d6+18 B & E plus bioelectric pull [DC 17]) \nRanged shock arc +19 (2d8+10 E; critical arc 2d6)\nSpace 10 ft.; Reach  5 ft. (15 ft. with tentacles)\nSTATISTICS\nStr +8; Dex +3; Con +5; Int –4; Wis +2; Cha +0\nSkills Acrobatics +19, Stealth +24, Survival +19\nOther Abilities  compression\nECOLOGY\nEnvironment any (Ashypso)\nOrganization solitary, pair, or bloom (3–6)",
+    "abilities": [
+      {
+        "name": "Bioelectric Growth (Ex)",
+        "text": "Whenever an ashypsozoan’s \nelectricity immunity prevents it from taking electricity \ndamage from an attack, it regains 10 Hit Points."
+      },
+      {
+        "name": "Bioelectric Pull (Ex)",
+        "text": "A creature that takes damage \nfrom an ashypsozoan’s tentacle must succeed \nat a DC 17 Fortitude save or be staggered for 1 \nround. Additionally, if the ashypsozoan’s attack \nroll successfully hits the target’s KAC + 4, the \nashypsozoan can perform a reposition combat \nmaneuver on that target."
+      },
+      {
+        "name": "Shock Arc (Ex)",
+        "text": "As a ranged attack, an ashypsozoan can \nfire an arc of bioelectricity with a 40-foot range \nincrement, to a maximum range of 80 feet."
+      }
+    ],
+    "lore": "After nearly 500 years, the atmospheric glaciers on \nAshypso (see page 62) are thawing, finally revealing \nthe planet below. Its sapient inhabitants, trinirs (see page \n61), have awoken from a long hibernation to discover \nan existence they have no memory of. However, they \nweren’t the only secret buried under the kilometers of \nfrozen atmosphere.\nAshypsozoans are massive medusozoans, akin to \nhydrozoans, made up of a colony of specialized organisms \nworking in concert. These creatures individually encysted during \nAshypso’s great freeze. As the ice melts, these tiny organisms \ncontinue to emerge from their stasis and once again bond to form \nlarge colonies. Each of these creatures is nearly mindless alone, \nbut when they join together, they gain a predatory cunning. \nOnce awoken, an ashypsozoan is ravenous, burrowing \nthrough lattices of ice and flying through the thin atmosphere \nsearching for viable prey. The colony feeds on anything it \nfinds, from microorganisms to larger prey that can be taken \ndown with the substantial amounts of bioelectricity an \nashypsozoan creates. An ashypsozoan can absorb lighter \nartificial materials in addition to organic compounds, meaning \nartificial beings such as androids and trinirs aren’t safe. Strong \nelectromagnetic fields break down what the colony consumes, \nreducing it to essential components the ashypsozoan uses for \nnourishment and atmospheric buoyancy. \nA typical ashypsozoan is 12 feet long, although its tentacles \ncan extend much farther. Despite its size, much of the creature \nis filled with gas or space, so it weighs only about 200 pounds."
+  },
+  {
+    "name": "Demon, Flashfire",
+    "family": "Demon, Flashfire",
+    "cr": "12",
+    "xp": 19200,
+    "type": "Medium outsider (chaotic, demon, evil, extraplanar)",
+    "page": 56,
+    "source": "Attack of the Swarm!: The Forever Reliquary",
+    "core": "CE Medium outsider (chaotic, demon, evil, extraplanar)\nInit +3; Senses blindsense (life) 60 ft., darkvision 60 ft.; \nPerception +22\nDEFENSE HP 170\nEAC 25; KAC 26\nFort +13; Ref +11; Will +15\nDefensive Abilities  void adaptation; Immunities  acid, \ndisease, fire, poison; Resistances  cold 10, electricity 10\nOFFENSE\nSpeed 30 ft., fly 30 ft. (Su, perfect)\nMelee claw +22 (2d12+15 F & S; critical burn 3d4)\nOffensive Abilities sabotaging compulsion (DC 21)\nSpell-Like Abilities  (CL 12th)\n1/day—greater invisibility, logic bomb (DC 21), wall of fire\n3/day—explosive blast (DC 22), mental block PW (DC 22), \nnondetection , slow (DC 22)\nAt will—knock, security seal\nSTATISTICS\nStr +3; Dex +3; Con +4; Int +5; Wis +4; Cha +8\nSkills Computers +27, Engineering +27, Stealth +22\nLanguages  Abyssal, Celestial, Common; telepathy 100 ft.\nECOLOGY\nEnvironment any (Abyss)\nOrganization solitary, thrall team (1 plus 1–2 compelled \ncreatures)",
+    "abilities": [
+      {
+        "name": "Sabotaging Compulsion (Su)",
+        "text": "Once per day as a full action, a \nflashfire demon can compel a creature to covertly commit \nsabotage. If the target fails a DC 21 Will saving throw, it \nbegins enacting a plan dictated by the flashfire demon \nto cause maximum loss of sapient life with a minimum \nchance of detection. The compelled creature makes \nall efforts to avoid being discovered, including acting \nnormally while being observed and eliminating evidence of \nits actions. It retains no memory of the sabotage it enacts \nor the demon. This effect lasts for 12 days. However, at the \nend of each day, as well as when the target undertakes \nany action that threatens its own safety, the target can \nattempt a new saving throw to end the effect. Once the \neffect ends, no flashfire demon can affect the creature \nwith this ability for 24 hours. This is a mind-affecting \neffect, but non-mindless undead are not immune to it."
+      }
+    ],
+    "lore": "Throughout the galaxy, constructed environments make life \npossible in even the most hazardous environments, but \nthe failure of such infrastructure can result in ghastly \ntragedies. A flashfire demon embodies the threat and \nchaos of such sudden disasters.\nFlashfire demons are master saboteurs, using \nthe inherent dangers of malfunctioning systems \nto slaughter innocents. They prefer methods that \nresult in abrupt, catastrophic failures that minimize the chance \nfor survivors. Their name derives from their common tactic \nof sabotaging life support systems to increase oxygen in a \nclosed atmosphere such that a spark causes an explosive fire. \nHowever, these demons are endlessly creative in their schemes. \nThey experiment with new methods to freeze, asphyxiate, \ndissolve, electrocute, explode, or obliterate their victims.\nGrand acts of sabotage are difficult tasks, and direct \nintervention could reveal a flashfire demon’s involvement \nto their victims. Therefore, flashfire demons “recruit” help \nwhenever possible using their sabotaging compulsion ability \nwhile they lurk in the nearby shadows."
+  },
+  {
+    "name": "Stelezorn",
+    "family": "Stelezorn",
+    "cr": "7",
+    "xp": 3200,
+    "type": "Medium fey (shapechanger)",
+    "page": 57,
+    "source": "Attack of the Swarm!: The Forever Reliquary",
+    "core": "CN Medium fey (shapechanger)\nInit +2; Senses low-light vision; Perception +14\nDEFENSE HP 90\nEAC 19; KAC 20\nFort +8; Ref +8; Will +10\nOFFENSE\nSpeed 30 ft.\nMelee slam +14 (1d8+11 B)\nRanged corona laser pistol +12 (2d4+7 F; critical burn 1d4)\nOffensive Abilities  siphon fury, unleashed brutality\nSTATISTICS\nStr +4; Dex +2; Con +1; Int +0; Wis+0; Cha +5\nSkills Athletics +14, Bluff +19, Culture +14, Diplomacy +19, \nIntimidate +19\nLanguages  Common and up \nto seven others\nOther Abilities  change \nshape (humanoid)\nGear d-suit II, corona laser \npistol with 2 batteries \n(20 charges each)\nECOLOGY\nEnvironment any urban\nOrganization solitary, pair, or riot \n(3–8)",
+    "abilities": [
+      {
+        "name": "Siphon Fury (Su)",
+        "text": "Once every 2 rounds, as a \nfull action, a stelezorn can forcefully drink \nin the wrathful emotions of those around \nthem. Each creature within 40 feet of \nthe stelezorn that has either made \nan attack roll, cast a non-harmless \nspell, used a spell-like ability on a \nfoe, or taken damage from a foe \nduring the previous round must \nsucceed at a DC 17 Will save or \nbecome staggered for 1 round from \nthe sudden mental imbalance. The \nstelezorn regains 5 Hit Points for \neach creature that fails the Will save. \nThis is a mind-affecting emotion effect."
+      },
+      {
+        "name": "Unleashed Brutality (Su)",
+        "text": "As a move \naction, a stelezorn can tap into their \ninner fury, growing in size and tenacity. \nThe stelezorn and their gear become Large, \ngaining a space and reach of 10 feet, plus the \nferocity ability. If too little space exists for \nthe stelezorn to grow, they grow as large \nas they can, distorting in shape so they \nstill have extended reach. In addition, \nthe stelezorn gains a +2 circumstance bonus to melee \ndamage rolls, Strength checks, and Strength-based skill \nchecks, and takes a –1 penalty to Armor Class. After 1 \nminute, the stelezorn reverts back to their original form \nand becomes fatigued for 1 minute. A stelezorn cannot \nuse this ability while fatigued."
+      }
+    ],
+    "lore": "Stelezorns are fey creatures who make their homes in \ndensely populated areas, integrating with local cultures and \nbuilding personal connections. Appearing as a member of the \nlocal humanoid populace, these charismatic creatures have \nlittle difficulty making fast friends and even \nfaster rivals with their quick wit and flippant \nattitudes. As consummate rabble-rousers, \nthey inevitably cause trouble for the communities \nthat receive them.\nThe cause for the stelezorn’s aggravating \ntendencies lies within their unusual diet: they \nfeed on the wrathful emotions of sapient \nbeings. Stelezorns have a strong attunement \nto such emotions, absorbing the anger \nand frustration of nearby creatures \nin much the same way that plants \ngain nutrients from sunlight. They \nfeed on nearby creatures, usually \nmaking passive-aggressive remarks \nthat frustrate people around them while \navoiding physical confrontation until such \naltercations become inevitable. Most stelezorns \nmaintain a broad and carefully cultivated social \nnetwork to keep their feeding from overtaxing any \none individual, a process they refer to as “tending \nthe garden.”\nIn contrast to the creatures they provoke, \nstelezorns endeavor to maintain composure. They \nsee themselves as masters of their own emotions \nand consider themselves to be better than anyone \nwho falls prey to their manipulations. In truth, \nthey’re no less prone to outbursts than most \nhumanoids. Their control places them in \neither stoic calm or frothing rage, but their \nemotions rarely see any middle ground. \nWhen threatened, a stelezorn can tap into \nreserves of siphoned wrath to grow into a \nhulking brute, but they do so only out of need, \nas such outbursts cause the creature to lose \nface among their own kind.\nIn their natural form, a stelezorn looks like \nan androgynous, green-skinned humanoid \nwith dark hair and a pair of swept-back horns."
+  },
+  {
+    "name": "Stroxha",
+    "family": "Stroxha",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Large magical beast",
+    "page": 58,
+    "source": "Attack of the Swarm!: The Forever Reliquary",
+    "core": "N Large magical beast\nInit +2; Senses blindsight (vision) 60 ft., darkvision 60 ft., \nlow-light vision, sense through (vision) 30 ft.; \nPerception +21\nDEFENSE HP 135\nEAC 20; KAC 22\nFort +12; Ref +12; Will +7\nDefensive Abilities  phase\nOFFENSE\nSpeed 40 ft., climb 40 ft.\nMelee bite +20 (3d4+14 P) or\nclaw +20 (3d4+14 S; critical bleed 2d4)\nSpace 10 ft.; Reach  10 ft.\nOffensive Abilities  clawed pounce\nSTATISTICS\nStr +6; Dex +2; Con +2; Int –2; Wis +2; Cha +0\nSkills Acrobatics +16, Athletics +21, Stealth +16\nLanguages  Stroxha (can’t speak other languages)\nECOLOGY\nEnvironment temperate or warm forests (Marata)\nOrganization solitary, pair, or guard (1–2 plus a maraquoi \nwarband)",
+    "abilities": [
+      {
+        "name": "Clawed Pounce (Su)",
+        "text": "When a stroxha charges, it can also \nmake a full attack using its claw and bite natural weapons."
+      },
+      {
+        "name": "Phase (Su)",
+        "text": "Stroxhas exist slightly out of phase with the \nMaterial Plane. A stroxha can pass through walls or \nmaterial objects (but not corporeal creatures) as long as \nit starts and ends its turn outside of any wall or obstacle. \nIn addition, a stroxha always benefits from a 20% miss \nchance against attacks and effects targeting it directly, \nand it takes only half damage from area effects. Force \neffects function normally against a stroxha."
+      }
+    ],
+    "lore": "Within the untamed depths of Marata’s protected forests, \nstroxhas hunt as they have for ages. Apex predators of \nterrifying strength and agility, these beasts combine feline \nand reptilian traits in a robust quadrupedal form armed \nwith long claws and crushing jaws. None of these are what \nmake the stroxha truly dangerous, however. Their legendary \nambush capabilities derive not from superior stealth or \ncamouflage, but their capacity to sense and charge prey \nthrough solid objects.\nA stroxha’s eyes are highly advanced sensors capable of \ndetecting a range of electromagnetic radiation from X-rays to \nmicrowaves. This sight, combined with phase-shifting abilities \nborn of fey ancestry, allows a stroxha to spot a creature and \nclose on it before the prey has a chance to spot danger.\nBecause each individual stroxha needs a vast hunting \nground, stroxhas rarely congregate for any purpose other \nthan breeding. Stroxhas bear few cubs, usually one or \ntwo, with the parents taking turns rearing the young so \nneither’s territory becomes overhunted. Stroxha culture is \nbased around an honor hierarchy, with displays of force and \ndominance determining who controls the choicest territory. \nTheir language is a complex combination of hisses, growls, \nand body cues, and they are capable of comprehending other \nlanguages with sufficient exposure.\nMaraquoi revere stroxhas as symbols of fierce cunning. \nThe people of Marata were once among the beasts’ prey, \nbut the maraquoi have begun defending the increasingly \nrare predators. With extraplanetary interests applying \nmore pressure for access to Marata’s highly protected \nenvironmental resources, poachers \nhave begun to hunt stroxhas, \nand over time, stroxhas came to \nrecognize the protection the \nmaraquoi have afforded them. \nAn alliance now exists between \nthe mighty predators and their \nerstwhile prey to protect their \nmutual home world.\nA typical adult stroxha is \n10 feet long and weighs \n500 pounds."
+  },
+  {
+    "name": "Swarm Dramovire",
+    "family": "Swarm Dramovire",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Medium monstrous humanoid",
+    "page": 59,
+    "source": "Attack of the Swarm!: The Forever Reliquary",
+    "core": "CE Medium monstrous humanoid\nInit +6; Senses  darkvision 60 ft., blindsense (vibration) \n30 ft.; Perception  +16\nDEFENSE HP 123\nEAC 20; KAC 22\nFort +10; Ref +12; Will +9\nDefensive Abilities Swarm mind; Immunities acid, fear effects\nOFFENSE\nSpeed 30 ft., fly 20 ft. (Ex, average)\nMelee claw +20 (3d4+12 S plus grab) or \nproboscis +20 (1d10+12 A & P; critical nauseate AR [DC 16])\nOffensive Abilities  acidic grease (DC 16, 8 minutes), \nsnagging protrusions (3d4 S)\nSTATISTICS\nStr +4; Dex +6; Con +2; Int –1; Wis +1; Cha –3\nSkills Acrobatics +16, Athletics +16, Stealth +21\nLanguages  Shirren; telepathy 100 ft.\nECOLOGY \nEnvironment any\nOrganization solitary, pair, or pack (3–8)",
+    "abilities": [
+      {
+        "name": "Acidic Grease (Ex)",
+        "text": "As a standard action, a dramovire can \ncover a 10-foot square within 20 feet with a layer of \nacidic grease sprayed from its proboscis. Each creature \nin the area must succeed at a DC 16 Reflex save or fall \nprone. A creature can walk within or through the area \nof grease at half its normal speed with a successful \nDC 16 Acrobatics check to balance; failure means the \ncreature can’t move that round and must succeed \nat a DC 16 Reflex saving throw or fall prone, \nwhile failure by 5 or more means it \nautomatically falls prone. A \ncreature that doesn’t move on \nits turn doesn’t need to attempt \nthe check. A creature that \nends its turn within the area \ntakes 4d6 acid damage, plus \n4 additional acid damage at \nthe end of its next turn. The \npool of acidic grease lasts for \na number of minutes equal to \nthe dramovire’s CR."
+      },
+      {
+        "name": "Snagging Protrusions (Ex)",
+        "text": "The limbs \nof a dramovire are covered with small \nprotrusions designed to make it easy to grasp its prey. \nA creature that successfully escapes from a dramovire’s \ngrapple takes 3d4 slashing damage."
+      },
+      {
+        "name": "Swarm Mind (Ex)",
+        "text": "Members of the Swarm are bound \ntogether into a singular hive mind by a blend of exuded \npheromones, imperceptible movements of antennae and \nlimbs, electrostatic fields, and telepathic communication. \nAll Swarm creatures within 30 feet of each other are in \nconstant communication; if one is aware of a threat, all \nare. (Such awareness can spread along a “chain” of Swarm \ncreatures under appropriate circumstances, potentially \nalerting distant Swarm creatures). In addition, once per \nround when within 30 feet of another Swarm creature, a \nSwarm creature can roll twice and take the better result \non a saving throw against a mind-affecting effect."
+      }
+    ],
+    "lore": "Swarm dramovires are tall and lanky assassins that kill by \ninjecting acidic fluids from their proboscises directly into their \nvictims’ bodies. Their large claws are covered with spiky, hair-\nlike protrusions designed to help them grasp prey."
+  },
+  {
+    "name": "Swarm Molitera",
+    "family": "Swarm Molitera",
+    "cr": "6",
+    "xp": 2400,
+    "type": "Large monstrous humanoid",
+    "page": 60,
+    "source": "Attack of the Swarm!: The Forever Reliquary",
+    "core": "CE Large monstrous humanoid\nInit +2; Senses blindsense (vibration) 30 ft., darkvision \n60 ft.; Perception  +13\nDEFENSE HP 91 \nEAC 18; KAC 20 \nFort +8; Ref +10; Will +7\nDefensive Abilities  Swarm mind; Immunities  acid, fear \neffects, sonic\nOFFENSE\nSpeed 30 ft., burrow 30 ft., climb 30 ft.\nMelee digging arm +17 (1d8+11 B & P; critical knockdown)\nSpace 10 ft.; Reach  10 ft. \nOffensive Abilities  shattering rumble (4d6 So, DC 14)\nSTATISTICS\nStr +5; Dex +2; Con +3; Int –1; Wis +1; Cha –3\nSkills Acrobatics +13, Athletics +18 (+26 to climb), Stealth +13\nLanguages  Shirren; telepathy 100 ft.\nOther Abilities stone tunneler\nECOLOGY \nEnvironment any\nOrganization solitary, pair, or pack (3–8)",
+    "abilities": [
+      {
+        "name": "Shattering Rumble (Ex)",
+        "text": "As a standard action, a Swarm \nmolitera can focus its vibrational emanations into a \npainful 30-foot cone. Each creature in the cone takes \n4d6 sonic damage (Fortitude DC 14 half)."
+      },
+      {
+        "name": "Stone Tunneler (Ex)",
+        "text": "A Swarm molitera can burrow through \nsolid rock as easily as dirt and can leave behind a \n10-foot-wide, 10-foot-tall tunnel if it chooses."
+      },
+      {
+        "name": "Swarm Mind (Ex)",
+        "text": "Members of the Swarm are bound \ntogether into a singular hive mind by a blend of exuded \npheromones, imperceptible movements of antennae and \nlimbs, electrostatic fields, and telepathic communication. \nAll Swarm creatures with 30 feet of each other are in \nconstant communication; if one is aware of a threat, all \nare. (Such awareness can spread along a “chain” of Swarm \ncreatures under appropriate circumstances, potentially \nalerting distant Swarm creatures). In addition, once per \nround when within 30 feet of another Swarm creature, a \nSwarm creature can roll twice and take the better result \non a saving throw against a mind-affecting effect."
+      }
+    ],
+    "lore": "Though the Swarm use dredgers ( Starfinder Adventure \nPath #19: Fate of the Fifth  59) to undermine certain \ndefensive positions and to tunnel behind enemy lines, \nthe small creatures can dig only through dirt and \nmud. When the Swarm needs to pierce solid \nstone—either to reach precious natural \nresources or to invade an underground \nfortification—it employs moliteras, large \nand sturdy components that look like living \nheavy industrial equipment. Moliteras have \narmored exoskeletons featuring dark blotches, four legs, and \ntwo shovel-like arms. These arms have pointed spikes along \nthe edges that also make moliteras dangerous combatants. \nUsing little-understood muscles and nerve endings, moliteras \nare constantly and subtly vibrating at frequencies that \nsoften the rock they tunnel through, and they can \nfocus these emanations in an offensive capacity when \nnecessary. Survivors of Swarm attacks report sensing \nthese vibrations moments before the moliteras break \nthrough nearby stone walls, with hordes of other Swarm \ncreatures following behind them."
+  },
+  {
+    "name": "Trinir",
+    "family": "Trinir",
+    "cr": "4",
+    "xp": 1200,
+    "type": "Small humanoid (trinir)",
+    "page": 61,
+    "source": "Attack of the Swarm!: The Forever Reliquary",
+    "core": "N Small humanoid (trinir)\nInit +0; Senses  darkvision 60 ft., low-light vision; \nPerception +10\nDEFENSE HP 47\nEAC 15; KAC 15\nFort +3; Ref +3; Will +7\nDefensive Abilities  resistance network; Resistances  cold 5\nOFFENSE\nSpeed 20 ft.\nMelee tactical baton +8 (1d4+4 B)\nRanged thunderstrike sonic pistol +6 (1d8+4 So; critical \ndeafen [DC 15])\nTechnomancer Spells Known  (CL 4th; melee +8, ranged +7)\n2nd (3/day)— inject nanobots  (DC 17), microbot assault\n1st (6/day)—life bubble, magic missile, supercharge weapon\n0 (at will)—energy ray, telepathic message\nSTATISTICS\nStr +1; Dex +0; Con +3; Int +5; Wis +0; Cha –1\nSkills Computers +15, Engineering +15, Mysticism +10\nLanguages  Trinir; comm unit 30 ft.\nOther Abilities  constructed, magic hacks (countertech), \nspell cache (integrated comm unit)\nGear trinir suit (functions as defrex hide), tactical baton, \nthunderstrike sonic pistol with 1 battery (20 charges)\nECOLOGY\nEnvironment any (Ashypso)\nOrganization solitary, pair, or pilgrimage (3–10)",
+    "abilities": [
+      {
+        "name": "Comm Unit (Ex)",
+        "text": "A trinir can communicate as if it had a \nbuilt-in comm unit that functions on a planetary scale. \nThis ability also works like telepathy with a range \nof 30 feet, but only with other creatures that have \nthis ability, androids, and constructs that have the \ntechnological subtype."
+      },
+      {
+        "name": "Resistance Network (Ex)",
+        "text": "As a standard action, a \ntrinir can share one of their resistances with \nadjacent creatures of their choice. This \nshared resistance lasts up to 8 hours, \nbut it ends immediately if an affected \ncreature ceases to be adjacent to the \ntrinir or the trinir falls unconscious."
+      }
+    ],
+    "lore": "Trinirs are natives of the usually frozen Ashypso (see page 62). \nThese small, android-like beaked humanoids lack a history, \nas they awakened in hibernation chambers only recently as \ntheir planet thawed. Thanks to the Gap (and possibly other \nunknown factors), trinirs have found little to indicate who \nthey are or how they came to be. Some believe ruins of their \nancient civilization might be found somewhere within the ice.",
+    "className": "Technomancer"
+  },
+  {
+    "name": "Impostor",
+    "family": "Impostor",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Medium outsider (extraplanar)",
+    "page": 55,
+    "source": "Attack of the Swarm!: Hive of Minds",
+    "core": "CE Medium outsider (extraplanar)\nInit +5; Senses darkvision 60 ft.; Perception +21\nDEFENSE HP 113 \nEAC 20; KAC 21\nFort +7; Ref +9; Will +11\nDefensive Abilities  enhance doubt\nWeaknesses  vulnerability to self-confidence\nOFFENSE\nSpeed 50 ft.\nMelee doubt blade +18 (1d12+9 C & S; critical staggered [DC 18])\nOffensive Abilities mocking visage (DC 18)\nSTATISTICS\nStr +1; Dex +4; Con +1; Int +2; Wis +2; Cha +6\nSkills Bluff +21, Disguise +21, Intimidate +16, Sense \nMotive +16, Stealth +16 \nLanguages  Common and up to 2 others \nECOLOGY\nEnvironment any (Astral Plane)\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Doubt Blade (Su)",
+        "text": "As a swift action, an impostor \ncan manifest a blade made of pure doubt \nand cold darkness in its hand. This \nblade exists only when the impostor \nwields it, and they can dismiss it at \nwill (this takes no action)."
+      },
+      {
+        "name": "Enhance Doubt (Su)",
+        "text": "A creature \nthat fails to hit an impostor is \nfilled with self-doubt and must \nsucceed at a DC 18 Will saving \nthrow or gain the shaken condition \nuntil the end of its next turn. This is a \nmind-affecting effect."
+      },
+      {
+        "name": "Mocking Visage (Su)",
+        "text": "As a move action, an \nimpostor can alter its face into a twisted \nversion of the face of a creature within 15 \nfeet that can see it. The targeted creature must \nthen succeed at a DC 18 Will saving throw or gain \nthe flat-footed condition against the impostor until \nthe beginning of the impostor’s next turn. This is a \nmind-affecting, sense-dependent effect."
+      },
+      {
+        "name": "Vulnerability to Self-Confidence (Su)",
+        "text": "An impostor takes \nhalf again as much damage (+50%) when it takes damage \nfrom a creature benefiting from a morale bonus."
+      }
+    ],
+    "lore": "From the fumbling fool to the universally respected prodigy, \nevery being suffers from moments of doubt when they \nbelieve all of their successes are due only to luck and that \nthey will soon be revealed to be the frauds they are. Such \nthoughts usually pass quickly, but sometimes they can leave \na psychic impression on the Astral Plane. When a creature’s \nlack of confidence returns again and again, these imprints \ngrow strong enough to create a rare outsider known as an \nimpostor—a creature that feeds on self-doubt.\nAn impostor takes on a form reminiscent of the creature \nwhose doubt created it. However, it is a nightmarish, \nfunhouse-mirror version of the creature, with an elongated \nface and hollow eyes. When an impostor is created, it can \npush its way onto the Material Plane, its only thought to end \nits progenitor’s life. As a creature born from the dark places of \nthe mind, an impostor can manifest doubt as a weapon: a cold \nblade that seems to absorb light. \nOnce an impostor has finished off its creator, it seeks \nways to undo their accomplishments. Though an impostor \nis rarely mistaken for its progenitor, it knows their every \nshameful secret and worst impulses, and it uses \nthis knowledge to further its cruel agenda. Once \nit thoroughly spoils a person’s reputation, the \nimpostor fades from existence, \nits energy returning to the \nAstral Plane."
+  },
+  {
+    "name": "Mindscape Mindreaper",
+    "family": "Mindscape Mindreaper",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Medium monstrous humanoid",
+    "page": 56,
+    "source": "Attack of the Swarm!: Hive of Minds",
+    "core": "CE Medium monstrous humanoid\nInit +4; Senses blindsense (vibration) 30 ft., darkvision 60 ft., \nsee invisibility; Perception +21\nDEFENSE HP 105\nEAC 19; KAC 20\nFort +7; Ref +9; Will +13; +4 vs. mind-affecting effects\nDefensive Abilities Swarm mind; Immunities acid, fear effects\nWeaknesses mindscape dependency \nOFFENSE\nSpeed 30 ft., burrow 30 ft., climb 20 ft.\nMelee arm spike +16 (1d12+9 P; critical staggered [DC 18])\nOffensive Abilities  trepan\nSpell-Like Abilities  (CL 8th) \n1/day—haste, slow (DC 20)\n3/day—force blast (DC 19), inflict pain (DC 19), mirror \nimage, mystic cure (2nd level)\nAt will—mind thrust (1st level, DC 18)\nConstant— see invisibility\nSTATISTICS\nStr +1; Dex +4; Con +2; Int +1; Wis +6; Cha –1 \nSkills Athletics +16 (+24 to climb), Mysticism +21, Stealth +16\nLanguages  Shirren; telepathy 100 ft.\nOther Abilities  formless demise (DC 18), mindscape \nsimulacrum, semi-mindless, trepan analysis\nECOLOGY\nEnvironment any mindscape\nOrganization solitary or pair",
+    "abilities": [
+      {
+        "name": "Formless Demise (Su)",
+        "text": "A slain mindscape creature \ndisappears in a brief explosion of psychic shards. \nEach non-mindscape creature within 10 feet of a slain \nmindscape creature must succeed at a Will save or be \nstaggered for 1 round."
+      },
+      {
+        "name": "Mindscape Dependency (Su)",
+        "text": "A mindscape creature can \nexist only within the mindscape in which it was created. \nIt cannot survive outside, and it dies if it is forcibly \nremoved from the mindscape, but the mindscape usually \nrecreates it 1d4 rounds later."
+      },
+      {
+        "name": "Mindscape Simulacrum (Su)",
+        "text": "A mindscape creature retains its \noriginal creature type, but while it is within its mindscape, \nit also counts as an outsider with the native subtype for \nthe purposes of spells or effects that target it."
+      },
+      {
+        "name": "Semi-Mindless (Ex)",
+        "text": "A mindscape creature gains a +4 bonus to \nsaves against mind-affecting effects. A mindscape creature \nwith the confused condition that rolls an “act normally” \nresult must roll again and use the second result."
+      }
+    ],
+    "lore": "When a truly powerful mind creates a mindscape (see page 41), \nthey often populate it with creatures drawn from their psyche."
+  },
+  {
+    "name": "Muneen",
+    "family": "Muneen",
+    "cr": "11",
+    "xp": 12800,
+    "type": "Large magical beast",
+    "page": 57,
+    "source": "Attack of the Swarm!: Hive of Minds",
+    "core": "N Large magical beast\nInit +5; Senses blindsense (thought) 30 ft., darkvision \n60 ft., low-light vision; Perception +25\nDEFENSE HP 155\nEAC 23; KAC 24\nFort +12; Ref +12; Will +14\nDefensive Abilities  unflankable; Immunities divination \nmagic, enchantment magic; SR 22\nOFFENSE\nSpeed 20 ft., fly 60 ft. (Ex, average)\nMelee beak +18 (2d10+13 P) or\nclaw +18 (2d10+13 S; critical bleed 2d6)\nRanged feather barrage +20 (2d8+11 P)\nSpace 10 ft.; Reach 10 ft.\nOffensive Abilities  magical\nSpell-Like Abilities  (CL 11th; melee +20)\n1/day—mind probe (DC 22), overload systems (DC 22)\n3/day—probability prediction , suggestion (DC 21), \nsynaptic pulse (DC 21)\nAt will—detect thoughts (DC 19), mind thrust (2nd level, \nDC 20), zone of truth (DC 20)\nSTATISTICS\nStr +2; Dex +5; Con +1; Int +0; Wis +8; Cha +3\nSkills Acrobatics +25, Mysticism +20\nLanguages  Muneen; telepathy 100 ft.\nOther Abilities tracking (divination)\nECOLOGY\nEnvironment any (Chonax)\nOrganization solitary, pair, or murder (3–8)",
+    "abilities": [
+      {
+        "name": "Magical (Su)",
+        "text": "A muneen’s attacks are magical, and \nall typed damage the muneen deals has the force \ndescriptor."
+      }
+    ],
+    "lore": "Muneens are corvid avian creatures infused with \nthe magic of Chonax (see page 62), evidenced \nby the coruscating colors emitted by their \ndark feathers. Although these creatures are \nomnivores, they can also subsist on magical \nenergy from divination or enchantment loci of \ntheir home world. Muneens typically live near \nsuch loci, often with others of their kind.\nThese corvids are intensely curious, \nand the thoughts and emotions of other \ncreatures fascinate them. Muneens \nenjoy sating their curiosity through \npeaceful contact with other sapient \nspecies. Thanks to their spell-like \nabilities, muneens are almost prescient \nin their awareness, so enemies are \nunlikely to surprise them. When threatened, the creatures \nare quick to defend themselves with their natural weapons—\nusing their beaks, claws, and barrages of magically charged \nfeathers—or mind-bending magic.\nMuneens may form lasting relationships with other \ncreatures, depending on how they’re treated. A visitor to \nChonax can expect muneens to be inquisitive during initial \ncontact. If initial interactions go well, given a little time, \nmuneens are likely to become friendly toward acquaintances. \nMuneens have also helped explorers survive on Chonax by \ndriving off hostile fauna. However, muneens remember harm \ndone to them and teach others of their kind whom to treat as \nan enemy.\nMuneens are oviparous and form long-lasting mated pairs \nto procreate and raise young. A mature female muneen in a \npair lays one egg every year, and the pair cares for the egg \nfor 3 months before it hatches. Young muneens absorb magic \nas their initial nourishment in life, learning to hunt and forage \nonly as they mature. An adult muneen is 9 feet tall and has a \nwingspan of about 20 feet, and it weighs 280 pounds."
+  },
+  {
+    "name": "Psychic Abomination",
+    "family": "Psychic Abomination",
+    "cr": "11",
+    "xp": 12800,
+    "type": "Medium aberration (incorporeal)",
+    "page": 58,
+    "source": "Attack of the Swarm!: Hive of Minds",
+    "core": "NE Medium aberration (incorporeal) \nInit +8; Senses blindsight (thought) 60 ft., darkvision 60 ft.; \nPerception +25\nAura unsettling whispers (30 ft., DC 20)\nDEFENSE HP 170 \nEAC 24; KAC 25\nFort +10; Ref +10; Will +16 \nDefensive Abilities  incorporeal\nWeaknesses vulnerability to electricity, vulnerability to fire\nOFFENSE\nSpeed fly 60 ft. (Su, perfect)\nMelee draining touch +21 (2d10+11 B plus fatigued; critical \nexhausted [DC 20])\nRanged concussive blast +21 (2d8+11 B)\nSpell-Like Abilities  (CL 11th)\n1/day—mind thrust (4th level, DC 20)\n3/day—psychokinetic strangulation  (DC 19) \nAt will—invisibility \nSTATISTICS\nStr —; Dex +8; Con +1; Int +2; Wis +3; Cha +5\nSkills Acrobatics +20 (+28 to fly), Intimidate +20, \nMysticism +25, Sense Motive +20, Stealth +25\nLanguages  Common; telepathy 100 ft.\nECOLOGY\nEnvironment any\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Concussive Blast (Su)",
+        "text": "As a ranged attack, a psychic \nabomination can unleash a focused beam of invisible \nforce against a single target within 60 feet. This attack \nhas the force descriptor."
+      },
+      {
+        "name": "Draining Touch (Su)",
+        "text": "A psychic abomination’s incorporeal \ntouch wracks a victim’s body. In addition to the \nbludgeoning damage, a target must succeed at a DC 20 \nFortitude saving throw or gain the fatigued condition; if \nthe attack is a critical hit, the target is instead exhausted \non a failed save. In addition, the psychic abomination \nregains an amount of Hit Points equal to its CR (11 for most \npsychic abominations) when its target fails this save. If the \npsychic abomination strikes an already-fatigued creature \nand that creature fails its saving throw, its condition \ndoesn’t worsen, but the abomination still heals. The \nfatigued or exhausted condition gained from these attacks \nends when the affected creature takes a 10-minute rest to \nregain Stamina Points."
+      },
+      {
+        "name": "Unsettling Whispers (Su)",
+        "text": "A hearing creature within 30 feet \nof an invisible psychic abomination must succeed at a \nDC 20 Will saving throw or be shaken for 5d6 rounds. \nOnce a creature has been exposed to a psychic \nabomination’s unsettling whispers (whether or not \nthe creature succeeds at its saving throw), it cannot \nbe affected by the same psychic abomination’s \nunsettling whispers for 24 hours. This is an emotion, \nfear, mind-affecting, and sense-dependent effect."
+      }
+    ],
+    "lore": "No one is certain where psychic abominations come from \nor what they want. Many disagree on what the creatures \neven look like. The only commonality linking these accounts \nare the distinctive abilities of psychic abominations. They \ncan become invisible at will, unleash blasts of concussive \nforce, and drain the energy from even undead creatures. But \nwhat is most disquieting about them is the constant susurrus \nof half-formed words and upsetting noises that surrounds \nan invisible psychic abomination. Scholars have yet to \npinpoint the source of these noises, but some believe they \nare the voices of the abomination’s previous victims."
+  },
+  {
+    "name": "Swarm Ceretoram",
+    "family": "Swarm Ceretoram",
+    "cr": "9",
+    "xp": 6400,
+    "type": "Large monstrous humanoid",
+    "page": 59,
+    "source": "Attack of the Swarm!: Hive of Minds",
+    "core": "CE Large monstrous humanoid\nInit +6; Senses blindsense (vibration) 30 ft., darkvision \n60 ft.; Perception +22\nDEFENSE HP 120 \nEAC 21; KAC 22\nFort +8; Ref +10; Will +14\nDefensive Abilities Swarm mind; Immunities acid, fear effects\nOFFENSE\nSpeed 30 ft., fly 30 ft. (Ex, average)\nMelee claw +15 (3d4+12 S; critical bleed 2d6) or \ntentacle +15 (1d8+12 P plus consume; critical staggered \n[DC 18])\nSpace 10 ft.; Reach 10 ft.\nOffensive Abilities  remote pulse\nSpell-Like Abilities  (CL 9th; ranged +17) \n1/day—ray of exhaustion (DC 20), synaptic pulse (DC 20)\n3/day—daze monster (DC 19), fear (2nd level, DC 19), \nforce blast (DC 19), hold person (DC 19)\nAt will—lesser confusion  (DC 18), mind thrust (1st level, \nDC 18)\nSTATISTICS\nStr +3; Dex +6; Con +0; Int +0; Wis +4; Cha –1\nSkills Acrobatics +17, Athletics +17, Sense Motive +22\nLanguages  Shirren; telepathy 100 ft.\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or purge (3–6)",
+    "abilities": [
+      {
+        "name": "Consume (Ex)",
+        "text": "A creature struck by a Swarm ceretoram’s \ntentacle must succeed at a DC 18 Fortitude save or have \nsome of its biological matter siphoned off by the \nattack, taking an additional 1d8 piercing damage. \nThe ceretoram then regains Hit Points equal \nto double this additional damage."
+      },
+      {
+        "name": "Remote Pulse (Su)",
+        "text": "As a reaction when \na creature fails its save against a \nceretoram’s mind thrust spell-like \nability, the ceretoram can immediately \ncast its synaptic pulse spell-like \nability, centering the effect on the \ntarget of the mind thrust. That \ncreature isn’t subject to the effects \nof the synaptic pulse."
+      },
+      {
+        "name": "Swarm Mind (Ex)",
+        "text": "Members of the \nSwarm are bound together into a \nsingular hive mind by a blend of \nexuded pheromones, imperceptible \nmovements of antennae and \nlimbs, electrostatic fields, and \ntelepathic communication. All Swarm \ncreatures within 30 feet of each other are in constant \ncommunication; if one is aware of a threat, all are. (Such \nawareness can spread along a “chain” of Swarm creatures \nunder appropriate circumstances, potentially alerting \ndistant Swarm creatures). In addition, once per round \nwhen within 30 feet of another Swarm creature, a Swarm \ncreature can roll twice and take the better result on a \nsaving throw against a mind-affecting effect."
+      }
+    ],
+    "lore": "Swarm ceretorams employ a vicious set of mental abilities \nthat allow them to quickly overwhelm their opposition \nthrough psychic might before closing in and rending with \ntheir claws in close combat. They can feed on nearly all forms \nof matter, including constructs and undead."
+  },
+  {
+    "name": "Valnarum",
+    "family": "Valnarum",
+    "cr": "8",
+    "xp": 3200,
+    "type": "Huge magical beast",
+    "page": 60,
+    "source": "Attack of the Swarm!: Hive of Minds",
+    "core": "LN Huge magical beast\nInit +4; Senses blindsense (life) 60 ft., darkvision 60 ft., \nlow-light vision; Perception +16\nDEFENSE HP 116 \nEAC 21; KAC 20 \nFort +9; Ref +9; Will +11\nDefensive Abilities  fast healing 8, void adaptation; \nImmunities cold\nOFFENSE\nSpeed 60 ft., climb 20 ft., fly 200 ft. (Su, average) \nMelee bite +16 (1d12+14 P) or\nclaw +16 (2d6+14 S)\nSpecial Attacks  pulse roar (30-ft. cone, 8d10 B & So; \ncritical push AR [20 ft.])\nSpace 15 ft.; Reach 15 ft.\nSTATISTICS\nStr +6; Dex +4; Con +2; Int +1; Wis +1; Cha +2 \nSkills Acrobatics +21, Diplomacy +16, Mysticism +16, \nStealth +21 (+29 in forest or jungle), Survival +21\nLanguages  Common, Lexonian\nOther Abilities  share defenses, spaceflight (Mysticism)\nECOLOGY\nEnvironment any \nOrganization solitary, pair, or chain (3–6)",
+    "abilities": [
+      {
+        "name": "Pulse Roar (Su)",
+        "text": "As a standard action, a valnarum can \nbellow a 30-foot cone of battering sonic energy. This \nnatural attack has the blast and unwieldy weapon \nspecial properties and a range increment of 30 feet. On \na critical hit, the energy pushes a creature 20 feet away \nfrom the valnarum. This attack is effective in a vacuum."
+      },
+      {
+        "name": "Share Defenses (Su)",
+        "text": "As a swift action, a valnarum can \ngrant a single creature touching it void adaptation for as \nlong as the creature remains in contact. The valnarum \ncan withdraw this protection as a swift action."
+      }
+    ],
+    "lore": "Standing almost 10 feet tall at the shoulders and 20 feet \nfrom nose to tip of tail, a valnarum is a mystical, intelligent \npredator that can be found in many systems. A valnarum’s fur \nis mottled blue and purple with a series of black spots that \nprovides simple camouflage in forest and jungle terrain. In \naddition to its long tail, a valnarum has a pair of blue, glowing \nwings made of pure energy that allow the creature to fly \nthrough space and provide protection from cosmic radiation. \nOriginally from Lexonia VII—the seventh satellite of the star \nLexon and a magic-filled world of massive, interconnected \nforests—valnarums became the apex predators on the \nplanet after mystically evolving their energy wings. \nAs valnarums continually moved upward \nthrough the ecosystem’s massive canopies, \nwhich abutted the edge of the planet’s \natmosphere, they gradually adapted \nto micro-gravity and the lack of \nbreathable air. Eventually, mutations \nallowed valnarums to travel through \nspace and visit other worlds.\nThough they travel throughout the galaxy in \nsmall groups known as chains to hunt new and exciting \nprey, valnarums aren’t ruthless destroyers. When they \ndiscover a planet they haven’t visited before, they attempt \nto make contact with the world’s dominant species \nto ask permission to hunt. Most valnarums try \nto respect the laws and customs wherever \nthey land and kill only what they need to \nsurvive, though they enjoy the thrill of \ntracking down a creature they’ve never \nfeasted upon before."
+  },
+  {
+    "name": "Yotuhn",
+    "family": "Yotuhn",
+    "cr": "11",
+    "xp": 12800,
+    "type": "Large monstrous humanoid (giant)",
+    "page": 61,
+    "source": "Attack of the Swarm!: Hive of Minds",
+    "core": "CN Large monstrous humanoid (giant)\nInit +3; Senses darkvision 60 ft., low-light vision; \nPerception +20\nAura magic disruption (30 ft.)\nDEFENSE HP 180\nEAC 24; KAC 26\nFort +15; Ref +13; Will +10\nSR 22\nOFFENSE\nSpeed 40 ft.\nMelee handheld debris +23 (4d6+16 B; critical knockdown) or\nslam +23 (4d4+16 B)\nRanged hurled debris +23 (3d10+11 B plus 5-ft.-radius area \nof difficult terrain around the target)\nSpace 10 ft.; Reach 10 ft.\nSTATISTICS\nStr +5; Dex +3; Con +8; Int –3; Wis +0; Cha +0\nSkills Athletics +25, Intimidate +20 \nECOLOGY\nEnvironment any (Chonax)\nOrganization solitary, pair, or band (3–8)",
+    "abilities": [
+      {
+        "name": "Handheld Debris (Ex)",
+        "text": "A yotuhn can turn nearly any debris \nin reach into a melee weapon. Such debris is available \n(either loose or readily torn from the environment \nwithout requiring an extra action) to the yotuhn unless \nthe GM rules otherwise. A yotuhn takes no penalty \nto attack rolls with such improvised weapons, \nwhich are never considered to be archaic in \nthe yotuhn’s hands. Whenever a yotuhn uses an \nimprovised melee weapon, it gains the knockdown \ncritical hit effect."
+      },
+      {
+        "name": "Hurled Debris (Ex)",
+        "text": "Much as with handheld debris, a \nyotuhn can turn nearly any debris in reach into a \nranged weapon. A yotuhn’s hurled debris has a \nrange increment of 25 feet. Such attacks also \ncreate difficult terrain in a 5-foot-radius area \naround the target."
+      },
+      {
+        "name": "Magic Disruption (Ex)",
+        "text": "This aura twists magic around \nthe yotuhn. Any creature that casts a spell or \nuses a spell-like ability within 30 feet of the \nyotuhn must succeed at a DC 22 caster level \ncheck or the effect warps to become the result \nof a random roll on the table associated with \nthe wonder grenade  (Starfinder Armory  127). If \nthe spell comes from an item, the check is 1d20 \n+ the item’s level. This randomized magical effect \nalso occurs if a spell targets the yotuhn from \nany range and fails to overcome the creature’s \nspell resistance."
+      }
+    ],
+    "lore": "Yotuhns are among the most adaptable and bellicose species \nto plague Chonax (see page 62). Territorial and prone to violent \noutbursts, these horrors clash with all creatures they encounter. \nA yotuhn stands 13 feet tall and weighs 1,800 pounds.\nWhen provoked, yotuhns attack wildly, grabbing debris \nfrom their lairs or slamming about with furious kicks and fists. \nThese giants also have an inherent aura that warps magic, \ncausing it to behave in a random and chaotic manner, even \nchanging that magic’s fundamental properties. \nThese giants lair most frequently in caves or ruined \nstructures. Some scientists theorize their nature might \nsomehow be connected to the intense storms that were \npervasive on Chonax until 30 years ago. Unfortunately \nfor those researchers, not only are yotuhns incapable of \nspeaking, but they are also aggressive toward anyone other \nthan other yotuhns."
+  },
+  {
+    "name": "Fulmivar",
+    "family": "Fulmivar",
+    "cr": "11",
+    "xp": 12800,
+    "type": "Small outsider (elemental, extraplanar)",
+    "page": 55,
+    "source": "Attack of the Swarm!: The God-Host Ascends",
+    "core": "N Small outsider (elemental, extraplanar)\nInit +8; Senses darkvision 60 ft.; Perception +20\nDEFENSE HP 145  \nEAC 25; KAC 24 \nFort +8; Ref +14; Will +14  \nDR 5/—; Immunities electricity, elemental immunities\nOFFENSE\nSpeed fly 10 ft. (Su, average) \nRanged galvanic pulse wave +22 (2d8+11 E; critical stunned \n[DC 20])\nOffensive Abilities arcing flux (1d10+11 E, DC 20)\nSTATISTICS\nStr +0; Dex +8; Con +3; Int +5; Wis +0; Cha +0 \nSkills Acrobatics +25, Computers +25, Physical Science \n+20, Survival +20 \nLanguages  Auran\nECOLOGY\nEnvironment any\nOrganization solitary or pair",
+    "abilities": [
+      {
+        "name": "Arcing Flux (Su)",
+        "text": "As a full action, a fulmivar moves from \nits current location into a randomly chosen \ntechnological item. The item’s electronics are \ntemporarily overloaded, imparting the broken \ncondition to the item for 1d4+1 rounds. If a \ncreature is carrying or wielding the item, \nthey take 1d10+11 electricity damage. \nAn affected creature can attempt a DC \n20 Reflex saving throw to halve the \ndamage and reduce the amount of time \nthe item is broken to 1 round; an unattended \nitem receives no save. The fulmivar can arc \nbetween multiple technological items in \nthis way, as long as its total movement \ndoesn’t exceed 60 feet, but the fulmivar \ncan’t affect more than one item in the \nsame space. This movement doesn’t \nprovoke attacks of opportunity. Once the \nfulmivar uses this ability, it can’t use it \nagain until after it has used its galvanic \npulse wave attack."
+      },
+      {
+        "name": "Galvanic Pulse Wave (Su)",
+        "text": "As a ranged attack, a \nfulmivar can project an electrically charged \nwave of energy with a range increment of \n80 feet. If the attack is successful, the \ntarget takes the listed damage and each \ncreature adjacent to the target must \nsucceed at a DC 20 Fortitude save or be \nstaggered for 1 round. This attack has the \nunwieldy weapon special property.\nA fulmivar is a rare creature made from pure electricity, \nsimilar to a lightning elemental—though the former is more \npeaceful, while the fulmivar tends to be bombastic and \naggressive. The keenly intelligent fulmivar can shape its pale \nturquoise electrical body into almost any form. Some appear \nas simple spheres and some take on humanoid shapes, but \nmost seem to shift wildly between forms. In fact, a fulmivar \nis generally an erratic creature, constantly on the move. A \nconversation with a fulmivar tends to careen from topic to \ntopic, as the elemental’s mind seems to avoid alighting on a \nsingle idea."
+      }
+    ],
+    "lore": "Fulmivars are attracted to the Material Plane by complex \nmachines and larger electronic devices that have been \nexposed to high quantities of magic energy. They take up \nresidence within these devices, coursing through wires and \ncircuitry with unabashed glee. Each fulmivar has a favorite \ntype of electrical device, and as a fulmivar ages, it seeks out \nmore complex and powerful items to inhabit. Though it is \nuncommon, starships, factories, and power stations can be \nthe home of a pair of bonded fulmivars."
+  },
+  {
+    "name": "Memetic Zenith",
+    "family": "Memetic Zenith",
+    "cr": "15",
+    "xp": 51200,
+    "type": "Medium outsider (good, technological)",
+    "page": 56,
+    "source": "Attack of the Swarm!: The God-Host Ascends",
+    "core": "NG Medium outsider (good, technological)\nInit +5; Senses darkvision 60 ft.; Perception +26\nDEFENSE HP 228\nEAC 28; KAC 29\nFort +13; Ref +15; Will +18\nDefensive Abilities  digital rejuvenation (1d8 days, DC 41); \nSR 26\nWeaknesses network dependency\nOFFENSE\nSpeed 30 ft., fly 30 ft. (Su, perfect)\nMelee digitizing touch +23 (5d8+15 A & E)\nRanged sonic disruption +25 (4d6+15 So)\nSpell-Like Abilities  (CL 15th; +25 melee)\n1/day—control machines (DC 25), synapse overload (DC 25)\n3/day—destruction protocol , mind thrust (4th level, DC \n24), overload systems (DC 24), soothing protocol\nAt will—command (DC 21), holographic image  (3rd level, \nDC 23), suggestion (DC 23)\nSTATISTICS\nStr +0; Dex +5; Con +5; Int +5; Wis +5; Cha +9\nSkills Acrobatics +26 (+34 to fly), Computers +31, \nCulture +31, Diplomacy +26\nLanguages  truespeech; digital telepathy 300 ft.\nECOLOGY\nEnvironment any urban\nOrganization solitary, pair, or realization (3–4)",
+    "abilities": [
+      {
+        "name": "Digital Rejuvenation (Su)",
+        "text": "The essence of a memetic zenith \nis stored within the popular media that created it. When \nits incorporeal form is slain, the memetic zenith goes \ninto a state of dormancy. It can be truly destroyed only \nif someone spends 1 hour on an infosphere deleting or \ndiscrediting the references and succeeds at a Culture \ncheck (DC = 10 + the memetic zenith’s total Culture bonus). \nAlternatively, a creature can attempt the same check to \nreinvent the memetic zenith, changing its alignment by \none step and altering its subtypes accordingly. Regardless \nof intent, only one of these checks can be attempted per \nday targeting a given memetic zenith. If not destroyed, \na memetic zenith reawakens fully healed in 1d8 days."
+      },
+      {
+        "name": "Digital Telepathy (Su)",
+        "text": "A memetic zenith can speak \ntelepathically with digital devices, as well as with \ncreatures that have the android or technological subtypes."
+      },
+      {
+        "name": "Digitizing Touch (Su)",
+        "text": "A memetic zenith targets EAC with its \ntouch; this attack’s damage has the force descriptor."
+      },
+      {
+        "name": "Network Dependency (Ex)",
+        "text": "A memetic zenith requires \naccess to a digital network to project its incorporeal \nbody. If no digital devices are within range of the \nmemetic zenith’s digital telepathy, the memetic zenith \nshunts to the nearest device in the same star system and \ntakes damage equal to half their total Hit Points. If no \ndevice exists in the same star system or within a similar \nrange, the memetic zenith is slain."
+      },
+      {
+        "name": "Sonic Disruption (Ex)",
+        "text": "A memetic zenith’s sonic disruption \nhas a range increment of 30 feet. As a full action, a \nmemetic zenith can use this ability and apply the blast \nweapon special property to it. This attack’s damage has \nthe force descriptor."
+      }
+    ],
+    "lore": "Like any other form of information, widely circulated pop \nculture leaves its imprint in the Akashic Record. On rare \noccasions, these imprints grow and manifest as memetic \nzeniths. Each memetic zenith is a unique, living idea that \nattempts to foster the ideology that brought them to life."
+  },
+  {
+    "name": "Seed Walker",
+    "family": "Seed Walker",
+    "cr": "14",
+    "xp": 38400,
+    "type": "Large plant",
+    "page": 57,
+    "source": "Attack of the Swarm!: The God-Host Ascends",
+    "core": "N Large plant\nInit +4; Senses blindsense (vibration) 60 ft., darkvision \n60 ft., low-light vision; Perception +25\nDEFENSE HP 250\nEAC 28; KAC 30\nFort +18; Ref +12; Will +16\nDR 10/—; Immunities plant immunities; Resistances  \nelectricity 10\nWeaknesses  vulnerable to fire and sonic   \nOFFENSE\nSpeed 30 ft., climb 30 ft.\nMelee slam +27 (4d6+22 B & A)\nMultiattack  4 slams +21 (4d6+22 B & A) \nSpace 10 ft.; Reach 10 ft.\nOffensive Abilities  detachable roots, seed mines\nSTATISTICS\nStr +8; Dex +2; Con +6; Int +4; Wis +0; Cha –2\nSkills Athletics +25, Stealth +30, Survival +25\nECOLOGY\nEnvironment temperate and warm hills, forests, and plains\nOrganization solitary or pair",
+    "abilities": [
+      {
+        "name": "Detachable Roots (Ex)",
+        "text": "A seed walker can detach \nits roots to constrain prey. When a \nseed walker succeeds at a grapple \ncombat maneuver, the target takes \n3d12 bludgeoning damage, and as a \nswift action, the seed walker can \ndetach the root used to make the \nattack, allowing it to move and attack \nnormally. A detached root continues to squeeze \nthe target, imparting the grappled condition and \ndealing an additional 3d12 bludgeoning damage at \nthe end of the target’s turn if the target has yet to \nescape. A target can free themself with a successful \nDC 30 Acrobatics check to escape or a successful DC \n22 Strength check to burst the root. A root has an AC \nof 10, 30 Hit Points, and hardness 10."
+      },
+      {
+        "name": "Seed Mines (Ex)",
+        "text": "In a process that takes 10 minutes, \na seed walker can plant up to eight hidden, explosive \nseeds at grid intersections within 60 feet of itself. The \nseed walker rolls a single Stealth check for all eight \nmines; the result of this check is the DC of \nthe Perception check needed to spot one \nof them before it detonates. A creature \nmust be within 20 feet of the seed mine \nto be able to notice it. Once spotted, a seed mine \ncan be targeted with attacks and spells (though \nit is immune to area effects); it has the same EAC \nand KAC as the seed walker. Any damage dealt to a \nseed mine causes it to explode. In addition, a seed mine \ndetonates whenever a creature comes within 5 feet of its \ngrid intersection. This explosion occurs in a 10-foot burst \nand deals 8d6 acid and piercing damage (DC 20 Reflex \nhalf). A creature that fails the Reflex save also takes 4d6 \nacid damage at the end of its turn for 4 rounds. If a seed \nwalker moves more than 200 feet from these mines, they \nbecome inactive."
+      }
+    ],
+    "lore": "Not much is known about the unusual plant creatures that \nmany have called “seed walkers.” A seed walker’s body is \ngenerally ovate, with prehensile roots and branches bearing \nleaves and vines; these roots allow the seed walker to amble \nabout and even squeeze prey to death. In addition, a seed \nwalker grows explosive, spherical pods that it can plant in its \nvicinity, creating a minefield around itself. The seed walker \nthen remains still at the center of this deadly garden, waiting \nfor unsuspecting prey to set off the volatile pods."
+  },
+  {
+    "name": "Swarm Gnawbore",
+    "family": "Swarm Gnawbore",
+    "cr": "—",
+    "xp": null,
+    "type": "Large starship monstrous humanoid · Tier 8",
+    "page": 58,
+    "source": "Attack of the Swarm!: The God-Host Ascends",
+    "core": "CE Large starship monstrous humanoid\nSpeed 8; Maneuverability  average (turn 2); Drift 1\nAC 23; TL 22\nHP 190; DT —; CT 38\nShields medium 140 (forward 35, port 35, starboard 35,\naft 35)\nAttack (Forward)  bite (8d10; see below), twin laser (5d8;\n20 hexes)\nAttack (Port)  coilgun (4d4; 20 hexes)\nAttack (Starboard)  coilgun (4d4; 20 hexes)\nAttack (Aft) flak thrower (3d4; 5 hexes)\nAttack (Turret)  high explosive missile launcher (4d8;\n20 hexes)\nPower Core Pulse Orange (250 PCU); Drift Engine Signal\nBasic; Systems budget medium-range sensors, crew\nquarters (common), mk 2 duonode computer, mk 6\narmor, mk 6 defenses; Expansion Bays  cargo bays (2),\npassenger seating (2)\nModifiers +2 any two checks per round\nOther Abilities  fleet mind, living starship, void adaptation\nCREW ACTIONS\nEngineer (2 actions)  Engineering +16 (8 ranks)\nGunner (3 actions)  gunnery +15 (8th level)\nPilot (1 action) Piloting +18 (8 ranks)\nScience Officer (1 action)  Computers +16 (8 ranks)\nECOLOGY\nEnvironment any vacuum\nOrganization solitary, pair, or drove (3–10)",
+    "abilities": [
+      {
+        "name": "Bite (Ex)",
+        "text": "To use its bite attack against a target starship,\na gnawbore must first succeed at a flyby stunt to\nmove through the target’s hex. This attack, which has\nthe ripper special property, is resolved with a normal\ngunnery check."
+      },
+      {
+        "name": "Fleet Mind (Ex)",
+        "text": "Like the individual Swarm components,\nSwarm starships are bound together into a singular\nhive mind through a blend of radio, quantum, and\ntelepathic communication. All Swarm starships within\n10 hexes of each other are in constant communication;\nif one is aware of a threat, all are. (Such awareness\ncan spread along a “chain” of Swarm starships under\nappropriate circumstances, potentially alerting distant\nSwarm vessels.) Swarm vessels can also communicate\ntelepathically with all Swarm creatures within 10 hexes."
+      },
+      {
+        "name": "Living Starship (Ex)",
+        "text": "A gnawbore is a colony of symbiotic\ncreatures so immense that it functions as a starship (and\nthus engages only in starship combat). It has no true\ncrew, but it can still take crew actions using the skill\nbonuses, ranks, and level listed in Crew Actions above.\nModifiers for its size, speed, and maneuverability have\nalready been factored into its statistics. Critical damage\nto life support instead damages the symbiotic brains,\napplying a penalty to pilot actions, in addition to any\npenalties from engines critical damage. Critical damage\nto the crew has no effect on a gnawbore, due to the\nredundancy of the symbiotic creatures that constitute it."
+      }
+    ],
+    "lore": "The Swarm gnawbore was designed by the hive mind to\npenetrate the hulls of enemy starships, spilling troops and\nsupplies into space where their matter can be collected\nby other Swarm components at their leisure. Although\nthe gnawbore carries conventional starship weaponry to\nincapacitate enemies from a distance, its most powerful\nweapon is its set of titanic mandibles. These gnashing\nappendages can tear through exposed starship hulls, so a\ngnawbore generally depletes its target’s shields with lasers\nand missiles before closing in like a voracious predator.\nThe Swarm often deploys several gnawbores at once\nagainst fleets of enemy starships. The panic and chaos they\ncause when they rip open a bulkhead is enough to break even\nthe staunchest of armies.",
+    "tier": "8"
+  },
+  {
+    "name": "Swarm Psychovox",
+    "family": "Swarm Psychovox",
+    "cr": "12",
+    "xp": 19200,
+    "type": "Huge monstrous humanoid",
+    "page": 59,
+    "source": "Attack of the Swarm!: The God-Host Ascends",
+    "core": "CE Huge monstrous humanoid\nInit +2; Senses blindsense (vibration) 60 ft., darkvision 60 ft.; \nPerception +22\nAura psychic grumbling (100 ft.) \nDEFENSE HP 220\nEAC 26; KAC 28\nFort +14; Ref +16; Will +13\nDefensive Abilities  Swarm mind; Immunities acid, fear \neffects; Resistances  electricity 10\nOFFENSE\nSpeed 50 ft., fly 20 ft. (clumsy)\nMelee bite +26 (6d4+20 P; critical stunned)\nSpace 15 ft.; Reach 15 ft.\nOffensive Abilities  synaptic shriek (12d6, DC 19)\nSTATISTICS\nStr +8; Dex +2; Con +5; Int –2; Wis +4; Cha –3\nSkills Athletics +22, Intimidate +27, Survival +22\nLanguages Shirren (can’t speak any language); telepathy 100 ft.\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or relay (3–6)",
+    "abilities": [
+      {
+        "name": "Psychic Grumbling (Su)",
+        "text": "A psychovox emits a constant \npsychic rumble. Swarm creatures in this aura, including \nthe psychovox, increase the range of their Swarm mind \nability to 100 feet. Non-Swarm creatures with limited \ntelepathy, telepathy, or similar abilities halve the range \nof these abilities and take a –2 penalty to saving \nthrows against spells and effects with the \nemotion, fear, mind-affecting, or pain \ndescriptor for as long as they remain in \nthe aura."
+      },
+      {
+        "name": "Swarm Mind (Ex)",
+        "text": "Members of the \nSwarm are bound together into a \nsingular hive mind by a blend of exuded \npheromones, imperceptible movements \nof antennae and limbs, electrostatic fields, \nand telepathic communication. All Swarm \ncreatures within 30 feet of each other are in \nconstant communication; if one is aware of a \nthreat, all are. (Such awareness can spread \nalong a “chain” of Swarm creatures under \nappropriate circumstances, potentially alerting \ndistant Swarm creatures.) In addition, once per round \nwhen within 30 feet of another Swarm creature, a Swarm \ncreature can roll twice and take the better result on a \nsaving throw against a mind-affecting effect."
+      },
+      {
+        "name": "Synaptic Shriek (Su)",
+        "text": "As a standard action, a psychovox \ncan emit a shriek of psychic gibberish. Each non-Swarm \ncreature within 30 feet of the psychovox takes an \namount of damage equal to 1d6 × the psychovox’s CR \n(12d6 damage for most psychovoxes) and are confused \nfor 1 round. A successful DC 19 Will saving throw halves \nthe damage and negates the confusion effect. The psychic \nshriek draws power from the Swarm hive mind; if another \nSwarm creature is within 30 feet of a psychovox when \nit issues a synaptic shriek, the damage dice increases \nto d10s; however, the Swarm mind ability of all Swarm \ncreatures in the area (other than the psychovox) is \nsuppressed for the next minute. Once a psychovox has \nissued a synaptic shriek, it cannot do so again for 1d4 \nrounds. This is a mind-affecting effect."
+      }
+    ],
+    "lore": "Resembling massive, four-legged cockroaches with black \nand green carapaces, psychovoxes are Swarm components \ndesigned to serve as psychic hive-mind relays. A psychovox is \nabout 13 feet tall (and almost as wide) and weighs 8 tons."
+  },
+  {
+    "name": "Virtual Phantom",
+    "family": "Virtual Phantom",
+    "cr": "12",
+    "xp": 19200,
+    "type": "Medium construct (incorporeal, magical)",
+    "page": 60,
+    "source": "Attack of the Swarm!: The God-Host Ascends",
+    "core": "CE Medium construct (incorporeal, magical)\nInit +5; Senses darkvision 60 ft., low-light vision;\nPerception +22\nDEFENSE HP 185\nEAC 26; KAC 27\nFort +9; Ref +9; Will +13\nDefensive Abilities  code form, fast healing 5, incorporeal;\nDR 10/—; Immunities construct immunities\nWeaknesses  vulnerability to positive energy\nOFFENSE\nSpeed fly 30 ft. (Su, average)\nMelee shocking touch +22 (2d12+12 E)\nRanged electrical surge +24 (2d8+12 E; critical arc 2d6)\nSTATISTICS\nStr +0; Dex +5; Con —; Int +8; Wis +3; Cha +4\nSkills Acrobatics +27, Bluff +22, Computers +27,\nEngineering +27, Intimidate +22, Piloting +22\nLanguages Akitonian, Castrovelian, Common, Eoxian,\nKasatha, Shirren, Triaxian, Vercite, Ysoki; telepathy 100 ft.\nOther Abilities  possess computer (DC 37), unliving\nECOLOGY\nEnvironment any urban\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Code Form (Su)",
+        "text": "When a virtual phantom is reduced to 0\nHit Points, it discorporates into a stream of perceptible\ncomputer code and attempts to escape to the last\ncomputer it possessed. If it doesn’t reach its destination\nwithin 1 hour, the virtual phantom is completely\ndestroyed. Additional damage dealt to a virtual phantom\nin this form has no effect, but neither does its fast healing\ntake effect. Once it reaches the computer, the virtual\nphantom begins healing again. A signal jammer with a\nlevel equal to or greater than the virtual phantom’s CR\nprevents the creature from moving while in code form."
+      },
+      {
+        "name": "Electrical Surge (Su)",
+        "text": "As a ranged attack, a virtual phantom\ncan emit an electrical surge with a range of 60 feet."
+      },
+      {
+        "name": "Possess Computer (Su)",
+        "text": "As a full action, a virtual phantom can\nmerge with a computer it touches, granting it complete\ncontrol over anything that computer governs. The virtual\nphantom is fully subsumed into the computer and can\nuse or manipulate any of the programs and information\non the machine. If the computer is on a starship involved\nin starship combat, the virtual phantom can act in place\nof a single crew member each round. A virtual phantom\ncan deliver its shocking touch attack through the display\nor input device connected to a computer it is possessing.\nA virtual phantom can voluntarily leave a possessed\ncomputer as another full action, or a creature can force\nit out with a successful Computers check (DC = 10 + the\nvirtual phantom’s total Computers bonus) as a full action;\nin either case, the virtual phantom manifests in a square\nadjacent to the computer."
+      },
+      {
+        "name": "Vulnerability to Positive Energy (Su)",
+        "text": "In addition to taking\nhalf again as much damage when it takes positive\nenergy damage, a virtual phantom is affected by effects\nthat bypass the DR and energy resistance of undead\ncreatures, such as weapons with the disruptive fusion."
+      }
+    ],
+    "lore": "When an artificial personality is subjected to wild arcane\nenergy, its code is sometimes corrupted to create a malevolent\nconstruct known as a virtual phantom."
+  },
+  {
+    "name": "Xararian",
+    "family": "Xararian",
+    "cr": "18",
+    "xp": 153600,
+    "type": "Medium humanoid (xararian)",
+    "page": 61,
+    "source": "Attack of the Swarm!: The God-Host Ascends",
+    "core": "LE Medium humanoid (xararian)\nInit +6; Senses low-light vision; Perception +31\nDEFENSE HP 320 RP 6\nEAC 31; KAC 32\nFort +16; Ref +18; Will +20\nImmunities vacuum\nOFFENSE\nSpeed 30 ft., fly 20 ft. (Su, average; in space only), starflight\nMelee hardlight staff +26 (8d8+18 \nB)\nRanged force dart +28 \n(3d12+18 P)\nOffensive Abilities  meteor \nshower (DC 25)\nSpell-Like Abilities  \n(CL 18th)\nAt will—detect magic , \nlife bubble\nMystic Spell-Like \nAbilities (CL 18th)\n1/day—interplanetary \nteleport\nAt will—mindlink, telepathic \nbond\nMystic Spells Known  (CL 18th, \nranged +28)\n6th (3/day)—baleful polymorph  AA2 \n(DC 27), control gravity (DC 27)\n5th (6/day)—break enchantment , \ncall cosmos, mind thrust (DC 26), \ntelekinesis\n4th (at will)— cosmic eddy (DC 25), \nremove radioactivity\nConnection  star shaman\nSTATISTICS\nStr +0; Dex +6; Con +3; Int +8; Wis +11; Cha +4\nSkills Acrobatics +31, Mysticism +36, \nPiloting +36\nLanguages  truespeech\nOther Abilities  stargazer, starlight form (18 \nminutes, DC 25), starry bond, swap spells, \nwalk the void\nGear xararian robes (functions as freebooter \narmor V), hardlight staff, xararian \nspell tome\nECOLOGY\nEnvironment any\nOrganization solitary, entourage (1 plus \n2–5 guardian creatures)",
+    "abilities": [
+      {
+        "name": "Force Dart (Su)",
+        "text": "As a ranged attack, a xararian can generate \na dart of glowing energy with a range increment of 100 \nfeet. This attack has the force descriptor."
+      },
+      {
+        "name": "Swap Spells (Su)",
+        "text": "As a full action, a xararian mystic who has \nat least one free hand can replace any one of their spells \nknown with a new spell of the same level contained \nwithin their spell tome. A typical xararian thaumaturge’s \nspell tome contains the following additional spells at the \nassociated levels— animate dead (4th), enervation (4th), \nfeeblemind  (5th), mystic cure (4th through 6th), raise \ndead (5th), and waves of fatigue (5th)."
+      }
+    ],
+    "lore": "Xarar and its colony worlds in the Vast have \nbeen ruled for millennia by an elite hierarchy \nof powerful spellcasters. Those who show a \ntalent for magic and embrace these values are \ncollected from their homes and dispatched \nto arcane colleges that tower over the \nlargest cities of Xarar, while the rest \nof the population are doomed to a \nlife of backbreaking servitude. Both \norganized religion and technology \nare suppressed, out of fears that \ndivine empowerment or advanced \nmachinery might lead to a bloody \npeasant uprising.\nWhen Triune granted knowledge of \nthe Drift to the people of Xarar, those \nin power on the planet saw it as the \ngreatest of all possible threats, moving \nswiftly to destroy all record of its \nexistence on their own world.\nRelying on divination and teleportation \nmagic, dedicated thaumaturges were \ndispatched far and wide to assess the \ngrowing threat of technology from \nthe greater universe. The majority \nof these agents are xararians, \nhumanoids with wrinkled brows, \nlong white hair, and pale skin. \nRarely, other races under \nXararian subjugation are also \nappointed as thaumaturges; \nafter decades of study, they \nare finally allowed to don \nthe traditional black flowing \nrobes and elaborately carved \nstaves that mark their \nhigh station.",
+    "className": "Mystic"
+  }
+]

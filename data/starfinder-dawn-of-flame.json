@@ -1,0 +1,1027 @@
+[
+  {
+    "name": "Azer",
+    "family": "Azer",
+    "cr": "2",
+    "xp": 600,
+    "type": "Medium outsider (extraplanar, fire)",
+    "page": 55,
+    "source": "Dawn of Flame: Firestarters",
+    "core": "LN Medium outsider (extraplanar, fire)\nInit +1; Senses darkvision 60 ft.; Perception +7\nDEFENSE HP 23\nEAC 13; KAC 14\nFort +5; Ref +3; Will +3\nImmunities fire; SR 13\nWeaknesses vulnerable to cold\nOFFENSE\nSpeed 30 ft.\nMelee assault hammer +7 (1d6+1 B; critical burn 1d4) \nRanged wave modulator I +7 (1d4+2 F or So; critical burn 1d4)\nOffensive Abilities elemental fire, target tracking\nSTATISTICS\nStr +1; Dex +1; Con +2; Int +4; Wis +0; Cha –1\nSkills Athletics +7, Computers +12, Engineering +12, Physical \nScience +7, Piloting +7\nLanguages Common, Ignan\nOther Abilities artificial intelligence (exocortex), custom rig \n(cerebral implant with standard datajack), mechanic tricks \n(neural shunt)\nGear freebooter armor, assault hammer, wave modulator IAR \nwith 2 batteries (20 charges each)\nECOLOGY\nEnvironment any (Plane of Fire)\nOrganization solitary, pair, order (3–6), guild (11–20), and \nunion (30–100)",
+    "abilities": [
+      {
+        "name": "Elemental Fire (Su)",
+        "text": "Azers can cause any weapon they wield \nto deal half its damage as fire damage, becoming lethal \nand non-archaic if it is not already. If the weapon already \ndeals two damage types, this effect replaces one with fire. \nIn addition, azers can grant weapons they wield the burn \ncritical hit effect (1d4, 2d4 at CR 6, 3d4 at CR 11, and 3d4 \nat CR 16+). If the weapon has any other critical hit effects, \nthe azer chooses only one to apply on a critical hit."
+      }
+    ],
+    "lore": "Azers maintain regimented societies whose members \nare born into a caste reflecting the trade practiced by \ntheir ancestors. Caste determines how azers participate \nin their society. Members of the brass caste are often \nnoble-born ambassadors or politicians. Bronze-caste \nazers work as merchants or artisans. Members of \nthe copper caste work as mechanics and crafters \nwho build the starships, weapons, and \narmor regulated or sold by other \ncastes. While most azers prefer \norder, discipline, and hard work, \na few choose to spurn tradition, \nopting for mercenary work or other \nventuresome vocations.\nIndependent azers build settlements on the Plane of Fire \nand some fiery Material Plane worlds. They are also part \nof other societies, including that of Corona on the Burning \nArchipelago. In the City of Brass and other efreet-ruled \ndomains, azers are second-class citizens or worse. Free azers \ndislike efreet, but azers raised among those genies are proud \nservants upholding a hierarchy not their own.\nAn azer is 4 feet tall and weighs 200 pounds.\nFIRE\nST ARTERS\nCAMP AIGN\nOUTLINE\nP ART 1: \nWAKING THE \nFIRE\nP ART 2: \nREBELLION \nDAWN\nP ART 3: \nPRISONERS \nOF THE SUN\nASANA TOWN\nTHE CHURCH \nOF SARENRAE\nALIEN\nARCHIVES\nCODEX OF \nWORLDS",
+    "className": "Mechanic",
+    "artwork": "data/starfinder-art/dawn-of-flame/azer-1.webp"
+  },
+  {
+    "name": "Devil, Imp",
+    "family": "Devil, Imp",
+    "cr": "2",
+    "xp": 600,
+    "type": "Tiny outsider (devil, evil, extraplanar, lawful)",
+    "page": 56,
+    "source": "Dawn of Flame: Firestarters",
+    "core": "LE Tiny outsider (devil, evil, extraplanar, lawful)\nInit +4; Senses darkvision 60 ft., detect magic, see in \ndarkness; Perception +7\nDEFENSE HP 18\nEAC 12; KAC 13\nFort +1; Ref +5; Will +3\nDefensive Abilities fast healing 2; DR 5/good or silver; \nImmunities fire, poison; Resistances acid 10, cold 10\nOFFENSE\nSpeed 20 ft., fly 50 ft. (Ex, perfect)\nMelee sting +6 (1d4+2 P plus imp poison)\nSpace 2-1/2 ft.; Reach 0 ft.\nSpell-Like Abilities (CL 2nd)\n1/week—contact other plane (devils only)\n1/day—augury, suggestion (DC 17)\nAt will—invisibility (self only)\nConstant—detect magic\nSTATISTICS\nStr +0; Dex +4; Con +0; Int +1; Wis +0; Cha +2\nSkills Acrobatics +7 (+15 to fly), Bluff +12, Mysticism +7\nLanguages Common, Infernal; limited telepathy 30 ft.\nOther Abilities change shape (animal)\nECOLOGY\nEnvironment any (Hell)\nOrganization solitary, pair, or murder (3–10)",
+    "abilities": [
+      {
+        "name": "Change Shape (Su)",
+        "text": "An imp can assume the appearance of \na Tiny beast, such as a rat, raven, or spider. From this \nform, in addition to normal benefits of this ability, the imp \ncan gain a climb speed of up to 30 feet. While in its new \nform, the imp can have a different sort of natural attack. \nDamage from that attack might be of another kinetic \ntype but retains the dice and poison of the imp’s sting."
+      },
+      {
+        "name": "Imp Poison",
+        "text": "Type poison (injury); Save Fortitude DC 13\nTrack Dexterity; Frequency 1/round for 6 rounds\nCure 1 save\nImps are among the lowest-ranked of the \nfiends of Hell. However, they serve an \nimportant role in corrupting mortals. Easy to \nsummon to the Material Plane, imps willingly \nform bonds with spellcasters who call them."
+      }
+    ],
+    "lore": "While on the Material Plane, an imp influences \nanyone it can to perform diabolical deeds. If \nserving a mortal master, the imp plays the \npart of a loyal servant, offering advice, infernal \nforesight, and even mystic tutelage. The imp’s true \ngoal, however, is the delivery of as many souls as \npossible into damnation.\nAn imp is also the devil most likely to be found freely roaming \nthe Material Plane. Without help, an imp has no means of \nreturning to Hell. Therefore, a masterless imp remains and \ncontinues its Hell-bound duties. The creature insinuates \nitself into a new situation, either with a different master \nor a group of wicked mortals. Among weaker creatures, \nan imp might rise to a leadership role. But such a fiend \nis more likely to be a dark influence on a stronger leader. \nIn this way, the imp can direct a group toward depravity \nbut take no blame for any failings.\nAn imp is about 2 feet tall and weighs nearly 13 pounds.",
+    "artwork": "data/starfinder-art/dawn-of-flame/devil-imp-1.webp"
+  },
+  {
+    "name": "Genie, Efreeti",
+    "family": "Genie, Efreeti",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Large outsider (extraplanar, fire)",
+    "page": 59,
+    "source": "Dawn of Flame: Firestarters",
+    "core": "LE Large outsider (extraplanar, fire)\nInit +2; Senses darkvision 60 ft.; Perception +16\nDEFENSE HP 125\nEAC 21; KAC 21\nFort +10; Ref +10; Will +9\nImmunities fire\nWeaknesses vulnerable to cold\nOFFENSE\nSpeed 30 ft., fly 30 ft. (Su, perfect)\nMelee wrack devastation blade +20 (2d8+14 S; \ncritical burn 2d4) or\nslam +20 (3d4+14 B; critical burn 2d4)\nRanged hailstorm-class zero rifle +17 (2d8+8 C;  \ncritical staggered)\nSpace 10 ft.; Reach 10 ft.\nOffensive Abilities elemental fire\nSpell-Like Abilities (CL 8th)\n1/day—explosive blast (DC 16), holographic image \n(4th level, DC 17)\n3/day—invisibility, wall of fire, wish (for non-genies only)\nAt will—detect magic, energy ray (fire only), \noverheat (DC 14), plane shift (willing targets to \nElemental Planes, Astral Plane, or Material Plane only)\nSTATISTICS\nStr +6; Dex +2; Con +4; Int +1; Wis +2; Cha +2\nSkills Bluff +21, Diplomacy +16, Disguise +16, Intimidate +21, \nMysticism +16, Sense Motive +16\nLanguages Common, Ignan, up to 3 others; telepathy 100 ft.\nOther Abilities change shape (humanoid)\nGear efreeti armor (functions as ysoki refractor suit), \nhailstorm-class zero rifle with 2 high-capacity batteries \n(40 charges each), wrack devastation blade\nECOLOGY\nEnvironment any (Plane of Fire)\nOrganization solitary, pair, company (3–6), or band (7–12)",
+    "abilities": [
+      {
+        "name": "Elemental Fire (Su)",
+        "text": "See the azer’s ability on page 55."
+      }
+    ],
+    "lore": "Efreet are genies native to the Elemental Plane of \nFire, where they build totalitarian, militaristic societies. \nAlthough they hate djinn and consider themselves to \nbe a superior species, efreet do make alliances with earth \ngenies, called shaitans, and other powerful creatures. Such \nunions last only until they no longer serve the efreet who \nmade them.\nInfused with magic that can alter reality, efreet take great \npride in their ability to grant wishes. To do so without restraint \nor for personal gain is considered to be shameful among \ngenies, however, and some genies and other outsiders, \nsuch as aeons, seek out such power abusers for \nretribution. Therefore, an efreeti grants wishes \nfor only those creatures the genie views as deserving or to \nwhich the efreeti owes a debt. Mortals who gain power over \na genie can also make use of this ability; however, all genies \nare infamous for twisting the wishes of such masters against \nthem, and efreet are especially devious and cruel.\nAn efreeti is a 12-foot-tall humanoid, weighing 2,000 \npounds with a fit build. The genie’s dark horns and crimson skin \noccasionally give off flame and smoke. Efreet use change shape \nto become smaller in situations where space is a premium, such \nas aboard starships or space stations.\nFIRE\nST ARTERS\nCAMP AIGN\nOUTLINE\nP ART 1: \nWAKING THE \nFIRE\nP ART 2: \nREBELLION \nDAWN\nP ART 3: \nPRISONERS \nOF THE SUN\nASANA TOWN\nTHE CHURCH \nOF SARENRAE\nALIEN\nARCHIVES\nCODEX OF \nWORLDS",
+    "artwork": "data/starfinder-art/dawn-of-flame/genie-efreeti-1.webp"
+  },
+  {
+    "name": "Planar Scion, Ifrit",
+    "family": "Planar Scion, Ifrit",
+    "cr": "1/2",
+    "xp": 200,
+    "type": "Medium outsider (native)",
+    "page": 60,
+    "source": "Dawn of Flame: Firestarters",
+    "core": "N Medium outsider (native)\nInit +3; Senses darkvision 60 ft.; Perception +4\nDEFENSE HP 11\nEAC 11; KAC 13\nFort +2; Ref +2; Will +2\nResistances fire 5\nOFFENSE\nSpeed 30 ft.\nMelee longsword +5 (1d8+1 S)\nRanged azimuth laser rifle +6 (1d8 F; critical burn 1d6) or\nfrag grenade I +6 (explode [15 ft., 1d6 P, DC 11]) \nOffensive Abilities fighting styles (sharpshoot), fire affinity, \nsniper’s aim\nIfrit Spell-Like Abilities (CL 1st) \n1/day—overheat (DC 10)\nSTATISTICS\nStr +2; Dex +3; Con +0; Int +0; Wis +0; Cha +1\nSkills Acrobatics +9, Athletics +4, Intimidate +4\nLanguages Common, Ignan\nGear second skin, azimuth laser rifle with 2 batteries (20 \ncharges each), longsword, frag grenade I\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or gang (3–6)",
+    "abilities": [
+      {
+        "name": "Fire Affinity (Su)",
+        "text": "See Racial Traits."
+      },
+      {
+        "name": "Racial Traits",
+        "text": "Ability Adjustments:  +2 Dex, +2 Cha, –2 Wis\nHit Points: 4\nSize and Type: Ifrits are Medium outsiders with the native \nsubtype.\nDarkvision: Ifrits have darkvision with a range of 60 feet.\nFire Affinity: Ifrits have an instinctive affinity for fire, \nsubtly bending it to their will. Once per day, an ifrit \nmaking an attack that deals fire damage can roll a \nsingle attack roll twice and use the higher result.\nFire Resistance:  The supernatural fire in ifrit blood grants \nthem resistance 5 to fire.\nSpell-Like Ability:  Once per day, an ifrit can cast overheat \nas a spell-like ability. At 8th level, he can use this ability \none additional time per day, and he gains a third use per \nday at 16th level. His caster level equals his level, and \nthe save DC is equal to 11 + his Charisma modifier."
+      }
+    ],
+    "lore": "Ifrits are the descendants of mortal species and creatures \nfrom the Plane of Fire, usually efreet (see page 59). These \nnative outsiders are fiercely independent and many see even \ntheir friends as tools to be used.",
+    "className": "Soldier",
+    "artwork": "data/starfinder-art/dawn-of-flame/planar-scion-ifrit-1.webp"
+  },
+  {
+    "name": "Protean, Rifti",
+    "family": "Protean, Rifti",
+    "cr": "1",
+    "xp": 400,
+    "type": "Tiny outsider (chaotic, extraplanar, protean,",
+    "page": 61,
+    "source": "Dawn of Flame: Firestarters",
+    "core": "CN Tiny outsider (chaotic, extraplanar, protean, \nshapechanger)\nInit +4; Senses blindsense (vibration) 30 ft.,  \ndarkvision 60 ft.; Perception +5\nDEFENSE HP 16\nEAC 12; KAC 12\nFort +3; Ref +3; Will +3\nDefensive Abilities amorphous; Immunities random energy\nOFFENSE\nSpeed 20 ft., fly 40 ft. (Su, perfect)\nMelee bite +5 (1d4 plus confusion) \nRanged random energy ray +5 (1d4+1 random type)\nSpace 2-1/2 ft.; Reach 0 ft.\nSpell-Like Abilities (CL 1st)\n1/day—mind thrust (DC 14)\n3/day—holographic image (DC 14)\nAt will—ghost sound (DC 13), psychokinetic hand,  \ntoken spell\nSTATISTICS\nStr –3; Dex +4; Con +1; Int –1; Wis +0; Cha +2\nSkills Acrobatics +10 (+18 to fly), Bluff +5\nLanguages Common, Protean\nOther Abilities fleeting, shifting form\nECOLOGY\nEnvironment any (Maelstrom)\nOrganization solitary, pair, or muddle (3–13)",
+    "abilities": [
+      {
+        "name": "Confusion (Su)",
+        "text": "A creature damaged by the rifti’s bite attack \nmust succeed at a DC 12 Will save (14 on a critical hit) or \nbecome confused for 1 round."
+      },
+      {
+        "name": "Fleeting (Ex)",
+        "text": "The chaotic energies that create a rifti \ndegrade, and most riftis cease to exist within 1d100 \nhours of forming. However, some individuals live \nmuch longer."
+      },
+      {
+        "name": "Random Energy (Su)",
+        "text": "A rifti’s unstable shape grants it \nfluctuating energy attacks and immunities. Each round, \nto determine which energy applies, roll 1d8: 1–2 acid, 3–4 \nelectricity, 5–6 sonic, 7 cold, 8 fire."
+      },
+      {
+        "name": "Shifting Form (Su)",
+        "text": "A rifti’s shape shifts each time it takes a \nturn. The rifti might look like other Tiny creatures, but it \ncan resemble objects, abstract energies, or shards \nof matter. These changes don’t affect the rifti’s \nstatistics."
+      }
+    ],
+    "lore": "Riftis arise from entropic energies released in \nthe Maelstrom or by planar travel, such as \nthe plane shift spell or faulty interplanar \nportals. They usually exist only briefly \nand form groups, most often with other riftis \nborn at the same time. Drift engines are shielded \nagainst releasing energies that birth riftis, but a \ndefective or damaged engine can cause a starship passing \nbetween the Drift and the Material Plane to become home to \ncackling, cavorting riftis.\nA rifti’s “normal” body is like a four-armed serpent. However, \nriftis shift form without control. The chaotic little creatures \nrevel in this novelty, enhancing changes with illusions, strange \nnoises, and token spell effects to make their surroundings more \nsurreal. A typical rifti's body pops like a bubble after mere days.\nEqually unstable is a rifti’s personality. A rifti that meets \nother creatures might do anything, changing its mind from \nmoment to moment. It's possible to reason with a rifti, but any \nagreements rarely last long.\nFIRE\nST ARTERS\nCAMP AIGN\nOUTLINE\nP ART 1: \nWAKING THE \nFIRE\nP ART 2: \nREBELLION \nDAWN\nP ART 3: \nPRISONERS \nOF THE SUN\nASANA TOWN\nTHE CHURCH \nOF SARENRAE\nALIEN\nARCHIVES\nCODEX OF \nWORLDS",
+    "artwork": "data/starfinder-art/dawn-of-flame/protean-rifti-1.webp"
+  },
+  {
+    "name": "Genie, Janni",
+    "family": "Genie, Janni",
+    "cr": "4",
+    "xp": 1200,
+    "type": "Medium outsider (native)",
+    "page": 55,
+    "source": "Dawn of Flame: Soldiers of Brass",
+    "core": "N Medium outsider (native)\nInit +6; Senses darkvision 60 ft.; Perception +10\nDEFENSE HP 45\nEAC 16; KAC 17\nFort +5; Ref +7; Will +3\nResistances  acid 5, cold 5, electricity 5, fire 5\nOFFENSE\nSpeed 30 ft., fly 20 ft. (Su, perfect)\nMelee tactical dueling sword +11 (1d6+3 S)\nRanged tactical semi-auto pistol +10 (1d6+3 P)\nSpell-Like Abilities  (CL 4th)\n1/day—ethereal jaunt  (for 1 hour)\n3/day—invisibility (self only), plane shift (willing targets to \nAstral Plane, Material Plane, or Elemental Planes only)\nSTATISTICS\nStr +3; Dex +2; Con +1; Int +2; Wis +2; Cha +1\nSkills Acrobatics +10 (+18 to fly), Culture +15, Engineering +10, \nMysticism +10, Sense Motive +15, Stealth +10\nLanguages Common, 2 additional languages (usually \nelemental or planar); speak with animals, telepathy 100 ft.\nOther Abilities  create sustenance, elemental endurance\nGear casual stationwear, tactical dueling sword, tactical \nsemi-auto pistol with 27 small-arm rounds\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or company (3–6)",
+    "abilities": [
+      {
+        "name": "Create Sustenance (Su)",
+        "text": "Once per day as a standard action, \na janni can create enough plain but nutritious food and \nwater to sustain 12 Medium creatures for a day in normal \nenvironmental conditions. The food disappears after 24 \nhours if uneaten, but the water remains."
+      },
+      {
+        "name": "Elemental Endurance (Ex)",
+        "text": "A janni can remain on an \nElemental Plane for 48 hours. Each hour it remains on \nsuch a plane thereafter, it takes 1 damage that can’t be \nreduced in any way until it returns to the Material Plane. \nThis endurance resets after the janni remains on the \nMaterial Plane for 24 hours."
+      },
+      {
+        "name": "Speak with Animals (Su)",
+        "text": "A janni can communicate with \nanimals and use language-dependent effects, such as \ntelepathy, on them."
+      }
+    ],
+    "lore": "With their nature split across the four elements, jann (singular \njanni) bear the closest resemblance to humanoids. Capable of \nvisiting any Elemental Plane but incapable of surviving there \nlonger than a couple of days, jann are nomadic and natural \ntraders, ferrying goods and people among the Elemental Planes \nand the Material Plane. Jann magic is less potent than that of \nother genies, but the focus on interplanar travel allows jann to \nbe creative in its application.\nThough composed and gregarious, jann can be suspicious \nof others’ motivations. They are prideful, like most genies, \nand are quick to anger if they feel insulted. Jann also have \na tradition of hospitality. They rarely turn away a creature \nin need, especially when that need is something as simple \nas shelter or sustenance. However, most jann expect \nreciprocation for their kindness.\nA janni stands about 6 feet tall and weighs around \n180 pounds.",
+    "artwork": "data/starfinder-art/dawn-of-flame/genie-janni-2.webp"
+  },
+  {
+    "name": "Mephit",
+    "family": "Mephit",
+    "cr": "3",
+    "xp": 800,
+    "type": "Small outsider (extraplanar)",
+    "page": 56,
+    "source": "Dawn of Flame: Soldiers of Brass",
+    "core": "N Small outsider (extraplanar)\nInit +4; Senses darkvision 60 ft.; Perception +8\nDEFENSE HP 40\nEAC 14; KAC 16\nFort +5; Ref +7; Will +2\nDefensive Abilities  fast healing 2; DR 5/magic\nOFFENSE\nSpeed 30 ft., fly 40 ft. (Ex, average)\nMelee claws +12 (1d6+3 S)\nOffensive Abilities  breath weapon (15-ft. cone, DC 12, \nusable every 4 rounds)\nSTATISTICS\nStr +0; Dex +4; Con +1; Int –2; Wis +0; Cha +2\nSkills Acrobatics +8, Bluff +8, Stealth +13\nLanguages  Common\nECOLOGY\nEnvironment any (Elemental Planes)\nOrganization solitary, pair, gang (3–6), or mob (7–12)",
+    "abilities": [],
+    "lore": "Mephits arise from the detritus and soul-stuff of the planes, \nmuch like elementals, springing forth fully formed without \nparents. Regardless, some mephits take gendered identities, \nmimicking other creatures. More willful and often more cruel \nthan elementals, mephits are tricksters, thieves, and bullies. \nLike most such beings, however, mephits back down when a \npowerful opponent confronts them.\nWorking as enforcers or messengers for mightier denizens \nof the Elemental Planes, especially genies, mephits are \ncommon on the Elemental Planes. Most cities on those planes \nare infested with mephits running errands, scamming visitors, \nor pestering locals. These creatures also congregate anywhere \non the Material Plane where the Elemental Planes bleed over \nor strong elemental forces occur.\nThe typical mephit is about 3 feet tall. The creature’s weight \ndepends on what it’s made of.\nTo create a mephit, use the stats above and one of the \nfollowing grafts.\nThe book provides elemental grafts for mephit variants on pages 56–57."
+  },
+  {
+    "name": "Planar Scion, Suli",
+    "family": "Planar Scion, Suli",
+    "cr": "1",
+    "xp": 400,
+    "type": "medium outsider (native)",
+    "page": 58,
+    "source": "Dawn of Flame: Soldiers of Brass",
+    "core": "N medium outsider (native)\nInit +6; Senses low-light vision; Perception +5\nDEFENSE HP 20\nEAC 11; KAC 13\nFort +3; Ref +5; Will +1\nResistances  acid 5, cold 5, electricity 5, fire 5\nOFFENSE\nSpeed 40 ft.\nMelee longsword +8 (1d8+4 S)\nRanged autotarget rifle +6 (1d6+1 P) or\nfrag grenade I +6 (explode [15 ft., 1d6 P, DC 10])\nOffensive Abilities  elemental assault, fighting style (blitz)\nSTATISTICS\nStr +4; Dex +2; Con +1; Int –1; Wis +0; Cha +1\nSkills Athletics +10, Medicine +5, Piloting +5\nLanguages Common, Ignan\nGear flight suit stationwear, autotarget rifle with 30 longarm \nrounds, longsword, frag grenades I (2)\nECOLOGY\nEnvironment any\nOrganization single, pair, or squad (3–6)",
+    "abilities": [
+      {
+        "name": "Elemental Assault (Su)",
+        "text": "See the Racial Traits sidebar. This \nsuli soldier can use this ability once per day."
+      },
+      {
+        "name": "Racial Traits",
+        "text": "Ability Adjustments: +2 Str, +2 Cha, –2 Int\nHit Points: 4\nSize and Type:  Sulis are Medium outsiders with the \nnative subtype.\nDarkvision: Sulis have low-light vision.\nElemental Assault: As a swift action, a suli can cause \nhalf the damage dealt by a weapon she wields to be \nacid, cold, electricity, or fire damage for 1 round. A suli \ncan use this ability on her unarmed strikes, causing \nthem to be neither archaic nor nonlethal while the \ndamage alteration persists. She can use this ability \na number of times per day equal to her level or CR.\nElemental Resistance: Their elemental nature grants \nsulis resistance 5 to acid, cold, electricity, and fire."
+      }
+    ],
+    "lore": "Also called suli-jann, sulis are often the descendants of plane-\nhopping jann (see page 55) and mortal beings, although \nsome sulis have elemental origins that are more mysterious. \nSulis are difficult to recognize by sight, since they resemble \nordinary humanoids with, perhaps, an occasional flash of \nelemental light in their eyes. Most manifest their otherworldly \nheritage at adolescence. Strong of body and personality, sulis \nreadily survive and assimilate, making them one of the most \nwidespread planar scions.",
+    "className": "Soldier",
+    "artwork": "data/starfinder-art/dawn-of-flame/planar-scion-suli-2.webp"
+  },
+  {
+    "name": "Planar Scion, Sylph",
+    "family": "Planar Scion, Sylph",
+    "cr": "2",
+    "xp": 600,
+    "type": "Medium outsider (native)",
+    "page": 59,
+    "source": "Dawn of Flame: Soldiers of Brass",
+    "core": "NG Medium outsider (native)\nInit +5; Senses darkvision 60 ft.; Perception +13\nDEFENSE HP 23\nEAC 13; KAC 14\nFort +1; Ref +4; Will +5\nDefensive abilities  evasion; Resistances  electricity 5\nOFFENSE\nSpeed 30 ft.\nMelee tactical baton +6 (1d4+2 B)\nRanged static arc pistol +8 (1d6+2 E; critical arc 2)\nOffensive Abilities  trick attack +1d4\nSylph Spell-Like Abilities  (CL 2nd)\n1/day—flight (1st level)\nSTATISTICS\nStr +0; Dex +4; \nCon −1; Int +2; \nWis +0; Cha +1\nSkills Acrobatics \n+13, Computers +8, \nPiloting +13, Stealth +8\nFeats Mobility\nLanguages  Auran, \nCelestial, Common\nOther Abilities  air affinity, \noperative exploits (uncanny \nmobility), specialization (daredevil)\nGear freebooter armor, static arc pistol \nwith 2 batteries (20 charges each), tactical \nbaton, hacking tool kit\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or \ngang (3–6)",
+    "abilities": [
+      {
+        "name": "Air Affinity (Ex)",
+        "text": "See the Racial Traits sidebar."
+      },
+      {
+        "name": "Racial Traits",
+        "text": "Ability Adjustments: +2 Dex, +2 Int, –2 Con\nHit Points: 2\nSize and Type:  Sylphs are Medium outsiders with the  \nnative subtype.\nAir Affinity: Sylphs have a +2 racial bonus to Acrobatics \nchecks and, if able to fly, maneuverability one step \nbetter than normal.\nDarkvision: Sylphs have darkvision with a range of 60 feet.\nElectricity Resistance: Sylphs have electricity resistance 5.\nSpell-Like Ability: Once per day, a sylph can use flight (1st \nlevel) on herself as a spell-like ability. At 6th level, she \ncan cast the 2nd-level version of the spell, and at 12th \nlevel, she cast the 3rd-level version of the spell. \nHer caster level is equal to her level."
+      }
+    ],
+    "lore": "Slyphs are descendants of species and creatures from \nthe Material Plane that have strong connections to the \nPlane of Air, such as djinn. They can also arise in areas \nthat have strong influences from the Plane of Air. Though \nsylphs can pass for other kinds of humanoids, they tend \nto be slender, and all have complex blue markings swirling \nacross their skin. Sylphs are naturally reserved and they \navoid attention.",
+    "className": "Operative",
+    "artwork": "data/starfinder-art/dawn-of-flame/planar-scion-sylph-2.webp"
+  },
+  {
+    "name": "Salamander",
+    "family": "Salamander",
+    "cr": "6",
+    "xp": 2400,
+    "type": "Medium outsider (extraplanar, fire)",
+    "page": 60,
+    "source": "Dawn of Flame: Soldiers of Brass",
+    "core": "NE Medium outsider (extraplanar, fire)\nInit +1; Senses darkvision 60 ft.; Perception +13\nDEFENSE HP 90\nEAC 18; KAC 20\nFort +10; Ref +8; Will +5\nDR 5/magic; Immunities fire\nWeaknesses vulnerable to cold\nOFFENSE\nSpeed 20 ft.\nMelee tactical pike multitool +17 (1d8+9 B, P, or S) or\ntail slap +17 (1d8+9 B & F plus grab; critical burn 1d6)\nRanged static arc rifle +15 (1d12+6 E; critical arc 1d6)\nSpace 5 ft.; Reach 5 ft. (10 ft. with tail)\nOffensive Abilities elemental fire\nSTATISTICS\nStr +3; Dex +1; Con +5; Int +1; Wis +0; Cha +1\nSkills Engineering +18, Intimidate +13, Stealth +13\nLanguages Common, Ignan\nGear freebooter armor II, tactical pike multitool with 1 battery \n(20 charges), static arc rifle with 2 high-capacity batteries \n(40 charges each)\nECOLOGY\nEnvironment any warm (Plane of Fire)\nOrganization solitary, pair, or cluster (3–6)",
+    "abilities": [
+      {
+        "name": "Elemental Fire (Su)",
+        "text": "Salamanders can cause any weapon \nthey wield to deal half its damage as fire damage, and \nto become lethal and non-archaic. If the weapon already \ndeals two damage types, this effect replaces one with fire. \nIn addition, salamanders can grant weapons they wield \nthe burn critical hit effect (1d4, 2d4 at CR 6, 3d4 at CR 11, \nand 3d4 at CR 16+). If the weapon has any other critical \nhit effects, the salamander chooses only one to apply on \na critical hit."
+      }
+    ],
+    "lore": "A warlike and tech-minded species native to the Plane of Fire, \nsalamanders dwell in fortresses along the coasts of that plane. \nOther creatures, such as efreet, prize them as crafters and \nwarriors. Mercenary salamanders find work across the planes.\nMortal mages call salamanders to the Material Plane for \ntheir services. The creatures can also slip into the Material \nPlane where fire or heat is prevalent. A few geothermic or \nhothouse worlds have small salamander colonies.",
+    "artwork": "data/starfinder-art/dawn-of-flame/salamander-2.webp"
+  },
+  {
+    "name": "Thoqqua",
+    "family": "Thoqqua",
+    "cr": "2",
+    "xp": 600,
+    "type": "Medium outsider (earth, elemental, extraplanar, fire)",
+    "page": 61,
+    "source": "Dawn of Flame: Soldiers of Brass",
+    "core": "N Medium outsider (earth, elemental, extraplanar, fire)\nInit +2; Senses blindsense (vibration) 60 ft., darkvision 60 ft.; \nPerception +12\nDEFENSE HP 25\nEAC 13; KAC 15\nFort +6; Ref +4; Will +1\nDefensive Abilities molten body; Immunities elemental \nimmunities, fire\nWeaknesses vulnerable to cold\nOFFENSE\nSpeed 30 ft., burrow 20 ft.\nMelee slam +11 (1d6+2 P & F; critical burn 1d6)\nSTATISTICS\nStr +1; Dex +2; Con +4; Int –2; Wis +1; Cha –2\nSkills Acrobatics +7, Stealth +7\nLanguages Ignan (can’t speak any language)\nOther Abilities no breath, versatile burrower\nECOLOGY\nEnvironment any land (Plane of Fire or Plane  \nof Earth)\nOrganization solitary or pair",
+    "abilities": [
+      {
+        "name": "Molten Body (Su)",
+        "text": "Any melee weapon that hits a \nthoqqua takes 1d4 fire damage, ignoring hardness. If \nthe weapon’s wielder fails a DC 11 Reflex save, the weapon \nalso gains the burning condition, dealing 1d4 fire damage \nthat ignores hardness."
+      },
+      {
+        "name": "Versatile Burrower (Su)",
+        "text": "Due to its internal heat, a thoqqua \ncan burrow through stone and some harder substances at \nhalf its normal burrow speed. It can leave a tunnel behind \nitself, consuming the material it burrows through."
+      }
+    ],
+    "lore": "Thoqquas are worms of fiery stone, like living lava. A thoqqua \ngenerates tremendous heat. This heat and the creature’s \nsinuous shape allow a thoqqua to burrow through dirt, gravel, \nand stone, as well as some softer metals and composites. It \nhas a roughly segmented body. Cooler, stony plates form on \nthese segments, with hot flesh between them, to protect the \nthoqqua. A similar material, rigid but superheated due to the \nworm’s internal fire, makes a pointed “beak” the thoqqua uses \nto burrow and attack. Although outsiders such as thoqquas \ndon’t need to eat, thoqquas consume minerals as they burrow, \nadding these elements to their rocky shells. A thoqqua unable \nto do so eventually loses a portion of its natural armor (reducing \nits KAC slightly). Most adult thoqquas are 5 feet long and weigh \n200 pounds. However, these ageless worms never stop slowly \ngrowing so long as they have plenty of minerals to consume.\nAs fiery in attitude as in body, thoqquas are irritable \nand belligerent, likely to attack if startled or annoyed. They \nenjoy digging and demolition, and they can grow fond of or \nattached to other creatures, especially if treated well. Quorlus \n(Alien Archive 2 104) have friendly connections to the worms. \nNumerous quorlu settlements have thoqqua protectors.\nFiery mephits also get along well with thoqquas. The species \nshare similarly simple mindsets, and mephits have an intuitive \nunderstanding of thoqquas’ nonverbal communication. It is \nthrough mephits, confirmed by telepathy, that other species \nof the galaxy learned the legends of the thoqquas. Titanic \nthoqquas are the mythical progenitors of the species. These \nservants of the elemental lords, according to lore, helped form \nthe first volcanoes on the young planets of the Material Plane. \nThe elder thoqquas then retired to the worlds’ cores to \nrest for eons, and their heat warms the planets to \nthis day.",
+    "artwork": "data/starfinder-art/dawn-of-flame/thoqqua-2.webp"
+  },
+  {
+    "name": "Genie, Djinni",
+    "family": "Genie, Djinni",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Large outsider (air, extraplanar)",
+    "page": 55,
+    "source": "Dawn of Flame: Sundivers",
+    "core": "CG Large outsider (air, extraplanar)\nInit +4; Senses darkvision 60 ft.; Perception +11\nDEFENSE HP 65\nEAC 17; KAC 18\nFort +4; Ref +6; Will +8\nDefensive Abilities air mastery; Immunities acid\nOFFENSE\nSpeed 20 ft., fly 60 ft. (Su, perfect)\nMelee carbon steel curve blade +12 (1d10+5 S; critical bleed \n1d6) or\nslam +11 (1d4+9 B; critical knockdown)\nRanged thunderstrike sonic pistol +12 (1d8+4 So; critical \ndeafen)\nSpace 10 ft.; Reach 10 ft.\nOffensive Abilities whirlwind (1d4+7 B, DC 15, 1/10 min.)\nSpell-Like Abilities (CL 5th)\n1/day—holographic image (4th level, DC 16)\nAt will—flight (3rd level), invisibility (self only), plane shift \n(willing targets to Astral Plane, Material Plane, or \nelemental planes only)\nSTATISTICS\nStr +4; Dex +4; Con +2; Int +2; Wis +2; Cha +2\nSkills Acrobatics +16 (+24 to fly), Computers +11, \nMysticism +16, Sense Motive +16, Stealth +11\nLanguages Aquan, Auran, Common, Ignan, Terran\nOther Abilities create feast, fabricate item\nGear business stationwear, carbon steel curve blade, \nthunderstrike sonic pistol with 1 battery (20 charges)\nECOLOGY\nEnvironment any (Plane of Air)\nOrganization solitary, pair, company (3–6), or band (7–12)",
+    "abilities": [
+      {
+        "name": "Air Mastery (Ex)",
+        "text": "Airborne creatures take a −1 penalty to \nattack and damage rolls against a djinni."
+      },
+      {
+        "name": "Create Feast (Su)",
+        "text": "Once per day as a standard action, a \ndjinni can create enough luxurious food and mildly \nintoxicating beverages, along with potable water, to \nnourish up to 15 Medium creatures for a day in normal \nenvironmental conditions. If unconsumed, the food and \nintoxicating beverages disappear after 24 hours. The \nwater remains."
+      },
+      {
+        "name": "Fabricate Item (Su)",
+        "text": "Once per day as a full action, \na djinni can create one piece of gear of an \nitem level equal to or lower than the djinni’s \nCR. The object can weigh up to 10 bulk and \ncan be of up to Medium size. If the item needs \nammunition, power, or other resources to \nfunction, it appears loaded with the required \nmaterials. The item persists for a number of minutes \nequal to the djinni’s CR."
+      }
+    ],
+    "lore": "Djinn (singular djinni) are genies native to the Plane of Air. \nThey build aerial domains where benevolent creatures are \nwelcome. Most djinn are whimsical and gregarious. However, \ndjinn oppose evil, especially efreet and those who aid them.\nDjinn adopted mortal-built tech during the Gap. Some \ndjinn even reside on the Material Plane. Such djinn like being \naround mortals, and many live on or near gas giants, where \nthey can enjoy an environment akin to the Plane of Air.\nA few djinn nobles can cast wish on behalf of creatures \nwho aren’t genies. However, tradition limits granting this gift \nonly to the worthy.\nA typical djinni stands 10 feet tall and weighs 1,000 pounds.",
+    "artwork": "data/starfinder-art/dawn-of-flame/genie-djinni-3.webp"
+  },
+  {
+    "name": "Ghul",
+    "family": "Ghul",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Medium undead (shapechanger)",
+    "page": 56,
+    "source": "Dawn of Flame: Sundivers",
+    "core": "CE Medium undead (shapechanger)\nInit +2; Senses darkvision 60 ft.; Perception +11\nDEFENSE HP 70\nEAC 17; KAC 19\nFort +7; Ref +7; Will +6\nDR 5/good, Immunities undead immunities; Resistances  \nfire 10\nOFFENSE\nSpeed 40 ft., climb 20 ft.\nMelee bite +14 (1d6+10 P) or\nclaw +14 (1d4+10 S; critical bleed 1d4)\nRanged corona laser pistol +11 (2d4+5 F; critical burn 1d4)\nOffensive Abilities  cursed bite\nSTATISTICS\nStr +5; Dex +2; Con —; Int +1; Wis +1; Cha +4\nSkills Athletics +11, Bluff +16, Disguise +11, Stealth +11\nLanguages  Aquan, Auran, Common, Ignan, Terran\nOther Abilities  change shape (hyena), genie blood, tracker\nGear casual stationwear, corona laser pistol with 2 batteries \n(20 charges each)\nECOLOGY\nEnvironment any \nOrganization solitary or pack (2–8)",
+    "abilities": [
+      {
+        "name": "Change Shape (Su)",
+        "text": "A ghul can take the form of a hyena \n(or resume its normal form) as a standard action, \ngaining blindsight (scent) with a range of 30 feet and \nlow-light vision. It is impossible to identify it as an \nundead or a ghul when it is in its hyena form; a creature \nthat succeeds at a Perception skill check to pierce its \ndisguise notes only that it is not truly a hyena. The \nghul can use its normal natural attacks while in hyena \nform, but it lacks hands to use tools or weapons and \ncannot speak."
+      },
+      {
+        "name": "Cursed Bite (Ex)",
+        "text": "A ghul’s bite counts as cold iron, evil, and \nmagic for the purpose of bypassing damage reduction."
+      },
+      {
+        "name": "Genie Blood (Ex)",
+        "text": "For effects targeting creatures by type, \nghuls count as both outsiders (and genies for abilities \nthat specifically target genies) and undead; for abilities \nthat affect both creature types, a ghul counts as the \ntype that results in the worse effect."
+      },
+      {
+        "name": "Tracker (Ex)",
+        "text": "A ghul can use Perception instead of Survival \nto find or follow tracks, and gains a +8 insight bonus \nwhen doing so."
+      }
+    ],
+    "lore": "A ghul is a rare form of undead that arises when a jann dies \nwhile cursed. A ghul has a skeletal visage, with desiccated \nskin covering most of its body and the remainder taking \nthe form of translucent, fiery energy. Motivated by a \nfierce hatred of the appearance of its feet, which resemble \ndonkey’s hooves, a ghul often conceals this evidence of its \ncursed nature with clothing. Some ghuls even wear full suits \nof armor covered with an additional layer of robes and other \nformal garb that completely hides their forms, claiming \nto be aliens from distant worlds in need of extensive \nenvironmental protections to survive.\nAs part of their undead rebirth, ghuls crave the flesh \nof sapient beings. They often lurk near funerals and \nbattlegrounds, hoping to feed on the corpses of the young \nand brave, for they find the taste of healthy, virtuous flesh \nfar superior to that of the old, sick, or sinful. Ghuls feast on \nthe living as well, but they are cunning enough to try to limit \ntheir victims to those who won’t be easily missed.",
+    "artwork": "data/starfinder-art/dawn-of-flame/ghul-3.webp"
+  },
+  {
+    "name": "Photonic Anomaly",
+    "family": "Photonic Anomaly",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Huge starship ooze (fire)",
+    "page": 57,
+    "source": "Dawn of Flame: Sundivers",
+    "core": "CN Huge starship ooze (fire)\nSpeed see quantum movement; Maneuverability  see \nquantum movement  \nAC 17; TL 17\nHP 205; DT 5; CT 41\nShields light 60 (forward 15, port 15, \nstarboard 15, aft 15) \nAttack (Turret)  persistent particle \nbeam (10d6)\nPower Core photonic core \n(150 PCU); Drift Engine \nnone; Systems mk 4 \narmor, mk 4 defenses; \nExpansion Bays  none\nOther Abilities  living \nstarship, lockdown, \nsolar adaptation, solar \ndefenses\nCREW ACTIONS \nEngineer (1 action)  \nEngineering +11 \n(5 ranks)\nGunner (1 action) \ngunnery +10\nPilot (1 action) Piloting +11 \n(5 ranks)\nECOLOGY\nEnvironment any solar\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Living Starship (Ex)",
+        "text": "A photonic anomaly is a living creature \nso immense that it functions as a starship (and thus \nengages only in starship combat). It has no crew, but it \ncan still take engineer, gunner, and pilot actions using the \nskill bonuses, ranks, and level listed above. Modifiers for \nits size, speed, and maneuverability have already been \nfactored into its statistics. Critical damage is rolled so that \nresults are applied as follows (with normal effects per the \ntable on page 321 of the Core Rulebook): 1–33, weapons \narray; 34–66, engines; 67–100, power core."
+      },
+      {
+        "name": "Lockdown (Ex)",
+        "text": "If a science officer successfully uses the \nlock on crew action against a photonic anomaly before it \nmoves, the creature’s quantum movement is temporarily \ndisabled, and it can’t move during that round."
+      },
+      {
+        "name": "Quantum Movement (Ex)",
+        "text": "During the helm phase of starship \ncombat, a photonic anomaly cannot use pilot actions to \nmove and instead moves randomly. Choose one side of \nits hex and roll 1d6 to determine the direction it moves \n(1 is toward the chosen side, 2 is the next side going \nclockwise, and so on). Then roll 1d8 to determine the \ndistance the anomaly moves. If the anomaly would end \nits movement in the same hex as another starship, it \ninstead moves back 1 hex to an empty hex closer to its \nstarting point. When the anomaly chooses to break off \ncombat, it can move in a straight line away from \nits foes at a speed of 8 hexes per \nround. However, if it wants to \nchange direction, it must \nmove randomly for 1 round \nbefore starting to move \nin a straight line again \nthe next round."
+      },
+      {
+        "name": "Solar Defenses (Ex)",
+        "text": "A photonic anomaly \ntakes half damage \nfrom starship \nlaser weapons. \nIn addition, the \nanomaly’s erratic \nmovement makes it \ndifficult to scan. The \nDCs of target system \nand lock on science officer \nactions increase by 5 when \nused against a photonic anomaly."
+      }
+    ],
+    "lore": "Few ever encounter the exceedingly rare \nstar-born entities known as photonic anomalies, as \nfew creatures in the galaxy are able to survive within the \nstars where such creatures are normally found. A photonic \nanomaly is “born” when two or more infinitesimal gamma \nrays, each traveling a few millimeters in a random direction, \nhappen to match trajectories perfectly. The cluster continues \nto dart randomly around the interior of the star until another \nnearby protophoton or gamma ray cluster again travels \nin the same direction, after which the two combine. Over \nmillions and millions of years, these clusters can grow into a \nstarship-sized entity that roams its home star. It continues to \nmove chaotically, rarely interacting with any other creature. \nHowever, anomalies have been documented materializing \nnear unusual energy phenomena inside stars.\nMost other knowledge of photonic anomalies comes from \ntheir deaths, a dazzling event known as breaching. When a \nphotonic anomaly moves out of the atmosphere of its star, \nthe entity loses cohesion and erupts into a high-energy \nburst of radiation that travels in all directions at the speed \nof light. Sapient residents of the star’s system often mistake \nthis breaching for a supernova, sparking panic. However, \nadvanced societies with the tools to analyze the occurrence \ncan quickly deduce the true cause of such an event.",
+    "artwork": "data/starfinder-art/dawn-of-flame/photonic-anomaly-3.webp"
+  },
+  {
+    "name": "Protocite Reclaimer",
+    "family": "Protocite Reclaimer",
+    "cr": "3",
+    "xp": 800,
+    "type": "Medium construct (technological)",
+    "page": 58,
+    "source": "Dawn of Flame: Sundivers",
+    "core": "N Medium construct (technological)\nInit +2; Senses darkvision 60 ft., low-light vision; \nPerception +8\nDEFENSE HP 40\nEAC 14; KAC 16\nFort +3; Ref +3; Will +0\nImmunities construct immunities\nWeaknesses  sunlight dependency\nOFFENSE\nSpeed 30 ft., climb 30 ft.\nMelee claw +12 (1d6+7 S plus grab) \nRanged polyfluid volley +10 (explode [15 ft., 1d6 B plus \nentangled 1d4 rounds, DC 12])\nSpace 5 ft.; Reach 5 ft. (10 ft. with claws)\nOffensive Abilities  grind\nSTATISTICS\nStr +4; Dex +2; Con —; Int +1; Wis +0; Cha +0\nSkills Athletics +13, Stealth +8\nLanguages  Noma (can’t speak any language);  \nshortwave 100 ft.\nOther Abilities  unliving\nECOLOGY\nEnvironment any (Noma)\nOrganization solitary, pair, or crew (3–6)",
+    "abilities": [
+      {
+        "name": "Grind (Ex)",
+        "text": "A reclaimer’s grinding mouthparts can tear any \nmaterial to shreds. If a reclaimer starts its turn grappling a \ncreature, it can use a full action to grind into the creature, \ndealing 6d6 slashing damage (Fortitude DC 12 half) and \napplying the wound critical hit effect (save DC 12)."
+      },
+      {
+        "name": "Polyfluid Volley (Ex)",
+        "text": "A reclaimer can repurpose its  polyfluid \nextruder, normally used for transferring that raw \nmaterial, to lob thick globs of the substance at enemy \ncreatures. This attack has a range increment of 20 feet."
+      },
+      {
+        "name": "Shortwave (Ex)",
+        "text": "A protocite can communicate wirelessly. \nThis acts as telepathy, but only with other creatures with \nthis ability or constructs with the technological subtype."
+      },
+      {
+        "name": "Sunlight Dependency (Ex)",
+        "text": "Protocites are solar-powered \nconstructs, although they can function at reduced \ncapacity away from light. In areas of darkness, \nprotocites gain the sickened condition."
+      }
+    ],
+    "lore": "Noma’s so-called protocites are as numerous and varied as \ntheir distant cousins, the anacites of Aballon. It’s probable \nthat the enigmatic First Ones created both. However, anacites \nwere designed to harvest resources and have proliferated \nfrom that origin, while protocites were designed as \nexperiments in form and function. Several models have \nthe ability to iterate upon their own \nforms, while others serve specialized \nroles. Despite different origins and \npurposes, similar types of protocites \nand anacites have developed in parallel, \nwhile others are distinct.\nProtocite reclaimers form one such unique model line. \nThese scorpion-like constructs serve as the backbone of \ntheir home’s ceaseless creativity. Noma’s AI can conceive \nof endless possibilities for creatures and contraptions, \nand the surrounding star provides the energy for its \nexperiments. The material resource required for this \nis polyfluid, a UPB-like liquid that can form any number \nof molecule chains, allowing the creation of any substance. \nReclaimers provide a vital service as mobile recycling centers, \ncapable of scaling any structure in Noma and gradually \ndevouring it. They turn what they consume back into polyfluid \nvia a complex internal system of enzymatic machinery and \nfilters. Reclaimers then use their extruders to deposit the \npolyfluid in receptacles so the material can be reused.\nMost of the time, reclaimers keep busy recycling materials \nfrom Noma’s completed experiments. However, they also \nserve as a frontline immune system, attacking and recycling \nprotocites that operate outside acceptable parameters. With \nrecent incursions into Noma, reclaimers have adapted to \nrecognize and process hostile visitors.",
+    "artwork": "data/starfinder-art/dawn-of-flame/protocite-reclaimer-3.webp"
+  },
+  {
+    "name": "Protocite Speaker",
+    "family": "Protocite Speaker",
+    "cr": "2",
+    "xp": 600,
+    "type": "Small construct (technological)",
+    "page": 59,
+    "source": "Dawn of Flame: Sundivers",
+    "core": "N Small construct (technological)\nInit +1; Senses darkvision 60 ft., low-light vision; \nPerception +7\nDEFENSE HP 23\nEAC 13; KAC 14\nFort +0; Ref +1; Will +3\nImmunities construct immunities\nWeaknesses sunlight dependency\nOFFENSE\nSpeed 30 ft.\nMelee slam +7 (1d4+2 B)\nRanged laser +8 (1d4+2 F; critical burn 1d4)\nOffensive Abilities  sensory overload\nSTATISTICS\nStr +0; Dex +1; Con —; Int +2; Wis +0; Cha +4\nSkills Acrobatics +7, Culture +12, Diplomacy +12, Sense \nMotive +12\nLanguages  Noma; parse; shortwave 100 ft.\nOther Abilities  congenial, unliving\nECOLOGY\nEnvironment any urban (Noma)\nOrganization solitary, pair, telemetry (3–30), or cloud (30+)",
+    "abilities": [
+      {
+        "name": "Congenial (Ex)",
+        "text": "Protocite speakers relish the opportunity \nto learn and respond well to positive interactions. They \nstart with a friendly attitude. This attitude worsens only \nif an attempt at Diplomacy fails by 10 or more."
+      },
+      {
+        "name": "Laser (Ex)",
+        "text": "The protocite speaker’s laser has a range \nincrement of 80 feet."
+      },
+      {
+        "name": "Parse (Ex)",
+        "text": "By spending 10 minutes conversing with a \nwilling creature, a protocite speaker can approximate \nthat creature’s spoken or signed language."
+      },
+      {
+        "name": "Sensory Overload (Ex)",
+        "text": "As a full action, a speaker can spin \nin place, changing its body while emitting high-pitched \nshrieks and whistles. Each non-protocite creature within \n30 feet must attempt a DC 14 Fortitude save. On a \nsuccess, the creature is dazzled for 1 round. On a failure, \nthe creature is sickened for 1 round."
+      },
+      {
+        "name": "Shortwave (Ex)",
+        "text": "See page 58."
+      },
+      {
+        "name": "Sunlight Dependency (Ex)",
+        "text": "See page 58."
+      }
+    ],
+    "lore": "The “life” of a protocite speaker begins with its extrusion \nfrom a manufactory into one of Noma’s hex-shaped sectors, \nwhere the speaker carries out preprogrammed tasks. Most \nspeakers exist in a state of quiet determination, moving to \nand fro in an approximation of a sapient creature’s daily life. \nSpeakers also interact with one another, and sometimes with \nother protocites, as a way of testing and evaluating various \nsocial simulations. Noma has created countless communities \nof speakers, in which the constituents conform to principles \nsuch as “value the greater good” or “shun those with different \nlimb configurations.”\nUsually, after a speaker performs its assigned tasks, it \npowers down. A reclaimer then comes and grinds the speaker \nback into polyfluid. However, in every generation of speakers, \nseveral individuals are constructed with expanded data drives, \ninsatiable curiosity, and no predetermined tasks to allow more \nautonomy than most. These “observer” speakers roam, watch, \nand guide other experiments. When they have reached the \nend of their life cycle, typically after several decades, such \nspeakers seek Noma’s Core. Within this ancient nexus, these \nspeakers are torn limb from limb, relinquishing data drives \nfull of their accumulated experiences.\nA protocite speaker has humanoid features. Despite this \nappearance, its upper body, limbs, and head are reconfigurable. \nThe construct can recreate a wide variety of physical features \nand mannerisms.",
+    "artwork": "data/starfinder-art/dawn-of-flame/protocite-speaker-3.webp"
+  },
+  {
+    "name": "Dimensional Shambler",
+    "family": "Dimensional Shambler",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Medium outsider (chaotic, evil, extraplanar)",
+    "page": 55,
+    "source": "Dawn of Flame: The Blind City",
+    "core": "CE Medium outsider (chaotic, evil, extraplanar)\nInit +3; Senses darkvision 60 ft.; Perception +16\nDEFENSE HP 125\nEAC 20; KAC 22\nFort +11; Ref +9; Will +9\nDefensive Abilities resist conjuration; DR 5/lawful\nOFFENSE\nSpeed 30 ft.\nMelee claw +20 (3d4+13 S plus grab)\nSpell-Like Abilities (CL 8th)\n1/day—displacement\n3/day—dimensional anchor (see sidebar), plane shift\nAt will—dimension door\nSTATISTICS\nStr +5; Dex +3; Con +5; Int –2; Wis +2; Cha +0\nSkills Mysticism +16, Sense Motive +16, Stealth +16, \nLanguages Aklo\nOther Abilities dimension mastery, planar mastery\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or gang (3–8)",
+    "abilities": [
+      {
+        "name": "Dimension Mastery (Ex)",
+        "text": "After being affected by dimension \ndoor, a dimensional shambler can take actions normally. \nIn addition, the shambler can attempt a Mysticism check \nto ignore effects that prevent planar travel (DC = 10 + the \nlevel or CR of the effect or its creator, whichever is higher). \nIf successful, the shambler ignores the effect for 1 round."
+      },
+      {
+        "name": "Planar Mastery (Ex)",
+        "text": "When a dimensional shambler uses \nplane shift, it does so as a full action during which \nit shimmers and fades to transparency. The \nshambler can arrive in a specific location if \nit succeeds at a DC 20 Mysticism check. In \naddition, a dimensional shambler can take \none unwilling creature with it when \nit uses plane shift, provided the \nshambler has the target grappled \nor pinned. The creature can negate \nthe plane shift effect on itself with a \nsuccessful DC 16 Will save."
+      },
+      {
+        "name": "Resist Conjuration (Ex)",
+        "text": "Dimensional \nshamblers are immune to effects that \nhave the calling or summoning descriptors. A shambler can \nsense when it has been targeted by such an effect and use \nplane shift to travel to the location of the effect’s creator."
+      }
+    ],
+    "lore": "Dimensional shamblers are lean, humanoid-shaped beings that \nmove as if intoxicated. They are relentless planar explorers. \nViolence and abduction define their interactions with \nother creatures.",
+    "artwork": "data/starfinder-art/dawn-of-flame/dimensional-shambler-4.webp"
+  },
+  {
+    "name": "Magma Ooze",
+    "family": "Magma Ooze",
+    "cr": "7",
+    "xp": 3200,
+    "type": "Large ooze (fire)",
+    "page": 56,
+    "source": "Dawn of Flame: The Blind City",
+    "core": "N Large ooze (fire)\nInit –2; Senses blindsight (vibration) 60 ft., sightless; \nPerception +14\nDEFENSES HP 120\nEAC 18; KAC 19\nFort +11; Ref +7; Will +4\nDefensive Abilities molten body, split; Immunities fire, ooze \nimmunities\nWeaknesses petrified by water, vulnerable to cold\nOFFENSE\nSpeed 20 ft., climb 20 ft.\nMelee slam +16 (2d6+12 B & F plus grab; critical burn 1d6)\nRanged hurl magma +14 (2d6+7 B & F; critical burn 1d6)\nSpace 10 ft.; Reach 5 ft.\nSTATISTICS\nStr +5; Dex –2; Con +4; Int —; Wis +2; Cha –4\nSkills Athletics +14 (+22 to climb)\nOther Abilities mindless\nECOLOGY\nEnvironment any underground\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Hurl Magma (Su)",
+        "text": "A magma ooze can hurl magma at a range \nincrement of 20 feet to a maximum range of 100 feet."
+      },
+      {
+        "name": "Molten Body (Su)",
+        "text": "Any melee weapon striking the magma \nooze takes 2d6 fire damage, ignoring hardness. If the \nweapon’s wielder fails a DC 15 Reflex save, the weapon \ngains the burning condition, which deals 1d6 fire damage \nthat ignores hardness."
+      },
+      {
+        "name": "Petrified by Water (Ex)",
+        "text": "When exposed to a least 1 bulk of \nwater, such as in heavy rain or a pool, the magma ooze is \nstaggered for 1 round. A magma ooze is also staggered for \n1 round if it starts its turn in such conditions. A magma \nooze staggered in this way for 5 or more consecutive \nrounds becomes petrified. It remains petrified until \nthe source of the petrification is removed and the ooze \nsucceeds at a DC 20 Fortitude saving throw, which it can \nattempt at the end of each of its turns."
+      },
+      {
+        "name": "Split (Ex)",
+        "text": "If a magma ooze takes cold damage, provided \nit has at least 12 Hit Points remaining, it splits into two \noozes. The new magma ooze appears in an adjacent \nunoccupied space. If there is no such free space, the ooze \ndoesn’t split. Each ooze has half the original’s remaining \nHit Points. The new ooze acts just after the original ooze \nin the initiative order."
+      }
+    ],
+    "lore": "Magma oozes are living pools of bubbling molten \nrock that churn and move of their own accord. \nThey can be found on the Plane of Earth and \nthe Plane of Fire. On the Material Plane, they \narise spontaneously from planar influences or bizarre \nmagic, usually in the vicinity of volcanoes. Magma \noozes have also been known to form when molten rock \nis suddenly pulled into the Drift.\nA magma ooze has an extraordinarily high body \ntemperature. An agitated magma ooze can jettison chunks \nof its superheated mass as projectiles of burning rock \nand protoplasm.\nAlthough mindless, a magma \nooze instinctively avoids \nwater and extreme cold. \nCold causes the ooze to \nsplit, while water causes \nits body to harden. Prolonged periods of \nsubmersion might even harden the ooze’s \nsurface into a stiff shell, rendering the creature \ntotally immobile until it emerges and becomes molten \nonce more.\nA typical magma ooze is 10 feet wide \nwhen its body is spread 6 \ninches thick. It weighs 2 tons.",
+    "artwork": "data/starfinder-art/dawn-of-flame/magma-ooze-4.webp"
+  },
+  {
+    "name": "Magmin",
+    "family": "Magmin",
+    "cr": "3",
+    "xp": 800,
+    "type": "Small outsider (elemental, extraplanar, fire)",
+    "page": 57,
+    "source": "Dawn of Flame: The Blind City",
+    "core": "CN Small outsider (elemental, extraplanar, fire)\nInit +2; Senses darkvision 60 ft.; Perception +8\nAura searing (5 ft., DC 12)\nDEFENSE  HP 32\nEAC 15; KAC 17\nFort +6; Ref +4; Will +3\nDefensive Abilities molten body; DR 5/magic; Immunities \nelemental immunities, fire\nWeaknesses vulnerable to cold\nOFFENSE\nSpeed 30 ft.\nMelee slam +11 (1d6+4 B & F; critical burn 1d4)\nSTATISTICS\nStr +1; Dex +2; Con +4; Int –1; Wis +0; Cha +0\nSkills Acrobatics +8, Athletics +8, Stealth +13\nLanguages Ignan\nECOLOGY\nEnvironment any land (Plane of Fire)\nOrganization solitary, pair, flow (3–8), eruption (9–24)",
+    "abilities": [
+      {
+        "name": "Molten Body (Su)",
+        "text": "Any melee weapon striking the magmin \ntakes 1d4 fire damage, ignoring hardness. If the weapon’s \nwielder fails a DC 12 Reflex save, the weapon gains the \nburning condition, which deals 1d4 fire damage that \nignores hardness."
+      },
+      {
+        "name": "Searing Aura (Su)",
+        "text": "A magmin radiates volcanic heat, and any \ncreature that starts its turn in the aura must succeed at a \nDC 12 Fortitude save or take 1d4 fire damage."
+      }
+    ],
+    "lore": "The mischievous magmins seek places where their native \nPlane of Fire touches the Material Plane, allowing them to \nslip between planes. When a magmin appears on the Material \nPlane, it does so in places of immense heat, such as within \nlava. An influx of magmins can disrupt magma flows, causing \nvolcanic eruptions and earthquakes. \nThough few mortals know what causes magmins to begin \ntheir exodus from their home plane, the truth is that \nmagmins aren’t very imposing in comparison to other \ncreatures that inhabit the Plane of Fire. Such creatures \nregularly push magmins around or annex their \nterritory, forcing magmins to migrate, sometimes in \nlarge groups. Ousted magmins are untrusting and \ninquisitive, bombarding intruders with questions \nin a harsh tone. If magmins dislike the answers to \nthese interrogations, they can become aggressive, \neven against stronger beings.\nMagmin settlements can be found within the protective crust \nof magma pillars caused by geyser-like eruptions, where many \npools of lava can be found. Magmins enjoy dwelling in these \npools and use them for all sorts of purposes, much like other \nspecies use hot springs. Unlike other species, magmins also use \nthese pools to kill interlopers and cook them, consuming the \nash, bones, and minerals left over as a tasty treat.\nMagma flows through a magmin’s veins and washes over its \nbody, giving off extreme heat. A tiny, fiery heart burns within \na magmin, like the core of a terrestrial planet. Few have seen \na magmin’s heart, however. Magmins cool quickly when they \ndie or disintegrate into the surrounding lava. Cracking a dead \nmagmin open reveals only dense rock and, sometimes, a few \neven denser gemstones. What magmins lack in height, they \nmake up for in weight. They stand roughly 4 feet tall and weigh \naround 300 pounds due to their rocky makeup.",
+    "artwork": "data/starfinder-art/dawn-of-flame/magmin-4.webp"
+  },
+  {
+    "name": "Pyric Harbinger",
+    "family": "Pyric Harbinger",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Medium aberration",
+    "page": 58,
+    "source": "Dawn of Flame: The Blind City",
+    "core": "CE Medium aberration\nInit +6; Senses darkvision 120 ft., see in darkness, sense \nthrough (life) 30 ft.; Perception +16\nAura alien presence (30 ft., DC 18, sickened 1d4 rounds)\nDEFENSE  HP 110\nEAC 21; KAC 21\nFort +9; Ref +11; Will +7\nDefensive Abilities amorphous, ash consumption, void \nadaptation; Immunities bleed, death effects, disease, \nelectricity, exhaustion, fatigue, fire, paralysis, poison,  \nsleep, stunning\nOFFENSE\nSpeed 10 ft., fly 60 ft. (Su, perfect)\nMelee tendril +17 (1d12+8 F plus pyric curse; critical burn 1d8 F)\nRanged pyric beam +17 (1d0+8 F plus pyric curse; critical burn \n1d8 F)\nSpace 5 ft.; Reach 5 ft. (15 ft. with tendril)\nOffensive Abilities pyric fire\nSTATISTICS\nStr +0; Dex +6; Con +2; Int +2; Wis +0; Cha +4\nSkills Acrobatics +16 (+24 to fly), Intimidate +21, Mysticism +21, \nSense Motive +21\nLanguages Aklo; telepathy 100 ft.\nOther Abilities brightly illuminated, compression, phase, solar \nadaptation, spaceflight (Mysticism), undying\nECOLOGY\nEnvironment any\nOrganization solitary or pair",
+    "abilities": [
+      {
+        "name": "Ash Consumption (Su)",
+        "text": "When a creature within 30 feet takes \nfire damage, a pyric harbinger regains a number of Hit Points \nequal to the damage the creature took, up to a maximum \nequal to the harbinger’s CR per round."
+      },
+      {
+        "name": "Brightly Illuminated (Su)",
+        "text": "Light within 30 feet of a pyric \nharbinger increases by two steps. Light for 30 more feet \nbeyond that increases by one step. Magical darkness \ndecreases this light only if the darkness is from a source \nwith a CR or level higher than the harbinger’s CR."
+      },
+      {
+        "name": "Phase (Su)",
+        "text": "A pyric harbinger can move through objects as if it \nwere incorporeal."
+      },
+      {
+        "name": "Pyric Beam (Su)",
+        "text": "Once per round as a standard action, a pyric \nharbinger can project pyric fire out to a range of 120 feet. \nThis attack has the line weapon special property."
+      },
+      {
+        "name": "Pyric Fire (Su)",
+        "text": "The fire damage of a pyric harbinger burns body \nand spirit, ignoring fire resistance and dealing half damage \neven to creatures with fire immunity. A creature burning \ndue to this fire can gain no bonuses to end that condition. A \ncreature that dies due to pyric fire damage becomes a \npyric revenant (page 60) 1d4 hours later."
+      },
+      {
+        "name": "Undying (Ex)",
+        "text": "Pyric harbingers don’t age and have no \nneed to eat, drink, or sleep."
+      },
+      {
+        "name": "Pyric Curse",
+        "text": "Type curse; Save Fortitude DC 18\nEffect A creature that fails the save gains the burning 1d8 \ncondition. This flame is pyric fire (see special ability). While \naffected, the creature succeeds at saving throws against \nother pyric curses of the same or weaker potency. \nCure 1 save; successful saves against the burning condition are \nsuccessful saves against the curse."
+      }
+    ],
+    "lore": "Though called “the spawn of the Eshtayiv,” pyric \nharbingers are the constituents of this entity rather than \nits offspring. These rare creatures travel through space to \nfind dark places to illuminate and beings to slay, creating \nterror and pyric undead.\nA pyric harbinger looks like an orb of fire, but within that \nflame is a gelatinous sphere that is 5 feet in diameter and \nmostly maw. Those who’ve studied a harbinger’s ashy remains \nestimate they weigh only 100 pounds.",
+    "artwork": "data/starfinder-art/dawn-of-flame/pyric-harbinger-4.webp"
+  },
+  {
+    "name": "Pyric Heliacus",
+    "family": "Pyric Heliacus",
+    "cr": "10",
+    "xp": 9600,
+    "type": "Large undead",
+    "page": 59,
+    "source": "Dawn of Flame: The Blind City",
+    "core": "NE Large undead\nInit +5; Senses darkvision 120 ft., see in darkness, see \ninvisibility, sense through (life) 30 ft.; Perception +19\nAura alien presence (10 ft., DC 19, sickened 1 round)\nDEFENSE  HP 145\nEAC 22; KAC 22\nFort +9; Ref +9; Will +15\nDefensive Abilities ash consumption; Immunities fire,  \nundead immunities\nOFFENSE\nSpeed 30 ft., fly 30 ft. (Su, average)\nMelee slam +18 (2d8+10 B & F plus pyric curse; critical burn \n2d4 F)\nRanged arcing pyric beam +18 (3d4+10 F plus pyric curse; \ncritical burn 2d4 F)\nSpace 10 ft.; Reach 10 ft.\nOffensive Abilities eclipse shroud, implosion, pyric fire\nSpell-Like Abilities (CL 10th)\n1/day—greater invisibility, wall of fire (pyric fire)\n3/day—dispel magic\nConstant—see invisibility, nondetection\nSTATISTICS\nStr +0; Dex +5; Con —; Int +2; Wis +8; Cha +3\nSkills Acrobatics +19, Intimidate +24, Mysticism +24 \nLanguages Aklo; telepathy 60 ft.\nOther Abilities illuminated, unliving\nECOLOGY\nEnvironment any\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Arcing Pyric Beam (Su)",
+        "text": "As pyric beam (page 58). In addition, \nonce per round after hitting a target, the heliacus can bend \nthe line, causing it to continue along a new trajectory."
+      },
+      {
+        "name": "Ash Consumption (Su)",
+        "text": "See page 58."
+      },
+      {
+        "name": "Eclipse Shroud (Su)",
+        "text": "As a standard action, a heliacus can force a \ncreature to succeed at a DC 19 Will saving throw or take 4d8 \ncold damage and become blinded for 1 minute. An affected \ncreature must repeat the saving throw at the start of each of \nits turns, taking 4d8 cold damage on a failure and ending the \nblinded condition on a success."
+      },
+      {
+        "name": "Illuminated (Su)",
+        "text": "Light within 10 feet of a pyric wraith \nincreases by two steps. Light for 10 more feet beyond that \nincreases one step. Magical darkness decreases this light \nonly if from a source with a CR or level higher than the \nheliacus’s CR."
+      },
+      {
+        "name": "Implosion (Su)",
+        "text": "When destroyed, a heliacus implodes, becoming \na gravitational singularity, as the spell (+22 to attack, 5d6 \ndamage), in a random square of its space for 3 rounds."
+      },
+      {
+        "name": "Pyric Curse (Su)",
+        "text": "See page 58; Fortitude DC 19, 2d4 fire damage."
+      },
+      {
+        "name": "Pyric Fire (Su)",
+        "text": "See page 58; Fortitude DC 19."
+      }
+    ],
+    "lore": "A few sapient pyric revenants master the spiritual fires within \nthem, becoming pyric heliacuses instead of pyric wraiths. With \nphenomenal mental discipline, a heliacus can bend fire and light, \nincluding cutting victims off from warmth and sight. Heliacuses \nhunger for knowledge as much as flesh and spirit, so they \nconverse with other beings and seek out repositories of lore. \nHowever, heliacuses are imperious and malevolent, consuming \nanyone who fails to edify or impress them.\nAs a heliacus’s enlightenment grows, so does its body, until the \ncreature tops 12 feet. However, as little more than flame, skin, and \nbone, a heliacus weighs only 300 pounds.",
+    "artwork": "data/starfinder-art/dawn-of-flame/pyric-heliacus-4.webp"
+  },
+  {
+    "name": "Pyric Revenant",
+    "family": "Pyric Revenant",
+    "cr": "4",
+    "xp": 1200,
+    "type": "Medium undead",
+    "page": 60,
+    "source": "Dawn of Flame: The Blind City",
+    "core": "CE Medium undead\nInit +3; Senses darkvision 60 ft.; Perception +10\nDEFENSE HP 50\nEAC 16; KAC 18\nFort +6; Ref +6; Will +5\nImmunities fire, undead immunities\nWeaknesses susceptible to water\nOFFENSE\nSpeed 30 ft.\nMelee slam +12 (1d6+9 B & F plus pyric curse; critical  \nburn 1d4 F)\nRanged pyric bolt +10 (1d4+4 F; critical burn 1d4 F)\nOffensive Abilities pyric fire\nSTATISTICS\nStr +5; Dex +3; Con —; Int +0; Wis +1; Cha +0\nSkills Acrobatics +10, Athletics +15, Intimidate +10\nLanguages Aklo\nOther Abilities dimly illuminated, unliving\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or horde (3–10)",
+    "abilities": [
+      {
+        "name": "Dimly Illuminated (Su)",
+        "text": "Light within 10 feet of a pyric \nrevenant increases by one step. Magical darkness \ndecreases this light only if it’s from a source with a CR or \nlevel higher than the revenant’s CR."
+      },
+      {
+        "name": "Pyric Bolt (Su)",
+        "text": "A pyric revenant can launch a bolt of pyric \nfire with a range increment of 20 feet and a maximum \nrange of 100 feet."
+      },
+      {
+        "name": "Pyric Curse (Su)",
+        "text": "See page 58; Fortitude DC 13, 1d4  \nfire damage."
+      },
+      {
+        "name": "Pyric Fire (Su)",
+        "text": "See page 58; Fortitude DC 13."
+      },
+      {
+        "name": "Susceptible to Water (Su)",
+        "text": "A splash of water deals 1d4 acid \ndamage to a pyric revenant, while a large amount, such \nas heavy rain, deals 2d4 acid damage. Full immersion \nin water deals 4d4 acid damage per round to a pyric \nrevenant. However, water can’t reduce a pyric revenant \nto fewer than one-fifth of its Hit Points (typically 10). Ice \ndoes not trigger a pyric revenant’s water susceptibility."
+      }
+    ],
+    "lore": "When pyric fire kills, it roasts flesh while kindling the spirit. Left \nunchecked, this otherworldly flame awakens a slain creature as \nan undead of ash, embers, and fire. Some pyric revenants smell \nof charred meat, which can be the first indication one is nearby.\nA pyric revenant retains negative traits, such as low cunning \nor the desire to seek out and torment previous adversaries. The \nrevenant might remember unfinished business and important \npeople, and attempt to destroy such vestiges of its former life. \nIf undirected, however, the creature is straightforward in its \nmalice. It carries out no long-term schemes.",
+    "artwork": "data/starfinder-art/dawn-of-flame/pyric-revenant-4.webp"
+  },
+  {
+    "name": "Pyric Wraith",
+    "family": "Pyric Wraith",
+    "cr": "6",
+    "xp": 2400,
+    "type": "Medium undead (incorporeal)",
+    "page": 61,
+    "source": "Dawn of Flame: The Blind City",
+    "core": "CE Medium undead (incorporeal)\nInit +5; Senses darkvision 60 ft.; Perception +13\nDEFENSE  HP 80\nEAC 18; KAC 18\nFort +5; Ref +10; Will +8\nDefensive Abilities ash consumption, incorporeal; \nImmunities fire, undead immunities\nOFFENSE\nSpeed 40 ft., fly 40 ft. (Su, average)\nMelee touch +16 (2d4+6 F plus pyric curse; critical burn \n 2d4 F)\nRanged pyric ray +16 (1d10+6 F plus pyric curse; critical  \nburn 2d4 F)\nOffensive Abilities pyric fire\nSTATISTICS\nStr +0; Dex +5; Con —; Int +0; Wis +3; Cha +2\nSkills Acrobatics +13, Intimidate +18, Sense Motive +13\nLanguages Aklo\nOther Abilities illuminated, unliving\nECOLOGY\nEnvironment any\nOrganization solitary or pair",
+    "abilities": [
+      {
+        "name": "Ash Consumption (Su)",
+        "text": "When a creature within 30 feet takes \nfire damage, a pyric wraith regains a number of Hit Points \nequal to the damage the creature took, up to a maximum \nequal to the wraith’s CR per round."
+      },
+      {
+        "name": "Illuminated (Su)",
+        "text": "Light within 10 feet of a pyric wraith \nincreases by two steps. Light for 10 more feet beyond that \nincreases by one step. Magical darkness decreases this light \nonly if from a source with a CR or level higher than the \nwraith’s CR."
+      },
+      {
+        "name": "Pyric Curse (Su)",
+        "text": "See page 58; Fortitude DC 14, 2d4  \nfire damage."
+      },
+      {
+        "name": "Pyric Fire (Su)",
+        "text": "See page 58; Fortitude DC 14."
+      },
+      {
+        "name": "Pyric Ray (Su)",
+        "text": "A pyric wraith can launch a ray of \npyric fire with a range increment of 30 feet and a \nmaximum range of 150 feet."
+      }
+    ],
+    "lore": "Over centuries, pyric fire consumes a pyric \nrevenant’s flesh, leaving behind an apparition of \nash and embers. This pyric wraith is made of swirling \ncinders rippling around a heart of brighter flame. The \nsmell of ash and smoke often precedes a pyric wraith.\nA pyric wraith retains only a desire to burn living things \nand consume the energy released. These beings rarely make \nfull use of their incorporeality. Overwhelming malice compels \nthem to kill without stealth, inspiring horror as they do so. \nFurther, pyric wraiths hate passing through the darkness \nwithin objects.",
+    "artwork": "data/starfinder-art/dawn-of-flame/pyric-wraith-4.webp"
+  },
+  {
+    "name": "Anassanoi",
+    "family": "Anassanoi",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Medium humanoid (anassanoi)",
+    "page": 55,
+    "source": "Dawn of Flame: Solar Strike",
+    "core": "N Medium humanoid (anassanoi)\nInit +6; Senses blindsense (thought) 30 ft.; Perception +12\nDEFENSE HP 65 RP 4\nEAC 17; KAC 18\nFort +4; Ref +8; Will +7\nDefensive Abilities evasion\nWeaknesses low-light blindness, open\nOFFENSE\nSpeed 40 ft.\nMelee survival knife +12 (1d4+5 S)\nRanged static arc pistol +12 (1d6+4 E; critical arc 2)\nOffensive Abilities debilitating trick, trick attack +3d8\nSTATISTICS\nStr +0; Dex +5; Con +0; Int +1; Wis +2; Cha +3\nSkills Culture +17, Diplomacy +12, Medicine +12, \nSense Motive +17 (+21 to trick attack), Stealth +17\nLanguages Anassan; telepathy 30 ft.\nOther Abilities operative exploits (field treatment, glimpse the \ntruth, jack of all trades), specialization (detective)\nGear business stationwear, static arc pistol with 2 batteries \n(20 charges each), survival knife\nECOLOGY\nEnvironment any (Kahlannal)\nOrganization solitary, pair, or team (3–6)",
+    "abilities": [
+      {
+        "name": "Low-Light Blindness (Ex)",
+        "text": "Anassanois treat dim light as if it \nwere darkness."
+      },
+      {
+        "name": "Open (Ex)",
+        "text": "Other creatures receive a +6 bonus to Sense \nMotive checks against an anassanoi who is using telepathy \nto communicate with them. Anassanois gain a +2 bonus to \nDiplomacy checks when using telepathy to communicate."
+      }
+    ],
+    "lore": "Anassanois are native to a distant star, Anassan, which they \nleft in a generation ship named the Kahlannal. For more on \nanassanoi culture and their city of Kahlannal, see pages 38–45.\nThe typical anassanoi is staunchly loyal, sympathetic, and \neffusive with friends. However, by human standards, anassanoi \nbody language and facial expressions lack animation and \nemotion, despite the fact that an anassnoi has three eyes and \ntwo (vertical) mouths. Anassanois are natural telepaths and \nextremely open when communicating with telepathy, suffusing \nsuch exchanges with the feelings their physical gestures lack. \nThis openness translates into emotional honesty, offering others \na ready sense of who the speaking anassanoi is. An anassanoi \nwho wants to avoid this openness can learn to suppress it by \nbecoming practiced in deception, but few anassanois do so. \nA typical anassanoi stands almost 8 feet tall but is slender, \nweighing around 200 pounds. They mature at about age 25 and \nlive for around 150 years.",
+    "className": "Operative",
+    "artwork": "data/starfinder-art/dawn-of-flame/anassanoi-5.webp"
+  },
+  {
+    "name": "Chomurk",
+    "family": "Chomurk",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Large magical beast",
+    "page": 56,
+    "source": "Dawn of Flame: Solar Strike",
+    "core": "N Large magical beast\nInit +2; Senses darkvision 60 ft., low-light vision; \nPerception +16\nDEFENSE HP 130 \nEAC 19; KAC 23\nFort +12; Ref +12; Will +7\nDefensive Abilities void adaptation; Immunities cold, fire\nOFFENSE\nSpeed 30 ft., climb 30 ft.; biothruster 200 ft.\nMelee bite +20 (3d4+14 P) \nRanged flame jet +17 (2d6+8 F; critical knockdown)\nSpace 10 ft.; Reach 10 ft. \nSTATISTICS\nStr +6; Dex +2; Con +4; Int –3; Wis –1; Cha +1\nSkills Athletics +21, Physical Science +16, Piloting +16\nOther Abilities  move worlds, spaceflight\nECOLOGY\nEnvironment vacuum\nOrganization solitary, pair, or hive (12–64)",
+    "abilities": [
+      {
+        "name": "Biothruster (Ex)",
+        "text": "A chomurk can fly as a full action at the \nlisted speed. It must move in a straight line while flying \nin this way, and it can use the Piloting skill instead of \nAcrobatics to fly in difficult or dangerous conditions."
+      },
+      {
+        "name": "Flame Jet (Ex)",
+        "text": "A chomurk can use its biothruster as a ranged \nweapon with the line and unwieldy weapon special \nproperties and a total range of 40 feet. Though the jet of \nflame deals fire damage, it is also treated as having the \nforce descriptor (Starfinder Core Rulebook 269)."
+      },
+      {
+        "name": "Move Worlds (Su)",
+        "text": "A hive of at least 32 chomurks can \nmeld their bodies together in a unique metamorphosis \nthat amplifies their natural thruster abilities. Chomurks \ncombined in this manner dissolve and merge their limbs \nin a process that takes 1 hour, creating a pyramidal \nmound of bodies that acts as a single huge thruster \ncapable of altering the orbit of the asteroid, space \nstation, ship, or similarly sized astronomical body upon \nwhich it resides. Chomurks combined in this manner \nbecome a single entity, but are otherwise helpless and \nrely on nonmerged chomurks to defend them."
+      }
+    ],
+    "lore": "Sometimes called “sunchasers,” chomurks are known for their \nunique, dangerous life cycle. When a chomurk first lands on an \nasteroid, space station, or similarly small astronomical body, it \nimmediately begins devouring anything it can find, preferring \norganic matter but eating metals or stone if necessary. If \nprovided with sufficient material, it can reproduce asexually \nin a matter of hours, giving birth to a clone that grows to \nadult size in a day. The hive continues to mindlessly eat and \nreproduce, at which point some individuals begin melding their \nbodies together to create a “thruster-mound.” Guarded by \nnonmerged chomurks, the thruster-mound begins \npushing the celestial object into a decaying orbit \ntoward the nearest sun at exceptional speeds. \nAs they approach the star, the nonmerged \nchomurks absorb solar radiation that both \nempowers and mutates them, creating genetic \ndiversity. At the last minute, those chomurks \nlaunch themselves off their temporary home, scattering \nback out into space, where they hibernate until running across \na new object and beginning the process again. Those chomurks \nincorporated into the thruster-mound are willingly sacrificed in \nthe fires of the sun—along with any remaining residents of the \nhijacked celestial body.\nChomurks resemble 8-foot-long, 2,000-pound isopods, \nwith colorful articulated shells and two sets \nof mandibles arranged in a cross shape. \nA ridge running down their back ends \nat a cylindrical protrusion with a rear-facing \norifice—this is their biothruster, capable of releasing \nastonishingly powerful blasts of focused flame and force. \nWith little intelligence, chomurks instinctively organize \ntoward a collective goal, willingly sacrificing themselves for \nthe good of the hive.",
+    "artwork": "data/starfinder-art/dawn-of-flame/chomurk-5.webp"
+  },
+  {
+    "name": "Devil, Hacker (Lislaroth)",
+    "family": "Devil, Hacker (Lislaroth)",
+    "cr": "10",
+    "xp": 9600,
+    "type": "Medium outsider (devil, evil, extraplanar, lawful)",
+    "page": 57,
+    "source": "Dawn of Flame: Solar Strike",
+    "core": "LE Medium outsider (devil, evil, extraplanar, lawful)\nInit +1; Senses darkvision 60 ft., see in darkness; Perception +19\nDEFENSE  HP 140\nEAC 22; KAC 23\nFort +11; Ref +9; Will +13\nDR 5/good; Immunities fire, poison; Resistances acid 10,  \ncold 10; SR 21\nWeaknesses technomagical susceptibility\nOFFENSE\nSpeed 30 ft., fly 60 ft. (Su, perfect)\nMelee claw +19 (2d8+11 S)\nRanged electrical discharge +19 (3d4+10 E)\nOffensive Abilities overload (DC 19), override (DC 19)\nSpell-Like Abilities (CL 10th)\n1/day—destruction protocol, rewire flesh (DC 22), soothing \nprotocol, summon allies (2 imps 60%)\n3/day—instant virus (DC 21), synaptic pulse (DC 21)\nAt will—implant data, inject nanobots (DC 20), security seal\nSTATISTICS\nStr +1; Dex +1; Con +3; Int +8; Wis +2; Cha +5\nSkills Bluff +19, Computers +24, Sense Motive +19\nLanguages Celestial, Draconic, Infernal; telepathy 100 ft.\nOther Abilities mechanic tricks (distracting hack, ghost \nintrusion), possess computer, remote hack (40 ft.; DC 19)\nECOLOGY\nEnvironment any (Hell)\nOrganization solitary, pair, or packet (3–6)",
+    "abilities": [
+      {
+        "name": "Electrical Discharge (Ex)",
+        "text": "A lislaroth can fire an electrical bolt \nas a ranged attack with a range increment of 40 feet."
+      },
+      {
+        "name": "Possess Computer (Su)",
+        "text": "As a full action that provokes attacks \nof opportunity, a lislaroth can convert its body and gear \ninto digital code and merge with a computer to which it \nhas access. This ability fails if the devil is encumbered. \nWhile possessing a computer, the devil has total cover \nand is immune to any effect that requires it to have a \nbody. A lislaroth can use the Computers skill on the \npossessed system. The devil firsts attempts to disable and \nimpersonate any artificial personality the system has. If \nthe computer is destroyed, the possession ends unless the \ndevil can use a reaction to flee to a connected system.\nWhile possessing a computer, a lislaroth can be found \nand rooted out as though it were a module of a computer \n(tier = 1/2 the devil’s CR) behind a fake shell and with \nfeedback and firewall countermeasures. A revealed \nlislaroth can be forced out of a possessed computer with \na successful DC 33 Computers check. A dismissal spell \ncast on the computer can force the lislaroth back to Hell, \nbut if the spell would send the devil to a random plane, the \ndevil is instead forced to end the possession. When the \npossession ends, the devil appears in an unoccupied space \nas close to the computer as possible.\nWhen it exits a computer, the lislaroth can take a \nreaction to leave behind a software imp (Starfinder \nArmory 124) of an item level equal to half the devil’s CR."
+      },
+      {
+        "name": "Technomagical Susceptibility (Ex)",
+        "text": "Any effect that \nworks on a construct works on a lislaroth. An effect \nthat works on a construct and an outsider has the \nworst possible effect."
+      }
+    ],
+    "lore": "Lislaroths are Hell’s digital spies. They gain access to \nsensitive data, which \nthey use or trade to \ncorrupt mortal souls.\nA lislaroth stands \n6 feet tall and weighs \n170 pounds.",
+    "artwork": "data/starfinder-art/dawn-of-flame/devil-hacker-lislaroth-5.webp"
+  },
+  {
+    "name": "Genie, Shaitan",
+    "family": "Genie, Shaitan",
+    "cr": "7",
+    "xp": 3200,
+    "type": "Large outsider (earth, extraplanar)",
+    "page": 58,
+    "source": "Dawn of Flame: Solar Strike",
+    "core": "LN Large outsider (earth, extraplanar)\nInit +1; Senses blindsight 60 ft. (ground vibration); darkvision \n60 ft.; Perception +14\nDEFENSE HP 105\nEAC 18; KAC 22\nFort +11; Ref +6; Will +9\nImmunities electricity\nOFFENSE\nSpeed 20 ft., burrow 60 ft., climb 20 ft.\nMelee sintered longsword +18 (2d8+12 S) or\nslam +18 (2d6+12 B)\nRanged tactical reaction cannon +14 (2d10+7 P)\nSpace 10 ft.; Reach 10 ft.\nOffensive Abilities earth mastery, metalmorph, stone curse\nSpell-Like Abilities (CL 7th; ranged +18)\n1/day—wall of stone (see the sidebar), slow (DC 16)\n3/day—dust cloud (as fog cloud), hold person (DC 15), \nreflecting armor (DC 15)\nAt will—disguise self, grease (DC 14), plane shift  (willing \ntargets to elemental planes, Astral Plane, or Material \nPlane only)\nSTATISTICS\nStr +5; Dex +1; Con +4; Int +2; Wis +2; Cha +2\nSkills Bluff +14, Engineering +19, Mysticism +14, Sense Motive +14\nLanguages Aquan, Auran, Common, Ignan, Terran; \ntelepathy 100 ft.\nOther Abilities metal glide\nGear shaitan armor (as d-suit II), sintered longsword, tactical \nreaction cannon with 12 heavy rounds\nECOLOGY\nEnvironment any (Plane of Earth)\nOrganization solitary, pair, company (3–6), or band (7–12)",
+    "abilities": [
+      {
+        "name": "Blindsight (Ex)",
+        "text": "A shaitan can pinpoint the location of a \ncreature touching the same ground the shaitan is on or on \na solid surface connected to that ground."
+      },
+      {
+        "name": "Earth Mastery (Ex)",
+        "text": "See page 47 of the Starfinder Alien Archive."
+      },
+      {
+        "name": "Metal Glide (Ex)",
+        "text": "As the earth glide universal creature rule, \nbut the shaitan can also move through metal."
+      },
+      {
+        "name": "Metalmorph (Su)",
+        "text": "As a standard action, a shaitan can touch a \nsingle metal object of no more than 1 bulk and transform it \ninto any other metal. The transformation lasts 1 day."
+      },
+      {
+        "name": "Stone Curse (Su)",
+        "text": "Any melee attack a shaitan makes against \na foe adjacent to an earth, stone, or metal surface gains \nthe entangle weapon special property as if from a weapon \nwith an item level equal to the shaitan’s CR. The surface \ndoes the entangling, rather than the weapon."
+      }
+    ],
+    "lore": "Shaitans are proud genies resembling giants carved from \nstone and gems. They hail from the Plane of Earth where they \ncontrol vast corporations that vie for mineral-rich regions. \nThey treat mortal sapient beings as, at best, valued employees. \nHowever, these genies reward industry and pay their debts.\nA shaitan stands 11 feet tall and weighs 5,000 pounds.",
+    "artwork": "data/starfinder-art/dawn-of-flame/genie-shaitan-5.webp"
+  },
+  {
+    "name": "Planar Scion, Oread",
+    "family": "Planar Scion, Oread",
+    "cr": "1",
+    "xp": 400,
+    "type": "Medium outsider (native)",
+    "page": 60,
+    "source": "Dawn of Flame: Solar Strike",
+    "core": "LN Medium outsider (native)\nInit +1; Senses darkvision 60 ft.; Perception +5\nDEFENSE HP 20\nEAC 13; KAC 15\nFort +3; Ref +1; Will +3\nResistances  acid 5\nOFFENSE\nSpeed 25 ft.\nMelee assault hammer +8 (1d6+5 B)\nRanged utility scattergun +5 (1d4 P) or\nstickybomb grenade I +5 (explode [10 ft., entangle 2d4 \nrounds, DC 10])\nOffensive Abilities  earth affinity, fighting styles (guard)\nOread Spell-Like Abilities  (CL 1st; ranged +5)\nAt will—energy ray (acid only)\nSTATISTICS\nStr +4; Dex +1; Con +1; Int +0; Wis +2; Cha –1\nSkills Athletics +10, Intimidate +5, Survival +5\nLanguages  Common, Terran\nOther Abilities armor training\nGear lashunta ringwear I, assault hammer, utility \nscattergun with 8 shells, stickybomb grenades I (2)\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or team (3–5)",
+    "abilities": [
+      {
+        "name": "Earth Affinity (Su)",
+        "text": "See Racial Traits."
+      },
+      {
+        "name": "Racial Traits",
+        "text": "Ability Adjustments:  +2 Str, +2 Wis, –2 Cha\nHit Points: 6\nSize and Type: Oreads are Medium outsiders with the \nnative subtype.\nAcid Resistance: Oreads have acid resistance 5.\nDarkvision: Oreads have darkvision with a range of 60 feet.\nEarth Affinity: Whenever an oread deals acid damage \n(including with spells such as energy ray), the oread \ncan change it to bludgeoning damage instead. This \ndoesn’t change anything else about the effect dealing \nthe damage.\nSpell-Like Ability: An oread can use energy ray as a spell-\nlike ability at will but can deal only acid damage with \nthe ray. The oread’s caster level is equal to their level."
+      }
+    ],
+    "lore": "Oreads are humanoids whose bloodline is \ninfused with power from the Plane of Earth, such \nas from a shaitan (see page 58). Oreads usually \nhave skin of a dark neutral tone, and some have \nfeatures that appear to be made of stone, crystal, or packed \nearth. Oreads are generally calm to the point of stoicism.",
+    "className": "Soldier",
+    "artwork": "data/starfinder-art/dawn-of-flame/planar-scion-oread-5.webp"
+  },
+  {
+    "name": "Xaxmellia",
+    "family": "Xaxmellia",
+    "cr": "17",
+    "xp": 102400,
+    "type": "Colossal magical beast (colossus)",
+    "page": 61,
+    "source": "Dawn of Flame: Solar Strike",
+    "core": "N Colossal magical beast (colossus)\nInit +5; Senses blindsense (thought) 120 ft., blindsight \n(sound) 60 ft.; Perception +29\nAura destructive rain (30 ft., DC 22)\nDEFENSE HP 340\nEAC 31; KAC 33\nFort +21; Ref +21; Will +15\nDefensive Abilities regeneration 15 (cold); Immunities acid, \npoison; Resistances fire 30, sonic 30\nWeaknesses vulnerable to cold\nOFFENSE\nSpeed 50 ft., burrow 20 ft., fly 100 ft. (Ex, average), swim \n100 ft.\nMelee bite +32 (3d12+25 A & P) or\nclaw +32 (3d12+25 S) or\ntail +32 (3d10+25 P; critical knockdown)\nMultiattack bite +29 (3d12+25 A & P), 2 claws +29 \n(3d12+25 S), tail +29 (3d10+25 P; critical knockdown)\nSpace 50 ft.; Reach 50 ft.\nOffensive Abilities acidic breath weapon (120-ft. line, 17d6 A, \nDC 22, usable every 1d4 hours), demolish structures, \nsonic breath weapon (90-ft. cone, 17d6 So and deafened \n1 minute, DC 22 for half and no deafened, usable every \n1d4 rounds), wing buffet\nSTATISTICS\nStr +8; Dex +5; Con +11; Int –2; Wis +2; Cha +0\nSkills Acrobatics +29, Athletics +29, Intimidate +29, \nSurvival +29\nLanguages Ancient Daimalkan (can’t speak \nany language)\nOther Abilities amphibious, \nmassive\nECOLOGY\nEnvironment any (Daimalko)\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Demolish Structures (Ex)",
+        "text": "See page 72 of \nthe Starfinder Alien Archive."
+      },
+      {
+        "name": "Destructive Rain (Su)",
+        "text": "While the \nxaxmellia has half its Hit Points or \nfewer or the bleeding condition, \nthe acidic blood pouring and \nscales falling from its body create \na rain of destruction within 30 feet of the \ncreature. Those in this area take 3d12 acid and \nbludgeoning damage each round (Reflex \nDC 22 half)."
+      },
+      {
+        "name": "Wing Buffet (Ex)",
+        "text": "As a full action, \na xaxmellia can flap its \nwings to slash at nearby \ncreatures and stir up a debris-filled wind. When using \nthis ability, a xaxmellia can make two claw attacks, using \nits multiattack attack bonus. Additionally, each Huge or \nsmaller creature within 120 feet of the xaxmellia must \nattempt a DC 22 Fortitude saving throw or be knocked \nprone and pushed 1d4 × 10 feet away from the xaxmellia. \nDust obscures the area, so creatures within 5 feet of \nan attacker have concealment against that attacker, \nand creatures farther away from an attacker have total \nconcealment against that attacker. The dust remains in \nthe air until the end of the xaxmellia’s next turn."
+      }
+    ],
+    "lore": "Xaxmellias are kaiju native to Daimalko ( Starfinder Core \nRulebook 464). The first rose from an acidic lake in the caldera \nof a quiescent volcano, and the volcano erupted soon after. \nThese colossi are capable of burrowing through soil and rubble \nin a bizarre corkscrew fashion, using this ability to hide and \nthen ambushing prey, including rival kaiju.\nThe typical xaxmellia is 70 feet tall.",
+    "artwork": "data/starfinder-art/dawn-of-flame/xaxmellia-5.webp"
+  },
+  {
+    "name": "Genie, Marid",
+    "family": "Genie, Marid",
+    "cr": "9",
+    "xp": 6400,
+    "type": "Large outsider (aquatic, extraplanar, water)",
+    "page": 55,
+    "source": "Dawn of Flame: Assault on the Crucible",
+    "core": "CN Large outsider (aquatic, extraplanar, water)\nInit +4; Senses darkvision 60 ft.; Perception  +17\nDEFENSE HP 145\nEAC 22; KAC 24\nFort +11; Ref +11; Will +10\nDefensive Abilities water mastery\nOFFENSE\nSpeed 20 ft., swim 60 ft.\nMelee slam +22 (2d10+15 B; critical knockdown)\nRanged water bolt +20 (5d4+9 B & C; critical blindAR)\nSpace 10 ft.; Reach 10 ft.\nOffensive Abilities vortex (4d6+9 B, DC 16, 1/10 minutes)\nSpell-Like Abilities (CL 9th)\n1/year—wish (for non-genies only)\n1/day—holographic image (4th level, DC 17)\n3/day—invisibility, see invisibility\nAt will—arcane sight, fog cloud, life bubble, \nplane shift (willing targets to Elemental \nPlanes, Astral Plane, or Material Plane only)\nSTATISTICS\nStr +6; Dex +4; Con +4; Int +2; Wis +2;  \nCha +3\nSkills Athletics +22, Diplomacy +17, \nMysticism +17, Sense Motive +17, \nStealth +17\nLanguages Aquan, Auran, Common, \nIgnan, Terran; telepathy 100 ft.\nOther Abilities amphibious, change shape \n(humanoid)\nGear gold AbadarCorp travel suit\nECOLOGY\nEnvironment any (Plane of Water)\nOrganization solitary, pair, company \n(3–6), or band (7–12)",
+    "abilities": [
+      {
+        "name": "Water Bolt (Su)",
+        "text": "As a standard action, a marid \ncan emit a bolt of heat-sapping water \nin a 60-foot line. The marid can choose \nwhether or not this line of water deals \ndamage. Regardless, the line ends the \nburning condition on any creature it hits and \nputs out fires in its area. If a fire is magical, it \ngoes out only if its creator is of a CR or level equal \nto or lower than the marid’s CR.\nIn addition, the marid can cause the bolt to be \ncontinuous. Doing so has no additional effect on \ntargets already within the line, but anything that \nmoves across the line is attacked using \nthe original attack roll and damage. A \ntarget the line hits but doesn’t damage \nblocks the line as normal. If an existing blockage is \nremoved, the line extends out to its maximum range \nunless blocked anew, and it can damage creatures and \nobjects it failed to reach previously. The marid can’t \ndamage a target more than once per round with this \ncontinuous line. If the marid moves from where the line \nwas initiated, the line ends immediately."
+      },
+      {
+        "name": "Water Mastery (Ex)",
+        "text": "Waterborne creatures take a –1 penalty \nto attack and damage rolls against a marid."
+      }
+    ],
+    "lore": "While they are powerful elemental outsiders, marids are \nalso among the most freewheeling, fun-loving, and \ncapricious of genies. Others among their extraplanar \nkin—especially efreet and shaitans—see marids as \nannoyingly mercurial or embarrassingly frivolous, \nwhile marids find their dour counterparts too \nserious or rigid.\nMost marids are passionate about their \npursuit of creativity and knowledge, including \nartistic endeavors, such as dance or \nstorytelling, and scholarly pursuits, such \nas science or engineering. Curious \nand outgoing, they also enjoy \nthe company of other peoples. \nMany travel in search of new \nexperiences, wider audiences, \nand fellow philosophers; the \nMaterial Plane is a common \ndestination, especially watery \nworlds or moons, such as Kalo-Mahoi.\nMarids claim to rule the Plane of Water, \nbut the truth is that they are divided into \nnumerous nations there. Although these \nstates rarely engage in open conflict, they \nwork together equally as rarely. Most \nruling marids, usually monarchs, are as \nindividualistic and capricious as the genies \nthey rule. Marid society has complex \nrules of hospitality, developed over eons, \nto rein in their worst impulses. They \nalso have a tradition of rewarding \nthose they find worthy. Marids \nare most likely to grant a wish to \nanother romantic or visionary, but \neven these whimsical genies use \ntheir reality-altering power with \ngreat  care.\nA typical marid stands \n16 feet tall and weighs \n2,500 pounds.",
+    "artwork": "data/starfinder-art/dawn-of-flame/genie-marid-6.webp"
+  },
+  {
+    "name": "Neotophet",
+    "family": "Neotophet",
+    "cr": "10",
+    "xp": 9600,
+    "type": "Large construct (magical, technological)",
+    "page": 56,
+    "source": "Dawn of Flame: Assault on the Crucible",
+    "core": "N Large construct (magical, technological)\nInit +5; Senses darkvision, low-light vision; Perception +19\nDEFENSE HP 165\nEAC 23; KAC 25\nFort +10; Ref +10; Will +7\nDR 5/adamantine; Immunities construct immunities, fire\nOFFENSE\nSpeed 40 ft.\nMelee bite +23 (2d10+18 B plus swallow whole) or\nslam +23 (2d10+18 B; critical knockdown)\nSpace 10 ft.; Reach 5 ft.\nOffensive Abilities swallow whole (special, EAC 23, KAC 25, \n65 HP), trample (2d10+18 B, DC 17)\nSTATISTICS\nStr +8; Dex +5; Con —; Int +1; Wis +3; Cha –1\nSkills Acrobatics +19, Athletics +24, Intimidate +19\nLanguages Common\nOther Abilities conductive, unliving\nECOLOGY\nEnvironment any\nOrganization solitary, capture team (1 plus 4 patrol-class \nsecurity robots), or prison (2–12)",
+    "abilities": [
+      {
+        "name": "Conductive (Ex)",
+        "text": "If a neotophet is dealt fire or electricity \ndamage, half the damage dealt passes through the \nneotophet and into any creatures inside it."
+      },
+      {
+        "name": "Swallow Whole (Ex)",
+        "text": "When a creature is placed inside a \nneotophet’s hollow spherical interior, the construct’s maw \nlocks down, preventing the neotophet from using its bite \nattack but keeping the trapped creature from climbing \nout. If the neotophet moves 10 feet or more on its turn, \na creature inside it must succeed at a DC 17 Reflex save \nor become staggered until the start of the neotophet’s \nnext turn. A neotophet’s reinforced interior prison is \nstronger than normal for a creature of its CR—however, a \nswallowed creature can attempt to force open the locked \naccess hatch built into the neotophet’s lower body. Doing \nso requires the creature trying to open the hatch to \nsucceed at a DC 30 Engineering check. Once a creature \nescapes through the hatch, the hatch closes and locks \nagain. This hatch can be opened from the outside only if \nthe neotophet is unable to act or willing to open the hatch.\nA neotophet is a specialized robotic construct designed to \nimprison. The robot has a hybrid nanotech orifice that can \ngrow large enough to swallow any creature smaller than \nthe construct, and a spherical containment pod doubles as \nthe robot’s lower body and its means of locomotion. As the \nneotophet glides along, this rolling sphere keeps the victim \nenclosed and disoriented."
+      }
+    ],
+    "lore": "The neotophet design is an innovation based on \nancient constructs known as tophets, furnace guards, \nor iron gluttons. Neotophets retain their predecessors’ \nmagical aspects, such as immunity to fire, but they \nalso have state-of-the-art tech, such as gyroscopically \nstable rolling frames and virtual intelligence, making \nthem even more effective at capturing and \nretaining prisoners. \nNeotophets are unswervingly loyal to their \ndesignated masters, and tyrants across the planes enjoy \nusing them to retrieve stubborn vassals or punish dissidents \nand rivals. Devils and efreet favor the use of neotophets, \nespecially against creatures that lack immunity to fire, enjoying \nthe suffering of such unfortunates inside the containment \nsphere. For capture missions, companions such as security \nrobots or guards run interference for the neotophet while it \nfocuses on its target. \nA neotophet stands 10 feet tall and weighs 3,000 pounds.",
+    "artwork": "data/starfinder-art/dawn-of-flame/neotophet-6.webp"
+  },
+  {
+    "name": "Onkushu",
+    "family": "Onkushu",
+    "cr": "13",
+    "xp": 25600,
+    "type": "Large outsider (extraplanar, fire, good)",
+    "page": 57,
+    "source": "Dawn of Flame: Assault on the Crucible",
+    "core": "CG Large outsider (extraplanar, fire, good)\nInit +4; Senses darkvision 60 ft.; Perception +23\nAura protective aura (20 ft.)\nDEFENSES HP 210\nEAC 27; KAC 27\nFort +14; Ref +12; Will +16\nDefensive Abilities amorphous, void adaptation; DR 10/evil; \nImmunities fire, radiation; Resistances electricity 10; SR 24\nWeaknesses vulnerable to cold\nOFFENSE\nSpeed 30 ft., fly 60 ft. (Su, perfect)\nMelee slam +25 (6d4+20 B & F; critical burn 3d4)\nOffensive Abilities fire vortex\nSpell-Like Abilities (CL 13th)\n1/day—wall of fire (DC 21)\n3/day—explosive blast (DC 20), irradiate (DC 20)\nAt will—detect affliction, discern lies (DC 21), invisibility \n(self only), life bubble, remove affliction\nSTATISTICS\nStr +7; Dex +4; Con +5; Int +4; Wis +3; \nCha +5\nSkills Acrobatics +23 (+31 to fly), \nBluff +23, Intimidation +28, \nMysticism +28, Sense Motive +28\nFeats Mobility, Spring Attack\nLanguages Celestial, Common, \nDraconic, Ignan\nOther Abilities spaceflight (Mysticism)\nECOLOGY\nEnvironment any (Plane of Fire)\nOrganization solitary, pair, or host (3–12)",
+    "abilities": [
+      {
+        "name": "Protective Aura (Su)",
+        "text": "Any creature within 20 \nfeet of an onkushu, including the onkushu, \ngains a +2 divine bonus to its AC against \nattacks made by evil creatures and a +4 \ndivine bonus to saving throws against effects \ncreated by evil creatures. While within this aura \nand affected by the onkushu’s life bubble spell, \ncreatures are considered to have void adaptation \nand solar adaptation. If such creatures are \nwilling or unconscious, the onkushu \ncan carry them along with it while \nmoving in any movement mode."
+      },
+      {
+        "name": "Fire Vortex (Ex)",
+        "text": "Three times per day \nas a standard action that provokes \nattacks of opportunity, an onkushu \ncan buffet its wings to create a fiery vortex \n10 feet tall and 10 feet wide that travels in a straight \nline for 30 feet. Any creature in that area is knocked \nprone, taking 10d6 fire and slashing damage (Reflex DC \n21 for half damage and to avoid being knocked prone). \nIf the vortex travels along the ground, the area it passes \nthrough is difficult terrain for 15 rounds."
+      }
+    ],
+    "lore": "Natives of the Plane of Fire, onkushus have long been the allies, \nmentors, and students of angels, learning virtuous practices \nwhile teaching the goodly hosts of the Outer Sphere the value \nof cleansing fire. Onkushus often take an interest in mortal \naffairs, using portals from the Plane of Fire that form within \nstars to come to the Material Plane. These outsiders are kindly \nby nature, but when angered or roused against evil, they can \nbe implacable foes.\nAn onkushu is 15 feet tall and weighs 1,000 pounds \nwhile alive, yet it burns to a fine white ash when \ndestroyed, leaving behind only a few \npounds of material.",
+    "artwork": "data/starfinder-art/dawn-of-flame/onkushu-6.webp"
+  },
+  {
+    "name": "Planar Scion, Undine",
+    "family": "Planar Scion, Undine",
+    "cr": "1",
+    "xp": 400,
+    "type": "Medium outsider (native)",
+    "page": 58,
+    "source": "Dawn of Flame: Assault on the Crucible",
+    "core": "N Medium outsider (native)\nInit +2; Senses darkvision 60 ft.; Perception  +5\nDEFENSE HP 16 RP 4\nEAC 10; KAC 11\nFort +1; Ref +1; Will +4\nResistances  cold 5\nOFFENSE\nSpeed 30 ft., swim 30 ft.\nMelee survival knife +2 (1d4+1 S)\nRanged tactical semi-auto pistol +4 (1d6+1 P)\nOffensive Abilities  water affinity\nUndine Spell-Like Abilities  (CL 1st; +4 ranged)\nAt will—energy ray (cold only)\nMystic Spells Known (CL 1st)\n1st (3/day)—life bubble, mystic cure\n0 (at will)—stabilize, token spell\nConnection  healer\nSTATISTICS\nStr +0; Dex +2; Con +1; Int +0; Wis +4; Cha +1\nSkills Athletics +5 (+13 to swim), Medicine +10, Mysticism +10\nLanguages  Aquan, Common\nOther Abilities  healing channel (2d8 HP)\nGear second skin, survival knife, tactical semi-auto pistol \nwith 18 small arm rounds",
+    "abilities": [
+      {
+        "name": "Water Affinity (Ex)",
+        "text": "See sidebar."
+      },
+      {
+        "name": "Racial Traits",
+        "text": "Ability Adjustments: +2 Dex, +2 Wis, –2 Str.\nHit Points: 2\nSize and Type: Undines are Medium outsiders with the \nnative subtype.\nCold Resistance: Undines have cold resistance 5. \nDarkvision: Undines have darkvision with a range of \n60 feet. \nSpell-Like Ability: An undine can cast energy ray as a \nspell-like ability at will but can deal only cold damage \nwith the ray. Their caster level is equal to their level.\nUndine Movement: Undines have both a land speed and \na swim speed of 30 feet.\nWater Affinity: Whenever an undine deals cold damage \nwhile either the undine or her target is swimming, \nor in precipitation or storms heavy enough to \nreduce visibility ranges (see page 398 of the \nStarfinder Core Rulebook ), they deal an amount of \nadditional damage equal to twice their level."
+      }
+    ],
+    "lore": "Undines are the descendants of humanoids and beings who \nhail from the Plane of Water (such as marids; see page 55). \nThrough they don’t require water to live, undines tend to \nsettle near water and make ideal underwater explorers.",
+    "className": "Mystic",
+    "artwork": "data/starfinder-art/dawn-of-flame/planar-scion-undine-6.webp"
+  },
+  {
+    "name": "Rheonnaghan",
+    "family": "Rheonnaghan",
+    "cr": "15",
+    "xp": 51200,
+    "type": "Gargantuan outsider (native)",
+    "page": 59,
+    "source": "Dawn of Flame: Assault on the Crucible",
+    "core": "NG Gargantuan outsider (native)\nInit +4; Senses  darkvision 60 ft.; Perception  +26\nDEFENSE HP 268\nEAC 29; KAC 31\nFort +17; Ref +17; Will +15\nDefensive Abilities  void adaptation\nOFFENSE\nSpeed fly 60 ft. (Su, perfect)\nMelee slam +29 (8d6+20 B)\nRanged coronal flare +25 \n(5d8+15 F; critical burn 2d8)\nSpace 20 ft.; Reach  20 ft.\nOffensive Abilities  penumbral \nreflection\nSTATISTICS\nStr +5; Dex +4; Con +7; \nInt +3; Wis +3; Cha +9\nSkills Acrobatics +26 (+34 \nto fly), Intimidate +26, \nPhysical Science +31\nLanguages  Aquan, Auran, \nCommon, Ignan, Terran\nOther Abilities  stellar \nalignment\nECOLOGY\nEnvironment vacuum\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Coronal Flare (Su)",
+        "text": "A rheonnaghan can unleash a blast of \nfire infused with positive energy as an attack with a \nrange increment of 60 feet. This attack has the bright \nweapon special property, counts as magic, and ignores \nany energy resistance of undead creatures. When a \nrheonnaghan is fully photon-attuned, they can fire \nup to three of these flares as a full action, taking a \n–5 penalty to each attack roll; this counts as a zenith \nrevelation power."
+      },
+      {
+        "name": "Penumbral Reflection (Su)",
+        "text": "Rheonnaghans can sometimes \nreflect ranged attacks made against them back at their \nenemies. When a rheonnaghan is fighting defensively, \nthey can, as a reaction, reflect one ranged attack that \nmisses them, selecting a new target within 30 feet and \nmaking a ranged attack roll at a total bonus of +21. If this \nattack hits, the new target is damaged as if it had been \nthe intended target of the original ranged attack. \nWhen a rheonnaghan is fully graviton-attuned and \nsuccessfully redirects a ranged attack as a reaction, they \ncan reflect additional ranged attacks until the beginning \nof their next turn. The rheonnaghan takes a cumulative \n–2 penalty to each redirecting attack roll after the first. \nIf any reflected attack misses, the rheonnaghan \ncan’t make further redirect attempts this turn. Using \npenumbral reflection in this manner counts as a zenith \nrevelation power."
+      }
+    ],
+    "lore": "Many scholars believe that the heart of every star contains \na link to the Positive Energy Plane. Though \nthis theory is difficult to verify, temporary \nportals to the Positive Energy \nPlane have been recorded deep \nwithin the Pact Worlds’ sun, \nas well as the suns of other \nadvanced civilizations. \nRarely, a crystalline mass \nthat precipitated from \nthe surrounding plasma \ncoalesces around such \na rift, similar to the \nway an oyster forms \na pearl. The abundant \nenergy radiating from \nthe Positive Energy \nPlane sometimes infuses \nthis matter with life and \nejects it from the star, \ngiving birth to an enigmatic \nnative outsider known as \na rheonnaghan.\nAppearing as pulsing geometric shapes of pure energy, \nrheonnaghans have an almost unshakable fascination with \nthe suns of the galaxy. Though they aren’t immune to the heat \nand radiation produced by stars, they tend to hover in close \nproximity to them in order to study their cosmic phenomena, \nand are sometimes mistaken for mystical pieces of solar \nejecta. Most rheonnaghans naturally develop solarian-like \npowers, and some retain the crystalline cocoons from which \nthey were born, using them to conduct experiments into their \nown nature.\nThough rheonnaghans are rare, the planar scientists \nwho study them agree that no two are alike—each exhibits \ntheir own unique geometric form. No one has yet discerned \nthe meaning of the differences in rheonnaghan’s shapes, \nthough many theories have been posited, ranging from \nage to a representation of the galactic coordinates of the \nsun from which the outsider was born. When asked about \nit, rheonnaghans don’t seem to understand the question \nand become offended at their existence being reduced to \nsimple mathematics.\nA typical rheonnaghan stretches approximately 20 feet \nacross but weighs next to nothing.",
+    "artwork": "data/starfinder-art/dawn-of-flame/rheonnaghan-6.webp"
+  },
+  {
+    "name": "Sentinel Tree",
+    "family": "Sentinel Tree",
+    "cr": "7",
+    "xp": 3200,
+    "type": "Large plant",
+    "page": 60,
+    "source": "Dawn of Flame: Assault on the Crucible",
+    "core": "N Large plant\nInit +5; Senses blindsense (vibration) 60 ft., darkvision \n60 ft., low-light vision; Perception  +19\nDEFENSE HP 107\nEAC 19; KAC 21\nFort +11; Ref +9; Will +6\nImmunities plant immunities\nOFFENSE\nSpeed 10 ft.\nMelee slam +17 (2d6+12 B)\nRanged thorn barrage +14 (2d8+7 P)\nSpace 10 ft.; Reach  10 ft.\nSTATISTICS\nStr +5; Dex +1; Con +3; Int +1; Wis +2; Cha +0\nSkills Intimidate +14, Sense Motive +14, Stealth +14 (+20 in \nforests and gardens)\nLanguages  Common (cannot speak)\nOther Abilities  freeze, tracking (heat)\nECOLOGY\nEnvironment any urban\nOrganization solitary, pair, or copse (3–6)",
+    "abilities": [
+      {
+        "name": "Freeze (Ex)",
+        "text": "A sentinel tree can remain so still that it \nappears to be a normal tree. A sentinel tree that uses \nfreeze can take 20 on its Stealth check to hide in plain \nsight as a normal tree."
+      },
+      {
+        "name": "Thorn Barrage (Ex)",
+        "text": "As an attack, a sentinel tree can fire a \nburst of sharp, hardened thorns with a range increment \nof 20 feet. This natural attack has the burst and \nunwieldy weapon special properties."
+      }
+    ],
+    "lore": "At first glance, a sentinel tree appears to be an elegantly \nmanicured shrub or tall tree that wouldn’t be out of place \non a lawn or in a garden. In fact, these intelligent guardians \nhave been cultivated through centuries of genetic engineering \nand magic, and they are favored by the wealthy elite for their \nability to keep out interlopers while avoiding the unsightly \nappearance of armed guards. Sentinel trees are capable of \nlearning the difference between friend and foe, \nacknowledging temporary exceptions to \ntheir standard orders, and using their own \njudgment in handling corner cases.\nSentinel trees are usually employed \nfor a pair of simple tasks: eliminating \nhostile intruders and maintaining the \nbeauty of their surroundings. While \ncapable of independent locomotion, \nsentinel trees rarely leave their \noriginal emplacements and typically \ndo so only to track intruders or \ndispose of any unsightly bodies that \nresult from their guard duties. \nThe aesthetic concerns of a sentinel tree are \nperhaps their greatest weakness. While unlikely to \nbe fooled by disguises or tricks and trained to be alert for \nsigns of stealthy foes, a sentinel tree often avoids making \nattacks that risk damaging their surrounding environments \novermuch.\nWhile a sentinel tree is unable to alter their own \nappearance, those who grow and sell them usually cultivate \na wide variety of styles, replicating the general appearance of \nnearly any similar-sized plant, from perfectly squared hedges \nto succulent, evergreen, or broad-leafed trees. On worlds \nwhere greenery would stand out as unusual, sentinel trees \nare sometimes engineered to resemble thorny brambles, or \neven abstract crystalline spires.",
+    "artwork": "data/starfinder-art/dawn-of-flame/sentinel-tree-6.webp"
+  },
+  {
+    "name": "Tumbletooth Swarm",
+    "family": "Tumbletooth Swarm",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Tiny fey (swarm)",
+    "page": 61,
+    "source": "Dawn of Flame: Assault on the Crucible",
+    "core": "CN Tiny fey (swarm)\nInit +5; Senses low-light vision.; Perception  +11\nDEFENSE HP 60\nEAC 17; KAC 19\nFort +9; Ref +9; Will +4\nDefensive Abilities  swarm defenses; Immunities  swarm \nimmunities\nOFFENSE\nSpeed 30 ft., climb 15 ft.\nMelee swarm attack (1d4+8 P plus distraction [DC 13])\nSpace 10 ft.; Reach 0 ft.\nSpell-Like Abilities  (CL 5th)\n1/day—knock\n3/day—hold portal\nAt will—ghost sound (DC 11)\nOffensive Abilities  drag down (+17, +3 damage)\nSTATISTICS\nStr +3; Dex +5; Con +2; Int +0; Wis +1; Cha –1\nSkills Acrobatics +11, Athletics +11 (+19 to climb), Stealth +16\nLanguages  Common, Sylvan (cannot speak)\nECOLOGY\nEnvironment any\nOrganization solitary or gorge (2–5)",
+    "abilities": [
+      {
+        "name": "Drag Down (Ex)",
+        "text": "As a standard action when a tumbletooth \nswarm occupies an opponent’s space, it can attempt \na trip combat maneuver with a total +17 bonus. A \ntumbletooth swarm deals an amount \nof extra damage to a prone creature \nequal to its Strength modifier (+3 for \nmost tumbletooth swarms)."
+      }
+    ],
+    "lore": "Tumbleteeth are small, verminous \nfey that are minor nuisances when \nencountered alone but much more \ndangerous in groups, as they gain a kind \nof collective intelligence that gifts them \npsychic abilities. A single tumbletooth \nresembles a hairless rat with reddish-brown \nskin, beady red eyes, and a single large \nfang. A tumbletooth moves in a series of somersaults—\nthe source of its whimsical name. When a tumbletooth \nisn’t feasting or sleeping, it’s usually seeking a new meal, as \nthese fey have utterly insatiable appetites and will consume \nanything even remotely resembling food, from unprocessed \ngrain to rotting carrion. A single tumbletooth swarm can \ndevour a small agrarian community’s entire stockpile of \nstored foodstuffs in a matter of hours. Though tumbleteeth \ntend to avoid conflict, a swarm of them will attack living \ncreatures if they get hungry enough.\nMost scholars believe the first tumbleteeth slipped \nthrough a portal from the First World centuries ago and \nbegan to rapidly multiply and spread throughout the galaxy. \nThough they look like mammals, tumbleteeth reproduce by \nlaying leathery, self-fertilized eggs, usually after consuming \na staggering amount of food. The fey move on after hiding \ntheir eggs in secluded areas. The eggs sometimes remain \nunhatched for years, quickening only when the young \ntumbletooth inside senses the presence of large amounts of \nfood nearby. Since tumbleteeth are relatively rare, these eggs \nusually go undiscovered or unrecognized until it’s too late to \nstop the resulting swarm.\nWhen tumbleteeth gather en masse, their individual \nanimal intelligences psychically link up to form a low \ncunning that grants the swarm the ability to understand \nlanguages, act as one unit, and even use spell-like abilities. \nDriven by hunger, most tumbletooth swarms use their magic \nto get into locked storage bins, keep doors closed to feast \nin peace, and spook other animals and more superstitious \ncreatures with strange sounds. Communities familiar with \nthe tumbletooth menace attempt to eradicate the creatures \nas soon as possible to avoid the formation of swarms, using \nscanning technology or trained animals to hunt down both \nadults and egg caches.",
+    "artwork": "data/starfinder-art/dawn-of-flame/tumbletooth-swarm-6.webp"
+  },
+  {
+    "name": "Fire Whale",
+    "family": "Fire Whale",
+    "cr": "16",
+    "xp": 76800,
+    "type": "Colossal magical beast (extraplanar)",
+    "page": 58,
+    "source": "Dawn of Flame: Firestarters",
+    "core": "N Colossal magical beast (extraplanar)\nInit +3; Senses blindsense (sound) 60 ft., darkvision 60 ft., \nlow-light vision; Perception +28\nDEFENSE HP 330\nEAC 29; KAC 30\nFort +20; Ref +16; Will +18\nDefensive Abilities scorching body, solar adaptation, void \nadaptation; DR 15/adamantine; Immunities fire, paralysis, \npoison, sleep; Resistances cold 15\nWeaknesses vulnerable to sonic\nOFFENSE\nSpeed burrow 20 ft., fly 120 ft. (Su, average), \nswim 120 ft.\nMelee bite +30 (6d10+26 B & F; \ncritical burn 4d4) or\ntail slap +30 (5d12+26 B & F; critical burn 4d4 or \nknockdown)\nSpace 30 ft.; Reach 30 ft.\nOffensive Abilities breath weapon (90-ft. cone, \n16d6 B & F, Reflex DC 22 half, usable every 1d4 rounds), \ncrush (5d12+26 B & F)\nSpell-Like Abilities (CL 16th)\n1/day—plane shift (self only; Elemental Planes or Material \nPlane only)\nSTATISTICS\nStr +10; Dex +3; Con +7; Int –3; Wis +5; Cha +0\nSkills Acrobatics +28\nLanguages Ignan, Terran (can’t speak any language)\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or pod (3–8)",
+    "abilities": [
+      {
+        "name": "Scorching Body (Su)",
+        "text": "A creature that touches the fire \nwhale takes 2d6 fire damage. A creature in contact \nwith a fire whale takes 6d6 fire damage each round the \ncontact persists."
+      }
+    ],
+    "lore": "Titanic natives of the Plane of Fire, fire whales can \nbe found swimming in the atmosphere of Material \nPlane stars or in space searching for food, from \nbiological matter to inorganic material such as Tiny \nstarships. Their innards refine this fodder into metals and \ngems. Deceased fire whales can be refitted and used as frames \nfor Small starships.",
+    "artwork": "data/starfinder-art/dawn-of-flame/fire-whale-1.webp"
+  },
+  {
+    "name": "Fire Whale",
+    "family": "Fire Whale",
+    "cr": "—",
+    "xp": null,
+    "type": "Small starship magical beast (extraplanar) · Tier 1/4",
+    "page": 58,
+    "source": "Dawn of Flame: Firestarters",
+    "core": "N Small starship magical beast (extraplanar)\nSpeed 6; Maneuverability good (turn 1)\nAC 11; TL 11\nHP 40; DT —; CT 8\nShields basic 20 (forward 5, port 5, starboard 5, aft 5)\nAttack (Forward) breath weapon (2d4)\nPower Core heart (75 PCU); Drift Engine none; \nSystems none; Expansion Bays none\nOther Abilities bite, fire affinity, living starship, solar \nadaptation, void adaptation\nCREW ACTIONS\nEngineer (1 action) Engineering +5 (1 rank)\nGunner (1 action) gunnery +4\nPilot (1 action) Piloting +10 (1 rank)",
+    "abilities": [
+      {
+        "name": "Bite (Ex)",
+        "text": "See page 7."
+      },
+      {
+        "name": "Breath Weapon (Ex)",
+        "text": "See page 7."
+      },
+      {
+        "name": "Fire Affinity (Su)",
+        "text": "See page 7."
+      },
+      {
+        "name": "Living Starship (Ex)",
+        "text": "See page 7."
+      }
+    ],
+    "lore": "Titanic natives of the Plane of Fire, fire whales can \nbe found swimming in the atmosphere of Material \nPlane stars or in space searching for food, from \nbiological matter to inorganic material such as Tiny \nstarships. Their innards refine this fodder into metals and \ngems. Deceased fire whales can be refitted and used as frames \nfor Small starships.",
+    "tier": "1/4",
+    "artwork": "data/starfinder-art/dawn-of-flame/fire-whale-1.webp"
+  },
+  {
+    "name": "Wysp",
+    "family": "Wysp",
+    "cr": "2",
+    "xp": 600,
+    "type": "Tiny outsider (elemental, extraplanar)",
+    "page": 60,
+    "source": "Dawn of Flame: Sundivers",
+    "core": "N Tiny outsider (elemental, extraplanar)\nInit +4; Senses darkvision 60 ft.; Perception +7\nAura resonance (30 ft.)\nDEFENSE HP 23\nEAC 13; KAC 14\nFort +1; Ref +3; Will +5\nImmunities elemental immunities\nOFFENSE\nSpeed 20 ft.\nMelee tendril +7 (1d4+4 B) \nSpace 2-1/2 ft.; Reach 0 ft. \nSTATISTICS\nStr +0; Dex +4; Con +1; Int +0; Wis +0; Cha +2\nSkills Diplomacy +12, Mysticism +7, Sense Motive +12, \nStealth +12\nOther Abilities  living battery\nECOLOGY\nEnvironment any (Elemental Planes)\nOrganization solitary, cloud (2–8), retinue (3–6 plus \nanother creature with a matching elemental subtype), or \nsymphony (5–20 plus one wysp conductor)",
+    "abilities": [
+      {
+        "name": "Living Battery (Ex)",
+        "text": "As an immediate action, a wysp can kill \nitself to cause a creature benefiting from its resonance \nto regain a number of Hit Points equal to 3 times that \ncreature’s CR. If the wysp does this, its death cannot be \nprevented, and it can be restored to life only by miracle \nor wish."
+      },
+      {
+        "name": "Resonance (Ex)",
+        "text": "The elemental energy of a wysp resonates \nwith the bodies of creatures that share its elemental \nsubtype. All such creatures within 30 feet gain a +1 \nmorale bonus to damage rolls (or a +2 morale bonus \nif they also have the elemental subtype). The wysp is \nsimilarly affected, and this bonus is already included in \nits statistics."
+      }
+    ],
+    "lore": "Wysps are tiny, spherical creatures native to the Elemental \nPlanes and among the oldest of outsiders. They were formed \nby mystical vibrations between the Elemental and Ethereal \nPlanes, coalescing pure ethereal energy into the first of these \nsentient beings. These tiny creatures gathered into nomadic \ngroups that wandered the Elemental Planes. They approached \ntheir lives with joy and wonder, marveling at the spectacular \nbeauty and vast bounty of new experiences that their home \nhad to offer. They were sensitive to the subtle interactions \nand resonances between sources of elemental energy and \nperceived these resonances as a musical expression of the \nnature of reality. The wysps most skilled at reading and \nmanipulating this music, called wysp conductors, rapidly rose \nto positions of leadership within their communities. These \nconductors largely operated independently from one another \nbut occasionally collaborated on projects of a particularly \ngrand scale. Perhaps the greatest of all of these endeavors was \nwhat wysps refer to as the “song of creation”—a performance \nin which a large group of wysps harmonizes with an Elemental \nPlane to give birth to new members of their kind.\nAs their numbers grew, the largely peaceful and curious \nwysps drew the attention of the elemental lords, demigods \nwho inhabit the Elemental Planes. The elemental lords \nsaw great value in the wysps’ understanding of elemental \nresonances, and sought to turn it toward their own ends. \nTo make the wysps into better minions, the elemental lords \nrevised their song of creation, producing new generations \nof wysps with innate tendencies toward service and self-\nsacrifice. Over time, these generations lost some of their"
+  },
+  {
+    "name": "Wysp Conductor",
+    "family": "Wysp",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Tiny outsider (elemental, extraplanar)",
+    "page": 60,
+    "source": "Dawn of Flame: Sundivers",
+    "core": "N Tiny outsider (elemental, extraplanar)\nInit +6; Senses darkvision 60 ft.; Perception +16\nAura resonance (30 ft.)\nDEFENSE HP 115 RP 4\nEAC 20; KAC 21\nFort +7; Ref +9; Will +11\nImmunities elemental immunities\nOFFENSE\nSpeed 20 ft.\nMelee tendril +15 (1d12+10 B) \nRanged elemental burst +17 (2d6+8 B)\nSpace 2-1/2 ft.; Reach 0 ft. (5 ft. with tendril)\nSTATISTICS\nStr +0; Dex +6; Con +2; Int +0; Wis +0; Cha +4\nSkills Diplomacy +21, Mysticism +16, Profession (musician) +21, \nSense Motive +21, Stealth +16 \nOther Abilities  envoy improvisations (focus, improved get \n’em, improved hurry), living battery\nECOLOGY\nEnvironment any (Elemental Planes)\nOrganization solitary or symphony (one plus 5–20 wysps)",
+    "abilities": [
+      {
+        "name": "Elemental Burst (Su)",
+        "text": "A wysp conductor can channel a \nfraction of its innate elemental energy into a ranged \nattack with a maximum range of 60 feet. A wysp \nconductor’s elemental type might change the damage \ntype of this attack (see Wysp Template Grafts on page 61)."
+      },
+      {
+        "name": "Living Battery (Ex)",
+        "text": "As an immediate action, a wysp can kill \nitself to cause a creature benefiting from its resonance \nto regain a number of Hit Points equal to 3 times that \ncreature’s CR. If the wysp does this, its death cannot be \nprevented, and it can be restored to life only by miracle \nor wish."
+      },
+      {
+        "name": "Resonance (Ex)",
+        "text": "The elemental energy of a wysp resonates \nwith the bodies of creatures that share its elemental \nsubtype. All such creatures within 30 feet gain a +1 \nmorale bonus to damage rolls (or a +2 morale bonus \nif they also have the elemental subtype). The wysp is \nsimilarly affected, and this bonus is already included in \nits statistics."
+      }
+    ],
+    "lore": "Wysps are tiny, spherical creatures native to the Elemental \nPlanes and among the oldest of outsiders. They were formed \nby mystical vibrations between the Elemental and Ethereal \nPlanes, coalescing pure ethereal energy into the first of these \nsentient beings. These tiny creatures gathered into nomadic \ngroups that wandered the Elemental Planes. They approached \ntheir lives with joy and wonder, marveling at the spectacular \nbeauty and vast bounty of new experiences that their home \nhad to offer. They were sensitive to the subtle interactions \nand resonances between sources of elemental energy and \nperceived these resonances as a musical expression of the \nnature of reality. The wysps most skilled at reading and \nmanipulating this music, called wysp conductors, rapidly rose \nto positions of leadership within their communities. These \nconductors largely operated independently from one another \nbut occasionally collaborated on projects of a particularly \ngrand scale. Perhaps the greatest of all of these endeavors was \nwhat wysps refer to as the “song of creation”—a performance \nin which a large group of wysps harmonizes with an Elemental \nPlane to give birth to new members of their kind.\nAs their numbers grew, the largely peaceful and curious \nwysps drew the attention of the elemental lords, demigods \nwho inhabit the Elemental Planes. The elemental lords \nsaw great value in the wysps’ understanding of elemental \nresonances, and sought to turn it toward their own ends. \nTo make the wysps into better minions, the elemental lords \nrevised their song of creation, producing new generations \nof wysps with innate tendencies toward service and self-\nsacrifice. Over time, these generations lost some of their",
+    "className": "Envoy"
+  }
+]

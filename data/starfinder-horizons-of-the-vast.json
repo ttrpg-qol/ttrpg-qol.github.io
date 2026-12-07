@@ -1,0 +1,1132 @@
+[
+  {
+    "name": "Collector Crab",
+    "family": "Collector Crab",
+    "cr": "6",
+    "xp": 3900,
+    "type": "Large animal",
+    "page": 54,
+    "source": "Horizons of the Vast: The Culling Shadow",
+    "core": "N Large animal\nInit +2; Senses low-light vision, scent (ore) 60 ft.; \nPerception +18\nAura radiation (30 ft., DC 14) \nDEFENSE HP 90\nEAC 18; KAC 20\nFort +10; Ref +10; Will +5\nDR 10/—; Immunities critical hits\nOFFENSE\nSpeed 30 ft.\nMelee slam +16 (1d8+11 B) or \nclaw +16 (1d8+11 S)\nSpace 10 ft.; Reach 10 ft. (15 ft. with claw)\nOffensive Abilities meteor collection\nSTATISTICS\nStr +5; Dex +2; Con +3; Int –4; Wis +0; Cha +0\nSkills Athletics +18, Survival +13\nECOLOGY\nEnvironment any (Weydana-7)\nOrganization solitary or herd (2–8)",
+    "abilities": [
+      {
+        "name": "Meteor Collection (Ex)",
+        "text": "The meteors a collector crab collects \nfor its shell grant it unusual properties. Its natural \nweapons are a conglomeration of different types of ore. \nEach time the collector crab attacks, roll randomly to \ndetermine which mineral affects the collector crab’s \nnatural attacks. \nD6 ORE\n1-2\nAbysium: The collector crab’s attacks inflict \nradiation burns. The target must succeed at a DC \n14 Fortitude save or be sickened for 1d4 rounds. \nOn a critical hit, the target must succeed at a DC 14 \nFortitude save or contract radiation sickness. \n3-4\nHoracalcum:  The crab’s attacks warp time around \nthe target, who must succeed at a DC 14 Fortitude \nsave or be staggered for 1 round. On a critical hit, \nthe target is stunned for 1 round.\n5-6\nVoidglass: The crab’s shell is infused with hostile \npsychic emotions. Half the damage dealt by the \ncrab is cold damage. The target of a collector crab’s \nattacks must succeed at a DC 14 Will save or be \nshaken for 1d4 rounds. On a critical hit, the target is \npanicked for 1 round."
+      }
+    ],
+    "lore": "Perhaps the strangest tale passed between explorers of \nWeydana-7 speaks of outcroppings of rock and metal that \nmove. Most of these mobile boulders are the size of small \nvehicles, though stories tell of some as big as starships. \nThese hulking heaps of ore, crystals, and rock dot the \nplanet’s landscape, seeking unusual starmetals and defending \nthemselves when anything approaches. \nNicknamed collector crabs, these reclusive, slow-moving \nanimals live in unoccupied ore fields, collecting minerals \nfrom meteorites that pummel the surface. No one \nis entirely sure what the creature looks like within \nits starmetal shell, as it extends only a single large \nclaw from its shell to claim its prizes; the rest of \nthe creature’s body shrivels to dust when \nexposed to an atmosphere, and scientists \nhave been unable to capture a live \nspecimen for study.\nCollector crab shells are quite valuable, \nthanks to the starmetals the creature \nstores there. Some explorers hunt them to \nharvest the minerals in their shells. The most \nenterprising among these explorers employ \nbaited traps and explosives to neutralize their \nprey from a safe distance, though the practice \ncan be quite destructive to the local ecosystem. \nCurrently, explorers are divided on the issue of \nhunting collector crabs. Overzealous hunting \nthreatens to eradicate the species entirely, \nthough there’s no denying that the beasts pose a \ndanger in the remote wilds of Weydana-7, and the \nlucrative profits of crab hunting have proven too much \nfor poachers to resist.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/collector-crab-1.webp"
+  },
+  {
+    "name": "Daemon, Despondaemon",
+    "family": "Daemon, Despondaemon",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Huge outsider (daemon, evil, extraplanar )",
+    "page": 55,
+    "source": "Horizons of the Vast: The Culling Shadow",
+    "core": "NE Huge outsider (daemon, evil, extraplanar )\nInit –1; Senses blindsight (emotions) 60 ft., darkvision 60 \nft.; Perception +19\nDEFENSE HP 125\nEAC 20; KAC 22\nFort +10; Ref +12; Will +9\nDefensive Abilities  amorphous, harden exterior ; \nImmunities acid, death effects, disease, poison ; \nResistance  cold 10, electricity 10, fire 10\nOFFENSE\nSpeed 20 ft., burrow 10 ft.\nMelee slam +20 (3d4+14 B plus swallow whole)\nOffensive Abilities psychic warfare,  swallow whole (3d4+14 \nB, EAC 20, KAC 18, 31 HP)\nSpell-Like Abilities (CL 8th)\n1/day—summon allies  (1 despondaemon, 35%)\nSTATISTICS\nStr +6; Dex –1; Con +4; Int –3; Wis +2; Cha +0\nSkills Sense Motive  +19, Stealth +21 (+26 in deserts) , \nSurvival +19\nLanguages  Abyssal, Common, Infernal; telepathy 100 ft.\nOther Abilities compression,  emotional empathy\nECOLOGY\nEnvironment any (Abaddon)\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Emotional Empathy (Su)",
+        "text": "A despondaemon can intuitively \nread the emotions of those it senses with its blindsense, \nknowing what emotion the target is experiencing at any \ngiven moment. They use this ability to isolate victims \nsuffering from depression, their favorite prey."
+      },
+      {
+        "name": "Psychic Warfare (Su)",
+        "text": "A despondaemon wages emotional \nwarfare on creatures trapped inside it, convincing \nits victims of the futility of escape. A creature \nswallowed by the despondaemon’s swallow whole \nability must attempt a DC 16 Will save at the beginning \nof that creature’s turn. On a failure, the creature is \noverwhelmed by negative emotions and is stunned \nfor 1 turn."
+      },
+      {
+        "name": "Harden Exterior (Su)",
+        "text": "As a swift action, a despondaemon \ncan harden its exterior, granting it a +2 circumstance \nbonus to AC but halving its speed. The daemon can end \nthis effect with a swift action."
+      }
+    ],
+    "lore": "Despondaemons are huge creatures of living quicksand that \nhail from the desolate plains of Abaddon. These daemons \narise from the souls of bureaucrats who wore down \nwell-meaning people with endless paperwork, soulless and \ndystopian bureaucracy, and policies that ignored individuals \nin favor of illogical rules, outdated regulations, and useless \nconsistency. Despondaemons’ preferred method of murder \nis to psychically smother intended victims. Then, once \nthe outsider has captured a vulnerable victim within their \nquicksand-like body, despondaemons use telepathy to \nexacerbate the victim’s insecurities, urging the creature to \ndie so they can feed. \nClumsy and slow moving, despondaemons compensate \nby being ambush predators, typically concealing \nthemselves within pits or as mounds of dirt. While waiting, \ndespondaemons use their blindsight and emotional empathy, \nsearching for victims predisposed toward depression. \nWhen they find such a creature, they lure their victim \nwith subtle thoughts or slowly slither along the ground to \nattack unawares.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/daemon-despondaemon-1.webp"
+  },
+  {
+    "name": "Kavearin",
+    "family": "Kavearin",
+    "cr": "10",
+    "xp": 9600,
+    "type": "Medium outsider (extraplanar)",
+    "page": 56,
+    "source": "Horizons of the Vast: The Culling Shadow",
+    "core": "NE Medium outsider (extraplanar)\nInit +3; Senses blindsense (life) 120 ft., darkvision 120 ft.; \nPerception +19\nDEFENSE HP 170\nEAC 23; KAC 25\nFort +14; Ref +12; Will +9\nDefensive Abilities  undead immunities\nOFFENSE\nSpeed 10 ft., fly 30 ft. (Su, perfect)\nMelee slam +23 (2d10+18 S)\nRanged crystal shard +20 (4d6+10 P; critical embed  AR 2d6)\nOffensive Abilities  unliving fury\nSTATISTICS\nStr +8; Dex +3; Con +5; Int –3; Wis +2; Cha +0\nSkills Athletics +24, Stealth +19\nOther Abilities  cover cadaver\nLanguages  Aklo\nECOLOGY\nEnvironment any (Negative Energy Plane) \nOrganization solitary or cluster (2–12)",
+    "abilities": [
+      {
+        "name": "Cover Cadaver (Su)",
+        "text": "As a move action, a kavearin can enter \nthe space of a corpse within reach and graft itself to \nthe body, temporarily animating the corpse. The corpse \nmust be of Medium size and mostly complete. While \ncontrolling a corpse in this way, the kavearin can’t fly, \nbut its land speed increases to 40 feet. In addition, the \ncorpse absorbs part of any damage done to the kavearin; \nthe kavearin gains DR 10/— until that damage reduction \nprevents a total of 100 damage, at which point, the \ncorpse is destroyed. The kavearin can abandon the \ncorpse as a move action."
+      },
+      {
+        "name": "Crystal Shard (Ex)",
+        "text": "As a ranged attack, a kavearin can hurl \npart of its crystalline form with a range increment of \n60 feet. On a critical hit, the crystal is embedded in the \ntarget ( Armory 31), damaging the target each round it \nmoves 5 feet or more."
+      },
+      {
+        "name": "Unliving Fury (Ex)",
+        "text": "When a living creature within the \nkavearin’s reach regains Hit Points or Stamina Points, the \nkavearin can make a melee attack against that creature \nas a reaction."
+      }
+    ],
+    "lore": "Kavearins, commonly known as cadaver crystals, are animate \ncollections of dark purple crystals that naturally occur in the \ndepths of the Negative Energy Plane. A kavearin’s sapience \nis similar to that of elementals, though the mass of shifting \ncrystals is generally more malevolent and possesses a burning \nhatred of living creatures. Although kavearins can essentially \nanimate the corpses of those they’ve killed (and any other \ncadavers lying around), they generally do so only for protection.\nKavearins might be pulled into the Material Plane in areas \nof concentrated negative energy, such as worlds with high \nconcentrations of undead creatures or planets awash \nin certain types of radiation. Some can be found \ndrifting through the vacuum of space but are rarely \nencountered by passing starships.\nCenturies ago, Eoxians used kavearins as guard \nanimals when large clusters of them were discovered \nwandering the Gray Hollow. The trend faded into \nobscurity once it became clear that the kavearins \nhad no interest in keeping other undead out of \nspaces they were meant to protect. Some say that \nthe Corpse Fleet gathered the forgotten kavearins and took \nthem off-planet as part of the undead extremists’ defection \nfrom Eox.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/kavearin-1.webp"
+  },
+  {
+    "name": "Mosaic Soul",
+    "family": "Mosaic Soul",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Medium undead (incorporeal)",
+    "page": 57,
+    "source": "Horizons of the Vast: The Culling Shadow",
+    "core": "CN Medium undead (incorporeal)\nInit +6; Senses blindsight (emotion) 30 ft., darkvision 60 ft.; \nPerception +16\nDEFENSE HP 110\nEAC 20; KAC 21\nFort +7; Ref +9; Will +11\nDefensive Abilities  incorporeal, undead immunities\nWeaknesses  disorganized emotion\nOFFENSE\nSpeed fly 30 ft. (Su, perfect)\nMelee touch +17 (2d6+8 A plus mosaic touch [2d6 A, DC 18])\nOffensive Abilities  swirling colors\nSTATISTICS\nStr +0; Dex +6; Con —; Int –1; Wis +2; Cha +4\nSkills Intimidate +21, Stealth +16\nOther Abilities  unliving\nECOLOGY\nEnvironment any \nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Disorganized Emotion (Su)",
+        "text": "When a mosaic soul fails a \nsaving throw against an emotion effect, a single solid \nhue takes over its chaotic form, and magical attacks \ndeal damage to it as though it wasn’t incorporeal for \n1d4 rounds. During this time, the mosaic soul can’t use \nswirling colors to blind opponents."
+      },
+      {
+        "name": "Mosaic Touch (Su)",
+        "text": "The mosaic soul’s touch unravels \nliving targets into their component parts, leaving \ngrievous wounds similar to acid burns. A living \ncreature that takes Hit Point damage from \nthe mosaic soul’s touch must attempt a DC 18 \nFortitude save. On a failure, the target takes 2d6 \nacid damage each round at the start of their turn, \nsimilar to the corrode critical hit effect."
+      },
+      {
+        "name": "Swirling Colors (Su)",
+        "text": "A mosaic soul glows brightly, \nincreasing the light by one level in a 50-foot radius. \nAs a full action, a mosaic soul can unleash this radiance. \nSighted creatures other than mosaic souls within 50 \nfeet are blinded for 1 round unless they succeed at a DC \n16 Fortitude save. Creatures that succeed at this save \nare immune to this effect from all mosaic souls for 24 \nhours."
+      }
+    ],
+    "lore": "Mosaic souls are shattered collections of emotions left \nin the wake of deadly psychic magic or terrible Drift \naccidents that divide mind and soul. They appear \nas blurry abstract shapes, packed with spinning \nfragments of brilliant colors; true to their name, these \nundead creatures are often compared to mosaics, \nkaleidoscopes, or stained glass. They glow brightly, \nbecoming painful to look at when they become agitated. \nAlthough a single event might create multiple mosaic souls, \nthey find the company of their own kind disagreeable. Unlike \nmany undead, mosaic souls are driven by chaotic urges and \ndream logic, wandering far from their original creation site.\nFollowers of Pharasma have proven that repeated \napplication of emotion-based magic along with traditional \ntherapy can eventually unify a mosaic soul and allow it to pass \non. Although the process is prohibitively expensive compared \nto simply destroying a mosaic soul, some Pharasmin priests \nbelieve saving such a tormented soul is worth any price.\nMOSAIC SOUL TEMPLATE GRAFT (CR  3+)\nWhen a living creature’s last thoughts and emotions become \nincredibly confused at the moment of death, usually due to \npsychic magic, the creature can rise again as a mosaic soul.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/mosaic-soul-1.webp"
+  },
+  {
+    "name": "Perchten",
+    "family": "Perchten",
+    "cr": "9",
+    "xp": 6400,
+    "type": "Medium fey (cold)",
+    "page": 58,
+    "source": "Horizons of the Vast: The Culling Shadow",
+    "core": "LN Medium fey (cold)\nInit +0; Senses low-light vision; Perception +22\nAura frightful presence (30 ft., DC 16)\nDEFENSE HP 145 RP 4\nEAC 22; KAC 24\nFort +11; Ref +9; Will +10\nImmunities cold\nWeaknesses  vulnerable to fire\nOFFENSE\nSpeed 35 ft.\nMelee acolyte shadow chains +21 (3d4+18 C) or\nclaw +21 (1d3+18 S)\nSpace 5 ft.; Reach 5 ft. (10 ft. with acolyte shadow chains; \ncritical bind)\nOffensive Abilities  gear boosts (anchoring arcana, melee \nstriker), fighting styles (arcane assailant, hunter  COM)\nSTATISTICS\nStr +6; Dex +0; Con +4; Int +0; Wis +3; Cha +0\nSkills Athletics +22, Intimidate +17, Survival +17\nLanguages  Common, Sylvan\nOther Abilities  fast hunting COM, hunt foe COM, prison crystal, \nrune of the eldritch knight\nGear night plate I AR, acolyte shadow chains  AR, perchten \nprison crystal\nECOLOGY\nEnvironment any (Raunach Prime)\nOrganization solitary, hunting party (2-4)",
+    "abilities": [
+      {
+        "name": "Prison Crystal (Su)",
+        "text": "A perchten can imprison defeated \nenemies in its prison crystal. Each crystal works for \nonly the perchten who carries it and can be used only \non targets at 0 HP. Activating the crystal is a standard \naction; the target vanishes and is stable at 0 HP inside \nthe crystal, where they remain unconscious and \nunaware, until the perchten takes a standard action \nto free them. Freed creatures appear in an unoccupied \nsquare nearest to the crystal. If a perchten is killed, \nits prison crystal melts over the course of 1d4 rounds, \nfreeing everyone imprisoned in the crystal."
+      }
+    ],
+    "lore": "The legend of perchtens is well-known and oft-repeated, \nespecially on cold and mountainous worlds where they’re \nmost likely to visit. The story goes that a perchten comes in \nthe dark months of the year to take away the naughty and \nthe vile, imprisoning their victims in magical crystals. Most \nwho tell this tale think their local perchten is the only one—a \nsolitary fiend, perhaps a demon. In fact, perchtens are a kind \nof fey: creatures of winter and wrath who serve a hateful \nmatriarch and reside on the frozen planet Raunach Prime, \nwhich orbits a black hole.\nFrom Raunach Prime, perchtens travel the void in painfully \ncold starships, landing on alpine peaks during monstrous \nsnowstorms; from there, perchten jailers descend into valleys \nin the dead of the night to hunt their prey. They stalk those \nwho have taken from others without remorse or those whose \nhearts are filled with greed and scorn. Once they’ve defeated \ntheir victim, the perchten jailer binds them into a frigid \nprison crystal from which there’s no escape. Only when \nthe jailer has returned to their starship that they release \ntheir prey into a prison cell, where dangling chains and \nthe smells of blood and oil mingle to keep prisoners too \nterrified to attempt escape.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/perchten-1.webp"
+  },
+  {
+    "name": "Skathoil",
+    "family": "Skathoil",
+    "cr": "13",
+    "xp": 25600,
+    "type": "Medium Aberration",
+    "page": 59,
+    "source": "Horizons of the Vast: The Culling Shadow",
+    "core": "NE Medium Aberration\nInit +6; Senses darkvision 60 ft.; Perception +23\nAura frightful presence (30 ft., DC 21)\nDEFENSE HP 225 \nEAC 27; KAC 29\nFort +15; Ref +15; Will +14 \nDefensive Abilities amorphous, void adaptation; \nWeaknesses  light sensitivity\nOFFENSE    \nSpeed fly 60 ft. (Ex, perfect)\nMelee shadow strike +24 (4d6+21 cold plus energy drain)\nOffensive Abilities create darkness, energy drain (2 levels, \nDC 21), shadow meld, shadowy menace\nSTATISTICS    \nStr +8; Dex +6; Con +3; Int +4; Wis +0; Cha +0 \nSkills Acrobatics +23, Athletics +23, Intimidate +28, Sense \nMotive +23, Stealth +28 \nLanguages  telepathy 60 ft., truespeech \nECOLOGY\nEnvironment any\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Light Sensitivity (Su)",
+        "text": "Skathoil take 50% more damage \nfrom lasers and weapons with the bright special \nproperty. In bright light, they move at half their speed."
+      },
+      {
+        "name": "Shadow Meld (Su)",
+        "text": "A skathoil is invisible while within an \narea of dim light or darkness."
+      },
+      {
+        "name": "Shadowy Menace (Su)",
+        "text": "A skathoil can take a move \naction to amplify the fears of a creature within 30 \nfeet that’s suffering from any fear effect. The \ntarget creature must succeed at a DC 21 Will \nsave or be staggered for 1d4 rounds. This is a \nfear effect."
+      }
+    ],
+    "lore": "Across many star systems, tales are told of “thought \ndrainers,” hungry creatures from beyond the stars who \nprey on lone travelers, draining a victim’s will to live and \nensuring they never return to friends and loved ones. \nScholars who study these collected stories have named \nthese creatures skathoil and believe they lurk in shadows \nand the depths of space. They appear to live solely on the \nenergy they leech from others, and while they’re known \nto haunt the Diaspora and Absalom Station’s ghost levels, \nthey’ve also been spotted in the Drift.\nA skathoil is a patient hunter, lurking in shadows and \ndarkness. They stalk their chosen victim, remaining close \nenough that the unsettling aura of fear that accompanies them \neverywhere intensifies the prey’s emotional vulnerability. \nOnce their victim is truly afraid, the thought eater strikes, \ndraining all positive thoughts from the victim until all that \nremains is a husk of sorrow and pain. Such victims are \nidentified by the horrified look frozen on their faces; the \nskathoil leave no other trace.\nRegions plagued by a skathoil circulate sometimes wild \nstories of the creature for generations. People who live in \nthese places try to thwart the thought drainer by brightly \nilluminating all corridors and chambers and surrounding \nsettlements with floodlights. A skathoil will lurk patiently \non the outskirts of such a settlement, waiting for a chance \nblackout or for a careless traveler who accidentally provides \nit a way in.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/skathoil-1.webp"
+  },
+  {
+    "name": "Stralithid",
+    "family": "Stralithid",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Medium magical beast",
+    "page": 60,
+    "source": "Horizons of the Vast: The Culling Shadow",
+    "core": "N Medium magical beast\nInit +8; Senses blindsight (motion) 120 ft.., kinetic sight, \nsightless; Perception +15\nDEFENSE HP 110\nEAC 21; KAC 23\nFort +8; Ref +12; Will +11\nDefensive Abilities telekinetic absorption; Weakness sonic \noverload\nOFFENSE\nSpeed 20 ft., burrow 40 ft.\nMelee telekinetic burst +20 (3d4+14 B, P, or S; critical \nstaggered [DC 16])\nRanged telekinetic lance +20 (3d6+8 B, P, or S; critical \nstaggered [DC 16])\nOffensive Abilities kinetic entanglement, telekinetic trap\nSpell-Like Abilities  (CL 8th)\nAt will—telekinesis (DC 19)\nSTATISTICS\nStr –1; Dex +4; Con +2; Int —; Wis +1; Cha +6\nSkills Stealth +20\nLanguages  Terran (can’t speak any language)\nECOLOGY\nEnvironment any land (Weydana-7)\nOrganization solitary, pair, quilt (3–5)",
+    "abilities": [
+      {
+        "name": "Kinetic Entanglement (Ex)",
+        "text": "As a standard action, a stralithid \ncan create a telekinetic link between itself and another \ncreature within 120 feet; the effect lasts for 1 minute \nor until the stralithid uses this ability again. When the \ntargeted creature is within 120 feet of the stralithid and \nattempts to take a physical action, the stralithid can \nuse its reaction to absorb the action’s kinetic force. The \ntargeted creature must attempt a DC 18 Fortitude save. \nOn a failure, the target takes 4d6 force damage and loses \nthe triggering action; the stralithid gains the effects \nof haste until the end of its next turn, and the kinetic \nentanglement ends."
+      },
+      {
+        "name": "Kinetic Sight (Ex)",
+        "text": "A stralithid can use its blindsight \nto perceive targets of its kinetic entanglement and \ntelekinetic trap abilities, even if the creature is \nmotionless."
+      },
+      {
+        "name": "Sonic Overload (Ex)",
+        "text": "A stralithid that takes sonic damage \nor fails to save against a sonic effect must succeed \nat a DC 16 Fortitude save or be stunned for 1 round, \noverwhelmed by minute vibrations."
+      },
+      {
+        "name": "Telekinetic Absorption (Ex)",
+        "text": "A stralithid is immune to \neffects with the force trait."
+      },
+      {
+        "name": "Telekinetic Lance (Ex)",
+        "text": "A stralithid’s telekinetic lance is a \nranged attack with a range of 120 feet and the staggered \ncritical hit effect."
+      },
+      {
+        "name": "Telekinetic Trap (Ex)",
+        "text": "As a full action, a stralithid can infuse \na 30-foot-radius sphere within 120 feet with an intricate \npattern of invisible kinetic energy that lasts for 1 round. \nA non-stralithid that enters or begins its turn in the \npattern’s area must succeed at a DC 18 Fortitude save or \nbe staggered for 1d4 rounds."
+      }
+    ],
+    "lore": "Stralithids are subterranean telekinetic creatures \nthat dwell in Weydana-7’s vast regolith seas. When \nthe creature feeds, it extends tendrils hundreds \nof feet to the surface of the regolith sea, \nwhere the stralithid absorbs kinetic energy \nfrom nearby activity, primarily \nmeteoroid impacts.\nStralithids also feed off the motion \nof Weydana-7’s other fauna, creating \nnearly invisible traps of shifting \nkinetic energy to stun prey. They \nhunt collector crabs (page 54), \ngoading the creatures \ninto traps to drain \nthem dry and to \nlay eggs in the \ncorpses."
+  },
+  {
+    "name": "Worieg",
+    "family": "Worieg",
+    "cr": "6",
+    "xp": 2400,
+    "type": "Small fey (shapeshifter)",
+    "page": 61,
+    "source": "Horizons of the Vast: The Culling Shadow",
+    "core": "CN Small fey (shapeshifter)\nInit +2; Senses low-light vision ; Perception +18\nDEFENSE HP 75\nEAC 17; KAC 18\nFort +7; Ref +7; Will +9 \nDefensive Abilities  DR 5/cold iron; SR 16 \nOFFENSE\nSpeed 30 ft., fly 30 ft. (average)\nMelee antlers +9 (1d6+5 P plus wanderlust)\nRanged sting pistol +11 (1d8+6 A & P; critical \ncorrode 1d6) \nOffensive Abilities  wanderlust (DC 16)\nWorieg Spell-Like Abilities  (CL 6th) \n1/day—hold person (DC 18), invisibility, make \nwhole \n3/day—command (DC 17), share language\nAt will—ghost sound (DC 16), token spell\nSTATISTICS\nStr –1; Dex +2; Con +0; Int +3; Wis +0; Cha +5 \nSkills Acrobatics +13, Bluff +18, Computers +13 \n(+18 with Drift deceit), Engineering +13, \nMysticism +13, Piloting +18\nLanguages  common, sylvan, and six other \nlanguages\nOther Abilities  change shape (Small \nhumanoid), Drift deceit\nGear ysoki refractor suit (jetpack), ant \nsting pistol AR with 2 batteries (20 \ncharges each), astrogator’s kit \nECOLOGY\nEnvironment any\nOrganization solitary or tour group \n(2–8)",
+    "abilities": [
+      {
+        "name": "Drift Deceit  (Su)",
+        "text": "A \nworieg can spend 1 \nminute at a ship’s \ncomputer secretly \nchanging the ship’s \ndestination to a \nlocation the worieg has \nnever been before. The \nship must be traveling through \nthe Drift, and the worieg must succeed \nat a Computers check; the DC for this \ncheck is the DC to hack the computer, \naccording to its tier. If the worieg \nfails at this check, it can try again \nafter 1 day. If the worieg succeeds \nat this check, the ship’s computer \nis unaware of the changed destination, and all the \nship’s systems continue to indicate the ship is moving \ntoward its original destination. A character searching \na ship’s computer for signs of hacking or tampering \ncan detect the worieg’s Drift deceit with a successful \nDC 23 Computers check, but they must succeed at a \nDC 28 Computers check to correct the course to the \noriginal destination."
+      },
+      {
+        "name": "Wanderlust (Su)",
+        "text": "A creature struck by a \nworieg experiences a compulsion to \ntravel and must succeed at a DC \n16 Will save or spend the next 1d4 \nrounds moving at their full speed \naway from the worieg, looking for \nsome place they’ve never been before. \nIf the creature is able to reach a place it \nhas never been before, they stop, and the \neffect ends at the end of their turn."
+      }
+    ],
+    "lore": "Woriegs are small fey with silky striped fur and \nintricate antlers, but they travel in search of new \nworlds and new experiences while disguised as \nskittermanders, ysoki, or other common Small \nspacefaring races. Consummate hitchhikers and \nstowaways, woriegs prefer exploration vessels \nbut will settle for any ship traveling somewhere \nthey’ve never been before. \nAboard such a ship, they \ncompulsively clean \nand maintain the \nvessel, repairing \nbroken items, \norganizing supplies, \nand cooking meals. \nWorieg crew members \nare personable and polite \nbut obsessed with stories \nof unusual locales and unique \nlocal lore. \nA worieg passenger isn’t always \na blessing on a starship; to ensure they \nsee new sights, a worieg might reprogram the \nvessel’s navigation computers, concealing \ntheir hacking through fey magic. Most \ncrews don’t recognize the change in \ncourse until their ship arrives at the \nnew destination. This can result in \ndisastrous ramifications if the starship was carrying time-\nsensitive cargo, but this is of no concern to the worieg who \ncaused the problem.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/worieg-1.webp"
+  },
+  {
+    "name": "Astro-Krill Swarm",
+    "family": "Astro-Krill Swarm",
+    "cr": "13",
+    "xp": 25600,
+    "type": "Fine vermin (swarm)",
+    "page": 54,
+    "source": "Horizons of the Vast: Allies Against the Eye",
+    "core": "N Fine vermin (swarm)\nInit +8; Senses darkvision 60 ft.; Perception +23\nAura bioluminescence (60 ft., Will DC 19)\nDEFENSE HP 225\nEAC 27; KAC 29\nFort +17; Ref +15; Will +12\nDefensive Abilities  swarm defenses, void adaptation; \nImmunities radiation, swarm immunities\nOFFENSE\nSpeed 30 ft., fly 60 ft. (Su, perfect)\nMelee swarm attack (2d8+17 P plus attach)\nSpace 10 ft.; Reach 0 ft.\nOffensive Abilities distraction (DC 19)\nSTATISTICS\nStr +4; Dex +8; Con +6; Int —; Wis +0; Cha –3\nSkills Acrobatics +28 (+36 to fly)\nOther feeding frenzy, mindless\nECOLOGY\nEnvironment any vacuum (Weydana-5)\nOrganization swarm",
+    "abilities": [
+      {
+        "name": "Bioluminescence (Ex)",
+        "text": "An astro-krill swarm emits brilliant \nand complex light patterns. Creatures affected by the \naura are dazed; creatures who successfully save are \ndazzled for 1d4 rounds and immune to this ability for \n1 day."
+      },
+      {
+        "name": "Feeding Frenzy (Ex)",
+        "text": "Astro-krill instinctively try to eat \nany solid object they come in contact with. Any melee \nweapon that hits an astro-krill swarm and inflicts \nbludgeoning, piercing, or slashing damage must attempt \na DC 19 Fortitude save or be broken, while broken items \nare instead destroyed. If a creature takes damage from \nthe astro-krill’s swarm attack and is wearing armor, that \narmor must attempt this save, with the same results."
+      }
+    ],
+    "lore": "Astro-krill are spacefaring crustaceans indigenous to the \nasteroid shell surrounding Weydana-5. They’ve adapted \nto the harsh living conditions of the void, and their diet \nconsists entirely of inorganic material. Unfortunately, they’re \nindiscriminate in this hunger; astro-krill consume asteroids \nand the space suits of hapless explorers with equal relish. \nNo longer than two-and-a-half inches and weighing only a \nfraction of an ounce, an astro-krill’s exoskeleton is segmented \nand translucent. This translucency, in turn, allows for the \ncreatures’ dazzling bioluminescence to shine through. Though \nthe Xenowardens generally agree that astro-krill are mindless, \nsome have posited that this bioluminescence may be a form of \nnascent communication.\nThe question of astro-krill sentience is of grave concern to \none corporation: Koji! Can Fisheries. Koji! Can incorporated \nshortly after Weydana-4 was settled, and they’ve cornered \nthe market on harvesting fresh astro-krill swarms as a food \nalternative. Their chief product is Biobright, an astro-krill \npaste high in protein and low in calories. The aftertaste leaves \nsomething to be desired, but children love how their tongues \nare left dyed with vibrant color after every meal. Koji! Can has \nplans to go public soon, and all this talk of possible sentience \namong the krill has left potential investors skittish.\nHarvesting astro-krill is not for the faint of heart. This \ntime-consuming process involves a spacewalk, luring each \nswarm into a specialized container using hand-held light \nemitters that attract the krill and react to the swarm’s \nbioluminescence. Storage containers are reinforced with \nimpervious force fields, and crews must keep their distance; \naccidents in which a crew member gets too close and ends \nup exposed to vacuum are all too common. Once a swarm is \ncontained, it can be loaded onto a spacecraft and taken to \nKoji! Can processing plants. The current rate for a living or \nfresh astro-krill swarm is 50,000 credits.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/astro-krill-swarm-4.webp"
+  },
+  {
+    "name": "Balrodd",
+    "family": "Balrodd",
+    "cr": "9",
+    "xp": 6400,
+    "type": "Large construct (magical, technological)",
+    "page": 55,
+    "source": "Horizons of the Vast: Allies Against the Eye",
+    "core": "N Large construct (magical, technological)\nInit +3; Senses darkvision 60 ft., low-light vision; \nPerception +17\nDEFENSE HP 145\nEAC 22; KAC 24\nFort +9; Ref +9; Will +6\nDefensive Abilities  kinetic displacement; DR 10/—; \nImmunities construct immunities\nOFFENSE\nSpeed 30 ft.\nMelee slam +22 (2d10+15 B; critical knockdown)\nSpace 10 ft.; Reach 10 ft.\nOffensive Abilities  felling blow\nSTATISTICS\nStr +6; Dex +3; Con +4; Int +2; Wis +2; Cha +0\nSkills Athletics +22, Engineering +17, Sense Motive +17\nLanguages  Aklo, Azlanti, Common \nECOLOGY\nEnvironment any (Shadari Confederacy)\nOrganization solitary, pair, or coterie (3–10)",
+    "abilities": [
+      {
+        "name": "Felling Blow (Ex)",
+        "text": "As a swift action upon successfully \nstriking an opponent with a melee attack, a balrodd \ncan apply the critical effect of the unarmed strike or \nmelee weapon in addition to doing damage (which isn’t \ndoubled). A balrodd can use this ability once every \n1d4 rounds."
+      },
+      {
+        "name": "Kinetic Displacement (Su)",
+        "text": "As reaction to taking damage \nthat is wholly or partially absorbed by their damage \nreduction, a balrodd can redistribute that kinetic force \noutward in a 5-foot radius. Each creature in the area \nmust succeed at a DC 16 Fortitude save or take an \namount of bludgeoning damage equal to the amount of \ndamage blocked by the balrodd’s DR and be pushed 5 \nfeet away from the balrodd. On a success, the creature \ntakes half damage and isn’t pushed."
+      }
+    ],
+    "lore": "No one—not even balrodds—are certain who originally \ncrafted them many millennia ago, but they lived peacefully \non their quiet moon orbiting a stormy gas giant until the \nAzlanti arrived. Fresh off their victory over the screedreeps \non Eostrillon, the Azlanti enslaved the balrodds as part of \ntheir attempt to conquer the entire system, forcing the \nconstructs into positions of menial labor and cannon-fodder \ninfantry. Less than a century later, the balrodd population \nrevolted against their Azlanti masters and left the system \nto eventually settle within the Shadari Confederacy. Today, \nthey’re proud citizens of that system, with many even now \nfollowing the philosophy of Ataxxea and receiving the Eye \nof Entropy (page 50) tattoo.\nA balrodd is a towering, barrel-chested construct with \na malleable artificial “skin” stretched over a sturdy metal \nframe. When first constructed—through a process that \nis kept a closely guarded secret—a balrodd has almost no \nclearly defined features. Their face is smooth and their limbs \nno more than curving planes. Over time, they are encouraged \nto “find their face” and sculpt it as they feel is appropriate \nfor their identity. \nDespite their intelligence and tradition of self-actualization \nas a populace, balrodds often find themselves pigeonholed \ninto martial roles because of their stature and abilities. \nSome accept these destinies, while others manage to \nshape themselves—figuratively and literally—into trusted \nfigures who hold positions of greater responsibility in their \ncommunities. These balrodds are known to defend their \nhigher status with fierce determination."
+  },
+  {
+    "name": "Crimson Helminth",
+    "family": "Crimson Helminth",
+    "cr": "10",
+    "xp": 9600,
+    "type": "Huge magical beast",
+    "page": 56,
+    "source": "Horizons of the Vast: Allies Against the Eye",
+    "core": "N Huge magical beast\nInit +0; Senses blindsense (life) 200 ft., darkvision 60 ft., \nlow-light vision; Perception +24\nDEFENSE HP 165\nEAC 23; KAC 25\nFort +14; Ref +14; Will +9\nImmunities fire\nOFFENSE\nSpeed 10 ft., burrow 50 ft., swim 30 ft.\nMelee tentacle +23 (2d10+18 B & F, plus swallow whole)\nSpace 15 ft.; Reach 10 ft.\nOffensive Abilities  scorching eruption, swallow whole \n(2d10+18 P & F, EAC 23, KAC 21, 41 HP)\nSTATISTICS\nStr +8; Dex +0; Con +5; Int –4; Wis +3; Cha +0\nSkills Athletics +19, Survival +19\nOther Abilities  molten drift, no breath\nECOLOGY\nEnvironment glass substrate and surface of Weydana-5\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Molten Drift (Su)",
+        "text": "A crimson helminth moves through glass \nor similar substances by creating a localized area of \nmolten material. Treat this ability as earth glide, except it \nonly works in glass or similar materials, and the helminth \nleaves a visible trail in its wake."
+      },
+      {
+        "name": "Scorching Eruption (Su)",
+        "text": "As a full round action, a helminth \ncan move up to double its burrow speed and burst \nto the surface; on its native planet or other similar \nenvironments, this creates a 30-foot-radius area filled \nwith searing hot glass and razor shards. Creatures in \nthis area take 5d6 fire damage and become entangled; \ncreatures who succeed at a DC 17 Reflex save take half \ndamage and are not entangled. Entangled creatures can \nfree themselves by succeeding at a DC 20 Strength or \nAcrobatics check; attempting this check is a move action.\nAfter the helminth uses this ability, the ground \nwithin the area is difficult terrain, covered with slag \nand razor-sharp shards of glass. The DC of Acrobatics \nchecks within this area increases by 5. A successful DC \n20 Acrobatics check is required to run or charge across \nthe area—creatures who fail this check take 1d4 piercing \ndamage and their movement ends. A creature that falls \nprone in the area takes 2d6 slashing damage from the \njagged shards (Reflex DC 17 half).\nA predator native to the glass-like surface of Weydana-5, the \ncrimson helminth is a magical beast with six clawed flippers \nand a head of six crystal-tipped tentacles that radiate around \nits mouth of inward-pointing teeth. The helminth is often seen \nfrom Weydana-5’s surface as it burrows, locking its tentacles \ninto an arrowhead formation and generating blistering heat \nthrough the crystal tips, melting the glass as it moves."
+      }
+    ],
+    "lore": "Helminths swim gracefully through the molten glass they \ncreate in the planet’s crust, leaving beautiful spiraling trails as the \nmaterial cools—trails that can observed from the planet’s surface, \nand which sometimes become home to other species seeking \nsafe haven from the planet’s otherwise inhospitable climate. \nThe helminth is an indiscriminate predator, which senses \nliving prey before bursting to the surface in a \nspray of molten glass. Once they’ve revealed \nthemselves, they immediately stuff their \ngullet with whatever they can catch, \nthen dive once more, returning to their \nsubterranean wanderings.\nThere are rumors of other helminth \nspecies, larger and with ties to \nelemental planes other than fire, \nbut these rumors have yet to \nbe substantiated.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/crimson-helminth-4.webp"
+  },
+  {
+    "name": "Dragon Ray",
+    "family": "Dragon Ray",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Huge magical beast (aquatic)",
+    "page": 57,
+    "source": "Horizons of the Vast: Allies Against the Eye",
+    "core": "N Huge magical beast (aquatic)\nInit +4; Senses blindsense (vibration) 60 ft., darkvision \n60 ft., low-light vision; Perception +16\nDEFENSE HP 125\nEAC 20; KAC 22\nFort +12; Ref +12; Will +7\nOFFENSE\nSpeed 30 ft., swim 30 ft.\nMelee tail whip +20 (3d4+14 S)\nRanged barb +17 (3d6+8 P plus dragon ray poison)\nOffensive Abilities sting (DC 16)\nSTATISTICS\nStr +6; Dex +4; Con +4; Int +0; Wis +2; Cha +0\nSkills Acrobatics +16, Athletics +21\nOther Abilities amphibious\nECOLOGY\nEnvironment any aquatic\nOrganization solitary, pair, or flight (3-8)",
+    "abilities": [
+      {
+        "name": "Sting (Ex)",
+        "text": "As a move action, a dragon ray can infuse its \nranged barb attack with venom. A creature hit by a barb is \naffected by dragon ray poison (see below). A dragon ray’s \ntail is hollow and can store 4 doses of this poison. The ray’s \nvenom gland naturally replenishes this poison in 24 hours.\nDRAGON RAY POISON  LEVEL 6\nType poison (injury); Save Fortitude DC \n16; Price per Dose  600\nTrack Dexterity; Frequency 1/round for 4 \nrounds\nEffect In addition to causing loss of motor \ncontrol and eventual death, dragon ray \npoison produces vivid hallucinations in \nthe mind of the affected creature.\nCure 1 save\nFLIGHT LEVEL 3\nType drug (ingested or injury); \nSave Fortitude DC 16; Price  per \nDose  550\nTrack Dexterity; Effect +1 morale \nbonus to all saves and –4 penalty \nto Perception checks for 1 hour"
+      }
+    ],
+    "lore": "The dragon ray is a graceful marine \ncreature named for its flat, winged body \nand long tail. Spiny protrusions and \nfinlike flares trail from the dragon ray, \nshifting through a range of vibrant colors \ndepending on the temperature of the air \nor water and the direction of the wind or current. Dragon rays are \namphibious creatures that can be seen diving low beneath the \nwaves, skimming the water’s surface, or gliding above the ocean. \nTheir beautiful yet fearsome appearance draws tourists, eager to \nphotograph them. Though normally docile, a threatened dragon \nray can deploy a lethal venom through its tail, which contains \nhundreds of reticulated barbs it can fling in self-defense. Despite \nthis risk, some individuals train dragon rays and even keep them \nas pets. Dragon rays are vegetarians who skim algae and marine \nplants with their sucker-like mouths. They have no language or \nculture but communicate with one another through vibrations. \nThe rhythmic pulses dragon rays produce were recently sampled \nby Pact World DJs to create unique tracks that are a hit in the \nsystem’s club scene.\nIn tiny amounts, dragon ray poison isn’t lethal and can be \ntaken as a recreational drug. Partygoers across the galaxy \nhave learned to dilute and distill the poison into a (mostly) safe \nmind-altering substance. Colloquially referred to as “dragon \njuice” or “flight,” the drug can be processed into a powder or \nliquid and causes feelings of euphoria, a sensation of flying, \nand vivid hallucinations, with minor sensorimotor side effects.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/dragon-ray-4.webp"
+  },
+  {
+    "name": "Kalo-Mahoi Bloom",
+    "family": "Kalo-Mahoi Bloom",
+    "cr": "13",
+    "xp": 25600,
+    "type": "Huge plant (aquatic, cold)",
+    "page": 58,
+    "source": "Horizons of the Vast: Allies Against the Eye",
+    "core": "N Huge plant (aquatic, cold)\nInit +6; Senses blindsense (emotion) 5 ft., sightless; \nPerception +23\nDEFENSE HP 190\nEAC 26; KAC 27\nFort +12; Ref +12; Will +16\nImmunities cold, plant immunities\nWeaknesses  vulnerable to fire\nOFFENSE\nSpeed swim 15 ft.\nMelee caress +22 (6d4+13 C plus energy drain)\nSpace 15 ft.; Reach 30 ft.\nOffensive Abilities  change shape, energy drain (2 levels, \nDC 21), water breathing\nSpell-Like Abilities  (CL 13th, ranged +20)\n1/day—mass inflict pain (DC 25)\n3/day—feeblemind  (DC 24)\nAt will—mind probe (DC 23)\nSTATISTICS\nStr +6; Dex +4; Con +1; Int –4; Wis +8; Cha +0\nSkills Athletics +23, Sense Motive +28, Survival +23\nECOLOGY\nEnvironment aquatic\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Change Shape (Su)",
+        "text": "As a swift action, a Kalo-Mahoi bloom \ncan transmute any of its many amorphous buds into \nflowers of its choosing. It uses this ability to create \nflowers its prey recognizes—knowledge the bloom \nacquires through the use of mind probe. The bloom then \nuses its steal memory ability to hide the memory in one \nof these flowers."
+      },
+      {
+        "name": "Eidetic Mimicry (Su)",
+        "text": "As a standard action, a Kalo-Mahoi \nbloom can share a memory it has stolen with its steal \nmemory ability with all creatures within 60 feet; this is \nidentical to the spell share memory (Character Operations \nManual 141) except the targets don’t need to be willing."
+      },
+      {
+        "name": "Steal Memory (Su)",
+        "text": "A Kalo-Mahoi bloom can steal a memory \nfrom another creature. First, it must identify a specific \nmemory through the use of mind probe or a similar \neffect. Then, as a standard action, the bloom targets its \nvictim, who must be within 60 feet and must attempt a \nDC 21 Will save. On a failure, the target loses the chosen \nmemory, which is moved into one of the bloom’s flowers. \nThis effect works like the displace memory spell except \nthe bloom can target other creatures and anyone touching \nthe object can recall the displaced memory. If the flower is \ndestroyed, the memory returns to the target creature."
+      }
+    ],
+    "lore": "A Kalo-Mahoi bloom is an invasive, perennial seaweed \nthat lurks in the ocean depths. As the name suggests, this \nmacroalgae is native to Kalo-Mahoi, a moon of Bretheda, \nwhere it’s a simple and harmless foodstuff. But travelers \nand interstellar commerce have brought the Kalo-Mahoi \nbloom to aquatic environments on other \nworlds where, bereft of its natural predators, \nthe algae grows exponentially. When \nexposed to certain forms of radiation \nor heavy water—such as that found in \nthe seas of Weydana-5—it “blooms,” \nmutating and developing predatory \nspell-like abilities.\nThough not sentient, Kalo-Mahoi \nblooms possess a cunning bordering on \nintelligence. They telepathically lure victims \nto a watery grave by stealing cherished \nmemories and moving them into tubular buds found \nthroughout the tangled mass of vegetation that compose \ntheir bodies. These buds then bloom, tauntingly transmuted \nto the likeness of their victim’s favorite flower. Xenowardens \nwarn that if measures aren’t taken soon, Kalo-Mahoi blooms \nwill threaten ecosystems on many worlds, potentially even \nbecoming the dominant life form. To date, kalos take no \nresponsibility for this ecological nightmare.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/kalo-mahoi-bloom-4.webp"
+  },
+  {
+    "name": "Scrawler",
+    "family": "Scrawler",
+    "cr": "6",
+    "xp": 2400,
+    "type": "Medium animal (water)",
+    "page": 59,
+    "source": "Horizons of the Vast: Allies Against the Eye",
+    "core": "N Medium animal (water)\nInit +3; Senses darkvision 60 ft., low-light vision; \nPerception +18\nDEFENSE HP 90\nEAC 18; KAC 20\nFort +10; Ref +10; Will +5\nDefensive Abilities paralytic mucus\nOFFENSE\nSpeed 30 ft., climb 30 ft., swim 30 ft.\nMelee tailblade +16 (1d8+11 S plus burrowing barbs and \nparalytic mucus)\nSTATISTICS\nStr +5; Dex +3; Con +2; Int –4; Wis +0; Cha +0\nSkills Athletics +13, Stealth +13, Survival +13\nOther Abilities  amphibious, water breathing\nECOLOGY\nEnvironment aquatic (Weydana-5)\nOrganization solitary, pair, or pack 3–8",
+    "abilities": [
+      {
+        "name": "Burrowing Barbs (Ex)",
+        "text": "When a scrawler hits a creature \nwith its tailblade, the target must attempt a DC 14 \nReflex save; on a failure, one or more barbs break off the \nscrawler’s tail and remain burrowed inside the target. \nThe target takes 1d6 bleed damage; the bleeding \ncondition can be ended according to the normal \nrules (Core Rulebook 273), but each round \nthe target takes bleed damage, they must \nalso succeed at a DC 14 Fortitude save or be \nparalyzed for 1 round; this is a poison effect."
+      },
+      {
+        "name": "Paralytic Mucus (Ex)",
+        "text": "Toxins coat the slick skin \nand tail barbs of a scrawler. If the scrawler \nhits a creature with its tailblade and \ninflicts damage, the target must succeed at \na DC 14 Fortitude save or be paralyzed for \n1d4 rounds. Creatures that hit the scrawler \nwith an unarmed attack must also attempt \nthis save, with the same result on a failure. \nThis is a poison effect."
+      }
+    ],
+    "lore": "Native to Weydana-5, scrawlers move in \npacks along the planet’s glass-like surface. \nSmooth, iridescent scales and an exoskeleton \nof pale, bony armor adorn their silver, \ngelatinous bodies. Bulbous eyes beneath their \nhorns can see in every direction simultaneously, making \nthe scrawler difficult to surprise, and a thick poisonous \nmucus that paralyzes living creatures covers their \nskin. This poison can also be found on the retractable \nspikes at the tip of the scrawler’s bulbous tail; these \nspikes act as hooks, detaching from the tail and \nremaining embedded in prey. Detached spikes grow back over \nseveral days. \nAdult scrawlers exceed three feet in height and are five \nfeet long. Their sharp claws assist with climbing, and gills \nbeneath the eyes allow them to comfortably breathe in heavy \nwater for extended periods. Scrawlers typically hunt aquatic \nprey on Weydana-5 and make nests near local bodies of \nwater. They have no teeth, scooping prey into their mouths \nwith their prehensile tongues.\nScrawlers are pack animals. Offspring remain with their \nparents while they learn to hunt, and they continue to remain \ndependent on each other even as adults. They communicate \nusing a series of panting breaths and primal screeches, and \neach pack develops its own unique alarms and signals. \nThe sophisticated communication pattern of scrawlers,  \nalong with their relatively high intelligence and pack lethality, \nmakes these creatures candidates for bioweapon research. \nUnscrupulous corporations like EJ Corp have begun to explore \ntransplanting scrawlers into other environments and training \nthem for warfare.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/scrawler-4.webp"
+  },
+  {
+    "name": "Skrell",
+    "family": "Skrell",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Medium aberration",
+    "page": 60,
+    "source": "Horizons of the Vast: Allies Against the Eye",
+    "core": "CN Medium aberration\nInit +4; Senses darkvision 60 ft.; Perception +16\nDEFENSE  HP 115\nEAC 20; KAC 21\nFort +7; Ref +7; Will +13\nDefensive Abilities  cognitive blur\nOFFENSE\nSpeed 20 ft., fly 40 ft. (Su, perfect)\nMelee tail barb +15 (1d12+8 P) or\ntentacle +15 (1d4+8 B plus grab)\nMultiattack  4 tentacles +9 (1d4+8 B plus grab)\nSpace 5 ft.; Reach 5 ft. (10 ft. with tentacles)\nOffensive Abilities  mindsiphon\nSTATISTICS\nStr +0; Dex +4; Con –1; Int +6; Wis +2; Cha +0\nSkills Acrobatics +21 (+29 to fly), Bluff +16, Mysticism +16, \nSleight of Hand +21, Stealth +21\nLanguages  Aklo, Common, and 5 others (can’t speak any \nlanguage); telepathy 100 ft.\nOther Abilities compression\nECOLOGY\nEnvironment any (Shadari Confederacy)\nOrganization solitary, trio, or fellowship (6 or more)",
+    "abilities": [
+      {
+        "name": "Cognitive Blur (Su)",
+        "text": "As a move action, a skrell can tap into \ntheir innate psychic power to cause their outline to \nshift and blur, making their exact positioning difficult to \ndetermine visually. The skrell gains concealment until \nthey deactivate this ability with another move action. \nThis is a mind-affecting effect that other skrells are \nimmune to."
+      },
+      {
+        "name": "Mindsiphon (Su)",
+        "text": "As a standard action, a skrell can make a \nsingle tentacle attack against an opponent they began \ntheir turn grappling, wrapping the appendage around \nits head. A successful attack deals 2d8+10 damage \n(instead of the tentacle’s usual piercing damage) as \nthe skrell assaults the target’s mind. On a critical hit, \nthe target also moves one step down the Intelligence \npoison track if it fails a DC 18 Will saving throw. This is \na mind-affecting effect."
+      }
+    ],
+    "lore": "Skrells are rare psychic beings hailing from the dreary \ngas giant Fifth Shadar. A skrell resembles a bulbous, \nviolet mandrake root, with several tentacle-like “roots” \nhanging below their main body. An additional tentacle \nwith a powerful barbed tip functions as both a defense \nmechanism and a stabilizing tail during flight. A skrell has \nno facial features to speak of; they receive sensory \ninput from millions of nearly invisible cilia across their \nbody and speak solely through telepathy.\nAs a societal evolution stemming from a lack of solid \nland within Fifth Shadar, skrells are often nomadic. \nHowever, the gas giant does occasionally attract large \npieces of space debris—such as meteorites—that survive \nentry into its roiling mists. Such masses of rock function \nas tiny islands upon which skrells build organic-looking \ntowns of crystal and resin. With the aid of other species \nsuch as draeliks, skrells have taken to the stars in the past \nfew centuries. Many are adherents of the philosophy of \nAtaxxea, while others simply seek to expand their \nknowledge of all things mystical. Less reputable \nskrells hire themselves out to groups looking to \nuse their unique psychic gifts—and ability to gain \nentry to a wide variety of places—for illegal and \nnefarious purposes.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/skrell-4.webp"
+  },
+  {
+    "name": "Vascrivorei",
+    "family": "Vascrivorei",
+    "cr": "11",
+    "xp": 12800,
+    "type": "Colossal magical beast",
+    "page": 61,
+    "source": "Horizons of the Vast: Allies Against the Eye",
+    "core": "N Colossal magical beast\nInit +8; Senses darkvision 60 ft., low-light vision; \nPerception +20\nDEFENSE  HP 175\nEAC 25; KAC 25\nFort +14; Ref +15; Will +10\nDR 5/magic; Immunities cold, energy drain; Resistances  \nelectricity 10, fire 10\nOFFENSE\nSpeed 40 ft., burrow 30 ft.\nMelee bite +24 (4d6+17 P & C plus grab; critical nauseate) \nor necrotic spine +24 (4d6+18 C; critical nauseate)\nMultiattack  4 necrotic spines +18 (2d6+18 C)\nSpace 30 ft.; Reach 20 ft. (30 ft. with necrotic spines\nOffensive Abilities  puncture vitality (DC 18), shatter vitality \n(DC 18)\nSTATISTICS\nStr +6; Dex +8; Con +7; Int –2; Wis +2; Cha +0\nSkills Acrobatics +20, Athletics +25, Stealth +20\nLanguages  Aklo (can’t speak any language)\nOther Abilities  compression, create darkness, negative \nenergy affinity\nECOLOGY\nEnvironment any land\nOrganization solitary, pair, fen (3–6)",
+    "abilities": [
+      {
+        "name": "Negative Energy Affinity (Su)",
+        "text": "For effects that target a \ncreature based on type, a vascrivorei counts as both \nits normal type (a magical beast, in the case of a \nvascrivorei) or undead, whichever is worse."
+      },
+      {
+        "name": "Puncture Vitality (Su)",
+        "text": "The vascrivorei uses its spines or \nmandibles to project necrotic energy at a creature within \n120 feet, dealing 3d8+11 cold damage and infusing it \nwith entropic forces for 1 hour. A successful \nDC 18 Fortitude save halves the cold \ndamage and negates the infusion. \nInfused creatures gain the effects of the \nvascrivorei’s negative energy affinity."
+      },
+      {
+        "name": "Shatter Vitality (Su)",
+        "text": "The vascrivorei wraps \nan infused creature within reach in its \nshadow spines, flooding the target with \nentropy. The creature must attempt a DC \n18 Fortitude save. On a failure, it is paralyzed \nfor 1 round and exhausted. On a success, it’s \nnauseated for 1 round and fatigued. Regardless \nof the save result, the creature is then immune to \nthe vascrivorei’s shatter vitality for 24 hours."
+      }
+    ],
+    "lore": "Vascrivoreis are serpentine predators with glossy, iridescent \neyes and backs bristling with flexible spines of partially \ncorporeal necrotic energy. They also feed on negative energy, \nabsorbing it from the environment or irradiating prey, which \nslowly decays into a suitable meal.\nThe mouth of a vascrivorei is guarded by scores of thin, \narticulated mandibles, each as dexterous as a humanoid finger—\nthe creatures are unsettlingly adept at manipulating doors and \nother devices with these features. The hides of Vascrivorei \ndisplay distorted versions of their meals: abstractions in shades \nof black, purple, and blue. As a vascrivorei grows, it sheds its \nskin, and over time its habitat becomes an eerie archive of \nviolence recorded on its own discarded hides. Though most grow \nno larger than a cargo container or small home, vascrivoreis in \nparticularly blasted regions can be as large as starships. In the \nabsence of entropic forces, the creatures diminish in size and \nenter a dormant state that can last centuries.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/vascrivorei-4.webp"
+  },
+  {
+    "name": "Anemonite Communicant",
+    "family": "Anemonite Communicant",
+    "cr": "12",
+    "xp": 19200,
+    "type": "Fine construct (magical, technological; air, swarm)",
+    "page": 54,
+    "source": "Horizons of the Vast: Icebound",
+    "core": "LN Fine construct (magical, technological; air, swarm)\nInit +5; Senses darkvision 60 ft., low-light vision; \nPerception +22\nDEFENSE HP 170\nEAC 25; KAC 26\nFort +11; Ref +11; Will +15\nDefensive Abilities  swarm defenses ; Immunities construct \nimmunities, swarm immunities; Resistances  acid 10\nOFFENSE\nSpeed fly 60 ft. (Su, perfect)\nMelee swarm attack (1d12+16 B & E)\nRanged electroshock +21 (2d8+12 E)\nSpell-like Abilities (CL 12th)\n1/day—corrosive haze, destruction protocol\n3/day—infect blood  COM, nanite form  COM, smog bank  COM\nAt will—know coordinates  COM, manipulate tech  COM\nSpace 10 ft.; Reach 0 ft.\nOffensive Abilities distraction (DC 21)\nSTATISTICS\nStr +4; Dex +5; Con —; Int —; Wis +8; Cha —\nSkills Acrobatics +27 (+35 to fly), Stealth +22\nOther mindless, polymorphic defragmentation, \nreconstruction protocol, unli ving\nECOLOGY\nEnvironment Weydana-6\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Polymorphic Defragmentation (Ex)",
+        "text": "An anemonite \ncommunicant breaks down and reconstructs its victims \nin simpler, condensed forms. When an anemonite \ncommunicant kills a creature, the creature’s corpse \ndisappears into the swarm. One round later, the \nanemonite communicant leaves behind a single cube of \nundifferentiated matter that includes all the material \nonce found in that creature, including all its possessions."
+      },
+      {
+        "name": "Reconstruction Protocol (Ex)",
+        "text": "A communicant retains data \nrecords of all the creatures it has killed. A character \nwith a custom rig or computer with a range upgrade can \nattempt to hack the communicant to recreate creatures \nit has slain. The hacker must take a full action and \nsucceed at a DC 33 Computers check; on a failure, the \nhacker activates the communicant’s defense protocols, \nand the swarm moves toward the hacker as quickly as \npossible, targeting them with its attacks and spell-like \nabilities in an attempt to destroy them. On a success, the \nlast creature slain by the communicant and not already \nreconstructed is returned to life in a space adjacent to \nthe communicant, as if subjected to the raise dead spell."
+      }
+    ],
+    "lore": "Anemonites are nanomachines that ride the preprogrammed \nstorms of Weydana-6 in swarms called communicants. These \nnanomachines maintain Weydana-6’s dormant computer, \ndefragmenting errant data worldwide and cataloging that \ndata. Unfortunately for travelers exploring the mystery of \nWeydana-6, the mindless communicants register them as \nerrant data and seek to eliminate them while simultaneously \nstoring their engrams. \nCreatures defragmented by an anemonite communicant \nare subjected to excruciating pain as their bodies are broken \ndown and reordered to be read more efficiently. If killed, \nthese hapless individuals are reconfigured into cubes of \nmatter that bear no resemblance to the living beings \nthey once were. Those fortunate enough to survive \nanemonites have complained of \nsplintered recall, a memory \ndisorder in which the memories \nof one individual are transferred \nto another.\nEach communicant stores all \ndata relevant to creatures it has killed, \npresumably for uploading to Weydana-6’s cosmic \ncomputer. However, that computer \nremains dormant, leaving this \ndata within each anemonite \nswarm. Computer scientists \nhave had some success \nhacking a swarm and using its \nown nanomachines to reconstruct \nindividuals the swarm has defragmented.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/anemonite-communicant-3.webp"
+  },
+  {
+    "name": "Mnemonic Stalker",
+    "family": "Mnemonic Stalker",
+    "cr": "13",
+    "xp": 25600,
+    "type": "Medium outsider (incorporeal)",
+    "page": 57,
+    "source": "Horizons of the Vast: Icebound",
+    "core": "CN Medium outsider (incorporeal)\nInit +4; Senses darkvision 60 ft., thoughtsense (120 ft.); \nPerception +23\nDEFENSE HP 190\nEAC 26; KAC 27\nFort +14; Ref +12; Will +16\nDefensive Abilities  incorporeal, mnemonic predation\nOFFENSE\nSpeed 30 ft.\nMelee touch +21 (1d6 Int drain)\nRanged mnemonic tendril +23 (2d10+13 C & P; critical stun)\nSpell-like Abilities (CL 13th)\n3/day—mass baleful polymorph  AA2 (5th level, DC 24), mind \nthrust (5th level, DC 24)\n6/day—confusion (DC 23), cosmic eddy (DC 23), dimension \ndoor, greater song of the cosmos  COM (DC 23)\nAt will—dispel magic , mental block  PW (DC 22)\nSTATISTICS\nStr +0; Dex +4; Con +0; Int –3; Wis +6; Cha +8\nSkills Acrobatics +23, Disguise +28, Stealth +28\nLanguages  can’t speak; telepathy 100 ft. \nOther Abilities  astral travel, change shape (deific mimicry \n[DC 21])\nECOLOGY\nEnvironment Astral Plane\nOrganization solitary, pair, or pack (3–5)",
+    "abilities": [
+      {
+        "name": "Astral Travel (Su)",
+        "text": "A mnemonic stalker can take a full action \nto travel from the Astral Plane to the Material Plane or \nvice versa. When not on the Astral Plane, it gains the \nextraplanar subtype."
+      },
+      {
+        "name": "Deific Mimicry (Su)",
+        "text": "As a swift action, the mnemonic \nstalker can telepathically probe the mind of a \ncreature within 100 feet, seeking concepts and \nimages of a deity the target worships. As \npart of this action, the mnemonic stalker \nchanges its shape, appearing as that \ndeity. Alternatively, if the creature doesn’t \nrevere a deity, the stalker changes shape \ninto an individual of the creature’s species. \nCreatures that succeed at a DC 21 Will \nsave recognize the altered shape \nas false but don’t see the stalker’s \ntrue form. The mnemonic stalker can \nmaintain only one such shape at a time. \nThis is a mind-affecting effect."
+      },
+      {
+        "name": "Mnemonic Predation (Su)",
+        "text": "Three times per day, when a \ncreature casts a spell the mnemonic stalker knows, the \nstalker can take a reaction to consume the spell. The \ncaster expends the spell, but the spell has no effect, \nand the mnemonic stalker regains one use of a spell-like \nability of the same level or lower."
+      }
+    ],
+    "lore": "Thanks to their psychic predation and shapeshifting powers, \nthese formless creatures from the Astral Plane are often \nmistakenly believed to be either gods or devils. Mnemonic \nstalkers exist outside traditional understandings of good \nand evil; they consume the thoughts of thinking creatures \nfor nourishment, yet aren’t sapient themselves. They know \nonly the impulse to feed, following their innate attraction \nto living creatures’ thoughts using psychic sensory organs \nincomprehensible to denizens of the Material Plane. \nFor millennia, mnemonic stalkers preyed upon an ancient, now-\nforgotten civilization that once thrived on an unknown world in \nthe Vast. Stalking the shadows of sacred sites and flitting unseen \nthrough bustling communal spaces, their predation inadvertently \ncaused the native species to devolve into more instinctual, less \nintellectual beings—thus depriving mnemonic stalkers of their \nfood source. Nearing starvation, mnemonic stalkers left their \nhomeworld and began to \nhunt through the Astral Plane \nfor new food sources.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/mnemonic-stalker-3.webp"
+  },
+  {
+    "name": "Swarm Bolaji",
+    "family": "Swarm Bolaji",
+    "cr": "10",
+    "xp": 9600,
+    "type": "Medium monstrous humanoid",
+    "page": 58,
+    "source": "Horizons of the Vast: Icebound",
+    "core": "CE Medium monstrous humanoid\nInit +5; Senses blindsense (vibration) 30 ft., darkvision \n60 ft.; Perception +19\nAura frightful presence (30 ft., Will DC 17)\nDEFENSE HP 165\nEAC 23; KAC 25\nFort +12; Ref +14; Will +11\nDefensive Abilities  discorporate, Swarm mind; Immunities \nacid, fear effects\nOFFENSE\nSpeed 40 ft.; spider climb\nMelee bite +23 (2d10+18 P; critical bleed 1d8) or\nclaw +23 (3d4+18 S and grab; critical severe wound \n[DC 17]) \nSpace 5 ft.; Reach 5 ft. (10 ft. with claw)\nOffensive Abilities  carry off\nSTATISTICS\nStr +8; Dex +5; Con +3; Int +1; Wis +2; Cha +2\nSkills Athletics +19, Engineering +19, Stealth +24\nLanguages  Shirren; telepathy (100 ft.)\nECOLOGY\nEnvironment any\nOrganization solitary or clutch (2–4)",
+    "abilities": [
+      {
+        "name": "Carry Off (Ex)",
+        "text": "As a full action, a bolaji can renew a grapple \nor pin on a creature its size or smaller, and move up to its \nspeed, dragging the grappled or pinned creature with it."
+      },
+      {
+        "name": "Discorporate (Ex)",
+        "text": "When a bolaji is reduced to 0 Hit Points, \nit doesn’t die unless it was reduced to 0 Hit Points by an \narea effect. Instead, it immediately breaks apart into a \nswarm of Fine components (no larger than an ordinary \ninsect) with an extraordinary fly speed of 30 feet with \nperfect maneuverability, and it can move up to that \nspeed as a reaction. In its discorporated state, the Swarm \nbolaji can’t attack, activate items, or manipulate objects, \nbut it gains swarm defenses, swarm immunities, and \nregeneration 10 (area effects). It can return to its normal \nform at any time as a full action, but automatically does \nso when it returns to full Hit Points."
+      }
+    ],
+    "lore": "Some scientists call the bolaji the truest incarnation of the \nSwarm, since the creature is itself made up of thousands of \ninsect-sized Swarm components. Together, these tiny creatures \ncombine into a single deadly being capable of shredding most \nhumanoids in seconds with its long, scythe-like claws and \nrazor-sharp mandibles. When sorely hurt, the bolaji breaks \napart into its many components, allowing it to flee into tiny \nspaces where its enemies can rarely follow. Once in hiding, \nthe surviving components rapidly multiply to rebuild the \nbolaji’s body, and soon it returns to kill again. \nThe bolaji is a cunning hunter, almost soundless in its \nmovement, and capable of rigging traps and other devices \nof great technical complexity. Subtle telepathic emanations \ncreate an unspeakable fear in all who see one. Bolajis move \nahead of Swarm invasions, gathering intelligence and waging \nguerrilla campaigns of terror and chaos. Often, they construct \nsignal devices that help Swarm starships target strategic \nobjectives. After an invasion is complete and the Swarm \ndepart the ruined husk of a world, bolajis are sometimes \nleft behind, where they linger in a torpor-like state until \ninterstellar travelers arrive to seek survivors or scavenge the \nwreckage. Then, the bolajis awaken, sneak aboard the newly \narrived vessel, and begin a new murder spree. \nSwarm scholars believe that this particular variation of \nthe creatures appeared only after the Swarm consumed a \nresearch station staffed by several hundred spathinae ( Alien \nArchive 3 101).",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/swarm-bolaji-3.webp"
+  },
+  {
+    "name": "Swarm Klendat",
+    "family": "Swarm Klendat",
+    "cr": "11",
+    "xp": 12800,
+    "type": "Huge monstrous humanoid",
+    "page": 60,
+    "source": "Horizons of the Vast: Icebound",
+    "core": "CE Huge monstrous humanoid\nInit +0; Senses blindsense (vibration) 30 ft., blindsight \n(thought) 100 ft., darkvision 60 ft.; Perception +20\nDEFENSE HP 155 \nEAC 23; KAC 24\nFort +10; Ref +12; Will +16\nDefensive Abilities  Swarm mind; Immunities acid, fear \neffects; SR 22\nWeaknesses  vulnerable to critical hits\nOFFENSE\nSpeed 20 ft.\nMelee claw +20 (2d10+13 S; critical wound [DC 20])\nSpace 15 ft.; Reach 15 ft.\nOffensive Abilities  psychic interrogation\nSpell-Like Abilities  (CL 11th)\n1/day—ectoplasmic eruption  (DC 22, Starfinder Adventure \nPath #23: Hive of Minds 52), hold monster  (DC 22)\n3/day—mental block PW (DC 21), mind thrust (3rd level, DC 21), \npsychokinetic strangulation (DC 21), synaptic pulse (DC 21)\nAt will—mystic cure (2nd-level), spider climb\nSTATISTICS\nStr +2; Dex +0; Con +2; Int +8; Wis +5; Cha +3\nSkills Computers +20, Engineering +25, Mysticism +25\nLanguages  Shirren; telepathy 100 ft.\nECOLOGY\nEnvironment any\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Psychic Interrogation (Su)",
+        "text": "As a standard action, a Swarm \nklendat can bore into the mind of a single target within \n100 feet that it can sense with its blindsight. The target \nmust succeed at a DC 20 Will save or be stunned for \n1 round, take 4d10 damage, and the klendat gets the \nanswer to one question of its choice from the target’s \nmind. Targets that successfully save still take 2d10 \ndamage. This is a mind-affecting effect."
+      },
+      {
+        "name": "Vulnerable to Critical Hits (Ex)",
+        "text": "The klendat is mostly \nbrain matter, and some attacks tear through its delicate \nneurons to deal especially severe wounds. When a \ncreature hits a Swarm klendat with a critical hit, it deals \nan additional 50% damage (after the critical damage is \ncalculated)."
+      }
+    ],
+    "lore": "Few explorers have ever seen a Swarm klendat. Indeed, \neven those who successfully defend their worlds against \nthe Swarm never come close to one. For a time, they were \nthought to be mere legend, but an intrepid crew of Starfinders \nmanaged to pierce the front line of a Swarm invasion to bring \nback evidence of their existence. The Veskarium has set a \nbounty for the live capture of such a creature, but no one has \nmanaged to claim the money.\nKlendats dwell at the center of massive Swarm \nbioships or deep underground in subterranean lairs dug \ninto conquered planets. There, they coordinate information, \nlead subcolonies, and arrange logistics for the Swarm’s \ninevitable effort to devour the galaxy. When components are \nwounded and judged too valuable to waste, they’re brought \nto a klendat to be healed.\nA klendat is a squat Swarm component vaguely \nshaped like a beetle with a collection of scuttling \nlegs tucked under its form. When it rises up on \nthese appendages, a klendat can reach a height \nof 14 feet. Brain matter comprises most of a \nklendat’s carapace, which makes it uniquely \nvulnerable. Its wings are largely vestigial. \nHowever, the creature wields potent psychic \npowers, is highly resistant to magic, and can \nquite capably defend itself and the chamber from which it \ndirects other Swarm components.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/swarm-klendat-3.webp"
+  },
+  {
+    "name": "Swarm Teracta",
+    "family": "Swarm Teracta",
+    "cr": "3",
+    "xp": 800,
+    "type": "Small monstrous humanoid",
+    "page": 61,
+    "source": "Horizons of the Vast: Icebound",
+    "core": "CE Small monstrous humanoid\nInit +1; Senses blindsense (vibration) 30 ft., darkvision 60 \nft.; Perception +8\nDEFENSE HP 40\nEAC 14; KAC 16\nFort +5; Ref +7; Will +4\nDefensive Abilities  Swarm mind; Immunities acid, fear \neffects; Resistances  cold 5, electricity 5\nOFFENSE\nSpeed 30 ft., climb 30 ft.\nMelee bite +9 (1d8+7 C; critical staggered [DC 14]) or\nclaw +12 (1d6+7 S)\nOffensive Abilities  encage (DC 14)\nSTATISTICS\nStr +4; Dex +1; Con +2; Int –1; Wis +0; Cha –2\nSkills Athletics +13 (+21 to climb), Engineering +8, \nStealth +8\nLanguages  Shirren; telepathy 100 ft.\nECOLOGY\nEnvironment any\nOrganization solitary or architecture (2–6)",
+    "abilities": [
+      {
+        "name": "Encage (Ex)",
+        "text": "As a standard action, a Swarm teracta can \nattempt to encage an adjacent enemy of Medium \nsize or smaller. The target must succeed at a DC \n14 Reflex save or be moved into the teracta’s \nspace and gain the pinned condition. A \nteracta that has a creature encaged can’t \nmove or make claw attacks, \nand can bite only the creature \nit has encaged. As a move \naction, the teracta can free \nthe encaged creature and \nmove to an adjacent space; \nthis doesn’t provoke attacks \nof opportunity. As a standard \naction, an encaged creature \ncan escape with a successful \nDC 26 Acrobatics check."
+      }
+    ],
+    "lore": "When the Swarm needs to build \nsomething and it doesn’t have the \nmaterials to do so, it makes the desired \nobject from other Swarm components \nsuch as the teracta. The teracta’s slender and \nsturdy body make it the equivalent of an iron \ngirder, and its stick-like limbs pivot on universal \nball joints that allow it to grab other \nteractas and lock itself into position. \nThe creatures secrete a sticky, ice-like \nsubstance from their mandibles that they use to patch holes \nand create sealed spaces. This connective matter is unique \nto teractas, but the Swarm can quickly produce staggering \nquantities of these components when necessary. Once the \nwalls of a building, space station, or starship have been \nconstructed with teractas, bio-electronics and other Swarm \norganic devices can easily be threaded between them. This \nprocess takes a matter of hours to form even the largest of \nSwarm structures.\nA teracta doesn’t have to be smart or especially cunning; \nit does, however, need to be strong, sturdy, and highly \nresistant to pain or distraction. Intruders who trespass \ninto a Swarm structure made of teractas may not even \nnotice them at first and, when they do, find the creatures \nslow to awaken; the end result is terrifying, however, as \nthe creatures literally climb out of the walls and attack en \nmasse. Unwary explorers of seemingly deserted Swarm \nstructures have found themselves overwhelmed by the \nbuildings themselves as the floors and ceilings discorporate \ninto hordes of hungry Swarm teractas. \nA teracta fights by closing with an enemy and using its \nown body as a cage to imprison its target; once the teracta \nhas locked its many limbs in place around a foe, it can seal \nthe victim’s fate with lethal bites from its surprisingly \nlarge mouth or simply hold the creature still while its \nallies finish the job."
+  },
+  {
+    "name": "Gremlin, Drikluz",
+    "family": "Gremlin, Drikluz",
+    "cr": "1/2",
+    "xp": 200,
+    "type": "Small fey",
+    "page": 56,
+    "source": "Horizons of the Vast: Planetfall",
+    "core": "NE Small fey\nInit +3; Senses low-light vision; Perception +4\nDEFENSE HP 11\nEAC 9; KAC 10\nFort +2; Ref +2; Will +3\nDefensive Abilities  insect pacifism, verminlike; SR 11\nOFFENSE\nSpeed 30 ft.\nMelee bite +1 (1d4 P plus biting bugs, DC 11)\nSpell-Like Abilities  (CL 1st; ranged +1) \n1/day—command (DC 14), fear (1st level, DC 14)\nAt will—ghost sound (DC 13), telekinetic projectile\nSTATISTICS\nStr +0; Dex +3; Con +1; Int –2; Wis +0; Cha –2 \nSkills Bluff +9, Intimidate +4, Stealth +9\nLanguages  Aklo, Common\nOther Abilities  vermin empathy\nECOLOGY\nEnvironment any \nOrganization solitary, pair, or infestation (3–6)",
+    "abilities": [
+      {
+        "name": "Biting Bugs (Ex)",
+        "text": "A creature struck by a drikluz’s bite attack \nmust attempt a DC 11 Fortitude save or become fatigued \nfor 1 round. This has no effect on a creature that is \nalready fatigued or exhausted."
+      },
+      {
+        "name": "Insect Pacifism (Su)",
+        "text": "A drikluz emit a psychic call that \ndraws in insects and makes them well-disposed to the \ndrikluz. Vermin and insectile creatures of other types, \nsuch as Swarm creatures and shirrens, have a –2 penalty \non attack rolls against a drikluz. The GM determines \nwhether a creature is sufficiently insect-like to be \naffected by this ability."
+      },
+      {
+        "name": "Vermin Empathy (Ex)",
+        "text": "A drikluz can communicate \nbasic concepts with mindless vermin and can use \nlanguage -dependent abilities on them (such as \nDiplomacy checks to change their attitude or Intimidate \nchecks to bully). The drikluz can affect mindless vermin \nwith their spell-like abilities as though spells didn’t have \nthe mind-affecting descriptor."
+      },
+      {
+        "name": "Verminlike (Ex)",
+        "text": "For effects targeting creatures by type, a \ndrikluz counts as both fey and vermin (whichever type \nallows an ability to affect them for abilities that affect \nonly one type, and whichever is worse for abilities that \naffect both types). The drikluz also gains a +2 racial \nbonus to saving throws against mind-affecting effects."
+      }
+    ],
+    "lore": "Not all gremlins are intimately tied to \ntechnology; some represent older troubles \nthat have plagued civilization for eons. One \nunpleasant example is the drikluz, or vermin gremlin. \nNo more than 2-1/2 feet tall (and nearly as wide), drikluzes \nboast round, furry bodies teeming with lice, biting flies, and \nother loathsome insects. A drikluz has a helmetlike \ncarapace over its forehead and crown, which protects \nits insectile face and two antenna. The drikluzes' \nantennae focus the gremlins’ latent psychic powers \ninto a constant, crooning telepathic drone that soothes \nnearby insects into a complacent state and attracts \nthem to their round, hairy bodies. They then bully and \ncajole their mindless minions into causing as much trouble \nas possible, including sabotaging insect traps and spoiling or \nhiding pesticides. Drikluzes have been noted to exhibit some \nlimited ability to twist the minds of larger creatures as well, \nbut they rarely do so for any purpose other than compelling \nsuch creatures to leave them alone.\nWhile a creature that lures vermin away may seem a fine \nservice in theory, the presence of drikluzes in a community is \nfar from beneficial, as these gremlins are mean-spirited and \nrarely content to simply lead vermin away. They love seeing \ninsects spoil crops, terrorize pets, and infest bedding.\n5656\nGREMLIN, DRIKLUZ  CR  1/2   XP 200",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/gremlin-drikluz-2.webp"
+  },
+  {
+    "name": "Gremlin, Vaigruuk",
+    "family": "Gremlin, Vaigruuk",
+    "cr": "2",
+    "xp": 600,
+    "type": "Small fey",
+    "page": 57,
+    "source": "Horizons of the Vast: Planetfall",
+    "core": "CE Small fey\nInit +4; Senses low-light vision; Perception +7\nAura amplified radiation (20 ft.)\nDEFENSE HP 21\nEAC 12; KAC 13\nFort +3; Ref +3; Will +5\nImmunities poison; SR 13\nOFFENSE\nSpeed 30 ft.\nMelee claw +3 (1d4+1 S)\nRanged caustic glob +5 (1d4+2 A)\nSpell-Like Abilities  (CL 1st)\n1/day—grease (DC 15), overheat (DC 15)\nAt will—dancing lights , detect radiation\nSTATISTICS\nStr –1; Dex +4; Con +2; Int +1; Wis +0; Cha –1 \nSkills Engineering +12, Stealth +12, Survival +7\nLanguages  Aklo, Common\nOther Abilities  despoiling touch, irradiating lights\nECOLOGY\nEnvironment any \nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Amplified Radiation Aura (Su)",
+        "text": "A vaigruuk’s long, dangling \nears act as radiation amplifiers. It emits low radiation \nwithin 20 feet, which it amplifies from harmless \nbackground radiation in the area. When within an \narea of low radiation, the vaigruuk emits \nmedium radiation. In any environment where \nthere is absolutely no radiation at all, such as \ncertain shielded chambers, this aura doesn’t \nfunction. The vaigruuk can suppress its aura \nby wrapping its ears tightly around its body as a \nmove action, but it is flat-footed during this time. \nUnwrapping its ears is another move action."
+      },
+      {
+        "name": "Caustic Glob (Ex)",
+        "text": "As a ranged attack that targets EAC, \na vaigruuk can spit a glob of nauseating poison at \na single creature within 30 feet. The acid damage \nfrom this glob results from vapors that eat away at a \ncreature’s tissues and sinuses like a fast-acting toxin; \ncreatures immune to poison take no damage from \nthe vaigruuk’s caustic glob."
+      },
+      {
+        "name": "Despoiling Touch (Su)",
+        "text": "When a vaigruuk \ntouches ordinary food in a \ncontainer no larger than itself, \nthe food becomes rancid and \nloses all nutritional value."
+      },
+      {
+        "name": "Irradiating Lights (Su)",
+        "text": "The \nillumination a vaigruuk creates \nwith its dancing lights spell-like ability emits low \nradiation within the area of their illumination (which is 10 \nfeet for dancing lights) and is always a sickly green color."
+      }
+    ],
+    "lore": "Vaigruuks are hunched, long-eared gremlins that love to \nskulk around and sicken creatures that don’t realize they’re \nthere. Despite their affinity for poison and radioactivity, these \ngremlins don't wallow in toxic areas—they’re instead drawn \nto places where non-ill people congregate, such as fitness \ncenters or athletic events. There, vaigruuks spoil food and \ninflict radiation sickness from a good hiding place. Vaigruuks \ndon’t often work together, as they frequently devolve into \nbickering about the best way to undertake their sabotage, \nthus risking getting caught.\nVaigruuks are singularly aberrant, with asymmetrical \nclusters of beady eyes above two slit-like nostrils and a \ndrooling mouth. Their most prominent feature is fleshy, rabbit-\nlike ears, which are so long they hang down to the ground. \nVaigruuks are incredibly vain about their ears and take great \ncare to groom them each day, brushing the clumps of hairy \nbristles on them. These ears function as radiation receivers \nand amplifiers, allowing the vaigruuk to sense the presence of \nnearby radiation and bolster its effects.\n5757\nCAMPAIGN \nOUTLINE\nPART 1: \nBREAKING \nGROUND\nPART 2: \nFRIENDS AND \nNEIGHBORS\n \n \nPART 3: \nTHE POISONED \nWELL  \nCHARTER\nDEVELOPMENT\n \nADVENTURE \nTOOLBOX  \nPLANETFALLPLANETFALL\nGREMLIN, VAIGRUUK  CR2   XP 600",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/gremlin-vaigruuk-2.webp"
+  },
+  {
+    "name": "Joltvine",
+    "family": "Joltvine",
+    "cr": "1",
+    "xp": 400,
+    "type": "Medium plant",
+    "page": 58,
+    "source": "Horizons of the Vast: Planetfall",
+    "core": "N Medium plant\nInit +4; Senses low-light vision; Perception +5\nDEFENSE HP 20\nEAC 11; KAC 13\nFort +3; Ref +5; Will +1\nImmunities plant immunities; Resistances  electricity 10\nWeaknesses  vulnerable to fire\nOFFENSE\nSpeed 20 ft., climb 10 ft.\nMelee tendril +5 (1d6+3 B)\nRanged electric jolt +8 (1d4+1 E)\nSTATISTICS\nStr +2; Dex +4; Con +1; Int –4; Wis +1; Cha +0 \nSkills Athletics +5 (+13 to climb), Stealth +10 (+20 in \ndense vegetation)\nOther Abilities  vine camouflage\nECOLOGY\nEnvironment any land (Weydana-4)\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Electric Jolt (Ex)",
+        "text": "As a ranged attack, a joltvine can discharge \na ray of electricity that has a range increment of 20 feet."
+      },
+      {
+        "name": "Vine Camouflage (Ex)",
+        "text": "The joltvine closes its flowers as a \nstandard action, during which it blends in with other \nleafy plant life and appears to be a patch of ordinary \nvegetation. This camouflage provides the joltvine a +10 \nbonus to Stealth checks while in dense vegetation, and \nit allows a joltvine to attempt a Stealth check even when \nlacking cover or concealment. Once a creature succeeds \nat a Perception check to realize a joltvine is more than it \nappears, the joltvine loses the benefit of vine camouflage \nagainst that creature until the creature can no longer \nsee it."
+      }
+    ],
+    "lore": "Across Weydana-4, white trumpet vines are fast-growing \ncreeping vines that have overrun several temperate regions. \nBrought in as decorative plants by settlers from the \nMarixah Republic who didn’t realize how seriously they \nwould impact the local ecosystem, white trumpet vines \nhave outlived their humanoid tenders and spread rampantly for \nover a century. They smother native plants. Their distinctive \nwhite trumpet-shaped flowers draw pollinators, and their \nbroad leaves shade other plants from vital sunlight. \nHowever, powerful lightning storms can funnel an \noverwhelming amount of electricity into a white trumpet vine \n(such as from a bolt of lightning), and the plant’s cells become \ninfused with the energy, transforming the mundane vines into \nthe much more dangerous joltvines. Joltvines gain a modicum \nof sentience from the transformation.\nJoltvines uproot themselves from the white trumpet \nvines clustered around them and, by means of \nelectrical transmission in their cells, writhe slowly but \ndeterminedly along surfaces, following a rudimentary \ninstinct to seek out other sources of electricity. When \na joltvine detects faint electric signals in living beings—\nor powerful electric signals in technological \nequipment—it attacks the source with its own \ndarts of electricity. If it suspects prey might happen \nby, it prepares and ambush by hiding among mundane \nvegetation by closing up its distinctive white flowers.\nNew joltvines seek to spread their genetic material; \nfortunately, joltvines produce only more \nwhite trumpet vines, not more joltvines. \nJoltvines thus tend to be solitary creatures \nonce they’ve left the patch where they \nwere created.\n5858\n CR\n  1\nXP\n400JOLTVINE",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/joltvine-2.webp"
+  },
+  {
+    "name": "Mole-Beetle",
+    "family": "Mole-Beetle",
+    "cr": "1/3",
+    "xp": 135,
+    "type": "Small vermin",
+    "page": 59,
+    "source": "Horizons of the Vast: Planetfall",
+    "core": "N Small vermin\nInit +3; Senses blindsense (vibration) 30 ft., darkvision 60 \nft.; Perception +3\nDEFENSE HP 6\nEAC 10; KAC 12\nFort +3; Ref +1; Will +0\nOFFENSE\nSpeed 20 ft., burrow 20 ft.\nMelee claw +4 (1d6+1 S)\nOffensive Abilities  eversion feeding (DC 8, bleed 1d4)\nSTATISTICS\nStr +1; Dex +3; Con +1; Int —; Wis +0; Cha –4 \nSkills Stealth +7\nOther Abilities  mindless\nECOLOGY\nEnvironment any underground (Weydana-4)\nOrganization solitary, pair, or brood (3–12)",
+    "abilities": [
+      {
+        "name": "Eversion Feeding (Ex)",
+        "text": "As a standard action, a mole-beetle \ncan expel its lumpy stomach into an empty adjacent \nsquare. Several dozen hooked feeding filaments whip \nout from the stomach. Creatures other than the mole-\nbeetle adjacent to the stomach must succeed at a DC 8 \nReflex saving throw or gain the bleeding condition (1d4 \ndamage) from the hooks. The mole-beetle then reels its \nstomach back into its body. The stomach’s expulsion \nand retraction don’t provoke attacks of opportunity, \nbut a creature that has readied an action to strike at the \nstomach can do so; its stomach has the same defenses \nas the mole-beetle, and damage dealt to the stomach is \nsubtracted from the mole-beetle’s Hit Points."
+      }
+    ],
+    "lore": "Mole-beetles have placidly burrowed beneath Weydana-4’s \nsurface for untold millennia. About 3 feet in length, mole-beetles \nresemble a slender insect with a pinkish-yellow \ncarapace, ridged, chitinous claws resemblant \nof those of burrowing rodents, and a narrow \ninsectile face. They consume endless mouthfuls \nof soil containing biomatter while tunneling, \nand sharp barbs in their stomachs break \nup the soil so their stomach lining \ncan absorb nutrients. Like other \nterrestrial vermin, mole-beetles \nfill the tunnels behind them with \nchurned soil similar to compost, \nwhich enables plants to grow \nstronger and more quickly. \nMuch of Weydana -4’s \nverdant growth is due to \nthese untiring tunnelers. \nMole-beetles rarely bother attacking other creatures, but \nthey're far from timid. If provoked, they slash at their foes \nwith their sharp claws. Sudden, significant disturbances in \nthe ground drive mole-beetles into a rage. They might be set \noff by the rumbling of a herd of large herbivores or even by \nthe tremor from a falling tree. Earthquakes, in particular, drive \nbroods of mole-beetles into days-long frenzies.\nHungry or desperate mole-beetles can disgorge their \nstomach, attached to their innards by strong ligaments, \nallowing it to absorb nutrition directly and quickly. Several \nbarbs lash out from the everted stomach and slice through the \narea, breaking apart soil and creatures alike into smaller bits \nthat mole-beetles can consume. Mole-beetles don't leave their \nstomachs everted for long, tugging them back into place after \nfew moments of feeding. \nMole-beetles are communal creatures, often found \nin squirming broods. Moving in broods provides greater \nprotection from predators and makes breaking up tough soil \neasier for the mole beetles. Each brood has a distinct hierarchy, \nwith lead mole-beetles receiving the larger share of nutrients, \nand eventually the weaker mole-beetles break off on their own \nbrood. Mole-beetles that have been brood leaders for a long \ntime grow remarkably large and strong; these mole-beetle \nbehemoths can grow to the size of a shuttlecraft.\n5959\nCAMPAIGN \nOUTLINE\nPART 1: \nBREAKING \nGROUND\nPART 2: \nFRIENDS AND \nNEIGHBORS\n \n \nPART 3: \nTHE POISONED \nWELL  \nCHARTER\nDEVELOPMENT\n \nADVENTURE \nTOOLBOX  \nPLANETFALLPLANETFALL",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/mole-beetle-2.webp"
+  },
+  {
+    "name": "Necrosaturated Stag-Bear",
+    "family": "Necrosaturated Stag-Bear",
+    "cr": "2",
+    "xp": 600,
+    "type": "Large magical beast",
+    "page": 60,
+    "source": "Horizons of the Vast: Planetfall",
+    "core": "NE Large magical beast\nInit +1; Senses blindsense (life) 60 ft., darkvision 60 ft., \nlow-light vision; Perception +7\nDEFENSE HP 25\nEAC 13; KAC 15\nFort +6; Ref +6; Will +1\nDefensive Abilities  too tough to die (2/day)\nWeaknesses  disruptive susceptibility\nOFFENSE\nSpeed 40 ft.\nMelee antlers +11 (1d6+6 B) or\nbite +8 (1d8+4 P)\nSpace 10 ft.; Reach 5 ft. \nOffensive Abilities  determined charge\nSTATISTICS\nStr +4; Dex +1; Con +2; Int –4; Wis +1; Cha –2 \nSkills Athletics +7\nECOLOGY\nEnvironment any (Weydana-4)\nOrganization solitary, pair, or herd (3–18)",
+    "abilities": [
+      {
+        "name": "Determined Charge (Ex)",
+        "text": "A stag-bear can charge without \ntaking the normal charge penalties to its attack roll or \nAC. In addition, it can charge through difficult terrain."
+      },
+      {
+        "name": "Disruptive Susceptibility (Su)",
+        "text": "A necrosaturated \ncreature takes half again as much damage (+50%) \nwhen it takes damage from a weapon with a \ndisruptive fusion."
+      },
+      {
+        "name": "Too Tough to Die (Ex)",
+        "text": "Twice per day, \nwhen a necrosaturated stag-bear \nwould be reduced to 0 Hit Points, it \ncan use its reaction to remain at 1 Hit \nPoint instead. It can’t use this ability if a \ncritical hit reduced it to 0 Hit Points. Each \ntime it uses this ability, it gains a cumulative \n–2 penalty to attack rolls for 24 hours."
+      }
+    ],
+    "lore": "Some animals, magical beasts, and vermin contaminated with \nlingering negative energy begin to rot while still alive, rather \nthat succumbing to the mercy of a swift death. Their flesh \nwithers, making them resemble undead, \neven though they remain terribly  —and \npainfully—alive. \nThe stag-bear is an omnivorous herd \nanimal found throughout the plains \nacross Weydana-4. The creatures resemble \nbroad-shouldered bears with a wide rack \nof antlers. Stag-bears rarely pose a threat unless provoked.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/necrosaturated-stag-bear-2.webp"
+  },
+  {
+    "name": "Silicanid",
+    "family": "Silicanid",
+    "cr": "2",
+    "xp": 600,
+    "type": "Small animal (fire)",
+    "page": 61,
+    "source": "Horizons of the Vast: Planetfall",
+    "core": "N Small animal (fire)\nInit +4; Senses blindsense (scent) 60 ft., low-light vision; \nPerception +12\nAura warmth (5 ft.)\nDEFENSE HP 25\nEAC 13; KAC 15\nFort +6; Ref +6; Will +1\nImmunities fire\nWeaknesses vulnerable to cold\nOFFENSE\nSpeed 40 ft.; burrow 20 ft.\nMelee bite +10 (1d6+3 F & P; critical burn 1d4) or \nclaw +10 (1d6+3 F & S; critical burn 1d4)\nOffensive Abilities  takedown\nSTATISTICS\nStr +1; Dex +4; Con +0; Int –4; Wis +2; Cha +0\nSkills Athletics +7, Sense Motive +7, Survival +12\nOther Abilities  tracking (scent)\nECOLOGY\nEnvironment any land (Waydana-1)\nOrganization solitary, pair, pack (3–6)",
+    "abilities": [
+      {
+        "name": "Aura of Warmth (Ex)",
+        "text": "Silicanids exude an aura of soothing \nwarmth. Creatures adjacent to a silicanid are immune \nto the effects of cold weather, treat severe cold as cold \nweather, and treat extreme cold as severe cold."
+      },
+      {
+        "name": "Takedown (Ex)",
+        "text": "When a silicanid attacks on a \ncharge and hits a creature of Medium \nsize or smaller, the target is \nknocked prone."
+      }
+    ],
+    "lore": "As their name implies, silicanids are \ncanids native to Weydana-1 that \nhave inorganic, silicone-based bodies \nthat resemble obsidian and magma more \nthan flesh and blood; even their coats are \na collection of soot and ash instead of fur. \nDoglike in both appearance and behavior, silicanids are \nnatural hunters just like their carbon-based cousins, and \nthey’re armed with teeth and claws of solid quartz. They \ninstinctually chase down their prey, even burrowing into \ndens when necessary.\nAs companions, silicanids have a well-earned reputation \nas excellent varmint-hunters, due to their small stature \nand tenacity. Their aura of warmth makes them especially \npopular among vesk and other cold-blooded species, and \nthey are much in demand as therapy animals or as \ncompanions in frigid environments. Silicanids are \npack animals in the wild, and they form a fierce \nbond with others.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/silicanid-2.webp"
+  },
+  {
+    "name": "Arcane Asp",
+    "family": "Arcane Asp",
+    "cr": "6",
+    "xp": 2400,
+    "type": "Medium construct (magical, technological)",
+    "page": 54,
+    "source": "Horizons of the Vast: Serpents in the Cradle",
+    "core": "N Medium construct (magical, technological)\nInit +2; Senses blindsense (scent) 60 ft., darkvision 60 ft., \nlow-light vision; Perception +13\nDEFENSE HP 75 \nEAC 17; KAC 18 \nFort +3; Ref +3; Will +7 \nDefensive Abilities  fast healing 5; Immunities construct \nimmunities; Resistances  acid 5\nWeaknesses  vulnerable to fire\nOFFENSE\nSpeed 30 ft., climb 20 ft.\nMelee bite +13 (1d6+11 P plus grab) \nRanged acid spit +11 (1d6+6 A; critical corrode 1d4) \nOffensive Abilities  constrict (1d6+11 B), overheated circuits\nSpell-Like Abilities  (CL 6th; ranged +11) \n1/day— caustic conversion , hold person  (DC 18) \n3/day— detect tech , fear (1st level, DC 17), magic missile\nAt will— psychokinetic hand , token spell\nSTATISTICS\nStr +5; Dex +2; Con —; Int +3; Wis +0; Cha +0 \nSkills Athletics +13, Intimidate +18, Mysticism +18, \nStealth +13 \nLanguages  Common and up to 3 others\nECOLOGY\nEnvironment  any\nOrganization  solitary, pair, or nest (3–6)",
+    "abilities": [
+      {
+        "name": "Acid Spit (Ex)",
+        "text": "As a ranged attack, an arcane asp can \nspit a gob of acid with a range increment of 30 ft. On \na critical hit, the acid inflicts the corrode critical hit \neffect for 1d4 additional acid damage."
+      },
+      {
+        "name": "Constrict (Ex)",
+        "text": "When an arcane asp successfully renews a \ngrapple or a pin against an opponent, it automatically \ndeals 1d6+11 bludgeoning damage to that creature."
+      },
+      {
+        "name": "Overclocked Circuits (Ex)",
+        "text": "Engineering shortcuts taken \nduring arcane asps’ creation cause the constructs \nprocessing and circuitry to overclock when exposed \nto extreme heat. When arcane asps take fire damage, \nthey get a +10-foot enhancement bonus to their \nspeeds."
+      }
+    ],
+    "lore": "The Aspis Consortium’s leading technomancers designed \narcane asps to be part guardian, part magical research \nassistant. Their mystically developed programming includes \nan advanced form of virtual intelligence that is nearly \nindistinguishable from sentience. Each arcane asp has its \nown personality, though they’re commonly haughty and \ncondescending, sometimes even to their Aspis users. Aspis \nagents are usually assigned an arcane asp that is tasked \nwith keeping track of hundreds of small details about the \nproject at hand, such as schedules, plans, and contact \ninformation. Agents with arcane asps keep close watch on \nthese valuable assets, as the information held within the \nconstructs is a prime target for a talented hacker—but the \nasp must be defeated, first.\nBecause of their distinctive serpentine appearance, \nthese unique constructs generally remain out of sight \nwhile working; even in legal and publicly claimed venues, \narcane asps prefer not to show themselves to outsiders, \nand they often pose as glittering statues unless they’re \nneeded. Intruders who have overstayed their welcome often \nsee a serpentine statue snap to life—right before they’re \nneutralized. In combat, arcane asps insult their opponents, \nand they analyze their victims’ failings aloud as they squeeze \nthem to death.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/arcane-asp-5.webp"
+  },
+  {
+    "name": "Hinkhetxi",
+    "family": "Hinkhetxi",
+    "cr": "12",
+    "xp": 19200,
+    "type": "Medium monstrous humanoid (water)",
+    "page": 55,
+    "source": "Horizons of the Vast: Serpents in the Cradle",
+    "core": "LE Medium monstrous humanoid (water)\nInit +8; Senses darkvision 60 ft.; Perception +28\nDEFENSE HP 225 RP 6\nEAC 27; KAC 29\nFort +15; Ref +17; Will +10; –2 vs. poison\nImmunities cold, Weaknesses  vulnerable to fire\nOFFENSE\nSpeed 30 ft., swim 40 ft.\nMelee ultrathin doshakari +29 (5d4+21 P; critical wound \n[DC 19]) or\ngastric touch +29 (4d6+6 A plus healing)\nRanged blizzard-class zero rifle +32 (4d8+13 C; critical \nstaggered [DC 19]) or\nflash grenade III +32 (explode [15 ft.], blinded 1d6, \nDC 19)\nOffensive Abilities  cheap shot, fighting styles \n(ambusher, hunterCOM), gastric touch, hunt foe COM, \nhunting party COM, soldier’s onslaught, vigilance\nSTATISTICS\nStr +8; Dex +4; Con +6; Int +2; Wis +3; Cha +3\nSkills Athletics +23, Stealth +28, Survival +23\nLanguages  Common, Hinkhetxi’I (can’t speak); limited \ntelepathy 30 ft.\nOther Abilities  amphibious, fast hunting COM, tactile \nchemoreceptors\nGear kalo encounter suit IIIAR, ultrathin doshakariNS, blizzard-\nclass zero rifle with 1 super-capacity battery (80 charges), \nflash grenades III (2)\nECOLOGY\nEnvironment any aquatic or land (No Stars)\nOrganization solitary, pack (2–3), or lodge (4–15)",
+    "abilities": [
+      {
+        "name": "Gastric Touch (Ex)",
+        "text": "Hinkhetxis consume food through dermal \nabsorption, secreting a gastric acid through their palms \nthat breaks down matter to its essential nutrients. A \nhinkhetxi that hits a creature with its gastric touch attack \ndeals 4d6+6 acid damage and heals their own Hit Points \nby half this amount. This external digestive track leaves \nhinkhetxis highly susceptible to toxins; they have a –2 \npenalty to all saves vs. poisons."
+      },
+      {
+        "name": "Tactile Chemoreceptors (Ex)",
+        "text": "Hinkhetxi have \nchemoreceptors for taste and smell scattered \nthroughout their entire body, granting them a +2 \nracial bonus to Perception checks involving taste \nand smell."
+      }
+    ],
+    "lore": "Hinkhetxis are a telepathic species native to the \nrogue planet No Stars, located somewhere in the \nVast. These amphibious humanoids have a tactile \ndigestive systems that allows them to absorb nutrients \nthrough their skin, and as such they don’t need to hunt \nfor food. According to hinkhetxi culture, the universe was \npopulated with prey and dangerous creatures solely for their \nown coldblooded amusement, and much of their culture is \nbased around hunting for sport or validation. When they \nmake expeditions to far-off worlds to hunt, they believe they \nare taking only what is due them. They consider the hinkhetxi \nbody to be sacred and never hunt their own.\nHinkhetxis with high body counts or unique trophies rise \nin status, while those unable to be hunters craft or maintain \nequipment, spread word of the deeds of great hunters, and \nscout the galaxy for new hunting grounds.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/hinkhetxi-5.webp"
+  },
+  {
+    "name": "Polygulp",
+    "family": "Polygulp",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Huge aberration",
+    "page": 57,
+    "source": "Horizons of the Vast: Serpents in the Cradle",
+    "core": "N Huge aberration\nInit +3; Senses blindsight (vibration) 60 ft., darkvision 60 ft.; \nPerception +11\nDEFENSE HP 70 \nEAC 17; KAC 19 \nFort +7; Ref +7; Will +6\nDefensive Abilities  amorphous; Resistances  acid 5\nWeaknesses  vulnerable to fire\nOFFENSE\nSpeed 30 ft., swim 30 ft.\nMelee bite +14 (1d6+10 B plus swallow whole)\nSpace 15 ft.; Reach 15 ft. \nOffensive Abilities  burp (DC 13), expanded gullet, swallow \nwhole (1d6+10 A, EAC 17, KAC 15, 17 HP). \nSTATISTICS\nStr +5; Dex +3; Con +2; Int –4; Wis +0; Cha +0\nSkills Athletics +16, Stealth +11\nOther Abilities  amphibious, compression\nECOLOGY\nEnvironment any aquatic underground\nOrganization solitary, pair, or digestion (3–6)",
+    "abilities": [
+      {
+        "name": "Burp (Ex)",
+        "text": "Once it has swallowed a creature whole, \na polygulp can burp as a move action, sickening \ncreatures within 10 feet for 1 round, including \nthose it swallowed (DC 13 Fortitude negates). \nThis is a sense-dependent effect."
+      },
+      {
+        "name": "Expanded Gullet (Ex)",
+        "text": "A polygulp’s oversized maw can hold \ntwo creatures, allowing it to grapple two targets at once \nwhen it takes a full action to attack with its bite attack. \nOn the following turn, if both targets are still grappled, \nit can attempt to swallow them both with another full \naction to attack. A polygulp has double capacity per size \ncategory for victims in its stomach (for a Huge polygulp, \nthat is two Large creatures, four Medium creatures, \neight Small creatures, and so on)."
+      }
+    ],
+    "lore": "A polygulp is a near-shapeless mass of living slime \nand mud that is easily mistaken for an ooze. It lurks \nin watery subterranean environments, waiting for \npools of fish and other aquatic creatures to swim \nby, so that it can swallow as many of the creatures \nas its stomach can hold—which is a considerable \namount, as a polygulp’s only true internal organ is \nits stomach. A polygulp occasionally slithers onto \nland to sate its eternal hunger, as it senses prey by \nthe vibrations they make, attacking creatures that \ncross its path. The aberration can also compress \ninto thin cracks in a wall or slide under doors, making \noutrunning it difficult. Despite its bizarre nature, a polygulp \nfills the role of apex predator within its ecosystem, preventing \noverpopulation among the polygulp’s prey species.\nDespite (or perhaps because of) its greedy hunger, a \npolygulp suffers from a constant form of indigestion when \nit feeds, worsening its already aggressive temperament. As \nits stomach acids churn, a polygulp can relieve some of the \ndiscomfort by emitting a foul-smelling burp that few can \ntolerate—even underwater. The odor doesn’t linger, and since \na polygulp digests everything it consumes, it is tricky to \ndetermine when one has stumbled into a polygulp’s hunting \ngrounds until it is too late.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/polygulp-5.webp"
+  },
+  {
+    "name": "Quicksilver Drifter",
+    "family": "Quicksilver Drifter",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Large animal",
+    "page": 58,
+    "source": "Horizons of the Vast: Serpents in the Cradle",
+    "core": "N Large animal\nInit +3; Senses low-light vision; Perception +11\nAura gas cloud (15 ft., DC 13)\nDEFENSE HP 70\nEAC 17; KAC 19\nFort +8; Ref +6; Will +4\nWeaknesses slowsilver, vulnerable to cold\nOFFENSE\nSpeed 50 ft., fly 10 ft. (Ex., clumsy)\nMelee claw +14 (1d6+10 B or S) or \nslam +14 (1d6+10 B)\nSpace 10 ft.; Reach 10 ft.\nOffensive Abilities amalgamating spit (DC 13), trample \n(1d6+10, DC 13)\nSTATISTICS\nStr +5; Dex +3; Con +4; Int –4; Wis +2; Cha –1\nSkills Acrobatics +11, Athletics +16\nOther Abilities mercury adapted\nECOLOGY\nEnvironment any land (Weydana-2)\nOrganization solitary, pair, or herd (3–12)",
+    "abilities": [
+      {
+        "name": "Amalgamating Spit (Ex)",
+        "text": "The quicksilver drifter can spit a \nwad of catalyzed mercury that rapidly degrades inorganic \nmaterials and fuses parts together. As a standard action, \nthe quicksilver drifter attempts a ranged attack against \nthe EAC of a target up to 60 feet away, with a +11 modifier. \nOn a hit, the target attempts a DC 13 Fortitude save; on \na success, the spit has no effect. On a failed save, if the \ntarget is a creature that can be targeted by spells that \naffect objects, the creature takes 4d4+8 damage and \nis staggered for 1 round. Otherwise, one item worn or \nwielded by the target becomes broken, and the target \ntakes 2d4+4 damage. The quicksilver drifter can’t use this \nability again for 1d4 rounds."
+      },
+      {
+        "name": "Gas Cloud (Ex)",
+        "text": "A quicksilver drifter constantly expels a cloud \nof mercury gas in a 15-foot radius. Creatures that enter \nor begin their turn in the cloud must succeed at a DC 13 \nFortitude save or be sickened for 1d4 rounds."
+      },
+      {
+        "name": "Mercury Adapted (Ex)",
+        "text": "Quicksilver drifters have adapted to \nlife in lakes of liquid mercury. They can breathe in this \nenvironment but can also survive on land."
+      },
+      {
+        "name": "Slowsilver (Ex)",
+        "text": "If the quicksilver drifter takes more than 20 \ncold damage in a round, it is staggered for 1 round as the \nmercury inside it solidifies."
+      }
+    ],
+    "lore": "Quicksilver drifters are six-legged animals with two dorsal \nridges that store dozens of gallons of mercury for the creatures’ \none-way trip inland for the breeding season. Drifters hatch in \nclutches in the mercury lake, and one dominant clutchmate \nmatures while the others cease development to live in a \npouch on their sibling’s underside; the mature drifters \nfill their mercury reserves and head inland. On this \njourney, the hosts’ body chemistry changes, \nresulting in an unusual spit that they can use \nto discourage predators. Hosts die within \ntwo days of reaching the breeding grounds, \nreleasing their immature clutchmates to \nthen feed on the hosts’ remains. Anything \nleftover provides the surrounding flora \nand fauna with the materials needed to \nsurvive until the next mating season. \nThe smaller clutchmates then \npartially mature, mate, \nand return to the lake \non dorsal reservoirs \nof mercury. There, \nthey deposit their \neggs beneath the \nlake’s silvery surface, and \nthe cycle begins anew.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/quicksilver-drifter-5.webp"
+  },
+  {
+    "name": "Stomakera",
+    "family": "Stomakera",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Large magical beast",
+    "page": 59,
+    "source": "Horizons of the Vast: Serpents in the Cradle",
+    "core": "N Large magical beast\nInit +4; Senses darkvision 60 ft., low-light vision, tracking \n(scent); Perception +16\nDEFENSE HP 70\nEAC 17; KAC 19\nFort +9; Ref +9; Will +4\nDefensive Abilities  hide in plain sight\nOFFENSE\nSpeed 65 ft.\nMelee hooves +14 (1d6+11 B) or\nhorn +14 (1d6+11 P; crit mercury poison)\nSpace 10 ft.; Reach 10 ft. (15 ft. with horn)\nOffensive Abilities  trample (1d6+11 B, DC 13)\nSTATISTICS\nStr +5; Dex +2; Con +3; Int –4; Wis 0; Cha –2\nSkills Athletics +16, Perception +11, Stealth +15, Survival +11\nECOLOGY\nEnvironment plains (Weydana-2)\nOrganization solitary, pair, or crash (3–5)",
+    "abilities": [
+      {
+        "name": "Hide in Plain Sight (Ex)",
+        "text": "Stomakera hides are naturally \nreflective, a byproduct of their mercurial diet. They have \na +4 racial bonus to Stealth and can attempt Stealth \nchecks even when they don’t have cover or concealment \nand are directly observed."
+      },
+      {
+        "name": "Mercury Poison",
+        "text": "Type poison (injury); Save Fortitude DC 13\nTrack Wisdom; Onset 1 day; Frequency 1/day\nEffect As part of the impaired state, the victim \nsuffers from violent mood swings and tremors.\nCure 2 consecutive saves"
+      }
+    ],
+    "lore": "Stomakeras are large, horn-bearing \nmercurivores that roam the sediment-laden \nplains of Weydana-2. Adored both for \ntheir simple lifestyle and docile \ntemperament, these magical \nbeasts are  easily identified \nby their reflective \nhide. A conical horn \nthat protrudes from \ntheir jaw is made of \nhardened, hollowed \nkeratin that allows \nthe creature to use the \nhorn as a straw, perfect \nfor ingesting the massive \nquantities of liquid mercury \nthat comprise their entire diet. \nThe reflectiveness of their mirrored hide is a byproduct of \nthis diet, and it has the beneficial side effect of making them \nhard to spot at a long distance.\nSadly, these physical traits have made stomakeras highly \nsought after by big-game trophy hunters like the Hinkhetxi \nCoterie, who craft stomakera horns into elaborate drinking \nvessels and modify their armor with highly reflective layers \nof stomakera hide. Since their recent expansion into the \nWeydana star system, the Coterie has established a hunting \nlodge in the system from which they’ve systematically \ndecimated the stomakera population. This has prompted \nGreenspeaker Alca Gabrio of the Xenowardens to name the \nbeasts a vulnerable species. She warns that if drastic and \nprompt action isn’t taken, stomakeras may well be extinct in \nless than a generation. She was characteristically secretive \nas to what form that “drastic action” ought to take, but \nindependent groups have begun capturing and transplanting \npopulations of stomakeras to new worlds in the hope of \nfinding a home for them beyond the reach of big-game \nhunters. But capturing live stomakeras is no easy task, and \nthese efforts' lack of coordinating oversight has resulted in \nmany accidents and casualties already.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/stomakera-5.webp"
+  },
+  {
+    "name": "Tangler",
+    "family": "Tangler",
+    "cr": "3",
+    "xp": 800,
+    "type": "Medium aberration",
+    "page": 60,
+    "source": "Horizons of the Vast: Serpents in the Cradle",
+    "core": "N Medium aberration\nInit +4; Senses blindsight (vibration) 60 ft., darkvision \n60 ft.; Perception +8\nDEFENSE HP 40\nEAC 14; KAC 16\nFort +5; Ref +5; Will +4\nDefensive Abilities  unflankable\nOFFENSE\nSpeed 40 ft., climb 40 ft.\nMelee tentacle +11 (1d6+5 B plus grab; critical bind  AR) or\nswing +11 (1d4+5 B)\nSpace 5 ft.; Reach 15 ft. \nOffensive Abilities  sticky (DC 30)\nSTATISTICS\nStr +2; Dex +4; Con +1; Int –4; Wis +0; Cha +0 \nSkills Athletics +8, Stealth +13, Survival +8\nECOLOGY\nEnvironment any (underground)\nOrganization solitary, pair, or skein (3–6)",
+    "abilities": [
+      {
+        "name": "Sticky (Ex)",
+        "text": "A tangler’s tentacles are extremely sticky. The \nDC to escape from a tangler’s grapple or pin is equal to \nits KAC + 14 (DC 30 for most tanglers)."
+      },
+      {
+        "name": "Swing (Ex)",
+        "text": "As a standard action, a tangler can swing a \nMedium-sized or smaller opponent that it has grappled \ninto another opponent within 10 feet. The tangler makes \na melee attack against the second opponent’s KAC; if it \nhits, it deals the listed damage to both opponents."
+      }
+    ],
+    "lore": "A tangler's anatomy consists almost solely of a \nmass of tentacles. These many arms excrete a \npowerful natural adhesive that allow it to swing \nfrom stalactite to stalactite in the underground \ncaverns in which it dwells. Fast moving and quiet, \na tangler ambushes its prey from above, grabbing \nit with flailing tentacles and sometimes even \nbashing one opponent with the still-living \nbody of another. Once it has a pulverized a victim \nto death, a tangler envelops the corpse. Chemosynthetic \nbacteria in its adhesive slowly digest any organic \nmaterial and convert it into nutrients that the \ntangler absorbs. This process takes hours and \nleaves nothing but metals, plastics, and other \ninorganic material behind.\nEven though a tangler’s many tentacles join \nat a single point in the creature’s center, some \nxenobiologists argue that a tangler isn’t a \nsingle organism and that each tentacle is its \nown entity operating as a gestalt intelligence. \nGiven that a tangler reacts to stimuli with \nincredible reflexes, such a theory has been difficult \nto prove. In addition, capturing a live tangler has \nproven challenging for most research teams. \nHowever, those who have gotten a chance to \nstudy a tangler note that its natural adhesive \ncould have incredible commercial uses. The \npossible applications range from simple industrial \nglue to a replacement for the prosthetic adhesive found \nin most disguise kits to integration into certain biotech \naugmentations. It could take months, if not years, of testing \nto see whether or not it causes allergic reactions to various \ntypes of skin before “tangler glue” becomes commonplace \nthroughout the galaxy.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/tangler-5.webp"
+  },
+  {
+    "name": "Ursine Horror",
+    "family": "Ursine Horror",
+    "cr": "9",
+    "xp": 6400,
+    "type": "Large outsider (chaotic, evil, extraplanar, incorporeal)",
+    "page": 61,
+    "source": "Horizons of the Vast: Serpents in the Cradle",
+    "core": "CE Large outsider (chaotic, evil, extraplanar, incorporeal)\nInit +4; Senses darkvision 60 ft.; Perception +18\nAura frightful presence (30 ft., DC 18)\nDEFENSE HP 120\nEAC 21; KAC 22\nFort +8; Ref +8; Will +14\nDefensive Abilities  incorporeal, void adaptation; \nImmunities disease, fire, poison; Resistance  cold 10, \nelectricity 10\nOFFENSE\nSpeed 30 ft., fly 40 ft. (Su, perfect)\nMelee slam +18 (3d4+9 B) or\nbite +16 (3d4+9 P)\nSpace 10 ft.; Reach 10 ft.\nOffensive Abilities  frightful feast\nSpell-Like Abilities  (CL 9th; ranged +18)\n1/day—fear (3rd level, DC 20), suggestion (DC 20), \nsummon allies  (1 ursine horror 35%)\n3/day—force blast (DC 19), mind thrust (2nd level, \nDC 19), hold person (DC 19), zone of truth (DC 19)\nAt will—detect thoughts  (DC 18), fear (1st level, \nDC 18)\nSTATISTICS\nStr +3; Dex +2; Con +4; Int +3; Wis +3; Cha +6\nSkills Intimidate +22, Sense Motive +22, Survival +17\nLanguages  Abyssal, Common (can’t speak); \ntelepathy 100 ft.\nOther Abilities  penetrating fear, spaceflight \n(Survival)\nECOLOGY\nEnvironment any vacuum\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Frightful Feast (Su)",
+        "text": "An ursine horror preys on those \nwho are afraid of it. Once per turn when it moves, \nthe ursine horror can move through the space of \na creature with the frightened condition. When it \ndoes, the creature takes nonlethal damage equal to \nthe ursine horror’s CR (9 for a typical ursine horror); \na successful DC 18 Will save negates this effect. The \nursine horror gains temporary HP equal to the damage \nit inflicts. This is a mind-affecting fear effect."
+      },
+      {
+        "name": "Penetrating Fear (Su)",
+        "text": "When an ursine horror casts fear, \nthe spell-like ability affects living creatures with a \nCR equal to or less than the ursine horror’s CR (9 for a \ntypical ursine horror)."
+      }
+    ],
+    "lore": "Ursine horrors are incorporeal, bear-shaped outsiders that \nrange the cosmos, feasting on people’s fears. Some uplifted \nbears believe them to be former members of that species who, \nconfronted with the cruel and capricious nature of the universe, \nfell from grace and were transformed. Regardless, they appear \non the Material Plane as incorporeal creatures of malevolent \nhellfire, burning through space like ghostly comets. An ursine \nhorror wields telepathic powers, clawing at the mind of its \nvictim. Once their prey becomes frightened, the ursine horror \nfeeds on that fear. Ursine horrors are territorial, ranging across \na star system; when not hunting for prey, they hibernate near \nDrift beacons.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/ursine-horror-5.webp"
+  },
+  {
+    "name": "Clockwork Guardian",
+    "family": "Clockwork Guardian",
+    "cr": "6",
+    "xp": 2400,
+    "type": "Medium construct (technological)",
+    "page": 52,
+    "source": "Horizons of the Vast: Whispers of the Eclipse",
+    "core": "N Medium construct (technological)\nInit +5; Senses darkvision 60 ft., low-light vision; \nPerception +13\nDEFENSE HP 90 \nEAC 18; KAC 20 \nFort +6; Ref +6; Will +3 \nDefensive Abilities  integrated weapons, overwind; DR 5/—; \nImmunities construct immunities\nWeaknesses  vulnerable to sonic\nOFFENSE\nSpeed 30 ft.\nMelee slam +14 (1d8+9 B)\nRanged AG accelerator rifle +17 (3d4+6 P)\nOffensive Abilities  clockwork reload\nSTATISTICS\nStr +3; Dex +5; Con —; Int —; Wis +0; Cha +0 \nSkills Acrobatics +18, Athletics +13, Stealth +13\nLanguages  Azlanti (can’t speak)\nOther Abilities  mindless, unliving\nGear integrated AG accelerator rifle  AA\nECOLOGY \nEnvironment any\nOrganization solitary, pair, squad (3–8), or troop \n(10–100)",
+    "abilities": [
+      {
+        "name": "Clockwork Reload (Ex)",
+        "text": "The clockwork \nguardian reloads its weapons with an \nintegrated system powered by its \nown movement. When using a \nmove action to move up to its \nspeed, the clockwork guard \ncan also reload its AG \naccelerator rifle."
+      },
+      {
+        "name": "Overwind (Ex)",
+        "text": "When the \nclockwork guardian \nis struck by a critical \nhit, its interior springs \noverwind, imposing \nexcessive tension and energy on its system. As \na full action before the end of its next turn, the \nclockwork guardian can wildly spin its torso and \nlimbs, striking all adjacent creatures. This attack \ndeals 1d6+9 bludgeoning damage to each creature \n(DC 14 Reflex half)."
+      }
+    ],
+    "lore": "After leaving the Golarion system and founding New \nThespera, the Azlanti who would become the cruel and \ninfamous Star Empire expanded rapidly from their new \nhome world—to quickly supply sufficient personnel \nto every additional military installation across \ntheir solar system. To supplement ground forces, Azlanti \nengineers built clockwork guardians from precision-cut \nsteel; the designs of these humanoid constructs included \nkeen detection systems and powerful weapons. Just a few \nhuman Azlanti troops could hold a new base with the help \nof a team of clockwork guardians. The conquered people of \nthe Aristia system quickly grew to recognize and fear the \ndistinct sounds of clockwork guardians: an ever-present \nticking that grows louder, but never faster, as they prepare \nfor battle. \nPowered by Azlanti clockwork, these constructs wind \ntheir own springs while moving, making them exceptionally \nenergy-efficient. While nothing can self-power indefinitely, \nclockwork guardians can remain functional for an extremely \nlong time without external winding. These constructs have \nvisible clockworks and cogs over their entire \nforms, though with enough resiliency built in so \nthat a single pebble or loose nut doesn’t seize up \nthe entire unit. Clockwork guardians intended \nfor particularly harsh terrains sometimes have \nshells to protect their inner workings, \nbut many military leaders of the \nEmpire liked the aesthetic \nof the visible gears and \nrequested such coverings to \nbe made of clear crystal \nor plastic.\nThe Azlanti had \nseveral advanced \nmodels of clockwork \nguardians, outfitting \nthem with wings, \nfins, or alternate \nweapons, depending \non the terrain at \ntheir areas of deployment. These \nconstructs have uses beyond combat, \ntoo. While not intelligent, clockwork \nguardians can be programmed by \nAzlanti engineers to carry out simple \ncommands to help construct military \nbases, weapons, and starships. Such \ntasks usually included repetitive \nbutton-pushing or carrying heavy \ncargo from one place to another. It’s \nlittle surprise that many of the Azlanti \nStar Empire’s first flights with its early \nand dangerous faster-than-light drives \nincluded many of these expendable \nguardians as extra crew.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/clockwork-guardian-6.webp"
+  },
+  {
+    "name": "Dinosaur, Weydanasaurus",
+    "family": "Dinosaur, Weydanasaurus",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Huge animal",
+    "page": 53,
+    "source": "Horizons of the Vast: Whispers of the Eclipse",
+    "core": "N Huge animal \nInit +2; Senses low-light vision; Perception +11\nDEFENSE HP 70\nEAC 18; KAC 20\nFort +9; Ref +9; Will +4\nOFFENSE\nSpeed 30 ft.\nMelee talon +14 (1d6+10 S plus grab)\nSpace 15 ft.; Reach 15 ft.\nOffensive Abilities  rake and drop, spiny display\nSTATISTICS\nStr +5; Dex +2; Con +3; Int –4; Wis +1; Cha –1\nSkills Athletics +16, Intimidate +11, Survival +11\nECOLOGY\nEnvironment warm forest \nOrganization pair or herd (3–14)",
+    "abilities": [
+      {
+        "name": "Rake and Drop (Ex)",
+        "text": "When a weydanasaurus \nsuccessfully renews its grapple on an enemy, it \ncan also deal 2d6+10 slashing damage to that \ncreature with a free pair of limbs. The \nweydanasaurus must then immediately \nrelease that creature to regain its \nbalance."
+      },
+      {
+        "name": "Spiny Display (Ex)",
+        "text": "As a standard action, a \nweydanasaurus can extend its spines \nand undulate them in a threatening \nmanner. All enemy creatures within 30 \nfeet that can see the weydanasaurus must \nsucceed at a DC 13 Will save or be shaken until the \nend of the weydanasaurus’s next turn. A creature that \nsuccessfully saves against the effect is immune to the \nspiny display of any weydanasaurus for 24 hours. This is \na sense-dependent, mind-affecting fear effect."
+      }
+    ],
+    "lore": "Enormous dinosaurs once roamed Weydana–4, just as they \ndid on many other planets. However, in the magically isolated \nLost Valley, dinosaurs have continued to survive and even \nthrive. A peculiar species, now known as the weydanasaurus, \nis unique to this planet. It has a spiny ridge along its back, \na plated ridge on its head, and six total limbs, the front four \nof which can lift off the ground when needed. The dinosaur \ncan eerily extend and undulate the spines along its ridge to \nfrighten possible predators away from its territory. \nWeydanasauruses are herbivores that enjoy \nswimming in shallow pools, and they usually \nremain in one area for years. If the herd grows \nbeyond 20 or so members, a pair or more \nweydanasauruses typically set off to start a \nnew herd. They aren’t particularly territorial \nand don’t typically fight over resources unless food or water \nis scarce. Given how long they occupy a specific location, \nweydanasauruses tend to modify their surroundings, pushing \nrocks into the water to make small pools and piling up soft \ngrasses and leaves for nests, giving weydanasaurus “camps” \na distinctive look. \nThis particular dinosaur is docile most of the time but \nbecomes exceedingly aggressive during the several weeks \nwhen its eggs hatch. Each female weydanasaurus can lay only \none or two eggs at most each year; the young are vulnerable \nfor their first few weeks of life and can’t be moved from their \nnests. To protect the progeny, all adult weydanasauruses in \nthe herd become violently territorial. They use their four front \nlimbs to hold and tear into any creatures that come close \nto the defenseless young. When hatching season ends, the \nweydanasauruses return to their normal, laid-back state.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/dinosaur-weydanasaurus-6.webp"
+  },
+  {
+    "name": "Sceaduinar",
+    "family": "Sceaduinar",
+    "cr": "7",
+    "xp": 3200,
+    "type": "Medium outsider (extraplanar)",
+    "page": 55,
+    "source": "Horizons of the Vast: Whispers of the Eclipse",
+    "core": "NE Medium outsider (extraplanar)\nInit +5; Senses darkvision 120 ft., blindsense (life) 120 ft., \nlow-light vision; Perception +14\nDEFENSE HP 105 \nEAC 19; KAC 21 \nFort +9; Ref +11; Will +6 \nDefensive Abilities  entropic flesh, void child; DR 10/\nadamantine or good; Immunities cold, death effects, \ndisease, energy drain, poison; Resistances  acid 10, \nelectricity 10, sonic 10; SR 18\nOFFENSE\nSpeed 40 ft., fly 90 ft. (Su, good)\nMelee bite +15 (1d8+11 P plus 1d6 C and energy drain) or\nwing +15 (2d6+9 B plus 1d6 C)\nOffensive Abilities  create darkness, energy drain (1 level, \nDC 15), entropic touch\nSceaduinar Spell-Like Abilities  (CL 7th; ranged +18)\n3/day—dispel magic , enervation \nAt will—dimension door  (self only)\nSTATISTICS\nStr +4; Dex +5; Con +2; Int +1; Wis +1; Cha +2 \nSkills Acrobatics +19 (+27 to fly), Mysticism +14, Sense \nMotive +14, Stealth +14\nLanguages  Aklo, Common\nOther Abilities  hidden from undead, negative \nenergy affinity\nECOLOGY \nEnvironment any (Negative Energy Plane)\nOrganization solitary or death squad \n(2–11)",
+    "abilities": [
+      {
+        "name": "Entropic Flesh (Ex)",
+        "text": "An adjacent creature \nthat hits a sceaduinar with a melee \nattack takes 1d6 of cold damage."
+      },
+      {
+        "name": "Entropic Touch (Ex)",
+        "text": "A sceaduinar’s \nnatural attacks can strike incorporeal \ncreatures as if they had the ghost \nkiller fusion. All of a sceaduinar’s \nnatural attacks deal an additional 1d6 \nof cold damage to the target."
+      },
+      {
+        "name": "Hidden from Undead (Su)",
+        "text": "Undead creatures \ncan’t perceive a sceaduinar using any senses unless they \nsucceed at a DC 15 Will save."
+      },
+      {
+        "name": "Negative Energy Affinity (Su)",
+        "text": "A sceaduinar is treated \nas an undead creature for the purposes of spells, \nabilities, and effects that heal, deal damage to, \nor bypass the resistances of an undead creature. \nSimilarly, a sceaduinar is treated as an unliving \ncreature for spells, abilities, and effects that heal \nliving creatures."
+      },
+      {
+        "name": "Void Child (Ex)",
+        "text": "Sceaduinars are immune to effects that \ntarget souls (such as a soul upload trap) or require \nknowledge of a creature’s identity (such as scrying). \nWhen slain, they can’t be restored to life by magic \nexcept by a miracle or wish, or by divine intervention."
+      }
+    ],
+    "lore": "Within the Negative Energy Plane, the purest form of \nnegative energy crystallizes to form the hateful sceaduinars. \nSomewhat resembling gargoyles, sceaduinars have bat-like \nheads, wide wingspans, and bodies seemingly made of jagged, \npurple crystals. They despise both the living and the undead, \nexisting somewhere between the two. The only exceptions \nto their vitriol are voidshard vampires (page 60), the unusual \nundead that can be created when a sceaduinar kills a living \ncreature in a place attuned to the Negative Energy Plane. \nWhile sceaduinars don’t exactly like these vampires, they \nalso don’t destroy them outright. Sceaduinars reserve a \nspecial hatred for their positive energy counterparts, the jyoti, \nbelieving that the jyoti stole their ability to create, leaving \nthem only with the ability to destroy. \nSceaduinars generally avoid each other, coming together \nonly when necessary to fight a particularly \ndangerous threat. These death squads remain \ntogether only long enough for battle, then quickly \ndisperse. Sceaduinars find some comfort in the \nempty void of space, which is the closest the \nMaterial Plane comes to negative energy, \nbut when starships happen to pass \nnearby, a sceaduinar can \nstill take out an entire \ncrew before they \nhave any chance \nto escape.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/sceaduinar-6.webp"
+  },
+  {
+    "name": "Miasma Fly",
+    "family": "Miasma Fly",
+    "cr": "2",
+    "xp": 600,
+    "type": "Small vermin",
+    "page": 56,
+    "source": "Horizons of the Vast: Serpents in the Cradle",
+    "core": "N Small vermin\nInit +4; Senses darkvision 60 ft.; Perception +8\nDEFENSE HP 35\nEAC 14; KAC 16\nFort +7; Ref +5; Will +2\nOFFENSE\nSpeed 30 ft., fly 50 ft. (Ex, good) \nMelee sting +11 (1d6 P plus gasdrinker venom; critical stunned)\nSTATISTICS\nStr –2; Dex +4; Con +2; Int —; Wis +0; Cha –3\nSkills Acrobatics +13 (+17 to fly)\nOther Abilities mindless\nECOLOGY\nEnvironment any \nOrganization solitary, pair, or swarm (3–5)",
+    "abilities": [
+      {
+        "name": "Gasdrinker Venom",
+        "text": "Type poison (injury); Save Fortitude DC 12\nTrack Dexterity; Frequency 1/round for 6 rounds\nEffect progression track is Healthy—Sluggish—\nStiffened—Staggered—Immobile\nCure 2 consecutive saves"
+      }
+    ],
+    "lore": "Miasma flies are long-bodied insects that are about the size \nof a small canid. True to their name, miasma flies are often \nfound flitting lazily in clouds of the gaseous metals \non which they feed, or skimming the surface of \nWeydana-2’s mercury lake. Many explorers are \ndrawn to miasma flies’ beautiful coloring and find \ntheir graceful movements fascinating to watch, at least \nfrom afar: wicked stingers protrude from both ends of \nthe insects’ bodies, and their \nshimmering wings are lined \nwith spines. Miasma fly stings \nare extremely painful, producing \na sensation comparable to a \ngunshot wound. Worse, their \nvenom causes severe muscle \nstiffness and paralysis as it works \nthrough the victim’s body. \nA dedicated team of xenobiologists \nhave posited a connection between the \nmiasma fly and another creature native to \nWeydana-2, the cryllapede. Miasma flies congregate \nwhen temperatures in their environment dip significantly, \narriving in great swarms. After devouring enough nutrients \nto power metamorphosis—a process that takes only a few \ndays of constant gorging—miasma flies shed their wings, find \nshelter within crystal formations, and form a chrysalis nearly \nindistinguishable from the surrounding rock. In a few weeks, \nthe creatures emerge in a new form: a large predatory \ninsect known as a cryllapede, with a chitinous segmented \nbody that mimics the appearance of Weydana-2’s \ncrystalline landscape. Cryllapedes use their \nsensitive, antennae-like legs to detect \nthe movements of their preferred prey, \nthe ruminant species of Weydana-2. Once they’ve located a \nherd, they burrow into the ground, pinpoint the exact location \nof a target, and erupt from the earth in an ambush attack. \nCryllapedes lay their eggs in half-devoured corpses. Though \nthey aren’t normally aggressive to humanoids, cryllapedes \nwill attack if threatened or desperate for food."
+  },
+  {
+    "name": "Cryllapede",
+    "family": "Cryllapede",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Large vermin",
+    "page": 56,
+    "source": "Horizons of the Vast: Serpents in the Cradle",
+    "core": "N Large vermin\nInit +3; Senses darkvision 60 ft.; Perception +11\nDEFENSE HP 70\nEAC 17; KAC 19\nFort +9; Ref +5; Will +4 \nOFFENSE\nSpeed 30 ft., burrow 50 ft. \nMelee bite +14 (1d6+10 P; critical wound)\nSTATISTICS\nStr +5; Dex +3; Con +2; Int —; Wis +0; Cha –3\nSkills Athletics +16, Acrobatics +11\nOther Abilities  mindless\nECOLOGY\nEnvironment any \nOrganization solitary or pair",
+    "abilities": [],
+    "lore": "Miasma flies are long-bodied insects that are about the size \nof a small canid. True to their name, miasma flies are often \nfound flitting lazily in clouds of the gaseous metals \non which they feed, or skimming the surface of \nWeydana-2’s mercury lake. Many explorers are \ndrawn to miasma flies’ beautiful coloring and find \ntheir graceful movements fascinating to watch, at least \nfrom afar: wicked stingers protrude from both ends of \nthe insects’ bodies, and their \nshimmering wings are lined \nwith spines. Miasma fly stings \nare extremely painful, producing \na sensation comparable to a \ngunshot wound. Worse, their \nvenom causes severe muscle \nstiffness and paralysis as it works \nthrough the victim’s body. \nA dedicated team of xenobiologists \nhave posited a connection between the \nmiasma fly and another creature native to \nWeydana-2, the cryllapede. Miasma flies congregate \nwhen temperatures in their environment dip significantly, \narriving in great swarms. After devouring enough nutrients \nto power metamorphosis—a process that takes only a few \ndays of constant gorging—miasma flies shed their wings, find \nshelter within crystal formations, and form a chrysalis nearly \nindistinguishable from the surrounding rock. In a few weeks, \nthe creatures emerge in a new form: a large predatory \ninsect known as a cryllapede, with a chitinous segmented \nbody that mimics the appearance of Weydana-2’s \ncrystalline landscape. Cryllapedes use their \nsensitive, antennae-like legs to detect \nthe movements of their preferred prey, \nthe ruminant species of Weydana-2. Once they’ve located a \nherd, they burrow into the ground, pinpoint the exact location \nof a target, and erupt from the earth in an ambush attack. \nCryllapedes lay their eggs in half-devoured corpses. Though \nthey aren’t normally aggressive to humanoids, cryllapedes \nwill attack if threatened or desperate for food."
+  },
+  {
+    "name": "Marwaul",
+    "family": "Marwaul",
+    "cr": "1",
+    "xp": 400,
+    "type": "Tiny animal",
+    "page": 54,
+    "source": "Horizons of the Vast: Whispers of the Eclipse",
+    "core": "N Tiny animal\nInit +4; Senses blindsight (vibration) 80 ft., low-light vision; \nPerception +10\nDEFENSE HP 20\nEAC 11; KAC 13\nFort +5; Ref +5; Will +1\nResistances  cold 5\nOFFENSE\nSpeed 30 ft., burrow 10 ft., climb 15 ft.\nMelee bite +8 (1d6+2 P) or\nclaws +5 (1d6+2 S)\nRanged wail +8 (1d4+1 So plus nauseate)\nSTATISTICS\nStr +1; Dex +4; Con +0; Int –4; Wis +2; Cha +0\nSkills Athletics +5, Stealth +5, Survival +5\nECOLOGY\nEnvironment cold desert (Weydana-3)\nOrganization mated pair",
+    "abilities": [
+      {
+        "name": "Wail (Ex)",
+        "text": "A dominant marwaul can take a standard action \nto create a burst of ultrasonic sound targeting a creature \nwithin 30 feet; the target must succeed at a DC 10 \nFortitude saving throw or be nauseated for 1d4 rounds."
+      }
+    ],
+    "lore": "Marwauls dig complex \nburrows in the blue sands \nof Weydana-3. Clever and easily trained, these small, \nbuck-toothed rodents make delightful pets or guardians, but \nthey’re hunted for their luxurious, thick coats of blue fur—a \nnatural evolution that grants them concealment on their \nhome planet, even in broad daylight. Diurnal by nature, they \ngraze on hardy tundra grasses and cultivate edible mosses in \ntheir underground burrows. Some entrepreneurs have begun \nexporting marwauls to populated planets, where they’re \nraised for their fur.\nSocial creatures to a fault, marwauls live in multigenerational \ncolonies. A single burrow can hold up to two dozen individuals, \nincluding a pair of dominant mates who grow larger and \nstronger than the rest of the burrow. They protect their kin \nwith the help of a V-shaped crown of collagen that grows on \ntheir heads. From these bone-like protuberances, a dominant \nmarwaul can let loose a supersonic hoot that induces nausea \nin predators, affording marwauls a chance to scamper to \nsafety. Sometimes, however, the death of the dominant pair \ncauses the rest of the burrow to swarm."
+  },
+  {
+    "name": "Marwaul Swarm",
+    "family": "Marwaul Swarm",
+    "cr": "2",
+    "xp": 600,
+    "type": "Tiny animal (swarm)",
+    "page": 54,
+    "source": "Horizons of the Vast: Whispers of the Eclipse",
+    "core": "N Tiny animal (swarm)\nInit +3; Senses blindsight (vibration) 40 ft., \nlow-light vision; Perception +12\nDEFENSE HP 25\nEAC 10; KAC 12\nFort +6; Ref +6; Will +1\nDefensive Abilities  swarm defenses, \nunflankable; Resistances  cold 5; Immunities \nswarm immunities\nOFFENSE\nSpeed 30 ft., burrow 10 ft., climb 15 ft.\nMelee swarm attack (1d6 P or S)\nSpace 10 ft.; Reach 0 ft.\nOffensive Abilities  distraction\nSTATISTICS\nStr –2; Dex +3; Con +0; Int –4; Wis +1; Cha +0\nSkills Athletics +7, Stealth +7, Survival +7\nECOLOGY\nEnvironment cold desert \n(Weydana-3)\nOrganization burrows (12–18)",
+    "abilities": [],
+    "lore": "Marwauls dig complex \nburrows in the blue sands \nof Weydana-3. Clever and easily trained, these small, \nbuck-toothed rodents make delightful pets or guardians, but \nthey’re hunted for their luxurious, thick coats of blue fur—a \nnatural evolution that grants them concealment on their \nhome planet, even in broad daylight. Diurnal by nature, they \ngraze on hardy tundra grasses and cultivate edible mosses in \ntheir underground burrows. Some entrepreneurs have begun \nexporting marwauls to populated planets, where they’re \nraised for their fur.\nSocial creatures to a fault, marwauls live in multigenerational \ncolonies. A single burrow can hold up to two dozen individuals, \nincluding a pair of dominant mates who grow larger and \nstronger than the rest of the burrow. They protect their kin \nwith the help of a V-shaped crown of collagen that grows on \ntheir heads. From these bone-like protuberances, a dominant \nmarwaul can let loose a supersonic hoot that induces nausea \nin predators, affording marwauls a chance to scamper to \nsafety. Sometimes, however, the death of the dominant pair \ncauses the rest of the burrow to swarm."
+  },
+  {
+    "name": "Vampire, Moroi",
+    "family": "Vampire, Moroi",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Medium undead",
+    "page": 56,
+    "source": "Horizons of the Vast: Whispers of the Eclipse",
+    "core": "CE Medium undead\nInit +3; Senses blindsense (vibration) 30 ft., darkvision 60 \nft.; Perception +16\nDEFENSE HP 125\nEAC 20; KAC 22\nFort +10; Ref +10; Will +9\nDefensive Abilities  coffin restoration, fast healing 5; DR \n5/magic and silver; Immunities undead immunities; \nResistances  cold 10, electricity 10\nWeaknesses  vampire weaknesses\nOFFENSE\nSpeed 30 ft.; spider climb\nMelee claw +25 (3d4+14 S plus grab)\nSpell-Like Abilities  (CL 8th; ranged +19)\n1/day—deep slumber  (DC 16), fear (DC 16)\n3/day—command undead  (DC 15), hold person (DC 15), \ninflict pain (DC 15), see invisibility  (DC 15)\nAt will—memory lapse  (DC 14), necromantic revitalization  \n(1st)\nOffensive Abilities  blood drain, communalism, dominate\nSTATISTICS\nStr +6; Dex +4; Con —; Int +1; Wis +2; Cha +3\nSkills Athletics +21, Bluff +16, Culture +16, Diplomacy +16, \nIntimidate +16, Mysticism +21, Stealth +16\nLanguages  Common; children of the night, limited telepathy \n(30 ft.)\nOther Abilities  children of the night, create spawn, mist \nform, unliving",
+    "abilities": [
+      {
+        "name": "Blood Drain (Su)",
+        "text": "When a vampire successfully grapples a \ntarget, they can suck blood from their victim with their \nfangs. The victim must attempt a DC 16 Fortitude save; \non a failure, it gains 1 negative level, and the vampire \ngains 5 temporary hit points  that last for 1 hour (up to a \nmaximum number of  temporary hit points  equal to their \nfull normal hit points)."
+      },
+      {
+        "name": "Change Shape (Su)",
+        "text": "A vampire can change shape into the \nform of one or more animals, typically a Small or Medium \npredator ( Alien Archive 2 102) native to their home \nworld. While in this animal shape, the vampire gains any \nsenses, extraordinary abilities, and movement abilities \nof the animal. The vampire’s gear disappears when the \nvampire assumes animal shape and returns when they \nreturns to their normal form. This shirren vampire can \nturn into a Medium spider (low-light vision, climb 30 \nft., bite inflicts piercing instead of slashing damage, \nand damaged creatures are exposed to turbocurarine \n[Character Operations Manual  127]) or a Small insect \n(low-light vision, fly 60 ft., stinger inflicts piercing \ninstead of slashing damage)."
+      },
+      {
+        "name": "Children of the Night (Su)",
+        "text": "The vampire’s presence brings \nforth creatures of the night, typically Small or Medium \npredators or predator swarms ( Alien Archive 2 102), to do \ntheir master’s bidding. The vampire can give telepathic \norders to these creatures as long as they’re within 100 \nft., but they can’t communicate back."
+      },
+      {
+        "name": "Coffin Restoration (Su)",
+        "text": "When a vampire is reduced to 0 HP, \nthey don’t die. Instead, they fall unconscious. If they rest \nin their coffin for 1 hour, the vampire regains 1 HP, after \nwhich their fast healing functions normally."
+      },
+      {
+        "name": "Create Spawn (Su)",
+        "text": "If a creature dies from the vampire’s \nblood drain ability, the vampire can turn this victim into \na moroi vampire or vampire spawn by donating some \nof their blood to the victim and burying it in the ground \nfor 3 days. If the new vampire is lower in CR than their \ncreator, they’re under the creator’s control. If a vampire \ncontrols too many spawn at once (as determined by  the GM), strong-willed spawn can free themselves by \nsucceeding at a DC 16 Will save."
+      },
+      {
+        "name": "Dominate (Su)",
+        "text": "A vampire can crush a humanoid opponent’s \nwill as a standard action , targeting a single creature \nwithin 30 ft. that must succeed at a DC 16 Will save or \nfall instantly under the vampire’s influence, as though \nsubject to dominate person  (caster level  8th). A creature \nthat successfully saves against this ability is immune to \nthe vampire’s dominate ability for 24 hours."
+      },
+      {
+        "name": "Mist Form (Su)",
+        "text": "A vampire can take a move action to \ntransform into a cloud of mist, smoke, or other vapor. In \nthis form, they’re immune to physical damage, gain a fly \nspeed of 30 ft., and can fit through any opening that isn’t \nairtight. They can’t make attacks or use any ability that \nrequires a target to attempt a saving throw. While using \nthis power, the vampire’s fast healing doesn’t function. \nThe vampire can remain in mist form indefinitely and can \nreturn to their normal form with a move action."
+      },
+      {
+        "name": "Vampire Weaknesses (Su)",
+        "text": "Vampires have many \ndistinctive weaknesses; some vampires can ignore or \nmitigate one or more of these weaknesses, but most \ncan’t. A vampire is held at bay by garlic or the holy \nsymbol of a non-evil deity. They must stay at least 5 \nft. from the object of their revulsion and can’t touch \nor make melee attacks against a creature brandishing \nsuch an object. Holding a vampire at bay takes \na standard action . After being held at bay for 1 round, a \nvampire can attempt a DC 22 Will save at the beginning \nof their turn to act normally. \nD  D  A vampire can’t enter a residence unless they’re \ninvited inside, can’t enter any area filled with the smell \nof garlic, and can’t voluntarily cross running water \nor enter the Drift unless transported while inside \ntheir coffin.\nD  D  A vampire exposed to direct sunlight is staggered; if \nexposed to direct sunlight for 2 consecutive rounds, \nthe vampire is destroyed.\nD  D  A wooden stake driven through the heart of an \nunconscious vampire reduces the vampire to 0 HP \nand prevents them from healing above 0 HP, even \nin their coffin; if the stake is removed, the vampire \ncan heal, and if the vampire is in their coffin, the \n1-hour rest period begins once the stake is removed. \nIf the vampire’s head is severed and anointed with \nholy water while the stake is in place, the vampire \nis destroyed."
+      }
+    ],
+    "lore": "Vampires are undead creatures who feed on the blood of \nthe living. They come in many varieties, differentiated by \nculture, species, and planet of origin, but the one described \nhere is the most common variety; known as “moroi” among \ntheir own kind, these creatures are synonymous with the \nword “vampire” throughout the Pact Worlds, Near Space, and \nthe Vast.\nAlthough a vampire has many well-known weaknesses, \nmost can blend into mortal society and even carry on \nsomething like a normal life. They hide in their coffins by \nday, emerging at night to hunt for food, and are protected \nby mortal minions who willingly serve in the hope of one day \nbeing given immortality—something that they might realize \ntoo late is more of a curse than a blessing.\nInterstellar travel has enabled vampires to escape those \nwho threaten them, and even avoid some of their most \ndebilitating weaknesses; vampires justly fear the deadly \nlight of the sun, but a vampire who lives on the dark side of \nVerces never has to worry about the dawn. Vampires have \nalso discovered a new weakness since the Signal: similar to \ntheir old inability to cross running water, they can’t willingly \nenter the Drift unless within the protection of their coffin. \nSometimes, a vampire’s coffin takes the shape of an arcane \nmortuary or cryo-chamber ( Starship Operations Manual  24), \nsome of which are equipped with cybernetic systems that \nenable the vampire to control the surrounding starship from \nwithin their coffin. As vampirism has spread to alien species, \ntheir association with bats, wolves, and other nocturnal \ncreatures has expanded to include various alien fauna found \nin systems beyond the Pact Worlds."
+  },
+  {
+    "name": "Vampire, Nosferatu",
+    "family": "Vampire, Nosferatu",
+    "cr": "12",
+    "xp": 19200,
+    "type": "Medium undead",
+    "page": 58,
+    "source": "Horizons of the Vast: Whispers of the Eclipse",
+    "core": "NE Medium undead\nInit +6; Senses darkvision 60 ft., low-light vision, scent; \nPerception +22\nDEFENSE HP 200\nEAC 26; KAC 28\nFort +14; Ref +14; Will +13\nDefensive Abilities  fast healing 5, swarm flight; DR 5/\nwood and piercing; Immunities undead immunities; \nResistances  cold 10, electricity 10, sonic 10\nWeaknesses  nosferatu weaknesses\nOFFENSE\nSpeed 30 ft.; spider climb\nMelee claw +25 (6d4+20 S plus grab; critical severe wound)\nor ensnaring ultrathin longsword  +25 (4d8 S)\nRanged tenebrous shadow pistol +22 (2d10 C; critical blind)\nSpell-Like Abilities  (CL 12th; ranged +25)\n1/day—telekinesis (DC 20)\n3/day—instant virus (DC 18)\nOffensive Abilities blood drain, dominate, plague bearer\nSTATISTICS\nStr +8; Dex +6; Con —; Int +2; Wis +5; Cha +4\nSkills Athletics +22, Bluff +22, Diplomacy +22, Intimidate \n+27, Mysticism +22\nLanguages  Common; plague speaker, telepathy 60 ft. \nGear squad hardlight series, ensnaring ultrathin longsword , \ntenebrous shadow pistol  AR with 2 standard batteries (20 \ncharges each)\nOther Abilities  swarm form, unliving",
+    "abilities": [
+      {
+        "name": "Blood Drain (Su)",
+        "text": "When a nosferatu successfully grapples a \ntarget, they can suck blood from their victim with their \nfangs. The victim must attempt a DC 19 Fortitude save; \non a failure, it gains 1 negative level, and the nosferatu \ngains 5 temporary hit points  that last for 1 hour (up to a \nmaximum number of  temporary hit points  equal to their \nfull normal hit points)."
+      },
+      {
+        "name": "Dominate (Su)",
+        "text": "A nosferatu can crush a humanoid \nopponent’s will as a standard action , targeting a single \ncreature within 30 ft. that must succeed at a DC 19 Will \nsave or fall instantly under the nosferatu’s influence, as \nthough subject to dominate person  (caster level  12th). A \ncreature that successfully saves against this ability is \nimmune to the nosferatu’s dominate ability for 24 hours."
+      },
+      {
+        "name": "Nosferatu Weaknesses (Su)",
+        "text": "A nosferatu is held at bay by \nmirrors, garlic, or holy symbols of a non-evil deity. They \nmust stay at least 5 ft. from the object of their revulsion \nand can’t touch or make melee attacks against a creature \nbrandishing such an object. Holding a nosferatu at bay \ntakes a standard action . After being held at bay for 1 \nround, a nosferatu can attempt a DC 25 Will save at \nthe beginning of their turn to act normally. Finally, a \nnosferatu can’t enter a residence unless invited inside, \nnor any area filled with the smell of garlic."
+      },
+      {
+        "name": "Plague Bearer (Su)",
+        "text": "A creature that takes damage from a \nnosferatu’s claw attack or is subject to their blood drain \nability is exposed to a disease endemic to the nosferatu’s \noriginal species or world of origin; nosferatu who were \nonce human expose their victims to bubonic plague ( Core \nRulebook 418)."
+      },
+      {
+        "name": "Plague Speaker (Su)",
+        "text": "A nosferatu can communicate with \nanimals or vermin associated with disease, such as \ncertain blood-drinking mosquitoes, rats, or akata ( Alien  Archive 2 8). This ability doesn’t make the creature \nfriendly to the nosferatu, but it does allow the nosferatu \nto use language-dependent effects on them."
+      },
+      {
+        "name": "Swarm Flight (Su)",
+        "text": "If reduced to 0 hit points in combat, \na nosferatu doesn’t die. Instead, they assume \ntheir swarm form (below) and can do nothing except \nattempt to escape. They must reach their coffin within \n1 hour or are destroyed. Additional damage dealt to a \nnosferatu forced into  swarm form has no effect. Once at \nrest in their coffin, the nosferatu is helpless. They regain \n1 hit point after 1 hour and then are no longer  helpless; \nthey resume healing at the rate of 5  hit points per round."
+      },
+      {
+        "name": "Swarm Form (Su)",
+        "text": "As a standard action, a nosferatu can \nchange into a swarm of crawling or flying rodents or \nvermin. In this form, they gain swarm defenses and \nswarm immunities. They gain either distraction (DC \n19) and a swarm attack (4d6+12 P) or a fly speed of 50 \nft., as the nosferatu chooses. While in  swarm  form, a \nnosferatu can’t use their claw attacks or any of their \noffensive abilities. They can remain in  swarm  form until \nthey assume another form or until the next sunrise. A \nnosferatu’s gear vanishes when they adopt swarm form \nand returns when the nosferatu returns to their normal \nshape. Nosferatu throughout the galaxy might change \ninto other creatures associated with diseases endemic \nto their original species or from their world of origin."
+      }
+    ],
+    "lore": "This legendary undead appears as a statuesque humanoid, \ncharacterized by bruise-colored or paper-white skin rippling \nwith powerful muscle. The nosferatu’s unnatural height and \nelongated claws set them apart from the living. Nosferatus \nare completely hairless, but some conceal this detail under an \naffectation for elaborate wigs. Their expertly curated attire \nhints at deep layers behind the somber grimace they present \nto the world—one laced with ratlike fangs. Many have other \nratlike features, including pointed ears, bulbous eyes, and a \nhunched gait.\nThe typical nosferatu has suffered an unfathomably long \nlifespan, witnessing civilizations rise and crumble while \nsimultaneously extinguishing the lives of countless mortals, \nvictims who were merely momentary partners in an eternal \ndance with the night. Unable to create more of their kind, \nas traditional vampires do, many nosferatus were spawned \nbefore the Gap and now seek peaceful solitude, fasting for \nlong periods before indulging themselves in a gory feast. \nSome cling desperately to their foggy memories of another \ntime, while others’ minds have shattered entirely beneath the \nanimalistic, singular urge to feed. \nHowever they personally reinvent themselves, \nnosferatus remain distinguished from other vampires by \ntheir unnatural connection to disease; for centuries, this \nconnection manifested in plagues carried by rodents and \nverminous insects, diseases which nosferatus would both \ncarry and spread. As nosferatus have traveled to other \nworlds, however, their supernatural affinity for disease \nhas metastasized; now, they serve as hosts to alien viruses \nfrom all over the galaxy. Most new nosferatus are born out \nof contagion and disease, crawling from hospitals, disease \nwards, isolation units, and plague pits to spread their curse \namong the living.\nTraditional wisdom suggests that a nosferatu can’t abide \nthe odor of garlic or touch a holy symbol, though these items \nare merely deterrents. Nosferatus tend to avoid mirrors, as \nthe lack of reflection threatens to alert victims to their true \nnature. Perhaps the greatest defense against a nosferatu is \navoiding their lair since nosferatus can’t enter a residence \nwithout permission. For this reason, many maintain \nimmense estates to which they invite potential victims \nunder the guise of conducting business or entertainment. \nIt isn’t unusual for a hidden nosferatu to be exposed by the \nsudden outbreak of virulent disease centered on its posh \nand secluded home. \nToday, nosferatus are more elusive than ever; their \nreclusive nature coupled with their inhuman stealth and \npowers of magnetism enable them to slip through the \ngalaxy unseen—except by their victims, of course. As \ninterstellar commerce has increased since the Signal and \nthe development of Drift technology, nosferatus have \narisen among diverse alien species, each carrying plagues \nunique to their home worlds. Sometimes, they stow away \non starships, and the unlucky crew slowly perishes over \nthe course of many weeks; the ship reaches its eventual \ndestination as a hollowed out plague ship filled with \ndiseased corpses and a single nosferatu.\nMany nosferatus had difficulty in adjusting to the modern \nera, but perhaps the biggest challenge these ancient \nrevenants face is coming to terms with popular media \nportrayals of vampires. While some huffily point out the \ninaccuracies of today’s romanticized vampire over glasses \nof decanted blood, others rage against the degradation of \ntheir historically fearsome reputation. These media purists \ndive deeply into tradition to the point that they become \nwalking anachronisms. \nNOSFERATU V AMPIRE \nTEMPLATE GRAFT (CR  10+)\nNew nosferatus are exceedingly rare but sometimes arise \nin areas of plague suffused with powerful necromantic \nenergy. Only a once-living and sapient creature can become \na nosferatu.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/vampire-nosferatu-6.webp"
+  },
+  {
+    "name": "Vampire, Voidshard",
+    "family": "Vampire, Voidshard",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Medium undead",
+    "page": 60,
+    "source": "Horizons of the Vast: Whispers of the Eclipse",
+    "core": "NE Medium undead\nInit +4; Senses darkvision 60 ft., blindsense (sound) 60 ft.; \nPerception +16\nDEFENSE HP 125 \nEAC 20; KAC 22 \nFort +10; Ref +10; Will +9\nDefensive Abilities  fast healing 5; DR 10/magic; \nImmunities cold, undead immunities\nWeaknesses  order aversion\nOFFENSE\nSpeed 30 ft., fly 60 ft. (Ex, average)\nMelee bite +19 (2d4+14 P plus 1d6 C and energy drain) or\nslam +19 (3d4+14 B plus 1d6 C)\nRanged gelid hail pistol +17 (2d6+8 C & P; critical bleed 1d6)\nOffensive Abilities  create spawn, energy drain (1 level, DC \n16), entropic touch\nSTATISTICS\nStr +6; Dex +4; Con —; Int +1; Wis +2; Cha +2 \nSkills Acrobatics +21, Athletics +21, Intimidate +16, \nSurvival +16 \nLanguages  Akitonian, Common\nOther Abilities  see sceaduinars (page 55), unliving\nGear advanced lashunta tempweave (black force field), \ngelid hail pistol AR with 2 batteries (20 charges each)\nECOLOGY \nEnvironment any\nOrganization solitary or collective (1–2 with 5–15 voidshard \nvampire spawn)",
+    "abilities": [
+      {
+        "name": "Create Spawn (Su)",
+        "text": "A living humanoid creature killed \nby a voidshard vampire’s bite must attempt a DC \n16 Will saving throw just before being killed. If it \nfails, it becomes a voidshard vampire spawn under \nthe control of the original voidshard vampire in \n1d6 rounds. A voidshard vampire spawn usually \nhas a CR that’s 3 lower than that of the original \nvoidshard vampire (see the template graft on \npage 61)."
+      },
+      {
+        "name": "Entropic Touch (Ex)",
+        "text": "A voidshard vampire’s natural \nattacks can strike incorporeal creatures as if they \nhad the ghost killer  fusion. All of a voidshard \nvampire’s natural attacks deal +1d6 cold damage \nto the target."
+      },
+      {
+        "name": "Order Aversion (Su)",
+        "text": "Voidshard vampires \ndespise order and organization. If an opponent \nuses a standard action to create and present \nan orderly structure, such as a line of stones or \na tower of bricks, the voidshard vampire must \nsucceed at a DC 16 Will save or become fixated \non destroying the structure. If fixated, the \nvoidshard vampire must spend their next turn \nmoving to and destroying the structure. Once \nthe voidshard vampire has become fixated on one \nstructure, they’re immune to this effect with any \nother structures for 1 hour."
+      },
+      {
+        "name": "See Sceaduinars (Su)",
+        "text": "A voidshard vampire is \nimmune to a sceaduinar’s hidden from undead ability \n(page 55)."
+      }
+    ],
+    "lore": "Voidshard vampires result from living creatures \nunfortunate enough to die either in the presence of \nsceaduinars (page 55) or in an area otherwise infused \nwith negative energy. Sceaduinars notoriously despise the  undead, but they allow voidshard vampires—as forces of \nentropy and destruction—to continue existing, hoping they \ndestroy other undead in their wake. Voidshard vampires \nshare some of the features of their gargoyle-like creators: \nhard, rough skin; bat-like ears and wings; and horns. They \nhave their own vampiric traits as well, such as sharp fangs \nthat drain the life from their victims and the ability to \ncreate spawn. Despite often being integral to a voidshard \nvampire’s creation, sceaduinars don’t have control over \nthese undead, though they might torment the newly risen \nwith screeds on the futility of existence. This abuse hardly \never escalates to becoming physical and is usually enough \nto drive the vampire away to seek out living beings to \ndestroy and feast upon. Sometimes, a voidshard vampire \nwill perpetuate the cycle of abuse by creating spawn \nof their own, over whom they have complete control. \nWhile sceaduinars normally have the ability to hide from \nundead, this ability doesn’t work on voidshard vampires or \ntheir spawn. \nWithout the support of the creatures who made them, \nvoidshard vampires are left adrift. They tend to flock to \nremote locations but not completely abandoned ones, \nsuch as sparsely inhabited planets, moons, and asteroids. \nAs much as they hate being around the living, they also \nneed to feed on them. Many long to travel to the Negative \nEnergy Plane, clustering around tears in reality or planar \nportals in the hopes of somehow leaving the Material \nPlane and escaping their need to feed without giving in \nto oblivion. \nVoidshard vampires scorn the company of both the living \nand the undead, taking after their sceaduinar progenitors. \nVoidshard vampires can create voidshard vampire spawn \nfrom their victims, and the loneliest do exactly that to \ncreate a family of sorts. While voidshard vampires don’t \nshow any kind of affection that the living would recognize, \ntheir collectives do live together and fight to protect one \nanother. These collectives are extremely dangerous for any \nliving creature that stumbles upon them. While individual \nvoidshard vampires typically attack and kill their prey \nwithout delay, a collective sometimes captures a living \ncreature to ritualistically kill together. Victims killed by \ncollectives in this way nearly always turn into voidshard \nvampire spawn; the process has an almost religious \nsignificance to these vampires, though many would scoff at \nthe insinuation, as they usually consider themselves above \nsuch mortal concerns. Rarely does a voidshard vampire \nbecome part of any organized church, though those that \ndo often follow Urgathoa. \nAs creatures touched by entropic forces, voidshard \nvampires hate order. Whenever they see meticulously \norganized objects, especially those created from discrete \nelements, they get a compulsion to destroy them. People \nwho live in places near voidshard vampires (and are aware \nof their proclivities) often use neatly stacked piles of bricks \nconnected to an alarm as an early warning system against \nthese undead. Certain plants and other living things \ncan incite this hatred of organization within voidshard \nvampires who harbor the most vitriol in their hearts, \nand spaces near their lairs tend to be stripped of all life. \nTechnology and other highly ordered objects are an affront \nto other voidshard vampires, who often take exacting \npains to sunder these high-tech items before ferociously \ndescending upon their owners. \nOn rare occasions, a voidshard vampire rises against the \nsceaduinar who created them. Such battles usually incur \nmajor collateral damage to the terrain and any bystanders. \nIf the voidshard vampire manages to destroy the sceaduinar, \nthe undead absorbs a burst of negative energy from the \noutsider. Their skin grows completely crystalline, and they \ndevelop special powers, such as the ability to blast victims \nwith a spray of cold, incorporeality, and spellcasting. These \ncreatures, known as voidcrystal vampires, are extremely \ndangerous. Even the spawn of a voidcrystal vampire is \nabout as powerful as a normal voidshard vampire. Some \nvoidcrystal vampires crave the authority of rule, and more \nthan one undead collective in the furthest reaches of the \ngalaxy bend to one of these tyrannical despots. \nVOIDSHARD V AMPIRE \nTEMPLATE GRAFT (CR 6+)\nWhen a living creature dies to a sceaduinar, it can \nsometimes rise again as an undead agent of destruction. \nVoidshard vampires haunt desolate regions, waiting for \ntheir occasional prey.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/vampire-voidshard-6.webp"
+  },
+  {
+    "name": "Fetelam",
+    "family": "Fetelam",
+    "cr": "—",
+    "xp": null,
+    "type": "Medium starship magical beast — Tier 13",
+    "tier": "13",
+    "page": 55,
+    "source": "Horizons of the Vast: Icebound",
+    "core": "N Medium starship magical beast \nSpeed 10; Maneuverability good (turn 1) \nAC 27; TL 24\nHP 400; DT —; CT 80\nAttack (Forward) shocking fangs (3d6; 1 hex) \nAttack (Aft) web whip (5d6; 10 hexes)\nOther Abilities living starship, shocking fangs, space web, \nstarshine, void adaptation \nCREW ACTIONS \nEngineer (1 action) Engineering +23 (13 ranks) \nGunner (2 actions) gunnery +19 (13th level) \nPilot (1 action) Piloting +29 (13 ranks) \nScience Officer (1 action) Computers +23 (13 ranks) \nECOLOGY \nEnvironment any vacuum\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Shocking Fangs (Sp)",
+        "text": "The fangs of the fetelam are capable of \nrending flesh and metals alike while sending paralyzing \nelectrical pulses throughout its prey. Each time a starship \nis damaged by this attack, every character filling a crew \nrole on the ship must succeed at a DC 19 Reflex save or \ntake 5 points of electrical damage; characters who take \nthis damage can take only a minor action on the \nnext starship combat turn."
+      },
+      {
+        "name": "Space Web (Ex)",
+        "text": "Fetelams weave webs of \nadvanced materials strong enough to capture \na starship. A fetelam’s space web \ntypically occupies 5–15 hexes \nand may be anchored between \nasteroids or abandoned \nstarships. These webs are \ndifficult to detect with \nstarship sensors; noticing \nthem requires a Science \nOfficer to succeed at a DC 30 Computers \ncheck. A ship that enters or begins its turn in a \nhex containing space web must stop and move \nno further that round unless the pilot succeeds \nat a DC 30 Piloting check. A starship can attack \nspace web (AC 5, TL 5); a hit that would deal at \nleast 1 point of damage destroys all space web in \na single hex."
+      },
+      {
+        "name": "Starshine (Ex)",
+        "text": "This fetelam’s body refracts light, creating the \nillusion of many stars from a distance and allowing it to \nblend into surrounding space. It takes half damage from \nweapons with the word “laser” in their names; the DCs for \nComputer checks to scan the fetelam are increased by 5."
+      },
+      {
+        "name": "Web Whip (Ex)",
+        "text": "Fetelams have extraordinary control over \ntheir webs and use a single long strand as a tail whip \nin combat. The damage threshold of a starship against a \nfetelam’s web whip attack is half its normal value, and \nany critical hit scored by the web whip is automatically \nan engines (1–50%) or power core (51–100%) critical. \nWhen not in combat, all levels of critical damage to these \nsystems from a web whip can be repaired with 1 hour of \nwork to clear the ship’s thrusters and other systems of the \nheavy webbing."
+      }
+    ],
+    "lore": "Created by a species long forgotten, these massive, \nspacefaring arachnids live adrift in deep space, feeding on \npassing ships caught in their steel-like webs. Fetelams hunt \nby dazzling passing vessels with their twinkling bodies, \nconfusing navigation systems into believing them to be star-\nstudded areas of space. When a ship draws closer, it runs \ninto a sticky trap impossible to escape. Fetelam webs were \nonce prized as shipbuilding materials, and the creatures \nwere hunted to near extinction. Now, elder star travelers \noften whisper of these rare and ancient creatures, whose \nlairs are legendary spaces where all who dare to travel could \ndisappear forever."
+  },
+  {
+    "name": "Celestaur Bull",
+    "family": "Celestaur Bull",
+    "cr": "—",
+    "xp": null,
+    "type": "Medium starship magical beast — Tier 15",
+    "tier": "15",
+    "page": 56,
+    "source": "Horizons of the Vast: Icebound",
+    "core": "LG Medium starship magical beast\nSpeed 10; Maneuverability  good (turn 1) \nAC 29; TL 26\nHP 400; DT —; CT 80\nShields 375 (forward 175, port 100, starboard 100, aft —)\nAttack (Forward)  gore (2d6 × 10; 1 hex), horn cannons \n(5d8; 5 hexes) \nAttack (Port)  flanking scattershot (5d8; 10 hexes)\nAttack (Starboard) flanking scattershot (5d8; 10 hexes)\nOther Abilities  gore, living starship, speed burst, void \nadaptation\nCREW ACTIONS\nEngineer (1 action) Engineering +26 (15 ranks)\nGunner (3 actions)  gunnery +22 (15th level) \nPilot (1 action) Piloting +32 (15 ranks)\nScience Officer (1 action)  Computers +26 (15 ranks)\nECOLOGY \nEnvironment any vacuum\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Gore (Ex)",
+        "text": "The celestaur bull’s gore attack has the ramming \nproperty ( Starship Operations Manual  16). If the celestaur \nsucceeds at a Ramming Speed pilot action ( Starship \nOperations Manual  17) and hits its target, the celestaur \nhas impaled its target; for as long as the celestaur bull \nremains adjacent to its impaled target, the bull’s horn \ncannons ignore the impaled target’s shields."
+      },
+      {
+        "name": "Speed Burst (Ex)",
+        "text": "Once every 1d4 rounds, a celestaur \ncan increase its speed by 4 for 1 round during the \nEngineering phase."
+      }
+    ],
+    "lore": "Celestaurs are a species of magical beasts the size of small \nstarships, with a temperament that usually ranges from \nfriendly curiosity to outright playfulness. They wander the \ncosmic wilds in vast herds, feeding on solar flares and cosmic \nphenomena such as schools of paraforans and time eater \nganglions ( Starship Operations Manual  137). Sometimes, \nbulls are taken from the herd and reared by barachius \nangels ( Alien Archive  12) to hunt endbringer devils ( Alien \nArchive 34) and other  evil outsiders large enough to \nthreaten starships.\nWith their penchant for technology, barachius angels \nhave taken to shearing off the horns of bull celestaurs \nand replacing them with starship-scale cannons—in extreme \ncases, these weapons are so large they double the bull’s \nnatural length. Additional weapons—used to harry foes while \nthe celestaur bull turns around for another charge through \nspace—are affixed to the creature’s flanks by a comfortable \nbut sturdy titanium harness that also \ngenerates powerful shields. Once mature, \nthese armed celestaurs are usually \nreleased into the wild to seek out and \ndestroy evil, though some angels train them as \nstarfaring mounts or teach them to pull enormous \nchariots through the void.\nWhen trained in this way, celestaur bulls are single-minded \nin their aggression against demons, devils, and other evil \noutsiders. They tend to ignore other space travelers unless \nprovoked. Celestaurs are only slightly smarter than a clever \nanimal, and they can be easily outwitted without an angel to \nshepherd them. \nWhen its weapons become damaged, a celestaur bull \nreturns to the site where it was raised, seeking repairs from \nthe barachius angels who reared it. Often, these angels have \nmoved on, and it is left to the inhabitants of a local space \nstation or passing freighter to befriend the cosmic beast, \nproviding the necessary repairs while gaining the loyalty of \nan intimidating guardian.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/celestaur-bull-3.webp"
+  },
+  {
+    "name": "Swarm Horaspa",
+    "family": "Swarm Horaspa",
+    "cr": "—",
+    "xp": null,
+    "type": "Tiny starship monstrous humanoid — Tier 4",
+    "tier": "4",
+    "page": 59,
+    "source": "Horizons of the Vast: Icebound",
+    "core": "CE Tiny starship monstrous humanoid\nSpeed 14; Maneuverability  good (turn 1)\nAC 21; TL 19\nHP 40; DT —; CT 8\nShields light 80 (forward 35, port 15, starboard 15, aft 15)\nAttack (Forward)  digital strike conduit  SOM (special; 10 \nhexes), light plasma torpedo launcher (3d8; 20 hexes), \nheavy laser cannon (4d8; 10 hexes)\nAttack (Aft)  laser net (2d6; 5 hexes)\nPower Core Pulse White (140 PCU); Drift Engine none; \nSystems basic medium-range sensors, mk 5 armor, mk \n4 defenses, mk 2 mononode computer; Expansion Bays  \nnone\nModifiers +2 any 1 check per round, +2 Computers (sensors \nonly), –1 Piloting\nOther Abilities  fleet mind, living starship, void adaptation\nCREW ACTIONS\nPilot Computers +10 (4 ranks), Piloting +9 (4 ranks)\nGunner gunnery +9 (4th level)\nScience Officer  Computers +15 (4 ranks), gunnery +9 \n(4th level)\nECOLOGY\nEnvironment any vacuum\nOrganization squadron (3–6)",
+    "abilities": [
+      {
+        "name": "Fleet Mind (Ex)",
+        "text": "Like individual Swarm components, \nSwarm starships are bound together into a singular \nhive mind through a blend of radio, quantum, and \ntelepathic communication. All Swarm starships within \n10 hexes of each other are in constant communication; \nif one is aware of a threat, all are. (Such awareness \ncan spread along a chain of Swarm starships under \nappropriate circumstances, potentially alerting distant \nSwarm vessels.) Swarm vessels can also communicate \ntelepathically with all Swarm creatures within 10 hexes."
+      },
+      {
+        "name": "Living Starship (Ex)",
+        "text": "A horaspa is a collection of symbiotic \ncreatures so large that it functions as a starship (and \nthus engages only in starship combat). A network \nof connected brains commands these bioengineered \nSwarm components that act as a unified organism. This \nnetwork allows the horaspa to take gunner, pilot, and \nscience officer actions using the bonuses, levels, and \nranks listed above. Modifiers for the horaspa’s size, \nspeed, and maneuverability are already factored into its \nstatistics. Critical damage to life support instead affects \nthis network of brains, with the critical effect applying \nto gunnery checks, in addition to any penalties from \nweapons array critical effects. Critical damage to crew \nhas no effect on the horaspa due to the adaptability of \nits components."
+      }
+    ],
+    "lore": "The horaspa is a fighter-sized Swarm component tasked with \ninterception and pursuit. By using highly focused psychic \npulses, a horaspa can seize control of starship computers, \nhacking their functions and turning them against the horaspa’s \nenemies. The horaspa uses this to slow a target and make it \nmore vulnerable to the horaspa’s laser cannon and plasma \ntorpedoes. Horaspas typically operate in small squadrons and \nare designed to attack their targets head-on in deadly strafing \nruns. They are less effective when foes get behind them or \nstrike at their port or starboard sides. Without a Drift engine, \nhoraspas must operate within a relatively short distance from \na Swarm base or larger Swarm starship.\nUnconfirmed reports suggest some Swarm horaspas are \nequipped with a special boarding pod that’s so small and \nfast it is nearly undetected by most starship sensors and can \neven penetrate shields. However, the pod’s size and unique \nsensor-baffling exterior hull means it can hold only a single \nSwarm component, usually a Swarm bolaji (page 58). This \nspecial system is described on page 26.",
+    "artwork": "data/starfinder-art/horizons-of-the-vast/swarm-horaspa-3.webp"
+  }
+]

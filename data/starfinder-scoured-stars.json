@@ -1,0 +1,41 @@
+[
+  {
+    "name": "Syngnathrix",
+    "family": "Syngnathrix",
+    "cr": "1/2",
+    "xp": 200,
+    "type": "Medium monstrous humanoid (aquatic)",
+    "page": 249,
+    "source": "Scoured Stars: Adventure Toolbox",
+    "className": "Technomancer",
+    "core": "CG Medium monstrous humanoid (aquatic) \nInit +6; Senses darkvision 60 ft.; Perception +4\nDEFENSE  HP 11 \nEAC 9; KAC 10 \nFort +0; Ref +0; Will +3 \nOFFENSE\nSpeed 20 ft., swim 60 ft. (Ex)\nMelee survival knife +0 (1d4+1 S)\nRanged azimuth laser pistol +2 (1d4+1 F; critical burn 1d4)\nTechnomancer Spells Known (CL 1st)\n1st (3/day)—comprehend languages, magic missile, \nsupercharge weapon \n0 (at will)—detect magic, token spell\nSTATISTICS\nStr +0; Dex +2; Con +0; Int +3; Wis +2; Cha +1\nSkills Culture +4, Mysticism +9, Sense Motive +4, \nSurvival +9\nLanguages Common, Syngnathrix\nOther Abilities amphibious, spell cache\nGear azimuth laser pistol 2 standard batteries (20 \ncharges each), survival knife, spell gem (life bubble, \noverheat, share language)",
+    "abilities": [],
+    "lore": "Syngnathrixes are a species of monstrous humanoids \nwith an arcane component to their genetic code that \nexpresses itself in most individuals as an affinity for \nmagic. Syngnathrixes are amphibious, and most have \ntwo or three finned prehensile tails. With augmentation \nand practice, they can walk on land like other bipeds, \nallowing them to live away from water in times of need. \nSyngnathrixes use coral harvested from their home \nworld to ornament and augment their bodies. \nSyngnathrix culture has a long, rich history recorded \nin songs preserved over the generations by community \nelders. Most syngnathrixes value this tradition and treat \ntheir ancestral songs as sacred scripture, particularly \nwhen venturing out into the wider galaxy on their own. \nHaving only recently encountered civilizations outside \ntheir home system, many syngnathrixes are curious \nabout other worlds and the people who live there.\nSyngnathrixes had very little firsthand experience with \nnonmagical technology when they first encountered the \nother species of the Kreiholm Freehold, but today \nthey have regular access to tech on their home \nworld and are just as likely to possess the skills \nto operate computers and other technological \nequipment as anyone else. They often gravitate toward magical crafts and occupations thanks to their \nnatural talents.",
+    "artwork": "data/starfinder-art/scoured-stars/syngnathrix.webp"
+  },
+  {
+    "name": "Dhurus",
+    "family": "Dhurus",
+    "cr": "17",
+    "xp": 102400,
+    "type": "Gargantuan outsider (native)",
+    "page": 239,
+    "source": "Scoured Stars: Fate of the Scoured God",
+    "core": "LE Gargantuan outsider (native)\nInit +4; Senses darkvision 60 ft.; Perception \n+29\nDEFENSE HP 360\nEAC 32; KAC 34\nFort +20; Ref +20; Will +20\nDefensive Abilities font of immortality, \nunflankable; DR 15/ magic; Immunities \ndisease, mind-affecting effects, \npoison, polymorph, slow, radiation; \nResistances acid 20, cold 20, \nelectricity 20, fire 20, sonic \n20; SR 28\nOFFENSE\nSpeed 70 ft., climb 70 ft.\nMelee slam +28 (8d6+22 B; critical \nknockdown)\nMultiattack 3 slams +32 (4d12+26 B; critical \nknockdown)\nRanged fire pulse +36 (8d6+20 F; critical severe \nwound)\nSpace 20 ft.; Reach 20 ft.\nSpell-Like Abilities (CL 17th; ranged +32)\n1/day—crush skull (DC 26), greater command  (DC 26)\n3/day—confusion (DC 25), cosmic eddy (DC 25), hold \nmonster (DC 23), mystic cure (4th level)\nAt will—dispel magic , slow (DC 25)\nSTATISTICS\nStr +8; Dex +4; Con +6; Int +4; Wis +5; Cha +5\nSkills Athletics +34, Intimidate +29, Mysticism +34, \nSense Motive +29\nLanguages Common, Jinsul; telepathy 120 ft.\nOther Abilities divine turbocharge",
+    "abilities": [
+      {
+        "name": "Divine Turbocharge (Su)",
+        "text": "Kadrical’s siphoned energy \ngrants Dhurus exceptional agility. This ability \nfunctions as a constant haste effect, except that \nDhurus can use a full attack action to use a spell- like ability and also make a single melee or ranged attack \nor all of its multiattacks. If Dhurus uses a fire pulse \nattack during this special action, it takes a –6 penalty to \nthe attack roll. This ability can’t be dispelled or countered \nbut can be removed via communing with Kadrical (page \n237)."
+      },
+      {
+        "name": "Fire Pulse (Su)",
+        "text": "Dhurus can produce focused surges of \nsuperheated energy from its eyes. This fire pulse attack \nhas a range increment of 120 feet, unlimited ammunition, \nand can be fired rapidly as though in automatic mode."
+      },
+      {
+        "name": "Font of Immortality (Su)",
+        "text": "Kadrical’s stolen divinity grants \nDhurus godlike endurance. Dhurus gains 50 temporary \nHit Points at the start of its turn. Increase the number \nof temporary Hit Points granted by this ability by 15 for \nevery additional PC present over 4. These temporary Hit \nPoints last for 1 round and stack with other sources of \ntemporary Hit Points."
+      }
+    ],
+    "lore": "The Starfinders encounter Dhurus itself. Although \nDhurus’s battle with Ailuros was intense and rendered \nit greatly weakened, support from Dhurus’s devices \nand minions allowed it to narrowly overcome the other \nherald, leaving it still standing in its current state. \nDhurus eagerly rushes forth to crush the PCs, seeking \nto end their existence before consuming Kadrical’s \ndivinity for itself.\nDhurus unleashes a horrific bellow before advancing \ntoward the PCs. It communicates telepathically, \npromising excruciating deaths for each PC and a vow \nto dismantle the Starfinder Society and Pact Worlds \nafter it’s victorious in consuming Kadrical’s power and \nbecoming a new deity.\nIn combat, Dhurus optimizes the use of all its \nabilities, having intelligence on the PCs and knowing \ntheir capabilities from past encounters. Tailor Dhurus’s \nactions to best counter the PCs and make this finale as \nan epic and memorable capstone combat."
+  }
+]

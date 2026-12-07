@@ -1,0 +1,577 @@
+[
+  {
+    "name": "Daemon, Palioxodaemon",
+    "family": "Daemon, Palioxodaemon",
+    "cr": "11",
+    "xp": 12800,
+    "type": "Medium outsider (daemon, evil, extraplanar)",
+    "page": 54,
+    "source": "Drift Crashers: Masters of Time and Space",
+    "core": "NE Medium outsider (daemon, evil, extraplanar)\nInit +3; Senses darkvision 60 ft.; Perception +20\nDEFENSE HP 165\nEAC 24; KAC 26\nFort +15, Ref +13, Will +10\nImmunities acid, death effects, disease, poison; Resistances  \ncold 20, electricity 20, fire 20; SR 22\nOFFENSE\nSpeed 30 ft., fly 40 ft. (Su, perfect)\nMelee slash +24 (2d6+19 S; critical wound [DC 18])\nMultiattack  4 slashes +18 (2d6+19 S; critical wound [DC 18])\nOffensive Abilities  cause mishap, space-time shuffle\nSpell-Like Abilities  (CL 11th)\n1/day—summon allies (1 palioxodaemon 35%) \nAt will—teleport\nSTATISTICS\nStr +8; Dex +3; Con +5; Int +3; Wis –1; Cha +2\nSkills Athletics +20, Mysticism +25, Physical Science +20\nLanguages  Abyssal, Common, Infernal; telepathy 100 ft.\nECOLOGY\nEnvironment any (Abaddon)\nOrganization solitary, pair, or scramble (3–8)",
+    "abilities": [
+      {
+        "name": "Cause Mishap (Su)",
+        "text": "As a reaction when a creature within 60 \nfeet of the palioxodaemon is affected by a teleportation \neffect, the daemon can scramble that creature’s form. \nThe creature takes 4d6 slashing damage and suffers \nthe effects of the critical wound effect. A successful DC \n18 Fortitude save halves the damage and negates the \nwound effect. The palioxodaemon can’t use this ability \non a target affected by their own space-time shuffle \nability. In addition, any creature who accompanies a \npalioxodaemon via its teleport spell-like ability must \nattempt a save against cause mishap with a –4 penalty. \nThe daemon can’t choose not to affect an accompanying \ncreature this way."
+      },
+      {
+        "name": "Space-Time Shuffle (Su)",
+        "text": "As a move action, the \npalioxodaemon can teleport any creature within 60 feet \nwho they can see to any other unoccupied space within \n60 feet that they can see. The target can attempt a DC \n20 Will save to resist this teleportation. Once per day, the \npalioxodaemon can attempt to teleport their target into a \nspace occupied by solid nonliving matter, such as a wall. \nA target subjected to this variation who fails the Will \nsave also attempts a DC 18 Fortitude save; on a success, \nthe daemon must instead teleport it to an unoccupied \nspace. On a failed Fortitude save, the target takes 4d10 \nbludgeoning damage and is pinned within the matter. \nThe affected creature isn’t within line of sight of other \ncreatures outside the matter (unless these creatures have \na way to see through solid matter) and can’t escape the \npinned condition with the usual attack roll or Acrobatics \ncheck. However, at the beginning of each turn that it’s \npinned within the matter, the target attempts another \nDC 18 Fortitude save. On a success, it’s teleported to \na random unoccupied space adjacent to (or as close as \npossible to) the solid matter it had been trapped in. On a \nfailure, the target takes an additional 4d10 bludgeoning \ndamage and remains pinned. This is a teleportation effect."
+      }
+    ],
+    "lore": "Palioxodaemons form from the souls of evil mortals who died \nin teleportation accidents, planar warping, or other space-\ntime anomalies, and they revel in using their powers to inflict \nsimilarly traumatic demises upon other living beings. Their \nhorrific flesh resembles bodies that have been exploded \noutward, like anatomist’s diagrams but with segments of \ntheir weeping flesh fused with rock, ship materials, and other \nnon-organic debris.",
+    "artwork": "data/starfinder-art/drift-crashers/daemon-palioxodaemon-2.webp"
+  },
+  {
+    "name": "Devil, Gambling (Magadaz)",
+    "family": "Devil, Gambling (Magadaz)",
+    "cr": "4",
+    "xp": 1200,
+    "type": "Medium outsider (devil, evil, extraplanar, lawful)",
+    "page": 55,
+    "source": "Drift Crashers: Masters of Time and Space",
+    "core": "LE Medium outsider (devil, evil, extraplanar, lawful)\nInit +1; Senses darkvision 60 ft., see in darkness; \nPerception +10\nAura risk aura (30 ft., DC 15)\nDEFENSE HP 45\nEAC 16; KAC 17\nFort +3; Ref +5; Will +7\nImmunities fire, poison; Resistances  acid 5, cold 5\nOFFENSE\nSpeed 30 ft.\nMelee slam +11 (1d6+6 B)\nRanged thrown coin +9 (1d4+4 B)\nOffensive Abilities  double down, produce coins\nSpell-Like Abilities  (CL 4th) \n1/day—summon allies (1 magadaz 50%)\nAt will—teleport (self plus 5 bulk of gear only)\nSTATISTICS\nStr +3; Dex +1; Con +1; Int +1; Wis +0; Cha +4\nSkills Bluff +15, Computers +10, Profession (gambler) +15, \nSense Motive +10, Sleight of Hand +15\nLanguages  Celestial, Common, Draconic, Infernal; telepathy \n100 ft.\nOther Abilities  change shape (humanoid)\nECOLOGY\nEnvironment any (Hell)\nOrganization solitary, pair, or table (3–9)",
+    "abilities": [
+      {
+        "name": "Double Down (Su)",
+        "text": "A gambling devil’s understanding of \nprobability is so good that they know the best moment \nto play their hand, even if that means having to lose one \nfirst. As a reaction, when a gambling devil in an encounter \nwith a significant enemy rolls a d20 for an attack roll, \nsaving throw, or skill check, they can take a penalty of \nup to 1/2 their Charisma modifier on the roll (–2 for most \nmagadazes). The next time within 1 minute they attempt \na d20 roll of the same category (for example, if the first \nroll was a skill check, the second can be any skill check), \nthey gain a bonus to the roll equal to double the penalty \ntaken earlier (+4 for most magadazes)."
+      },
+      {
+        "name": "Produce Coins (Su)",
+        "text": "As a free action, a gambling devil can \ndraw from their body up to 50 coins of the local currency \nequivalent to 1 credit each. Typically, a magadaz uses \nthis ability to pay their debts at a gaming table. To \nconceal the supernatural nature of this ability from \nobservers, they must succeed at a Sleight of Hand check \naccording to the rules for hide object ( Core Rulebook \n147). Coins produced in this way disappear 1 hour after \nleaving the gambling devil’s possession. In addition, a \ngambling devil can hurl a coin at a single creature within \n30 feet. Their thrown coins target KAC and count as evil, \nlawful, and magic for the purpose of overcoming damage \nreduction. A gambling devil can produce a total of 500 \ncoins per day."
+      },
+      {
+        "name": "Risk Aura (Su)",
+        "text": "The presence of a gambling devil encourages \nnearby creatures to make riskier decisions and take \nbigger gambles. Any non-devil creature within 30 feet \nof a gambling devil must succeed at a DC 15 Will saving \nthrow each round or be compelled to throw caution to the \nwind for as long as it remains within the aura. Whenever \na situation calls for a d20 roll, any creature affected by \nthis ability must roll twice. If either roll is a natural 20, the \naffected creature can use that roll. Otherwise, it must use \nthe lower of the two results. A gambling devil can take a \nswift action to suppress this aura for 1 round."
+      }
+    ],
+    "lore": "These golden-skinned devils love to insinuate themselves into \ngames of chance, gradually upping the stakes against mortals \nuntil they can win a soul or impose an obligation to perform \nsome damning deed.",
+    "artwork": "data/starfinder-art/drift-crashers/devil-gambling-magadaz-2.webp"
+  },
+  {
+    "name": "Devil, Mannequin (Oidranoth)",
+    "family": "Devil, Mannequin (Oidranoth)",
+    "cr": "9",
+    "xp": 6400,
+    "type": "Medium outsider (devil, evil, extraplanar, lawful)",
+    "page": 56,
+    "source": "Drift Crashers: Masters of Time and Space",
+    "core": "LE Medium outsider (devil, evil, extraplanar, lawful) \nInit +5; Senses darkvision 60 ft., see in darkness; \nPerception +17\nDEFENSE HP 145\nEAC 22; KAC 24\nFort +11; Ref +13; Will +8; +2 vs disease, mind-affecting \neffects, poison, and sleep \nDR 5/good or silver; Immunities fire, poison; Resistances  \nacid 10, cold 10\nOFFENSE\nSpeed 30 ft.\nMelee slam +22 (2d10+14 B; critical knockdown) \nRanged infernal arc +19 (3d6+9 E; critical arc 2d6)\nOffensive Abilities  brimstone adjustment\nSTATISTICS\nStr +5; Dex +5; Con +4; Int +3; Wis +1; Cha –2\nSkills Acrobatics +17, Athletics +22, Engineering +17\nLanguages  Infernal\nOther Abilities  fiendish construction\nECOLOGY\nEnvironment any (Hell)\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Brimstone Adjustment (Su)",
+        "text": "As a move action, a mannequin \ndevil can adjust their diabolic construction to better \nachieve a task. They choose one armor upgrade from \nthe following list: mk 1 electrostatic field, hydrojet \n(Armory 83), jetpack, or load lifter. They can use that \narmor upgrade for 2 rounds as if it were installed in the \nappropriate armor with unlimited charges. After those 2 \nrounds, they can’t use this ability again for 1d4 rounds."
+      },
+      {
+        "name": "Fiendish Construction (Ex)",
+        "text": "For effects targeting creatures \nby type, a mannequin devil counts as both a construct \nand an outsider (whichever type allows an ability to \naffect them for abilities that affect only one type, and \nwhichever is worse for abilities that affect both types). \nThey also receive a +2 racial bonus to saving throws \nagainst diseases, mind-affecting effects, poisons, and \nsleep effects, unless the effect specifies that it works \nagainst constructs."
+      },
+      {
+        "name": "Infernal Arc (Su)",
+        "text": "As a ranged attack, a mannequin devil can \ngenerate an arc of infernal electricity. This attack has a \nrange increment of 40 feet and gains the benefits of an \nunholy weapon fusion."
+      }
+    ],
+    "lore": "Certain sinful creatures spend their mortal lives enacting \nparticular cruelty and violence against androids and other \nconstructs with souls, When their own souls are sent to Hell, \nthe forges of Dis prepare a deeply ironic punishment for them. \nRather than letting their soulstuff form new bodies of its own \naccord in the blasted wastes of Avernus or even be absorbed \nby more powerful devils, the forges encase these souls in \nspecially constructed bodies. \nThese mannequin devils, or oidranoths as they call \nthemselves, experience an eternity of toil, forced to work \nbuilding other mannequins, mining materials for diabolic \nconstructions, and fighting and dying as shock troopers. Their \nbodies tend to be very similar to mortal androids, though \nmade with black steel. Infernal electricity runs through them \nalong crimson circuits. Their hands are crudely formed from \nbrass and brimstone without much flexibility such that they \ncan’t sabotage their work easily.\nAlthough their bodies are a cruel mockery of the \ncreatures they abused as mortals, mannequin devils rarely \nrebel. They’re cogs of the machine of Hell, doing their work \nand desperately hoping to be elevated beyond their status \nover time.",
+    "artwork": "data/starfinder-art/drift-crashers/devil-mannequin-oidranoth-2.webp"
+  },
+  {
+    "name": "Kathrepi Shade",
+    "family": "Kathrepi Shade",
+    "cr": "4",
+    "xp": 1200,
+    "type": "Small outsider (extraplanar)",
+    "page": 57,
+    "source": "Drift Crashers: Masters of Time and Space",
+    "core": "N Small outsider (extraplanar)\nInit +3; Senses darkvision 60 ft., sense through (vision) 60 \nft.; Perception +10\nDEFENSE HP 43\nEAC 15; KAC 16\nFort +5; Ref +3; Will +7\nDefensive Abilities  4-dimensional form\nOFFENSE\nSpeed 30 ft.\nMelee slam +7 (1d4+3 B)\nSpecial Attack  dimensional momentum\nSpell-Like Abilities  (CL 1st; ranged +9) \n1/day—daze monster (DC 17), mind thrust (DC 17)\n3/day—detect thoughts  (DC 16), lesser confusion (DC 16), \nwisp ally\nAt will—psychokinetic hand , telekinetic projectile\nSTATISTICS\nStr –1; Dex +3; Con +0; Int +5; Wis +1; Cha +0 \nSkills Computers +15, Engineering +10, Physical Science \n+15, Stealth +10\nLanguages  Katholbi, telepathy 100 ft.\nECOLOGY\nEnvironment any (the Drift)\nOrganization solitary or pair",
+    "abilities": [
+      {
+        "name": "4-Dimensional Form (Ex)",
+        "text": "Kathrepi shades can freely move \naround in the fourth dimension, remaining only partially \nin three dimensions. When the kathrepi shade takes a \nguarded step or moves their speed as a move action, \nthey can choose to gain or lose the incorporeal special \nquality at the end of that move action."
+      },
+      {
+        "name": "Dimensional Momentum (Ex)",
+        "text": "When a kathrepi shade casts \ntelekinetic projectile , they imbue the projectile with extra \nforce by hurling it through the fourth dimension. The \nspell deals 2d6 bludgeoning damage instead of the usual \n1d6 bludgeoning damage."
+      }
+    ],
+    "lore": "Kathrepi were four-dimensional scientists and engineers \nwhose drive to eradicate entropy from the universe led to their \ncreation of the Tesseract. To creatures limited to only three \ndimensions, a kathrepi is a squat creature with gangly arms, \nmulti-jointed fingers, and a single staring eyeball with multiple \npupils floating within it. As they inhabit a fourth dimension as \nwell, kathrepi see themselves and their surroundings in a way \nthat’s difficult for three-dimensional creatures to understand. \nKathrepi can retreat partially into the fourth dimension for \nlong periods of time, which they do primarily to manipulate \nthe complex four-dimensional technology they created. Along \nwith incredible intellectual prowess, kathrepi have developed \npsychic powers that aid them in their research.\nKathrepi failed in their objective long ago and are now all \nbut gone from their home plane of the Drift (and, indeed, might \nbe fading out of existence entirely). Their only remnants are \ntheir intricate machines and a few lonely survivors whose \nintellectual faculties have deteriorated through long centuries \nof ennui and self-recrimination. These so-called kathrepi shades \nare only faint echoes of the keen-minded kathrepi of old, and \nthey tend to cling to a single scientific specialty or theory. This \nspecific recollection drives them to hang on to life after all \ntheir compatriots have gone, and they obsess incessantly over \nit, considering it the only subject worth discussion. Rather \nthan congregating in great scientific collectives, as kathrepi \nformerly did, kathrepi shades tend to be isolationist and \npeevish. Challenging a kathrepi shade’s favored intellectual \nposition (or even just asking the wrong questions about it) is \nusually sufficient to drive the kathrepi shade into a murderous \nrage. Their frail physical forms make them poor physical \ncombatants, so they rely upon their psychic abilities in a fight.",
+    "artwork": "data/starfinder-art/drift-crashers/kathrepi-shade-2.webp"
+  },
+  {
+    "name": "Siktempora, Wanderlust",
+    "family": "Siktempora, Wanderlust",
+    "cr": "11",
+    "xp": 12800,
+    "type": "Small outsider (chaotic, extraplanar)",
+    "page": 58,
+    "source": "Drift Crashers: Masters of Time and Space",
+    "core": "CN Small outsider (chaotic, extraplanar)\nInit +12; Senses blindsight (vibration) 120 ft., darkvision 60 \nft.; Perception +20\nAura wanderer’s ache (DC 20, 30 ft.)\nDEFENSE HP 170 RP 5\nEAC 24; KAC 25\nFort +10; Ref +14; Will +12\nDefensive Abilities  fast healing 10; DR 10/magic\nOFFENSE\nSpeed 40 ft. fly 60 ft. (Su)\nMelee floating hand +22 (2d10+13 B)\nSpace 5 ft.; Reach 5 ft. (15 ft. with floating hand)\nSpell-Like Abilities  (CL 11th)\nAt will—dimension door\nSTATISTICS\nStr +2; Dex +8; Con +5; Int +3; Wis +5; Cha +5\nSkills Acrobatics +25, Mysticism +20, Piloting +25, \nStealth +25, Survival +20\nLanguages Aklo (can’t speak any language); telepathy 120 ft. \n \nECOLOGY\nEnvironment any (Dimension of Time)\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Floating Hand (Su)",
+        "text": "As a melee attack, a wanderlust \nsiktempora can strike at a foe with a floating, \ndisembodied hand. This attack has a reach of 15 feet \nand the entangle special weapon property. A wanderlust \nsiktempora can entangle a maximum of 4 creatures at \nany one time with their hands. A creature can escape \nfrom an entangling hand with a successful DC 29 \nAcrobatics check or a successful DC 34 Strength check."
+      },
+      {
+        "name": "Wanderer’s Ache (Su)",
+        "text": "All creatures within 30 feet \nof a wanderlust siktempora (but not including the \nsiktempora) gain the effects of the haste spell. If an \naffected creature doesn’t take a move action to move on \nits turn, the denied urge to move physically pains that \ncreature, who takes 7d10 damage. A successful DC 20 \nWill save halves the damage."
+      }
+    ],
+    "lore": "Siktemporas are creatures from the mysterious Dimension \nof Time, usually formed when an immense event occurs \nthat creates an even more massive emotional reaction. \nThey have an alien mindset, living through and for that one \nsingle emotion.\nA wanderlust siktempora takes the form of a small, floating \nfigure with no limbs and a snouted face devoid of all facial \nfeatures save for whiskers. Eight floating hands orbit around \nthem, enabling them to manipulate their surroundings. A \nwanderlust siktempora usually forms when a prominent \nevent or discovery inspires large numbers of people living \nsedentary lives to crave travel. On the rare occasion that a \ngroup of people are sent to a different time period or inserted \ninto a different timeline (possibly via an artifact), a wanderlust \nsiktempora might form from the emotional weight the event \nimposes on the Dimension of Time.\nOne of the largest influxes of wanderlust siktemporas \ninto the Material Plane coincided with Triune’s Signal in \n3 AG, when the new possibilities of travel marked the \ntimestream as everyday people gained a keen desire to travel. \nEarly explorers of the Drift shared tales of wanderlust \nsiktemporas following them with curiosity once they \nleft the Drift. Despite coming from another dimension and \nbeing seen on myriad other planes, wanderlust siktemporas \nhave never been observed in the Drift.\nShortly after the Drift Crash, several wanderlust \nsiktemporas were observed traveling together (a previously \nunobserved behavior) near a Drift beacon that went offline, \ntelepathically singing a heavy and emotionally weighted dirge.",
+    "artwork": "data/starfinder-art/drift-crashers/siktempora-wanderlust-2.webp"
+  },
+  {
+    "name": "Talrepi Recombinator",
+    "family": "Talrepi Recombinator",
+    "cr": "3",
+    "xp": 800,
+    "type": "Small construct (extraplanar, technological)",
+    "page": 59,
+    "source": "Drift Crashers: Masters of Time and Space",
+    "core": "LN Small construct (extraplanar, technological)\nInit +4; Senses darkvision 60 ft., low-light vision, sense \nthrough (vision) 60 ft.; Perception +13\nDEFENSE HP 35\nEAC 14; KAC 15\nFort +0; Ref +0; Will +4\nImmunities construct immunities\nWeaknesses  vulnerable to sonic\nOFFENSE\nSpeed 30 ft.\nMelee slam +10 (1d4+5 B)\nOffensive Abilities  aggregation, four-dimensional leap\nSTATISTICS\nStr +2; Dex +4; Con —; Int +1; Wis +0; Cha +0 \nSkills Athletics +8, Engineering +13, Physical Science +13, \nStealth +8\nLanguages  Katholbi\nOther Abilities  integrated adhesive, unliving\nECOLOGY\nEnvironment any (the Drift)\nOrganization solitary, pair, or collection (3–8)",
+    "abilities": [
+      {
+        "name": "Four-Dimensional Leap (Ex)",
+        "text": "As a move action, the \ntalrepi recombinator can teleport up to 10 feet away \nwithout provoking attacks of opportunity. This is a \nteleportation effect."
+      },
+      {
+        "name": "Aggregation (Ex)",
+        "text": "As a standard action, a talrepi \nrecombinator sets up a special energy field that adheres \nthree-dimensional creatures and objects together. The \ntalrepi recombinator chooses a square within 30 feet. \nAll creatures within 20 feet of that square must succeed \nat a DC 14 Fortitude save or be pulled 10 feet toward \nthe chosen square (kathrepi and talrepi, as well as any \nother creature that exists simultaneously in the fourth \ndimension, can automatically succeed at this save). \nUnsecured, unattended items of 1 bulk or less \nare also affected and automatically fail this \nsave. A creature who fails this save and ends its \nforced movement adjacent to another creature \nthat failed the same save is entangled for 1 round but \ncan escape the entangle effect early by taking a move \naction and succeeding at a DC 14 Acrobatics or \nStrength check."
+      },
+      {
+        "name": "Integrated Adhesive (Ex)",
+        "text": "The talrepi recombinator \nhas an integrated dispenser of ion tape \n(Armory 105) and can discharge minor jolts from \nits dispensing port to activate or deactivate the tape. \nA talrepi recombinator can produce 50 feet of ion \ntape each day; any tape it hasn’t used that day can be \nrecovered from its body when it’s destroyed."
+      }
+    ],
+    "lore": "Talrepi recombinators are creations of the kathrepi. Like \ntheir creators, they exist in four dimensions, giving them \nkeen vision and the ability to step through the fourth \ndimension in a manner similar to teleportation. Resembling \nthe kathrepi in appearance, a talrepi recombinator is a squat \nrobot with nimble digits at the end of two gangly arms and \na single domed port in the middle of its head where multiple \neye-like openings swim and blink irregularly. Recombinators \nwere created to serve as laboratory assistants and general \nhelpers; to avoid the bother of maintenance, kathrepi gave \ntheir recombinators sufficient autonomy to repair and even \nreconfigure their forms. \nThe dutiful recombinators quickly understood glimmers of \nthe overarching project that engaged all kathrepi: overcoming \nentropy. However, without kathrepi intellect, recombinators \nmisunderstood this objective and believed the kathrepi were \nsimply working to bring broken things together—and that \nmere adhesion would be victory. They reconfigured each \nother with aggregation beams and adhesive dispensers for \nthis task and were puzzled when their amused creators found \nlittle use for these improvements. With the Tesseract all but \nabandoned, the recombinators often spend their time sticking \nloose objects to walls or furniture throughout the Tesseract, \nand they’re often eager to do so with newcomers as well.",
+    "artwork": "data/starfinder-art/drift-crashers/talrepi-recombinator-2.webp"
+  },
+  {
+    "name": "Talrepi Warden",
+    "family": "Talrepi Warden",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Medium construct (extraplanar, technological)",
+    "page": 60,
+    "source": "Drift Crashers: Masters of Time and Space",
+    "core": "LN Medium construct (extraplanar, technological)\nInit +3; Senses darkvision 60 ft., low-light vision, sense \nthrough (vision) 60 ft.; Perception +11\nDEFENSE HP 70\nEAC 17; KAC 19\nFort +5; Ref +5; Will +2\nDefensive Abilities  persistence protocol; Immunities \nconstruct immunities \nWeaknesses  vulnerable to sonic\nOFFENSE\nSpeed 30 ft.\nMelee pincer +15 (1d6+10 P plus grab)\nSpace 5 ft.; Reach 10 ft. \nOffensive Abilities  constrict (1d6+10), electro-discharge , \nfour-dimensional leap\nSTATISTICS\nStr +5; Dex +3; Con —; Int –2; Wis +2; Cha +0 \nSkills Acrobatics +11, Athletics +16, Intimidate +11\nLanguages  Katholbi (can’t speak)\nOther Abilities  unliving\nECOLOGY\nEnvironment any (the Drift)\nOrganization solitary, pair, or detail (3–6)",
+    "abilities": [
+      {
+        "name": "Four-Dimensional Leap (Ex)",
+        "text": "As a move action, the talrepi \nwarden can teleport up to 30 feet away without \nprovoking attacks of opportunity. Creatures the talrepi \nwarden has grappled or pinned aren’t freed if the \ntalrepi warden teleports to a square from which it can \nstill reach the grappled or pinned creature. This is a \nteleportation effect."
+      },
+      {
+        "name": "Constrict (Ex)",
+        "text": "When a talrepi warden successfully renews \na grapple or pin against a creature, it automatically deals \n1d6+10 bludgeoning damage to that creature."
+      },
+      {
+        "name": "Electro-Discharge (Ex)",
+        "text": "As a standard action, a talrepi \nwarden can overload its electrical systems, creating a \n30-foot cone of lightning. All creatures in the cone take \n3d6 electricity damage; a creature who succeeds at a DC \n13 Reflex save halves the damage it takes. It can’t use \nelectro-discharge again for 1d4 rounds."
+      },
+      {
+        "name": "Persistence Protocol (Ex)",
+        "text": "A talrepi warden regains Hit \nPoints each day equal to its CR. Once per day as a \nreaction when it would be reduced to 0 Hit Points, the \ntalrepi warden can use this reaction to remain at 1 Hit \nPoint instead. It can’t use this ability if a critical hit \nreduced it to 0 Hit Points."
+      }
+    ],
+    "lore": "Kathrepi built talrepi wardens as brutally efficient guards. \nKathrepi scientists understood that their experiments might \nspawn hostile test subjects or that forces dedicated to entropy \nin the universe might try to sabotage their research. They didn’t \nconsider, until the very end, that they might not need these \nguardians because their experiments would fail on their own. \nAlthough talrepi wardens tower over kathrepi, they \naren’t much taller than a human. Barrel-shaped with \ngangly arms ending in strong pincers, wardens grab \ntargets and squeeze the life out of them. Like \ntheir kathrepi creators, wardens occupy \nfour dimensions, but they lack \ntheir creators’ ability to retreat \ninto the fourth dimension \nfor a long period of \ntime. Instead, a \nwarden can only \nmake quick leaps \ninto the fourth dimension.\nTalrepi wardens are designed to last for ages, though their \ncomponents are susceptible to disruption by certain sonic \nfrequencies. They still watch over the Tesseract even though \nnearly all kathrepi have vanished, and their long years of \nabandonment mean many wardens are stuck in the same \nroutines and liable to be sent into a rampage by even by small \nvariations in their otherwise unchanging environment.",
+    "artwork": "data/starfinder-art/drift-crashers/talrepi-warden-2.webp"
+  },
+  {
+    "name": "Velstrac, Prior",
+    "family": "Velstrac, Prior",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Medium outsider (evil, extraplanar, lawful, velstrac)",
+    "page": 61,
+    "source": "Drift Crashers: Masters of Time and Space",
+    "core": "LE Medium outsider (evil, extraplanar, lawful, velstrac)\nInit +2; Senses darkvision 60 ft., see in darkness; \nPerception +21\nAura agonizing alacrity (60 ft., DC 18)\nDEFENSE HP 115\nEAC 20; KAC 21\nFort +9; Ref +7; Will +11\nDefensive Abilities  regeneration 5 (good or silver); \nImmunities cold; SR 19\nWeakness rigid agenda\nOFFENSE\nSpeed 30 ft., climb 30 ft.\nMelee slam +16 (1d12+9 B)\nRanged optical laser +18 (1d10+8 F; critical burn 1d6) \nOffensive Abilities  create darkness, unnerving gaze (30 \nft., DC 18)\nSpell-Like Abilities  (CL 8th)\n3/day—slow (DC 18)\nSTATISTICS\nStr +1; Dex +2; Con +2; Int +4; Wis +6; Cha +2\nSkills Bluff +11, Computers +16, Culture +11, \nDiplomacy +16, Engineering +16, Intimidate \n+21, Mysticism +16, Sense Motive +21, \nStealth +21 \nLanguages  Common, Infernal; telepathy \n100 ft.\nECOLOGY\nEnvironment any (Shadow Plane)\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Agonizing Alacrity (Su)",
+        "text": "A prior’s \npresence drives others’ physical \nbodies to the breaking point. All \nnon-velstracs within 60 feet of the \nprior gain the benefits of haste but \ntake 1d4+4 slashing damage at the \nend of each round as they internally \nhemorrhage. A successful DC 18 Fortitude \nsave negates both effects. The haste effect \ncancels out the penalties imposed from \nthe slow spell, but an affected creature \nin the aura still takes the damage."
+      },
+      {
+        "name": "Optical Laser (Ex)",
+        "text": "A prior can fire \na powerful laser from an optical \naugmentation as a ranged attack with \na range increment of 60 feet. This \nweapon can’t be disarmed."
+      },
+      {
+        "name": "Rigid Agenda (Ex)",
+        "text": "Any disruptions to a \nprior’s view of how events should \nproceed cause the prior dismay. \nWhenever a creature within 30 feet that’s visible to the \nprior changes its position in the initiative order (such as \nby delaying or performing a readied action), the prior’s \nregeneration and aura cease functioning for 1 round."
+      },
+      {
+        "name": "Unnerving Gaze (Su)",
+        "text": "Those who meet a prior’s gaze are \novercome by the horror of the passage of time. A creature \nwho fails a DC 18 Will saving throw gains the off-target \ncondition, can’t ready actions, can’t delay, and can’t take \nactions it has already readied. These effects last for 2d4 \nrounds. This is a mind-affecting fear effect. Whether a \ncreature succeeds at the save or not, it can’t be affected \nagain by a prior’s unnerving gaze for 24 hours."
+      }
+    ],
+    "lore": "Priors are velstracs—cruel fiends from the Shadow Plane—\nwho have synthesized technology and magic to gain a \nmeasure of control over time itself. They manipulate \nmortal dread derived from the unceasing passage of \ntime to torment their victims, usually chosen from \nthose who feel the need to rush from activity to activity \nor the need to accomplish a major goal before reaching \na certain age. Like many velstracs, priors have \nseveral cybernetic augmentations installed in \ntheir pale, humanoid forms, including an optical \nlaser replacing one of their eyes. Many of these \nenhancements include gears that interlock \nwith their skin and muscles, resulting in \na repulsive clockwork-like appearance. \nSurvivors of attacks from priors describe \na relentless ticking emanating from these \ngears that’s reminiscent of the sound of \nan analog clock.\nSome velstracs—and priors are no \nexception—offer their services to more \nunscrupulous mortals, usually after \nbeing purposefully or accidentally \nsummoned to the Material Plane. \nThese deals seem beneficial to the mortal at \nfirst, with velstracs granting extraordinary \npowers through grotesque augmentations \nor rites of pain, but soon, the unsuspecting \nvictim finds themself craving the velstrac’s \npresence more and more. Eventually, the \ndesperate mortal agrees to be taken to the \nShadow Plane, where horrific procedures \nare performed upon them. Priors in \nparticular offer potential victims ways \nto “beat the clock” through fractional \nmethods of temporal manipulation, \nthough these methods leave \nmost mortals exhausted.",
+    "artwork": "data/starfinder-art/drift-crashers/velstrac-prior-2.webp"
+  },
+  {
+    "name": "Agathion, Mustyotal",
+    "family": "Agathion, Mustyotal",
+    "cr": "6",
+    "xp": 2400,
+    "type": "Small outsider (agathion, good)",
+    "page": 54,
+    "source": "Drift Crashers: Nightmare Scenario",
+    "core": "NG Small outsider (agathion, good)\nInit +3; Senses darkvision 60 ft., low-light vision; \nPerception +13\nDEFENSE HP 80\nEAC 18; KAC 19\nFort +5; Ref +7; Will +9; +4 vs poison\nImmunities electricity, petrification; Resistances  cold 5, \nsonic 5\nOFFENSE\nSpeed 40 ft., climb 20 ft., fly 30 ft. (Ex, perfect)\nMelee talon +15 (1d8+8 S, critical bleed 1d4)\nOffensive Abilities  tandem disarm\nSTATISTICS\nStr +2; Dex +3; Con +1; Int +0; Wis +1; Cha +5\nSkills Acrobatics +13, Bluff +13, Engineering +18, Sleight of \nHand +18, Stealth +18 \nLanguages  Common; truespeech, speak with animals\nOther Abilities healing channel\nGear mk 2 null-space chamber\nECOLOGY\nEnvironment any\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Tandem Disarm (Ex)",
+        "text": "Mustyotals gain a +4 racial bonus to \nattack rolls to perform the disarm combat maneuver \nagainst enemies threatened by an ally. After a mustyotal \nattempts a disarm combat maneuver against an enemy \nthat’s also threatened by an ally, the mustyotal can take \na guarded step as a reaction."
+      },
+      {
+        "name": "Weapon of the Enemy (Ex)",
+        "text": "When a mustyotal successfully \ndisarms an enemy, they become proficient with that \nweapon for 1 minute and gain a +1 insight bonus to \nattack rolls made with that weapon against creatures \nwielding a weapon of the same type."
+      }
+    ],
+    "lore": "Mustyotals are green-furred agathions with owlish faces, a pair \nof feathered wings jutting from their backs, and slender bodies \nperfect for fitting into tight places or evading notice. These \nagathions are formed from petitioners who worked against \nunjust systems to redistribute wealth. Many mustyotals were \nonce charitable pirates, phantom thieves, or ordinary people \ncommitted to helping others even at their own expense who \nreached Nirvana. Grand gestures aren’t possible for everyone. \nA person who pays the way for someone who can’t afford their \ngroceries, gives change to the destitute, or donates a portion of \ntheir income to charity might eventually become a mustyotal. \nBlessed with a form to match their ideals, mustyotals enjoy \ngreater escapades and capers. They’re drawn to settlements \nplagued by financial inequity. Where high-rises, penthouses, \nand mansions stand mere blocks from derelict slums and \nhomeless shantytowns, mustyotals see opportunities to help \nthose oppressed by systemic inequality. Unconcerned with \nmatters of law and chaos, the lords of Nirvana tacitly approve of \nmustyotals robbing the rich to feed and house the poor. \nMustyotals have been spotted performing grand heists on \nmegacorporations or burglarizing individuals who earned their \nwealth through predatory practices. They often work alone \nbut sometimes team up with one another or work closely \nwith mortals from the communities they’re helping. The null-\nspace bags they carry allow them to escape with mountains \nof valuables. Rather than leaving a direct trail of money that \nmight implicate a community, they use their spoils to improve \nthe community’s infrastructure without incriminating the \nresidents. Suddenly, slum dwellers find their tap water is clear \nwhere it once flowed rusty. A ramshackle school is repaired \novernight. Potholes in streets are paved over. All these signs \nindicate a mustyotal’s blessing.",
+    "artwork": "data/starfinder-art/drift-crashers/agathion-mustyotal-1.webp"
+  },
+  {
+    "name": "Chirosepia",
+    "family": "Chirosepia",
+    "cr": "6",
+    "xp": 2400,
+    "type": "Huge outsider (extraplanar)",
+    "page": 56,
+    "source": "Drift Crashers: Nightmare Scenario",
+    "core": "N Huge outsider (extraplanar)\nInit +2; Senses all-around vision, darkvision 60 ft.; \nPerception +13\nAura technological disruption (60 ft.)\nDEFENSE HP 90 RP 4\nEAC 18; KAC 20\nFort +10; Ref +8; Will +5\nDefensive Abilities  ferocity\nWeaknesses  vulnerable to electricity\nOFFENSE\nSpeed 40 ft., fly 60 ft. (Ex, average)\nMelee bite +17 (1d8+11 S; critical bleed 1d6) or \n tentacle +17 (1d8+11 B plus grab)\nSpace 15 ft.; Reach 15 ft.\nSTATISTICS\nStr +5; Dex +2; Con +3; Int –3; Wis +0; Cha +0\nSkills Athletics +13, Stealth +13, Survival +18\nOther Abilities  phase through, spaceflight, void adaptation\nECOLOGY\nEnvironment any vacuum\nOrganization solitary or audience (2–6)",
+    "abilities": [
+      {
+        "name": "All-Around Vision (Ex)",
+        "text": "A chirosepia sees in all directions at \nonce and can’t be flanked."
+      },
+      {
+        "name": "Phase Through (Su)",
+        "text": "A chirosepia can momentarily shift \nout of phase with reality. As a full action, a chirosepia \ncan spend 1 Resolve Point to move through up to 15 \nfeet of solid matter. If it attempts to phase through \nsomething that’s too thick, the attempt fails, but its \nResolve Points are still expended. A chirosepia can’t \nphase through force effects such as force fields."
+      },
+      {
+        "name": "Technological Disruption (Su)",
+        "text": "Chirosepias constantly emit \na silent pulse that disrupts technology. While a creature \nis inside the aura, attacks made using weapons without \nthe analog trait take a –1 penalty to attack and damage \nrolls. Armor with environmental protections expends \n1 hour of that protection for every round a creature \nremains in the aura. Computer and Engineering checks \nto operate technology take a –1 penalty, and the bonus \ngranted by any technological item to skill checks \ndecreases by 1. In addition, the Hit Points \nprovided by technological shields and force \nfields are reduced by 5 (to a minimum of \n0). The effects of multiple technological \ndisruption auras don’t stack."
+      }
+    ],
+    "lore": "Looking out their starship’s viewports \nduring a jaunt through the Drift, a crew \nmember or passenger might catch a \nglimpse of a passing chirosepia—an oblong \ncreature half as large as a tiny starship, with 20 \nwrithing appendages unfurling from a tri-paneled \nbeak. Dozens of bulbous, unblinking visual sensors line its \npowerful tentacles. Veteran travelers call these creatures \ndriftkrakens, a term generally hated among the scientific \ncommunity for its luridness and imprecision.\nThrough dissection and study, xenobiologists discovered \nthat chirosepias were modified at a genetic level through \nexposure to the ambient energies existing in pockets \nof the Drift. Their closest genetic relative is the ksarik. \nIn order to store breathable air for long periods in the \nvacuum of the Drift, chirosepias inflate specialized organs \nwith oxygen, which they then process with their unique \nrespiratory systems.\nSome adventurers hunt chirosepias for sport, but the \nenormous creatures make difficult prey. Technological \nmalfunctions occur frequently around them, and their \nprehensile appendages and serrated beaks can wreak havoc \non a hull. Most chirosepias, though, flee when attacked, \nphasing though their assailants to confuse them.",
+    "artwork": "data/starfinder-art/drift-crashers/chirosepia-1.webp"
+  },
+  {
+    "name": "Cynogerm",
+    "family": "Cynogerm",
+    "cr": "4",
+    "xp": 1200,
+    "type": "Small outsider (chaotic, good)",
+    "page": 57,
+    "source": "Drift Crashers: Nightmare Scenario",
+    "core": "CG Small outsider (chaotic, good)\nInit +5; Senses darkvision 60 ft.; Perception +10\nDEFENSE HP 43\nEAC 15; KAC 16\nFort +5; Ref +5; Will +9\nOFFENSE\nSpeed fly 15 ft. (Su, perfect)\nSpell-like Abilities (CL 4th)\n2nd (3/day)— song of the cosmos (DC 17), zone of truth \n(DC 17)\n1st (6/day)—charm person (DC 16), illusory starfield  COM \n(DC 16), mind link\nAt will—daze (DC 15), detect affliction\nSTATISTICS\nStr +1; Dex +5; Con +0; Int +1; Wis +2; Cha +3\nSkills Acrobatics +10, Diplomacy +15, Mysticism +10, \nSurvival +10\nLanguages  Common\nOther Abilities cyclical forms\nECOLOGY\nEnvironment any (Cynosure)\nOrganization solitary, pair, or constellation (3–12)",
+    "abilities": [
+      {
+        "name": "Cyclical Forms (Su)",
+        "text": "A cynogerm has three distinct forms: \na seedling, a blossoming flower, and a butterfly. It \nconstantly cycles through these forms, and can \ntake a move action to adopt any one of them. Make \nthe following adjustments based on the cynogerm’s \ncurrent form.\nSeedling: A cynogerm in seedling form can fling \nmotes of pollen imbued with potent psychic energy. \nThis is an attack with a range of 30 feet and an attack \nmodifier of +9 inflicting 1d4+4 damage; this is a mind-\naffecting effect.\nFlower: Once a day  as a full action, a cynogerm \nin flower form can shake itself and throw off \npollen that causes creatures within a 30-foot-\nradius burst to fall asleep and slip into peaceful \ndreams for 1d6 minutes (DC 15 Will save \nnegates). This is a mind -affecting effect. \nButterfly Form:  A cynogerm in butterfly form \ngrows wings and gains a supernatural fly \nspeed of 60 feet (perfect), spaceflight \n(mysticism), and void adaptation."
+      }
+    ],
+    "lore": "Flocks of cynogerms, minor heralds of Desna, flit \nthroughout Cynosure and carry messages into the \nwider cosmos at the command of the goddess of \ndreams. These extraplanar messengers scatter \nlike dandelion seeds in the wind to take root \nin strange locales, where they messages that bloom in \nmortal hearts, inspiring them to greatness or calling them \nto Cynosure.\nCynogerms begin their lives as seeds planted in vast \ngardens in Cynosure, where they’re tended by azatas and \nother good outsiders loyal to Desna. They graduate from \ntheir gardens once their infancy ends and they’re strong \nenough to travel the stars on their own.\nIn keeping with their origins, cynogerms constantly cycle \nthrough their three forms, which they can also adopt at will. \nTheir appearance slowly morphs between a dandelion-like \nseed, a vivid flowering plant, and a colorful butterfly with a \nwingspan as large as an eagle’s. \nMost cynogerms don’t reveal their true names to \nstrangers, but those lucky enough to become acquainted \nwith one might be entrusted with such information. \nCynogerms choose their own names, combining colors and \nmusical terminology and often incorporating imagery from \ndreams. Cynogerm names range from “Crimson Coda” to \nmore elaborate affairs such as “Flight Over Cyan Seas.”",
+    "artwork": "data/starfinder-art/drift-crashers/cynogerm-1.webp"
+  },
+  {
+    "name": "Glitch Dog",
+    "family": "Glitch Dog",
+    "cr": "4",
+    "xp": 1200,
+    "type": "Medium magical beast",
+    "page": 58,
+    "source": "Drift Crashers: Nightmare Scenario",
+    "core": "LN Medium magical beast\nInit +5; Senses darkvision 60 ft.; Perception +10\nDEFENSE HP 50\nEAC 16; KAC 18 \nFort +6; Ref +8; Will +3\nDefensive Abilities  blink\nOFFENSE\nSpeed 40 ft.\nMelee bite +13 (1d6+5 P plus trip)\nSTATISTICS\nStr +1; Dex +5; Con +0; Int +0; Wis +3; Cha +0\nSkills Computers +15, Stealth +10, Survival +10\nLanguages  Common, Sylvan; digital telepathy 30 ft.\nOther Abilities  digital transference\nECOLOGY \nEnvironment any\nOrganization solitary, pair, or pack (3–14)",
+    "abilities": [
+      {
+        "name": "Blink (Su)",
+        "text": "A glitch dog constantly phases back and forth \nbetween physical and digital states. Melee attacks \nagainst them have a 20% miss chance, as though they \nhad concealment, and ranged attacks have a 50% miss \nchance, as if they had total concealment."
+      },
+      {
+        "name": "Digital Telepathy (Su)",
+        "text": "A glitch dog can communicate \ntelepathically with digital devices and other \ncreatures that have this ability (such as other \nglitch dogs). A glitch dog can also attempt \nComputers checks to access any computer within \ntheir telepathy’s range."
+      },
+      {
+        "name": "Digital Transference (Su)",
+        "text": "Three times per day, while \nwithin digital telepathy range of an active computer \nsystem, the glitch dog can move through the network \nas a standard action to transfer themself from their \ncurrent location to any other location within 100 feet. \nThis action is instantaneous and doesn’t provoke an \nattack of opportunity."
+      },
+      {
+        "name": "Trip (Ex)",
+        "text": "In addition to dealing the listed damage, if a \nglitch dog hits with their bite attack and the attack \nroll result equals or exceeds the target’s KAC + 4, they \nautomatically trip their foe."
+      }
+    ],
+    "lore": "Glitch dogs represent an evolutionary leap from their blink \ndog ancestors. In their eternal hunt for evil creatures from \nthe Ethereal Plane—their ancestral enemies—blink dogs \ngradually adapted to enter shifting planar landscapes to \nfind and destroy their quarry. Over generations of evolution, \nsome packs learned to utilize their abilities to enter realms \npreviously unheard of by blink dog sages.\nThe artificial reality of digital space was one \nof the emergent planes blink dogs \nentered. They became glitch \ndogs, transient \nbeings of virtual \nspaces dedicated \nto eliminating \ndigital recreations \nof phase spiders, as \nwell as corrupted code of all types. \nSome crusading counter-hackers and \ntechnomancers enjoy the companionship \nof a glitch dog whose trust they’ve \ngained. Major tech companies have \nhired them as troubleshooters and living \ncomputer countermeasures.\nIn the physical world, glitch dogs stand \nabout 3 feet tall at the shoulder and resemble \nsleek, long-eared canines. Their black fur is streaked \nwith dark gray and lit from within by a blue nimbus \nof energy. Their moods heavily influences their \nappearances in digital space. Hunting glitch dogs \nmight appear as fearsome wolves or three-headed \nhellhounds dripping blue fire and snippets of code. \nAmong friendly company, glitch dogs can appear like \ncuddly dogs lined in azure. Since their existence is split \nbetween two realms, glitch dogs’ forms often stutter, \ntheir agile legs or bushy tails breaking into digital \npixelation surrounded by their internal glow.",
+    "artwork": "data/starfinder-art/drift-crashers/glitch-dog-1.webp"
+  },
+  {
+    "name": "Luminix",
+    "family": "Luminix",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Small construct (technological)",
+    "page": 60,
+    "source": "Drift Crashers: Nightmare Scenario",
+    "core": "N Small construct (technological)\nInit +5; Senses darkvision 60 ft., low-light vision; \nPerception +11\nDEFENSE HP 65\nEAC 17; KAC 18\nFort +2; Ref +2; Will +6 \nDefensive Abilities  solar plating; Immunities construct \nimmunities\nOFFENSE\nSpeed 20 ft., fly 40 ft. (Ex, perfect)\nMelee pincer arm +11 (1d4+7 P, critical bind)\nRanged cosmic pulse +13 (1d4+5 B, critical arc 1d6)\nSTATISTICS\nStr +2; Dex +5; Con —; Int +0; Wis +3; Cha +1\nSkills Acrobatics +16, Bluff +11, Computers +16, \nEngineering +11, Intimidate +16\nLanguages  Aballonian, Castrovelian, Common\nOther Abilities stellar mechanism (stellar rush), unliving\nECOLOGY\nEnvironment any solar\nOrganization solitary, pair, or patrol (3–10)",
+    "abilities": [
+      {
+        "name": "Cosmic Pulse (Ex)",
+        "text": "As a ranged attack, a luminix can \nchannel cosmic energy with a range increment of 40 \nfeet. The bludgeoning damage dealt with a luminix’s \ncosmic pulse has the force descriptor."
+      },
+      {
+        "name": "Solar Plating (Ex)",
+        "text": "When a luminix takes damage from a \nsolarian’s stellar revelation or an attack made with a \nsolar weapon crystal, it reduces the damage dealt by 5."
+      },
+      {
+        "name": "Stellar Mechanism (Ex)",
+        "text": "Each luminix is programmed \nwith one solarian’s photon revelation with a level \nequal to its CR or lower. Once a luminix uses this \nability, it can’t use it again for one hour or until it \nprevents damage with its solar plating. A luminix is \nalways considered photon attuned but never fully \nphoton attuned."
+      }
+    ],
+    "lore": "Originally, luminixes were solar-powered robots built \nto harness the full power of the system’s sun. Aballonian \ncorporation Exemplar-23 reportedly came up with the \nidea after observing recordings of tactics used by android \nabolitionist solarians to defend their bases. These clever \nmachines were manufactured on Aballon for decades but \nonly appeared on other Pact Worlds in the past five years. \nThese constructs have since been reverse-engineered and \nmanufactured by other corporations across the Pact Worlds \nand beyond. Corporations on Castrovel and Verces quickly \nadded luminixes to their security retinues, and engineers \non Vesk Prime recently developed their own version of \nthe technology. \nA typical luminix has a chassis shaped like a robotic \nrat, with small scuttling limbs and a stabilizing tail. The \ndesign also features a pair of mechanical arms with pincers \nfor hands, stabilizing thrusters, and an array of miniature \nsolar panels across both the robot’s back and underside. \nLuminixes can withdraw all their limbs to recharge without \ndraining their auxiliary systems, and many maintenance \nengineers prefer to recharge them upside-down because of \na superstition that, since their programming mimics abilities \nused by solarians, their charging must be balanced in kind.\nLuminixes are versatile constructs programmed for \ndefensive combat, typically working in concert with other \ntypes of security and combat robots. Their secondary \nfunction is to swiftly repair technology and structures \ndamaged by hostile forces as they support larger models. \nA tide of mechanized rats swarm over a damaged object, \nfollowed by 30 seconds of flashing lights, buzzing, and \nclicking. By the time the luminixes scurry to the next \ncontested location, the damaged object is as good as new.",
+    "artwork": "data/starfinder-art/drift-crashers/luminix-1.webp"
+  },
+  {
+    "name": "Psychemental, Panic",
+    "family": "Psychemental, Panic",
+    "cr": "1",
+    "xp": 400,
+    "type": "Small outsider (incorporeal)",
+    "page": 61,
+    "source": "Drift Crashers: Nightmare Scenario",
+    "core": "N Small outsider (incorporeal)\nInit +4; Senses darkvision 60 ft.; thoughtsense 60 ft.; \nPerception +12\nAura mental static (30 ft., DC 12)\nDEFENSE HP 17\nEAC 11; KAC 12\nFort +1; Ref +1; Will +4\nDefensive Abilities  incorporeal\nOFFENSE\nSpeed fly 60 ft. (Su, perfect)\nMelee touch +4 (1d4+1 B; critical stunned [DC 12])\nOffensive Abilities synaptic pulse (DC 12)\nSTATISTICS\nStr +0; Dex +4; Con +0; Int +2; Wis +1; Cha +2\nSkills Acrobatics +7, Bluff +12, Diplomacy +12, Sense \nMotive +7, Stealth +7\nLanguages  telepathy 60 ft.\nOther Abilities  mindwipe, unliving\nECOLOGY\nEnvironment any (Astral Plane)\nOrganization solitary, pair, or quorum (3–6)",
+    "abilities": [
+      {
+        "name": "Synaptic Pulse (Su)",
+        "text": "As a standard action, a psychemental \ncan emit a mental blast that stuns all creatures within \nrange of its telepathy for 1 round. Other psychementals \nare immune to this effect. Once a creature has been \naffected by synaptic pulse, it’s immune to synaptic \npulse for 24 hours."
+      },
+      {
+        "name": "Mental Static (Su)",
+        "text": "Creatures within 30 feet of a \npsychemental are affected by an impairing mind \nfog. Creatures inside the aura must succeed at a DC \n12 Will save or take a –1 penalty to Will saves and \nIntelligence- and Wisdom-based skill checks."
+      },
+      {
+        "name": "Mindwipe (Su)",
+        "text": "A psychemental that moves through a \ncreature can erase the memories and experiences of \nthat creature. When it does so, the target loses one \nrandomly determined spell, as if the spell had been \ncast, and the psychemental regains 5 Hit Points. A \npsychemental can affect a given creature only once per \nday with this ability."
+      }
+    ],
+    "lore": "Psychementals are born on the Astral Plane from strong, \nconcentrated emotions, especially those experienced by a \nnumber of creatures in close proximity to one another. They \nroam ceaselessly throughout the Astral Plane, drawn to \nemotions and thoughts similar to those which created them, \nand often slip through into the Material Plane in search of \nthese sensations. Panic is only one of the many emotions \nthat can cause psychementals to form, but it’s one of the \nmost common.\nThe formation of psychementals is often mistaken for \nmass delusions or hallucinations, and their activity often \ngoes undetected. A panicking crowd that erupts into violence \nand later can’t recall taking these actions might have been \ninfluenced by psychementals clouding their minds. \nNight hags and other beings who traffic in emotions \ntrap psychementals in magical glass and lead containers, \nthen offer these bottled emotions for sale to clients with \nunusual and supernatural tastes. Purchasing bottled joy, \nrage, or fear is especially appealing to emotivores and other \ncreatures that feed on emotion, so this trade can be quite \nlucrative. Some Eoxian cities host shops catering to this \nmarket, run by night hags with easy access to the Astral \nPlane. Though many purveyors claim their emotions are \n“ethically sourced,” rumors whisper of emotion-farms in \nwhich imprisoned sapient beings are repeatedly exposed \nto extreme situations—typically through virtual reality \nprograms—to produce psychementals for easy harvesting."
+  },
+  {
+    "name": "Cherubic Squire",
+    "family": "Cherubic Squire",
+    "cr": "1",
+    "xp": 400,
+    "type": "Small outsider (angel, extraplanar, good, lawful)",
+    "page": 54,
+    "source": "Drift Crashers: The Perfect Storm",
+    "core": "LG Small outsider (angel, extraplanar, good, lawful)\nInit +4; Senses darkvision 60 ft., low-light vision; \nPerception +5\nDEFENSE HP 20 \nEAC 11; KAC 13 \nFort +5; Ref +3; Will +1; +4 vs. poison\nDefensive Abilities  constructed shell; Immunities \nelectricity, petrification\nOFFENSE\nSpeed 30 ft., fly 20 ft. (Su, average)\nMelee tactical dueling sword +6 (1d6+2 S)\nRanged pulsecaster pistol +9 (1d4+1 E nonlethal)\nSTATISTICS\nStr +1; Dex +4; Con +2; Int +0; Wis +0; Cha +0 \nSkills Athletics +5, Piloting +10, Sense Motive +5\nLanguages  Celestial, Draconic, Infernal; truespeech\nGear pulsecaster pistol with 1 battery (20 charges), tactical \ndueling sword\nECOLOGY \nEnvironment any good-aligned planes (Heaven)\nOrganization solitary, pair, or host (3–4)",
+    "abilities": [
+      {
+        "name": "Constructed Shell (Ex)",
+        "text": "As creatures of planar essence \ninside of a robotic frame, cherubic squires have dual \nnatures. For effects targeting creatures by type, a \ncherubic squire counts as both a construct and as an \noutsider (whichever type allows an ability to affect them \nfor abilities that affect only one type, and whichever is \nworse for abilities that affect both types)."
+      },
+      {
+        "name": "Retractable Weapons (Ex)",
+        "text": "When not in use, each of a \ncherubic squire’s weapons is folded inside the squire’s \nshell and hidden from sight. A creature unaware of \nthe cherubic squire’s hidden weapons must succeed \nat a DC 15 Perception check to notice one. A cherubic \nsquire can deploy any or all of their weapons as a swift \naction or as part of making an attack or full attack. \nThe cherubic squire can’t be disarmed of the weapons. \nAs a swift action, the squire can retract any or all of \ntheir weapons."
+      }
+    ],
+    "lore": "To keep unrestrained technological advances out of evil \nhands, barachius angels ( Starfinder Alien Archive  12) created \nrobotic shells capable of housing angelic petitioners, the \nsouls of good mortal beings that haven’t yet been judged for \ntheir eternal reward, to act as footsoldiers in their ongoing \ncrusade. These seemingly simplistic robots are often mistaken \nfor holy automatons, but are in actuality constructed shells \nto protect and empower the vulnerable, good-aligned \nquintessence—the substance that forms a petitioner’s body \non the Outer Planes—that is installed within. A petitioner’s \nquintessence can be harmed and even destroyed similar to a \nmortal body’s flesh, but a petitioner can never be resurrected \nif it is “killed”; when this happens, the surrounding plane \nabsorbs that essential energy. As such, cherubic squires \nhold their lives very dear and aren’t averse to fleeing in the \nface of superior odds unless spurred into action by more \npowerful celestials. When a cherubic squire is defeated and \nthe angelic spark within dissolves, a useless metal husk is left \nbehind to corrode and disintegrate.\nTo the unknowing, cherubic squires are \nsimple, if beautiful, machines with large \nocular cameras that add to their seeming \ninnocence; in war, this childlike guise quickly becomes a \nterrifying visage as the camera turns an angry red color. \nCherubic squires are usually deployed to the field \nin hosts under the command of other angels or, in \nrare cases, alone or in pairs to facilitate surgical \nstrikes. Whenever barachiuses march to battle, \nthey surround themselves with masses of \nthese creations, using them as part of the \nfront line of their armies against the minions \nof evil—clearing a swath with blade and \nelectricity—or piloting ships and celestial \nchariots across both the field of battle \nand the skies above.",
+    "artwork": "data/starfinder-art/drift-crashers/cherubic-squire-3.webp"
+  },
+  {
+    "name": "Devil, Convergent",
+    "family": "Devil, Convergent",
+    "cr": "3",
+    "xp": 800,
+    "type": "Small outsider (devil, evil, extraplanar, lawful)",
+    "page": 55,
+    "source": "Drift Crashers: The Perfect Storm",
+    "core": "LE Small outsider (devil, evil, extraplanar, lawful)\nInit +2; Senses darkvision 60 ft., see in darkness; \nPerception +8\nDEFENSE HP 32\nEAC 13; KAC 14\nFort +5; Ref +3; Will +7\nImmunities fire, poison; Resistances  acid 5, cold 5\nOFFENSE\nSpeed 20 ft., climb 10 ft., swim 40 ft.\nMelee pincer +8 (1d4+3) \nSpell-Like Abilities  (CL 3rd)\n3/day—instant upgrade  COM\nSTATISTICS\nStr +0; Dex +2; Con +2; Int +4; Wis +0; Cha +1\nSkills Athletics +8, Life Science +13, Mysticism +13 \nLanguages  Barathu, Common, Infernal; telepathy 100 ft.\nOther Abilities  biotech warp\nECOLOGY\nEnvironment any (Hell)\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Biotech Warp (Su)",
+        "text": "When a convergent devil uses their \ninstant upgrade  spell-like ability, they can choose to \ncreate a biotech augmentation instead of a cybernetic \naugmentation, subject to the same restrictions. If they \ndo so, the target must attempt a DC 17 Fortitude save. \nOn a failure, the target is sickened for the duration of \nthe spell."
+      }
+    ],
+    "lore": "Convergent devils, known as porcellanixes, are formed \nfrom the souls of creatures whose desire to evolve into \nsomething unique led them to vile, callous acts. These devils \nfind creatures with similar desires and use magic to install \nbiotech augmentations, with the unspoken catch that their \nmagic will infect the recipient, often sapping them of energy \nwhen used.\nAccording to planar scholars, \nconvergent devils regularly \nform from the souls of \nspecies such as barathus \nand verthani. Once they \nhave proven themselves within Hell, these fiends are \nallowed to travel to the Material Plane to offer empty \npromises of grand evolution to species with a love for \naugmentation. While they once desired to be unique, \nconvergent devils are named for evolving into the same \nform no matter their origin, and appear as 3-foot-wide \ncrabs whose shells fill with buoyant gases to allow them \nto swim faster.\nIn the hierarchy of Hell, more powerful devils call upon \nconvergent devils when their skills as low-ranking specialists \nbecome useful. Many convergent devils are found in the \nswamps of Stygia, where their empty promises are at home \nwith the other exploitative and duplicitous souls that reside \nthere. On the Material Plane, convergent devils work alone, \nfinding a solitary life of exploitation suits them best. They \nreadily take advantage of communities where appearances \nare everything, leveraging these mortals’ desires to break \ntheir wills and, if their craving for evolution is strong \nenough, eventually turn them into convergent devils as well.\nIn some circumstances, porcellanixes progress further \namong their Hellish comrades by taking up professions \nlike those of a mortal, but it’s nigh-unheard of for a \nconvergent devil to attempt to change their own body with \naugmentations or to become a different kind of devil. As far \nas they’re concerned, they are the final stage of evolution, \nand their obligation is to develop their skills and exploit lesser \nlife-forms such as mortals. On the eighth layer of Hell, Caina, \nskilled porcellanix biohackers and vanguards attempt to break \ndown celestial beings like angels into their component parts \nto further understand their planar biology. This allows \nthe forces of Hell to mount offenses against their \nfoes more readily.",
+    "artwork": "data/starfinder-art/drift-crashers/devil-convergent-3.webp"
+  },
+  {
+    "name": "Devil, Erinyes",
+    "family": "Devil, Erinyes",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Medium outsider (devil, evil, extraplanar, lawful)",
+    "page": 56,
+    "source": "Drift Crashers: The Perfect Storm",
+    "core": "LE Medium outsider (devil, evil, extraplanar, lawful)  \nInit +6; Senses darkvision 60 ft.; Perception +16\nDEFENSE HP 125\nEAC 20; KAC 22\nFort +10; Ref +12; Will +7\nDR 5/good or silver; Immunities fire, poison; Resistances  \nacid 10, cold 10; SR 19\nWeaknesses  good 5\nOFFENSE\nSpeed 30 ft., fly 50 ft. (Ex, average)\nMelee unholy flaming sintered longsword  +17 (2d8+12 F & S)\nRanged unholy corona laser rifle  +20 (2d6+8 F; critical burn \n1d6) or\nrope of hair +20 (entangle or grab)\nOffensive Abilities  flames of fury, furious fusillade, \nrope snare\nSpell-Like Abilities (CL 12th) \n1/day—holographic image  (2nd level, DC 15), summon \nallies (1 sigveir 60%), teleport (self plus 5 bulk of \ngear only)\n3/day—dimension door, fear (4th level, DC 17)\nAt will—disguise self\nConstant— true seeing\nSTATISTICS\nStr +4; Dex +6; Con +4; Int +4; Wis +2; Cha +4\nSkills Acrobatics +16, Bluff +16, Diplomacy +16, Intimidate \n+21, Mysticism +16, Sense Motive +16, Stealth +16\nLanguages  Celestial, Common, Draconic, Infernal; telepathy \n100 ft.\nGear infernal flight suit, corona laser rifle with 2 \nhigh-capacity batteries (40 charges each), rope of hair, \nsintered longsword\nECOLOGY\nEnvironment Hell\nOrganization solitary, pair, or trio",
+    "abilities": [
+      {
+        "name": "Flames of Fury (Su)",
+        "text": "Any weapon an erinyes holds gains the \neffect of an unholy weapon fusion; if the weapon doesn’t \nalready inflict fire damage, it also gains the effect of the \nflaming weapon fusion ."
+      },
+      {
+        "name": "Furious Fusillade (Ex)",
+        "text": "If they’re flying, the erinyes can \ntake a full action to hover in place and make one \nranged attack with their laser rifle against every \nenemy in a 60-ft. cone."
+      },
+      {
+        "name": "Rope Snare (Su)",
+        "text": "All erinyes carry ropes woven \nfrom their own hair; the rope can attack \ntargets up to 30 feet away. When the erinyes \nhits with a rope of hair attack, the target \nis entangled (DC 16 Acrobatics to escape) \nas a piece of the rope magically separates \nand wraps around them. Alternatively, if the \nerinyes’ attack exceeded the target’s KAC by \n4 or more, the erinyes can choose to grapple the target \ninstead; if they do, the erinyes can’t attack other creatures \nwith the rope as long as the target is grappled."
+      }
+    ],
+    "lore": "Erinyes are winged devils of vengeance, pursuing and \npunishing their victims. They also serve as warriors in Hell’s \narmies, exacting bloody justice in the service of Dis, their \ninfernal masters, or any mortal bold enough to summon one.\nThe first erinyes, Eiseth, was a fallen angel, and erinyes \nare often mistaken for fallen angels. After Eiseth, however, \nerinyes have arisen in many other ways, such as being \npromoted from lesser devils or shaped from the twisted souls \nof torturers and persecutors.",
+    "artwork": "data/starfinder-art/drift-crashers/devil-erinyes-3.webp"
+  },
+  {
+    "name": "Devil, Lemure",
+    "family": "Devil, Lemure",
+    "cr": "1/2",
+    "xp": 200,
+    "type": "Medium outsider (devil, evil, extraplanar, lawful)",
+    "page": 57,
+    "source": "Drift Crashers: The Perfect Storm",
+    "core": "LE Medium outsider (devil, evil, extraplanar, lawful)  \nInit –1; Senses darkvision 60 ft.; Perception +4\nAura repulsive nature (5 ft., Fortitude DC 9)\nDEFENSE HP 13\nEAC 10; KAC 12\nFort +4; Ref +2; Will +0\nImmunities fire, poison; Resistances  acid 5, cold 5\nWeaknesses  vulnerable to good-aligned or silver weapons\nOFFENSE\nSpeed 25 ft.\nMelee claws +7 (1d6+2 S)\nSTATISTICS\nStr +2; Dex –1; Con +3; Int –2; Wis +0; Cha –2\nSkills Athletics +9, Intimidate +4, Stealth +4\nLanguages  Infernal; telepathy 100 ft.\nECOLOGY\nEnvironment any (Hell)\nOrganization solitary, pair, or swarm (3 or more)",
+    "abilities": [
+      {
+        "name": "Repulsive Nature (Su)",
+        "text": "A creature that begins its turn within \n5 feet of a lemure must succeed at a DC 9 Fortitude save \nor be sickened for 1 round. A creature who succeeds \nat this Fortitude save is unaffected by any lemure’s \nrepulsive nature for 1 day."
+      }
+    ],
+    "lore": "Lemures, the least of all devils, are made from the souls \nof cruel and selfish mortals. Upon death, these individuals \ntravel the River of Souls and—if not devoured by an \nastral leviathan or caught in the net of a night hag for \nresale on the soul market—eventually find themselves \nat Pharasma’s court in the Boneyard. There, the \nwicked actions these individuals performed \nin life earn them eternal damnation, \nand Pharasma condemns them to the \nNine Hells. \nThese pathetic fiends are nearly \nmindless, forming only after the \nsouls of the damned lose \nevery trace of their former \nselves. Because lemures lack \nidentities, their faces change \nand churn through different \nfeatures, often mirroring the appearance \nof the last person they saw—an unnerving sight for \nthose unused to lemure physiology. Their bodies are \nnearly formless, with drooping, misshapen limbs \nand melting heads. They move by oozing across the \nground; at rest, they appear to be little more than \nlumps of shapeless, stinking flesh. \nThough they count among the most loathsome creatures \nin existence, lemures occupy a vital role in Hell’s ecology. \nAfter centuries or torment and corruption, Hell itself twists \nthe souls of the damned into lemures, who begin their \njourneys in the wastelands of Avernus and travel downward \nthrough Hell’s layers until they finally reach the depth that \nsuits their soul’s crimes. Lemures assemble in vast, putrid \nmobs across the Hells, joining together and awaiting the \nday a greater devil finds them and combines the fetid \nmass to create a singular true devil, ready to serve in Hell’s \ndamned legions.\nIn addition, the ubiquity of lemures in Hell makes them \na source of nearly unlimited utility, provided their master \nremembers not to expect too much of them. A wave of \nlemures can probe an enemy’s defenses, overwhelm a foe \nthrough sheer numbers, clear a minefield, or simply perform \nmanual labor without requiring nourishment or rest. They \nmake poor soldiers, but there are simply so many of them \nthat Hell’s overlords and middle managers often keep a \nswarm of lemures at the ready, just in case.",
+    "artwork": "data/starfinder-art/drift-crashers/devil-lemure-3.webp"
+  },
+  {
+    "name": "Devil, Sigveir",
+    "family": "Devil, Sigveir",
+    "cr": "3",
+    "xp": 800,
+    "type": "Medium outsider (devil, evil, extraplanar, lawful)",
+    "page": 58,
+    "source": "Drift Crashers: The Perfect Storm",
+    "core": "LE Medium outsider (devil, evil, extraplanar, lawful)  \nInit +1; Senses blindsense (emotion), darkvision 60 ft.; \nPerception +8\nDEFENSE HP 32\nEAC 13; KAC 14\nFort +2; Ref +4; Will +6\nDefensive Abilities  DR 5/good or silver; Immunities fire, \npoison; Resistances  acid 5, cold 5\nOFFENSE\nSpeed 30 ft.\nMelee trunk +6 (1d4+3 B) or \nbite +6 (1d4 P plus sigveir poison)\nRanged azimuth laser pistol +8 (1d4+3 F; critical burn 1d4)\nSpace 5 ft.; Reach 5 ft. (10 ft. with trunk)\nOffensive Abilities  devour emotions, incite emotions\nSpell-Like Abilities  (CL 3rd)\n1st (3/day)— command (DC 16), detect thoughts  (DC 16), \ndisguise self\n0 (at will)—charming veneer   COM, daze (DC 14), ghost sound \n(DC 15)\nSTATISTICS\nStr +0; Dex +1; Con +1; Int +2; Wis +2; Cha +4\nSkills Bluff +13, Computers +10, Sense Motive +8, Stealth +7\nLanguages  Celestial, Common, Draconic, Infernal, telepathy \n100 ft.\nECOLOGY\nEnvironment any (Hell)\nOrganization solitary, partnership (2–4), or firm (5 or more)",
+    "abilities": [
+      {
+        "name": "Devour Emotions (Su)",
+        "text": "A sigveir can take a standard action \nto extend their trunk toward one creature within 30 \nfeet that’s affected by an enchantment (emotion) effect, \nand then feed on its emotions. The creature’s emotional \neffect ends, but it’s dazed for 1 round, and the sigveir \ngains 2d8 temporary hit points."
+      },
+      {
+        "name": "Incite Emotions (Su)",
+        "text": "A sigveir can take a full action to \nbring the dormant emotions of nearby creatures to \nthe surface, overwhelming their reason. When the \ndevil does this, all non-devils within 30 feet must \nsucceed at a DC 14 Will save or be overcome by intense \nexaggerations of whatever emotions they might \nalready be feeling. The effect lasts for 1 minute or until \nthe sigveir is killed, and affected creatures take a –2 \npenalty to attack rolls, weapon damage rolls, saving \nthrows, skill checks, and ability checks. This is an \nenchantment (emotion) effect."
+      },
+      {
+        "name": "Sigveir Poison",
+        "text": "Type poison (injury); Save Fortitude DC 14\nTrack Wisdom; Frequency 1/round for 6 rounds\nCure 1 save"
+      }
+    ],
+    "lore": "Sigveirs, also known as propaganda devils, are fiends \nwho tempt mortals into signing infernal contracts using \ndisinformation and fearmongering. They slip inside mortal \ncommunities to whisper frightening lies into the ears of the \nmeek, inspiring panic and dread that ultimately drive victims \nto turn against their neighbors. Sigveirs feed on emotions \nand delight in cultivating sparks of hope and joy in their prey \nbefore devouring every strong feeling their target holds, \nleaving mortals despondent and vacant. In the legions of \nHell, sigveirs serve as messengers and heralds, sometimes \nbecoming clerks or aides to mid-ranking devils.",
+    "artwork": "data/starfinder-art/drift-crashers/devil-sigveir-3.webp"
+  },
+  {
+    "name": "Liquescence",
+    "family": "Liquescence",
+    "cr": "2",
+    "xp": 600,
+    "type": "Medium ooze (aquatic, water)",
+    "page": 59,
+    "source": "Drift Crashers: The Perfect Storm",
+    "core": "N Medium ooze (aquatic, water)\nInit +2; Senses blindsight (life) 60 ft., sightless; \nPerception +7\nDEFENSE HP 25\nEAC 13; KAC 15\nFort +6; Ref +2; Will –1\nDefensive Abilities  amorphous; DR 5/piercing or slashing; \nImmunities ooze immunities\nOFFENSE\nSpeed 20 ft., swim 40 ft.\nMelee slam +10 (1d6+3 B; critical deteriorate [DC 11])\nOffensive Abilities  engulf (1d6+3 A, DC 11)\nSTATISTICS\nStr +1; Dex +2; Con +4; Int —; Wis +0; Cha +0\nSkills Athletics +7, Stealth +12 (+16 underwater)\nOther Abilities  mindless\nECOLOGY \nEnvironment any water (Plane of Water)\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Deteriorate (Su)",
+        "text": "When a liquescence deals a critical hit \nwith its slam attack, it pours into every crevice and \njoint possible. The target must succeed at a DC 11 \nReflex saving throw or have 1d4+2 of its hybrid and \ntechnological weapons, armor, and gear (randomly \ndetermined) gain the broken condition for 1d4 rounds. \nItems with the analog property are unaffected."
+      }
+    ],
+    "lore": "Liquescences are living pools of slightly murky water that \ndrift through the seas of the Plane of Water in search of \neasy prey. In their native environment, liquescences are \nnearly impossible to spot. They are faintly translucent and \na slightly different color from surrounding waters, though \nthey are a bit easier to spot after they have fed, with the \ndecomposing remains of their victims slowly digesting \nwithin. On the Material Plane, liquescences commonly \nappear on ocean worlds or planets with substantial amounts \nof water. However, they don’t require an aquatic habitat \nto survive. \nA liquescence is a mindless creature of instinct with \nfew predators on its native plane. Though sightless, it has \nevolved a psychic ability to sense living creatures in its \nvicinity. It predominantly hunts by floating into schools \nof smaller creatures and enveloping prey within its acidic \nbody to slowly digest over time. Prey too large to fully \nengulf is often beaten into submission, with the ooze \nrising up into a vaguely humanoid shape approximately 6 \nfeet in height before pouring itself into its victim to digest \nit from within.\nReproduction is assumed to be through binary fission, \nbut liquescences are rare and difficult enough to find that \nmost scientific study on the matter is inconclusive. To \ndate, liquescences have never bred in captivity, and other \nthan response to stimuli and food, Pact Worlds scientists \nhave difficulty proving liquescences are alive at all. The \nchemical makeup of their biological acids has resulted in \nan active secondary market in infiltration, weapon, and \ncleaning industries.\nSome unscrupulous planar travelers use liquescences as \nliving traps or hazards that require only periodic feeding to \nkeep alive. Many an unwary mercenary has found a small \npool of water or odd dark puddle in a cavern, mine, or \nforgotten space station corridor that rises to attack when \nanyone ventures too close.",
+    "artwork": "data/starfinder-art/drift-crashers/liquescence-3.webp"
+  },
+  {
+    "name": "Planar Scion, Ganzi",
+    "family": "Planar Scion, Ganzi",
+    "cr": "3",
+    "xp": 800,
+    "type": "Medium outsider (native)",
+    "page": 60,
+    "source": "Drift Crashers: The Perfect Storm",
+    "core": "CN Medium outsider (native)\nInit +2; Senses darkvision 60 ft.; Perception +8\nDEFENSE HP 32\nEAC 13; KAC 14\nFort +2; Ref +4; Will +4; +2 vs. polymorph\nResistances  acid 5, electricity 5, sonic 5\nOFFENSE\nSpeed 30 ft.\nMelee tactical dueling sword +5 (1d6+3 S)\nRanged explorer handcoil +7 (1d6+3 E; critical arc 1d6) or \nflash grenade I +7 (explode [DC 14, blinded 1d4 \nrounds])\nWitchwarper Spells Known  (CL 3rd; \nmelee +5)\n1st (3/day)— grease (DC 16), jolting \nsurge 0 (at will)—ghost sound (DC 15), hazard COM (DC 15)\nSTATISTICS\nStr +0; Dex +2; Con +1; Int +0; Wis +1; Cha +4\nSkills Bluff +13, Intimidate +13, Mysticism +13, Profession \n(street artist) +13, Sense Motive +8, Survival +8\nLanguages  Common, Protean\nOther Abilities infinite worlds (3/day, 130 ft., 3 rounds), \nparadigm shifts (overlapping forms), reverse fate 2/day\nGear clearweave I AR, explorer handcoil AR with 2 batteries (20 \ncharges each), tactical dueling sword, flash grenades I (3)\nECOLOGY\nEnvironment any\nOrganization solitary or pair",
+    "abilities": [
+      {
+        "name": "Reverse Fate (Su)",
+        "text": "As a reaction to failing a saving throw, \na ganzi can reroll the save and take the new result. The \nganzi can use this ability once per day, plus a number of \ntimes equal to half their CR or level."
+      }
+    ],
+    "lore": "Ganzis are planar scions touched by chaos. Some have \nancestors who were affected by or dealt with chaotic \noutsiders known as proteans; these ganzi are marked with \nunusual features like serpent tails and feathered hair and \nare known as protean-kin. Others arise from being born in \nplaces where chaotic planar energies seep into the Material \nPlane. The interplanar nature of Drift travel is suspected \nof influencing ganzi births. Like their aasimar and tiefling \ncousins, ganzis tend somewhat toward typical alignments \nfor their ancestry. Ganzis are known for creativity and \nartistry, as well as anti-authoritarian sentiments, and many \nganzis exercise their artistic talents by creating graffiti and \nother unsanctioned street art.",
+    "artwork": "data/starfinder-art/drift-crashers/planar-scion-ganzi-3.webp"
+  },
+  {
+    "name": "Varratana",
+    "family": "Varratana",
+    "cr": "1/2",
+    "xp": 200,
+    "type": "Medium humanoid (varratana)",
+    "page": 61,
+    "source": "Drift Crashers: The Perfect Storm",
+    "core": "CN Medium humanoid (varratana)\nInit +2; Perception +4\nDEFENSE HP 12\nEAC 10; KAC 11\nFort +4; Ref +0; Will +3\nOFFENSE\nSpeed 30 ft.\nMelee standard syringe stick +2 (1d3 P)\nRanged tactical needler pistol +4 (1d4 P, critical injection \nDC +2)\nSTATISTICS\nStr +0; Dex +2; Con +1; Int +1; Wis +3; Cha +0\nSkills Athletics +4, Engineering +9, Medicine +9, \nMysticism +9, Physical Science +4\nFeats Great Fortitude\nLanguages  Varratana\nOther Abilities  biohacks (maximum 3), \ncustom microlab (chemalyzer), fields of \nstudy (immunology)\nGear second skin, standard syringe \nstick COM, tactical needler pistol  COM \nwith 16 darts, chemalyzer  AR\nECOLOGY\nEnvironment Any (Varratien)\nOrganization solitary or crew (3–7)",
+    "abilities": [],
+    "lore": "Varratanas are the primary sapient \ninhabitants of the Vast world of Varratien, \nknown for the winds that sweep from \nits high, rocky bluffs across its wide, \nstormy seas. The winds of Varratien \nare a mystery to off-world scientists, \nas they seem to blow in unpredictable \nways, sometimes shifting from moment \nto moment as if subject to their own \npersonal whims or the vagaries of some unknown \ncontrolling force.\nVarratanas cherish this uniqueness. They \ndon’t track winds by direction, but by the chaotic \nplanar energies that crackle within them. Many \nbelieve the dynamic nature of the winds holds \nthe memories of a goddess they call the Great \nShipwright, who they say visited Varratien long \nbefore the Gap and crafted the finest sails from \nthe world’s essence. Whether this deity is an aspect \nof a known divine power, a unique god, or something else \nentirely is a mystery.\nVarratanas are bipedal humanoids \nwith long legs ending in opposable \ntoes, narrow arms with fins on their \nelbows, short torsos, and pointed \nears. Varratanas’ physical forms \nreflect the energy of their home \nworld’s winds; they’ve named the \naspects of their trimorphism after \nthe three winds of the world. Hardy \nblusterwind varratanas have broader \nshoulders and a triceratops-like crest; \nnimble carrywind varratanas have \nlong, silky feathers growing on \ntheir heads in place of hair; and \nsalient fracturewind varratanas \nhave shorter limbs and flattened \nskulls with ridges like those of a \npachycephalosaur.\nNo matter their birth, varratanas \nlive as loose collectives of workers and \nengineers, having long since automated their \nagriculture so they can better develop their \nattempts at perfecting the chaos sails with \nwhich they outfit their starships. Their family \nunits are on average monogamous, though \nthe jobs of raising and educating the young \nare often shared within a specific community. \nMost learning focuses on technical engineering, \nsuch as maintaining Varratien’s agricultural \nautomation and innovating starship designs. \nHowever, artistic endeavors are highly \nencouraged by educators across the planet.",
+    "artwork": "data/starfinder-art/drift-crashers/varratana-3.webp"
+  },
+  {
+    "name": "Astral Leviathan",
+    "family": "Astral Leviathan",
+    "cr": "—",
+    "xp": null,
+    "type": "Huge starship outsider — Tier 4",
+    "tier": "4",
+    "page": 55,
+    "source": "Drift Crashers: Nightmare Scenario",
+    "core": "N Huge starship outsider\nSpeed 6; Maneuverability  poor (turn 3)\nAC 16; TL 14\nHP 130; DT 5; CT 22\nShields 80 (forward 15, port 25, starboard 25, aft 15)\nAttack (forward)  astral tide (special; 15 hexes)\nAttack (port) tentacle (3d4; 3 hexes)\nAttack (starboard) tentacle (3d4; 3 hexes)\nAttack (turret) tail lash (4d6; 2 hexes)\nOther Abilities astral tide,  improved shields, living starship, \nswallow starship, void adaptation\nCREW ACTIONS\nEngineer (1 action) Engineering +10 (4 ranks)\nGunner (3 actions) gunnery +9 (4th level)\nPilot (1 action) Piloting +9 (4 ranks)\nScience Officer (1 action)  Computers +15 (4 ranks)\nECOLOGY\nEnvironment any (Astral Plane)\nOrganization solitary or pod (2-6)",
+    "abilities": [
+      {
+        "name": "Astral Tide (Ex)",
+        "text": "Once per starship combat, during the \ngunnery phase, an astral leviathan can create a cone of \nroiling astral material in its forward arc, sucking a single \nLarge or smaller starship within 15 hexes into its \nmouth to be swallowed. The pilot of the target \nship must attempt a DC 21 Piloting check; \non a failure, the ship is swallowed. On a \nsuccess, the ship moves 10 hexes closer \nto the astral leviathan instead."
+      },
+      {
+        "name": "Living Starship (Ex)",
+        "text": "An astral leviathan \nis a living creature so immense that it \nfunctions as a starship (and thus engages \nonly in starship combat). It has no crew but can take \nengineer, gunner, pilot, and science officer actions using the \nbonuses, level, and ranks listed above. Modifiers for its size, \nspeed, and maneuverability have already been factored \ninto its statistics. Use the following table to determine the \neffects when an astral leviathan takes critical damage. \nD% System Effect\n1-30 Tentacles Condition applies to tentacle attacks in \na random arc.\n31-60 Tail Condition applies to all pilot actions and \nall gunner actions using the tail lash.\n61-90 Heart Condition applies to all engineer \nactions, except when patching or \nrepairing the heart.\n91-100 Brain During the next round, each of the \nleviathan’s actions has a 25% chance \nof failure."
+      },
+      {
+        "name": "Swallow Starship (Ex)",
+        "text": "A starship sucked in by the astral \nleviathan’s astral tide ability can be swallowed. A astral \nleviathan’s gullet can hold one Large ship, two Medium \nships, four Small ships, or eight Tiny ships. An astral \nleviathan can take an action during the gunnery phase to \ncrush and digest starships inside it, dealing 2d6 damage \n(divide this damage equally across all arcs, starting with \nthe forward arc and proceeding clockwise). A swallowed \nvessel can still attack. The astral leviathan’s interior has \nAC 12, TL 9, and DT 5. However, starship weapons deal \nhalf damage to the firing ship through a combination \nof blowback and the leviathan’s physical reactions. If a \nswallowed starship deals 22 damage to the leviathan’s \ninterior, the ship blows a hole in the creature big enough to \nattempt to fly through. During the helm phase, the pilot of \na swallowed starship can attempt to fly free with a DC 16 \nPiloting check, or DC 21 if the leviathan has no hole in it. \nOn a failure, the starship remains within the leviathan."
+      }
+    ],
+    "lore": "Astral leviathans skim the Astral Plane, feeding on planar \nenergies and currents of invisible astral dust. They attack \nviciously if provoked and hold long grudges.",
+    "artwork": "data/starfinder-art/drift-crashers/astral-leviathan-1.webp"
+  },
+  {
+    "name": "Hellhound",
+    "family": "Hellhound",
+    "cr": "3",
+    "xp": 800,
+    "type": "Medium outsider (devil)",
+    "page": 59,
+    "source": "Drift Crashers: Nightmare Scenario",
+    "core": "LE Medium outsider (devil)\nInit +6; Senses see in darkness; Perception +10\nDEFENSE HP 40 \nEAC 14; KAC 16\nFort +7; Ref +5; Will +2\nImmunities fire, poison; Resistances  acid 5, electricity 5\nWeaknesses  vulnerable to cold\nOFFENSE\nSpeed 40 ft.\nMelee bite +12 (1d6+7 P)\nRanged flamethrower +9 (1d4+3 F; critical burn 1d4 [DC 12])\nOffensive Abilities breath weapon (15-ft. cone, 4d6 F, \nReflex DC 12 half, usable every 1d4 rounds)\nSTATISTICS\nStr +4; Dex +2; Con +2; Int +1; Wis +1; Cha +0\nSkills Athletics +10, Survival +5, Stealth +5\nLanguages  Infernal (cannot speak); telepathy 100 ft.\nECOLOGY\nEnvironment any (Hell)\nOrganization solitary, pair, or pack (3–8)",
+    "abilities": [
+      {
+        "name": "Flamethrower",
+        "text": "A hellhound has a cybernetic flamethrower \ninstalled in its throat. The flamethrower has a range of \n60 feet."
+      }
+    ],
+    "lore": "Favored companions of powerful hellknights and diabolists, \nhellhounds are loyal pack hunters that stalk the infernal plane \nof Hell. Though vaguely canine in appearance, hellhounds \naren’t really dogs or wolves. Often, a mortal or infernal master \naugments a hellhound servant with cybernetic grafts."
+  },
+  {
+    "name": "Hellhound Ravager",
+    "family": "Hellhound Ravager",
+    "cr": "12",
+    "xp": 19200,
+    "type": "Medium outsider (devil)",
+    "page": 59,
+    "source": "Drift Crashers: Nightmare Scenario",
+    "core": "LE Medium outsider (devil)\nInit +4; Senses see in darkness; Perception +10\nDEFENSE HP 200\nEAC 26; KAC 28\nFort +15; Ref +14; Will +11\nImmunities fire, poison; Resistances  acid 15, cold 15, \nelectricity 15\nDefensive Abilities magma shell\nOFFENSE\nSpeed 40 ft.\nMelee bite +25 (6d4+20 P)\nMultiattack 3 bites +19 (3d6+20 P)\nOffensive Abilities breath weapon (30-ft. cone, 13d6 C, E, \nor F, Reflex DC 19 half, usable every 1d4 rounds)\nSTATISTICS\nStr +8; Dex +4; Con +5; Int +3; Wis +1; Cha +0\nSkills Athletics +27, Mysticism +22, Stealth +22, Survival \n+22, Sense Motive +27\nLanguages  Infernal (can’t speak); telepathy 120 ft. \nOther Abilities three heads\nECOLOGY\nEnvironment any (Hell)\nOrganization solitary, pair, or pack (3–8)",
+    "abilities": [
+      {
+        "name": "Magma Shell (Su)",
+        "text": "Molten rock oozes from a hellhound \nravager’s pores, encasing them in a layer of magma. As \na reaction when the hellhound ravager is hit with an \nattack or fails a Reflex save from a damaging effect, the \nhellhound can harden this ooze into a protective shell that \nreflects harm. The hellhound takes half damage from the \ntriggering attack or effect. In addition, creatures within \n10 feet of the hellhound ravager take an equal amount of \ndamage of the same type (Reflex DC 19 half)."
+      },
+      {
+        "name": "Three Heads (Ex)",
+        "text": "Hellhound ravagers have three heads; one \nbreathes cold, one breathes electricity, and one breathes \nfire. The hellhound ravager can use their breath weapon \nonly once every 1d4 rounds, but they can use any of their \nheads to do so, dealing the appropriate damage type."
+      }
+    ],
+    "lore": "Favored companions of powerful hellknights and diabolists, \nhellhounds are loyal pack hunters that stalk the infernal plane \nof Hell. Though vaguely canine in appearance, hellhounds \naren’t really dogs or wolves. Often, a mortal or infernal master \naugments a hellhound servant with cybernetic grafts."
+  }
+]

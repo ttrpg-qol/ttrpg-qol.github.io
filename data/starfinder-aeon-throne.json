@@ -1,0 +1,483 @@
+[
+  {
+    "name": "Carrion Dreg",
+    "family": "Carrion Dreg",
+    "cr": "4",
+    "xp": 1200,
+    "type": "Medium undead",
+    "page": 55,
+    "source": "Against the Aeon Throne: The Reach of Empire",
+    "core": "NE Medium undead\nInit +1; Senses darkvision 60 ft.; Perception +10\nDEFENSE HP 48\nEAC 16; KAC 18\nFort +6; Ref +6; Will +5\nImmunities undead immunities\nWeaknesses  vulnerable to critical hits\nOFFENSE\nSpeed 30 ft.\nMelee bite +12 (1d6+9 P)\nSTATISTICS\nStr +5; Dex +1; Con —; Int —; Wis +3; Cha +0\nSkills Acrobatics +10, Athletics +10, Stealth +15\nOther Abilities  grotesque adaptation, mindless, \nno breath, unliving \nECOLOGY\nEnvironment any\nOrganization solitary or abattoir (2–10)",
+    "abilities": [
+      {
+        "name": "Grotesque Adaptation (Ex)",
+        "text": "A carrion dreg gains \nadditional abilities based on the body parts it \nhas scavenged. Roll 1d6 and consult the table \nbelow to add one of these abilities randomly, or \npick one. \nd6 ABILITY\nD 1. Grasping Arms: The carrion dreg gains a climb speed of 20 feet.\nD 2. Leathery Wings: The carrion dreg gains an extraordinary fly \nspeed of 20 feet with clumsy maneuverability.\nD 3. Rotting Fins: The carrion dreg gains a swim speed of 30 feet.\nD 4. Rough Hide: The carrion dreg gains a +1 bonus to its KAC.\nD 5. Sharp Fangs: The carrion dreg’s bite attack deals an additional \namount of damage equal to half the dreg’s Strength modifier.\nD 6. Solid Thews: The carrion dreg gains 10% additional Hit Points."
+      }
+    ],
+    "lore": "In places suffused with necromantic energy, such as \nthe necrograft facilities of Eox, parts of discarded corpses \nsometimes spontaneously come together to form the undead \ncreatures known as carrion dregs, horrifying amalgamations \nof severed heads, arms, and legs arranged haphazardly \naround central cores of rotting flesh and sinew. \nThese undead creatures are savage predators, \ninstinctually driven to gather more lifeless \nforms to add limbs and heads to their \nown bodies. \nNo two carrion dregs look the same, \nand their attributes vary based on the limbs \nthey have scavenged, making the vicious \ncreatures highly unpredictable and even \nmore dangerous. When hunting, multiple \ncarrion dregs act in concert with one \nanother to kill their prey, but they quickly turn to fight among \nthemselves over the remains."
+  },
+  {
+    "name": "Endiffian",
+    "family": "Endiffian",
+    "cr": "3",
+    "xp": 800,
+    "type": "Medium humanoid (endiffian, shapechanger)",
+    "page": 56,
+    "source": "Against the Aeon Throne: The Reach of Empire",
+    "className": "Operative",
+    "core": "CN Medium humanoid (endiffian, shapechanger)\nInit +5; Perception +14 \nDEFENSE HP 35\nEAC 14; KAC 15\nFort +2; Ref +5; Will +6\nDefensive Abilities  evasion\nOFFENSE\nSpeed 40 ft.\nMelee survival knife +7 (1d4+3 S)\nRanged thunderstrike sonic pistol +9 (1d8+3 So; critical \ndeafen [DC 14]) or\ntactical shirren-eye rifle +9 (1d10+3 P) \nOffensive Abilities  trick attack +1d8\nSTATISTICS\nStr +0; Dex +4; Con +0; Int +2; Wis +1; Cha +1\nSkills Acrobatics +9, Athletics +9 (+11 to climb), \nBluff +14, Culture +9, Diplomacy +9 Disguise +14, \nSense Motive +14\nLanguages  Common, Endiffian\nOther Abilities  enveloping grip, operative \nexploits (field treatment [9 HP]), \nsimulacrum, specialization (spy)\nGear casual stationwear, survival \nknife, tactical shirren-eye \nrifle with 10 sniper rounds, \nthunderstrike sonic pistol \nwith 2 batteries (20 \ncharges each)\nECOLOGY\nEnvironment any\nOrganization solitary or cell \n(2–5)",
+    "abilities": [
+      {
+        "name": "Enveloping Grip (Ex)",
+        "text": "Endiffians gain a \n+2 racial bonus to grapple combat \nmaneuvers and Athletics checks \nto climb, and they gain a +2 \nracial bonus to AC against \ndisarm combat maneuvers."
+      },
+      {
+        "name": "Simulacrum (Ex)",
+        "text": "An endiffian can \nspend 1 minute to physically \nalter her form to look like \nany Medium humanoid \nwith two arms and \ntwo legs, as long as \nshe has seen a similar \ncreature before. She can \nattempt to either mimic \na specific creature she has \nseen or appear as a creature of her own \ndesign of that chosen species. The endiffian gains a +10 \nbonus to Disguise checks to appear as that creature, \nand the DC of this Disguise check is not \nmodified as a result of altering major \nfeatures or being disguised as a \ndifferent race of humanoid. The \nendiffian can remain in her altered \nform indefinitely."
+      }
+    ],
+    "lore": "Endiffians have humanoid skeletons, with two arms \nand two legs, but their flesh is incredibly elastic, allowing \nthem to re-form their appearances at a cellular level. They \ncan even modify the shape of individual cells to absorb \nor reflect visible light, allowing them to reproduce a \nwide variety of colors. This allows endiffians to reshape \nthemselves into simulacra of virtually any humanoid. \nEndiffian hands are also extremely malleable, allowing \nthem to easily mold their grip to suit their purposes, \nwhether scaling a cliff face or maintaining a solid \ngrip on a favorite pistol.\nEndiffians often find employment as agents \nof subterfuge, while also pursuing schemes of \ntheir own. Particularly mischievous endiffians \nespecially enjoy appearing as reptoids, stirring \nanxieties about the mysterious race while \nproviding a distraction from the disguised endiffian’s \nown clandestine plots.\nToward the end of her life, an endiffian’s pliant flesh \nturns pale and brittle, networks of cracks forming in the \nplaces that she reshaped most often. Elders often take \npride in this fine latticework that represents their lifetime \nof change, but the rare aged endiffian with exceptionally \nsmooth skin can easily find work as a trusted advisor \nor diplomat.\nThe average endiffian is 6 feet tall and weighs \n280 pounds."
+  },
+  {
+    "name": "Hobgar",
+    "family": "Hobgar",
+    "cr": "1/3",
+    "xp": 135,
+    "type": "Tiny magical beast",
+    "page": 57,
+    "source": "Against the Aeon Throne: The Reach of Empire",
+    "core": "N Tiny magical beast\nInit +3; Senses darkvision 60 ft., low-light vision; \nPerception +3\nDEFENSE HP  6\nEAC 10; KAC 11\nFort +2; Ref +2; Will +2\nDefensive Abilities evasion; Immunities electricity\nOFFENSE\nSpeed 30 ft., climb 30 ft.\nMelee bite +1 (1d4 P)\nRanged electricity ray +3 (1d3 E)\nSpace 2-1/2 ft.; Reach 0 ft.\nSTATISTICS\nStr +0; Dex +3; Con +0; Int –4; Wis +1; Cha +0\nSkills Acrobatics +7, Athletics +3 (+11 to climb), Sleight of \nHand +7, Stealth +7, Survival +3\nOther Abilities  compression\nECOLOGY\nEnvironment any forests (Nakondis)\nOrganization solitary, pair, or pack (3–20)",
+    "abilities": [
+      {
+        "name": "Electricity Ray (Su)",
+        "text": "A hobgar can discharge a ray of \nelectricity at a single target as a standard action. This \nattack has a maximum range of 20 feet."
+      },
+      {
+        "name": "Evasion (Ex)",
+        "text": "This ability functions as the operative class \nfeature of the same name."
+      }
+    ],
+    "lore": "Hobgars are small, simian pests native to the misty forests \nof the planet Nakondis. The arboreal creatures have large \neyes, flat noses, and wide mouths. Most hobgars are covered \nwith short tufts of blue and brown fur, which is thickest on \nthe head, chest, and upper arms. They have long, dexterous \nfingers and toes, with opposable thumbs on both \nhands and feet. Hobgars are exceptionally skillful \nclimbers, able to fold their bones—including their \nskulls—to fit into narrow spaces. Most hobgars are \n2 feet long and weigh 8 pounds, although rumors of \nsignificantly larger hobgars persist despite a lack of solid \nsubstantiating evidence.\nHobgars are immune to the electrified mist that pervades \nNakondis. Instead, they store ambient electrical charge in \nspecialized skin cells, communicating with each other by \nmodulating this energy to silently wave their fur. Hobgars \ncan also release bits of their stored energy in short-range \njolts, but a hobgar removed from Nakondis loses the ability to \ndischarge its electricity ray after 24 hours.\nHobgars have no need to drink, as their wide, soft noses \ndraw all the moisture they need from the misty air. They are \nomnivorous and can consume a startling variety of objects \nfor nourishment. While hobgars generally subsist on insects \nand fruit, the creatures particularly relish the taste of \nconductive metals, which they gnaw with sawlike motions \nof their two rows of teeth.\nSocial by nature, hobgars congregate in small packs that \ninteract frequently. Packs coexisting in an area freely share \ninformation about food sources and potential dangers, and an \nadult hobgar will choose its mate from a neighboring pack, \nnever from its own. Hobgar females bear live young, but \ninfants are too frail to survive in the outside world for the \nfirst several hours after birth. To shelter her young, a hobgar \nin labor finds a source of protected warmth, such as a stout \nlog or the corpse of a larger creature, and births her litter into \nthe object. She then waits as the infants consume the object \nfrom within, quickly gaining size and strength until they burst \nout in an explosion of electrical energy.\nHobgars are fearless and curious, so they are a persistent \nnuisance to explorers on Nakondis. They sneak into camps \nto take apart equipment, gnaw on cables and batteries, \nand steal small objects, and their social nature means one \nincursion will inevitably draw other hobgars to join the fun. \nHobgars aren’t normally aggressive, preferring to flee from \ndanger, but they attack if mistreated or encountered while \ntending to their young. A few of the colonists on Nakondis \nhave attempted to domesticate hobgars, but the simians are \nvery headstrong and reluctant to take to the training."
+  },
+  {
+    "name": "Mucilaginous Cloud",
+    "family": "Mucilaginous Cloud",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Huge ooze",
+    "page": 58,
+    "source": "Against the Aeon Throne: The Reach of Empire",
+    "core": "N Huge ooze\nInit +3; Senses blindsight (vibration) 90 ft., \nsightless;  Perception +11\nDEFENSE HP  65\nEAC 19; KAC 15\nFort +6; Ref +2; Will +6\nImmunities acid, ooze immunities; Resistances  cold 5\nOFFENSE\nSpeed fly 30 ft. (Ex, perfect)\nMelee tendril +12 (1d4+10 A & B plus swallow whole)\nSpace 15 ft.; Reach 15 ft.\nOffensive Abilities  distraction (DC 15), swallow whole \n(1d4+10 A, EAC 19, KAC 11, 16 HP)\nSTATISTICS\nStr +5; Dex +3; Con +2; Int —; Wis +0; Cha –2\nSkills Acrobatics +3 (+11 to fly), Stealth +3 (+13 in fog, \nsmoke, or clouds)\nOther Abilities  buoyant, camouflaging haze, compression, \nmindless\nECOLOGY\nEnvironment any sky\nOrganization solitary, pair, or pack (3–5)",
+    "abilities": [
+      {
+        "name": "Buoyant (Ex)",
+        "text": "A mucilaginous cloud is naturally buoyant. It \ncan hover as part of any action it takes without needing \nto roll a check. If unable to take actions, it naturally \nfloats in the air, moving with air currents."
+      },
+      {
+        "name": "Camouflaging Haze (Ex)",
+        "text": "Mucilaginous clouds are \ntranslucent, but their skin interacts with the \nenvironment to produce a camouflaging haze that \nmatches the color of the surrounding atmosphere. \nWhile camouflaged, a mucilaginous cloud appears to \nbe merely a patch of fog or a cloud. This camouflage \nprovides a +10 bonus to Stealth checks while in fog, \nsmoke, or clouds, and it allows a mucilaginous cloud \nto attempt a Stealth check even when lacking cover or \nconcealment. Once a creature succeeds at a Perception \ncheck to realize a mucilaginous cloud is more than it \nappears, the ooze loses the benefit of this camouflage \nagainst that creature until the creature can no longer \nsee the ooze. Once a mucilaginous cloud has swallowed \na victim whole, that ooze can’t use its camouflaging haze \nuntil the victim is digested (in 2 to 6 hours) or escapes."
+      }
+    ],
+    "lore": "Most explorers refer to the predatory flying oozes found on \na wide array of planets as mucilaginous clouds, although \nthose oozes are not identical. Scholars theorize they have a \ncommon ancestor: an airborne creature that evolved billions \nof years ago and, as part of its life cycle, sprayed spores from \nthe upper atmosphere of its world into space.\nCamouflaging vapor normally hides a mucilaginous cloud’s \ntrue form; unconcealed, they are membranes of churning \nprotoplasm, sometimes still visibly containing a victim’s \nundigested remains. The digestive chemicals secreted by a \nmucilaginous cloud’s outer layer nauseate victims on contact, \nleaving them vulnerable to being sucked in and slowly \nconsumed. A mucilaginous cloud is nearly 15 feet wide and 15 \nfeet long, but as its body is mostly full of pockets of acidic gas, \nit weighs only 100 pounds. Furthermore, a mucilaginous cloud \ncan compress itself to greater density or expand itself so as to \nfloat even when unconscious. Its amorphous form also allows \nit to extend long tendrils, which it can use to attack."
+  },
+  {
+    "name": "Robot, Azlanti Adjutant",
+    "family": "Robot, Azlanti Adjutant",
+    "cr": "3",
+    "xp": 800,
+    "type": "Medium construct (magical)",
+    "page": 59,
+    "source": "Against the Aeon Throne: The Reach of Empire",
+    "core": "N Medium construct (magical)\nInit +4; Senses darkvision 60 ft., low-light vision; \nPerception +8\nDEFENSE HP 42\nEAC 14; KAC 16\nFort +3; Ref +3; Will +0\nDefensive Abilities aeon slot (+1, 10 HP), integrated weapons\nImmunities construct immunities\nOFFENSE\nSpeed 30 ft.\nMelee slam +9 (1d6+5 B)\nRanged integrated azimuth laser rifle +12 (1d8+3 F)\nSTATISTICS\nStr +2; Dex +4; Con —; Int +1; Wis +0; Cha +0\nSkills Athletics +8, Culture +8, Sense Motive +13\nLanguages  Azlanti\nOther Abilities  unliving\nGear azimuth laser rifle with 2 batteries (20 charges each), \nslotted iridescent spindle aeon stone\nECOLOGY\nEnvironment any (Azlanti Star Empire)\nOrganization solitary or complement (2–6)",
+    "abilities": [
+      {
+        "name": "Aeon Slot (Su)",
+        "text": "The body of every \nAzlanti adjutant robot contains \na slot to house a single aeon \nstone, usually in the center of its \nfaceplate. A slotted aeon stone doesn’t \nprovide its usual bonus, but instead \ngives the robot a bonus equal to half the \naeon stone’s level (minimum +1) to saving \nthrows against effects that deal energy damage \nand effects that specifically target constructs or \nelectronic systems. As a standard action, the robot \ncan burn out the slotted aeon stone to recover a \nnumber of Hit Points equal to 5 times the aeon stone’s \nlevel. An aeon stone burned out in this way is forever \nnonmagical and does not provide this or any other robot \nwith any bonus to saving throws. Removing or slotting an \naeon stone into an Azlanti adjutant robot is a full action."
+      },
+      {
+        "name": "Integrated Weapons (Ex)",
+        "text": "An Azlanti adjutant robot’s rifle \nis integrated into its frame and can’t be disarmed."
+      }
+    ],
+    "lore": "Designed and manufactured long ago by a technomagical \nrobotics firm loyal to the Aeon Throne, adjutant robots are ideal \nassistants for busy officers: in addition to serving as scribes, \nvalets, and social secretaries, the robots make rapid strategic \ncalculations to aid real-time combat decisions. Centuries ago, \nwhen the Aeon Throne mandated the presence of an adjutant \nrobot on all large starships and in every military engagement, \nmost officers were pleased with the aid.\nShortly afterward, rumors began to circulate that the \nimperially mandated robots were not mere helpers, but spies \nfor the Aeon Throne, recording and transmitting information \nabout their assigned officers to loyalty evaluators. Growing \nsuspicious, many officers began circumventing their adjutant \nrobots when possible. More canny officers reprogrammed \ntheir robots to submit only reports favorable to themselves—\nand unfavorable to their rivals. Why the Aeon Throne ceased \nassigning these robots is information lost in the Gap, but the \nStar Empire hasn’t manufactured a new one in centuries. \nSome adjutant robots still operate at the fringes of the Azlanti \nStar Empire, either maintaining their old vigils or assisting—\nand still transmitting information on—descendants of remote \nplanetary governors. \nAlthough housing designs of adjutant robots differ, most \nare humanoid, with four arms able to handle multiple physical \ntasks simultaneously. Designed to be useful on the battlefield, \nadjutant robots carry an integrated weapon, have an aeon slot \nfor magical protection, and have tracked wheels instead of \nfeet to handle rugged terrain."
+  },
+  {
+    "name": "Synapse Worm",
+    "family": "Synapse Worm",
+    "cr": "2",
+    "xp": 600,
+    "type": "Small vermin",
+    "page": 60,
+    "source": "Against the Aeon Throne: The Reach of Empire",
+    "core": "N Small vermin\nInit +0; Senses darkvision 60 ft.; Perception +7\nDEFENSE HP 25\nEAC 13; KAC 15\nFort +6; Ref +4; Will +1\nOFFENSE\nSpeed 20 ft., burrow 10 ft.\nMelee bite +10 (1d6+6 P plus grab)\nOffensive Abilities  synaptic shock web\nSTATISTICS\nStr +4; Dex +0; Con +1; Int —; Wis +2; Cha +0\nSkills Athletics +7, Stealth +12, Survival +7\nFeats Improved Combat Maneuver (grapple)\nOther Abilities  mindless\nECOLOGY\nEnvironment any warm or temperate\nOrganization solitary, pair, or clew (3–6)",
+    "abilities": [
+      {
+        "name": "Synaptic Shock Web (Su)",
+        "text": "Once every 1d4 rounds as a \nstandard action, a synapse worm can regurgitate a \nviscous fluid in a 15-foot cone that expands on contact \ninto sticky webbing along the ground and nearby walls. A \ncreature that touches the webbing takes 2d6 acid damage \nand is dazed for 1 round. A successful DC 11 Reflex saving \nthrow halves this damage and \nnegates the dazed condition."
+      }
+    ],
+    "lore": "In many ways, a synapse worm is similar to other large \ninvertebrates: it is a mindless omnivore that sees the \nworld around it in terms of food to consume and landscape \nto traverse. Where the synapse worm stands out is in its \nunique feeding technique. The worm’s cranial cavity is lined \nwith a membrane coated in an acidic and paralytic enzyme, \nwhich it can evert through its mouth in a thick effluvium \nthat coats nearby surfaces with a branching, viscous web. \nThis webbing can cause prey to enter a form of synaptic \nshock, thus giving the creature its name. The worm can then \ntake nibbles of its prey without resistance—or in the case of \nsmaller victims, such as spiders and insects, simply swallow \nthem alive. \nSynapse worms are opportunistic ambush predators with \nsharp-toothed maws and gullets strong enough to digest \nalmost any organic substance. When hunting, a synapse \nworm burrows into the soil to wait for unsuspecting victims \nand then unleashes its paralytic webbing. If it wounds \nits prey enough to prevent the creature’s escape and the \ncreature is too large to swallow whole, the worm then buries \nthe victim alive to feast on later. Those unlucky enough to \nfind a synapse worm’s hunting grounds regularly stumble \nacross the rotting remains of those who previously fell to \nthe vermin.\nA synapse worm typically grows to about 3 to 4 feet long, \nand can raise itself up on its back half to stand a \nlittle over 2 feet tall. Its nearly nonexistent \nappendages are useless \nin combat, but they \ndo allow it to move \nthrough soil. Synapse \nworms’ permeable skin \nnaturally absorbs pigments \nfrom their surroundings, \nallowing a worm to \nblend quite well into \nits normal habitat. In \na sterile environment, a \nsynapse worm is a bright-\nblue color, with a cyan belly \nand webbing material that is white or, \nmore rarely, reddish orange. \nWhile no one is certain where \nsynapse worms originated, \nthese creatures can be found \non a wide range of worlds \nthroughout Near Space and the \nVast. Luckily, no synapse worms have ever been \nseen in the wilds of the Pact Worlds, but a couple of \neccentric collectors keep one or two of these vermin in \ntheir menageries."
+  },
+  {
+    "name": "Thermatrod",
+    "family": "Thermatrod",
+    "cr": "3",
+    "xp": 800,
+    "type": "Large magical beast (fire)",
+    "page": 61,
+    "source": "Against the Aeon Throne: The Reach of Empire",
+    "core": "CN Large magical beast (fire)\nInit +1; Senses blindsight (vibration) 60 ft., darkvision \n60 ft., low-light vision, sightless; Perception +8\nAura melting aura (5 feet)\nDEFENSE HP 39\nEAC 14; KAC 16\nFort +7; Ref +5; Will +2\nImmunities fire\nWeaknesses  vulnerable to cold\nOFFENSE\nSpeed 30 ft., burrow 30 ft.\nMelee slam +10 (1d6+7 F)\nSpace 10 ft.; Reach 10 ft.\nOffensive Abilities slag barrage\nSTATISTICS\nStr +4; Dex +1; Con +2; Int +0; Wis +0; Cha +0\nSkills Acrobatics +7, Athletics +12, Intimidate +7\nOther Abilities  earth glide\nECOLOGY\nEnvironment any warm mountains\nOrganization solitary or pair",
+    "abilities": [
+      {
+        "name": "Melting Aura (Ex)",
+        "text": "A creature that begins its turn \nwithin 5 feet of a thermatrod takes 1d4 fire \ndamage from the creature’s intense \ninternal temperature."
+      },
+      {
+        "name": "Slag Barrage (Ex)",
+        "text": "As a full action, \na thermatrod can spray a \nportion of its core at a grid \nintersection within 60 feet. \nAll creatures within 10 feet \nof this intersection take 2d6 \nfire damage and gain the \nstaggered condition as the \nspray of molten stone and \nmetal hardens. A target can \nattempt a DC 14 Reflex save to \nhalve the damage and negate \nthe staggered condition. \nOtherwise, the staggered \ncondition lasts for 1 minute \nunless the target or an adjacent \ncreature uses a full action to peel \noff enough rock and stone for the \ntarget to be able to move."
+      }
+    ],
+    "lore": "Mystics believe that the planets on which \nthermatrods are found have connections to the \nElemental Planes of Earth and Fire. \nBut however much the creatures may \nresemble elemental inhabitants of those \nplanes, they are simply silicon-based beasts that thrive in \nextreme heat. \nA thermatrod uses a knuckle-walking quadrupedal gait \nresembling that of a gorilla, but it can also stand on its back \nlegs or use its arms to climb. Its torso is a mix of several \ntypes of molten stone and metal, allowing the thermatrod to \ndigest heavy minerals inedible to most living creatures; Pact \nWorlds scientists don’t fully understand how the thermatrod’s \nsilicon core maintains this intense heat. A thermatrod’s cooler \nbackside is made of several interlocking raised hexagonal \nplates, which resemble basalt columns. Due to this makeup, \nthermatrods can weigh over a dozen tons.\nLike that of most silicon-based life, the thermatrod’s \nchemical makeup didn’t allow it to evolve sensory organs, \nmeaning it is both blind and deaf. However, the fine crystalline \nmatrices in the creature’s head allow it to sense both heat and \ntremors. While its head is absent eyes and a nose, it does have \na dripping maw, which the beast uses to eat loose stones it \nfinds on the ground.\nA typical thermatrod is 10 feet tall and weighs over 1 ton."
+  },
+  {
+    "name": "Aeon Stone Network",
+    "family": "Aeon Stone Network",
+    "cr": "7",
+    "xp": 3200,
+    "type": "Fine construct (magical, swarm, technological)",
+    "page": 55,
+    "source": "Against the Aeon Throne: Escape from the Prison Moon",
+    "core": "N Fine construct (magical, swarm, technological)\nInit +5; Senses darkvision 60 ft., low-light vision;  \nPerception +14\nDEFENSE HP  91\nEAC 19; KAC 20\nFort +6; Ref +10; Will +6\nDefensive Abilities  swarm defenses; Immunities construct \nimmunities, swarm immunities; SR 18\nWeaknesses  vulnerable to electricity\nOFFENSE\nSpeed fly 40 ft. (Su, perfect)\nMelee swarm attack (1d6+9 B plus distraction [DC 17])\nSpace 10 ft.; Reach 0 ft.\nOffensive Abilities  telekinetic whirlwind\nSpell-Like Abilities  (CL 7th)\nAt will—magic missile\nSTATISTICS\nStr +0; Dex +5; Con —; Int +1; Wis +3; Cha +1\nSkills Computers +14, Engineering +14, Life Science +19, \nMysticism +19, Physical Science +19\nLanguages  Azlanti (can’t speak); telepathy 100 ft.\nOther Abilities  aeon upgrade ( purple sphere \naeon stoneAA), remote hack, unliving\nECOLOGY\nEnvironment any\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Aeon Upgrade (Su)",
+        "text": "An aeon stone \nnetwork benefits from one \naeon stone with an item level \nof its CR or lower."
+      },
+      {
+        "name": "Remote Hack (Ex)",
+        "text": "An aeon \nstone network has the remote \nhack feature as if it were a \nmechanic of a level equal \nto its CR."
+      },
+      {
+        "name": "Telekinetic Whirlwind (Su)",
+        "text": "Once per day as a \nstandard action, an \naeon stone network can \nspiral around a Large \nor smaller creature or \nobject that is completely \nin its space, negating \ngravity for that target \nwhile it’s inside the vortex. The \nnetwork can remain in this form \nfor 4 rounds, but it can return \nto its normal form as a move \naction at any time. The target creature or \nobject moves with the aeon stone network. A creature \ncaught in the telekinetic whirlwind is off-target and \nmust attempt a DC 17 Reflex saving throw at the end of \neach of its turns. On a failed save, the creature becomes \noff-kilter until the end of its next turn or until it leaves \nthe aeon stone network’s space, whichever comes first. \nA creature can leave the aeon stone network’s space if \nit has some way to move itself in zero gravity or if, as a \nstandard action, it succeeds at an Acrobatics skill check \n(DC = 10 + the network’s KAC). On a success, the target \nmoves to a square adjacent to the aeon stone network."
+      }
+    ],
+    "lore": "Aeon stone networks are created from specially enhanced \naeon stones that orbit one another to form a wireless digital \nnetwork. These swarms are employed as loyal and tireless \nsystem administrators for large corporations in the Azlanti \nStar Empire, and their creation is strictly regulated.",
+    "artwork": "data/starfinder-art/escape-from-the-prison-moon/aeon-stone-network.webp"
+  },
+  {
+    "name": "Drake, Radiation",
+    "family": "Drake, Radiation",
+    "cr": "9",
+    "xp": 6400,
+    "type": "Large dragon",
+    "page": 56,
+    "source": "Against the Aeon Throne: Escape from the Prison Moon",
+    "core": "CE Large dragon\nInit +4 Senses darkvision 60 ft., low-light vision; \nPerception +17\nDEFENSE HP 145\nEAC 22; KAC 24\nFort +13; Ref +13; Will +10\nDR 5/magic;  Immunities paralysis, radiation, sleep\nOFFENSE\nSpeed 30 ft., fly 60 ft. (Ex, average)\nMelee bite +22 (2d10+15 P plus radiation exposure)\nMultiattack  bite +16 (2d10+15 P plus radiation exposure), \n2 talons +16 (2d4+15 S)\nRanged atomic bolt +19 (3d10+3 F plus \nradiation exposure; critical burn 2d6)\nSpace 10 ft.; Reach 10 ft.\nOffensive Abilities breath weapon (30-ft. cone, 6d10 F \nplus radiation exposure, Reflex DC 16 half, usable every \n1d6 rounds)\nSTATISTICS\nStr +6; Dex +4; Con +3; Int –2; Wis +2; Cha +0\nSkills Acrobatics +17, Intimidate +22, Survival +17\nLanguages  Draconic\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or rad (3–9)",
+    "abilities": [
+      {
+        "name": "Atomic Bolt (Ex)",
+        "text": "A radiation drake’s atomic bolt has a range \nincrement of 60 feet."
+      },
+      {
+        "name": "Radiation Exposure (Ex)",
+        "text": "A creature that takes Hit Point \ndamage from the radiation drake’s attacks is exposed \nto medium radiation. This radiation bypasses armor \nenvironmental protections."
+      }
+    ],
+    "lore": "Radiation drakes are mighty and dangerous predators \nfound on worlds with extensive radioactivity, such \nas natural deposits of radioactive ores or irradiated \nwastelands left by atomic warfare. These drakes \nare also common on worlds with kaiju—enormous \ncreatures that exist outside the world’s ecosystem. It’s \na mystery whether a link between radiation drakes and kaiju \nexists that leads to their overlapping presence on some planets, \nbut it’s worth noting that when kaiju and radiation drakes meet, \nthey are likely to ignore each other. However, some radiation \ndrakes live in symbiotic relationships with specific kaiju, \nfeeding on parasites that infest the massive monsters, cleaning \nup after their kills, and sometimes dwelling among young kaiju \nand protecting them from predators. It has been suggested that \nradiation drakes are the offspring of some dragon kaiju, though \nthere is little evidence to support this. Radiation drakes \nare capable of speech and advanced planning,  \nbut primarily act out of instinct.\nA radiation drake is dark in coloration, \nmost often black or dull green, but it has \nbright crystalline teeth and spikes running \nalong its spine. The drake has a draconic \nappearance, long neck and tail, wings, \nand powerful hind legs, but no front legs. In \naddition to its bite, a radiation drake is able to \nunleash radioactive fire breath in either single-\ntarget bolts or a wide cone of irradiated flames. \nA split second before unleashing this breath \nweapon, the crystal spikes along a radiation drake’s \nspines glow with the white-hot light of a nuclear fire.\nA typical radiation drake is 15 feet long from nose \nto tail tip and weighs 1,000 pounds.",
+    "artwork": "data/starfinder-art/escape-from-the-prison-moon/radiation-drake.webp"
+  },
+  {
+    "name": "Iztheptar",
+    "family": "Iztheptar",
+    "cr": "6",
+    "xp": 2400,
+    "type": "Small humanoid",
+    "page": 57,
+    "source": "Against the Aeon Throne: Escape from the Prison Moon",
+    "core": "N Small humanoid \nInit +3; Senses darkvision 60 ft., low-light vision; \nPerception +13 (+15 with vision)\nDEFENSE  HP 90 RP 4\nEAC 18; KAC 20\nFort +9; Ref +7; Will +5\nDefensive Abilities  adaptive fortitude, adaptive healing\nOFFENSE\nSpeed 30 ft., climb 30 ft.\nMelee venom spur +16 (1d6+10 P plus poison)\nSTATISTICS\nStr +2; Dex +3; Con +5; Int +0; Wis –1; Cha –2\nSkills Athletics +18, Life Science +13, Medicine +13\nLanguages  Azlanti\nOther Abilities  biotech adaptive, natural bioengineer\nAugmentations  adaptive biochains (darkvision capacitors, \nwide-spectrum ocular implant), dragon gland (15-ft. cone, \n3d6 A; Reflex DC 14 half), gill sheath, venom spur (DC 14)\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or cluster (3–8)",
+    "abilities": [
+      {
+        "name": "Adaptive Fortitude (Ex)",
+        "text": "Whenever an iztheptar succeeds \nat a Fortitude saving throw against a disease, an \nenvironmental hazard, or a poison, it receives a +2 insight \nbonus to Fortitude saving throws against the same \ndisease, environmental hazard, or poison for the next \n24 hours. This bonus also applies to Constitution checks \nfor long-term stability and can stack up to +10. If an \niztheptar survives exposure to a disease, environmental \nhazard, or poison for 3 days, it adapts and no longer needs \nto attempt saving throws against that specific affliction or \nhazard. If an iztheptar adapts to an affliction that \ncan be cured without magic, the affliction is \ncured. An iztheptar loses this benefit if \nit spends more than 30 days without \nexposure to the affliction or hazard."
+      },
+      {
+        "name": "Adaptive Healing (Ex)",
+        "text": "An iztheptar \nrecovers quickly. The DC of \nMedicine checks to treat an iztheptar \nis 5 lower than normal. An iztheptar recovers Hit Points \nand ability damage at twice the normal rate and recovers \nfrom poison and disease in half the normal time. When an \niztheptar regains all its Hit Points, it also regrows any lost \nlimbs or organs associated with that Hit Point loss."
+      },
+      {
+        "name": "Biotech Adaptive (Ex)",
+        "text": "An iztheptar can install one additional \nbiotech augmentation into one system that already has a \nbiotech augmentation."
+      },
+      {
+        "name": "Natural Bioengineer (Ex)",
+        "text": "An iztheptar is intuitively adept at \nLife Science and Medicine. It can use Life Science to craft, \nidentify, and repair biotech."
+      }
+    ],
+    "lore": "When they were free, iztheptars lived in hives unified by \ntelepathy. The Azlanti used various techniques combined with \niztheptar adaptability to strengthen loyalty, further lower \nindividuality, and diminish potentially subversive telepathy. \nNow, iztheptars contentedly serve their enslavers in roles \nvarying from high-risk explorers to exotic pets.\nThese creatures have unique reproduction. If an iztheptar \nperishes, part of the dead creature grows into an infant with \ngenetic material altered based on the local environment, \ninfluencing traits and personality. An infant iztheptar imprints \non the first beings that care for it, a trait useful for the \ncommunal creatures that was easily exploited by the Azlanti.\nIztheptars are natural survivors adept at biotech. They \nuse both capabilities to endure extreme environments and \nalter local flora and fauna to suit their needs. Azlanti send \niztheptars ahead of colonists to test environments and push \necosystems in favorable directions, with little concern for the \niztheptars’ survival. The statistics here detail just such a tough \niztheptar terraformer.\nAn iztheptar matures at 7 years and can live for centuries. \nAn adult iztheptar is 3 feet tall and weighs 55 pounds.",
+    "artwork": "data/starfinder-art/escape-from-the-prison-moon/iztheptar.webp"
+  },
+  {
+    "name": "Odheo",
+    "family": "Odheo",
+    "cr": "1",
+    "xp": 400,
+    "type": "Tiny vermin",
+    "page": 58,
+    "source": "Against the Aeon Throne: Escape from the Prison Moon",
+    "core": "N Tiny vermin\nInit +4; Senses blindsense (scent) 60 ft., darkvision 60 ft.; \nPerception +5\nDEFENSE HP 17\nEAC 11; KAC 13 \nFort +5; Ref +3; Will +1\nDefensive Abilities  evasive\nOFFENSE\nSpeed 30 ft., climb 30 ft.\nMelee bite +8 (1d3+3 S) or\nharpoon tongue +8 (1d6+1 P) \nSpace 2-1/2 ft.; Reach 0 ft. (15 ft. with harpoon tongue)\nSTATISTICS\nStr +2; Dex +4; Con +1; Int —; Wis +0; Cha –2 \nSkills Acrobatics +5, Athletics +5 (+13 to climb), Stealth +10\nOther Abilities  blood explosion, mindless\nECOLOGY \nEnvironment any underground or urban\nOrganization solitary or infestation (4–20)",
+    "abilities": [
+      {
+        "name": "Blood Explosion (Ex)",
+        "text": "When an odheo dies, it pops in a \nmess of ingested blood and viscous slime. A creature \nadjacent to the odheo must succeed at a DC 10 Fortitude \nsaving throw or become sickened for 1d4 rounds, after \nwhich that creature takes a –2 penalty to saving throws \nagainst disease for the next 24 hours. A creature that is \nalready sickened when it fails this saving throw becomes \nnauseated for 1d4 rounds instead. Odheos are immune to \nthe effects of this ability."
+      },
+      {
+        "name": "Evasive (Ex)",
+        "text": "When a creature attempts a melee or ranged \nattack against an odheo and misses, the odheo can take \na guarded step as a reaction."
+      }
+    ],
+    "lore": "Odheos are one of the galaxy’s strongest cases for following \nproper biocontainment procedures. Originally from Gjor  III, \nthese slimy vermin have spread to thousands of space \nstations, having been unwittingly carried across the \ngalaxy by careless couriers or merchants. Odheos \nprefer to live in artificial environments, \nlimiting their destruction of natural \necosystems, but this preference \nis cold comfort to those urban and \nstation residents they torment.\n An odheo is a bold pest, openly jabbing creatures \nwith its long tongue and then escaping back into \nhiding before victims can retaliate. They live in vents \nor engineering tunnels and breed rapidly, making \nthem difficult to remove once they have infested an \narea. They are also impossible to eat, exploding \ninto a rancid mix of gore and slime when \nkilled, rendering them useless for anything \nother than aggravation.\nOdheos evolved from an arboreal ancestor that \nused its long tongue to attach to creatures that passed by. \nThe odheo’s ten chitinous legs and gripping feet still make it \nextremely adept at climbing almost any surface. Unlike its \nancestors, though, an odheo uses its harpoon tongue as its \nmain method of feeding, only moving in to bite creatures that \nare helpless or dead. \nOdheos lair in cramped spaces, but only a few remain in \ntheir filth-covered nest at any one time, while the others \nhunt. When an odheo nest is discovered and destroyed, \nany survivors—including those not present for the nest’s \nannihilation—instinctively hide and hibernate in nooks and \ncrannies. Hibernating odheos can live for up to 3 months \nwithout food or liquids, making an odheo infestation \nextremely hard to eradicate.",
+    "artwork": "data/starfinder-art/escape-from-the-prison-moon/odheo.webp"
+  },
+  {
+    "name": "Paralith",
+    "family": "Paralith",
+    "cr": "4",
+    "xp": 1200,
+    "type": "Medium aberration",
+    "page": 59,
+    "source": "Against the Aeon Throne: Escape from the Prison Moon",
+    "core": "N Medium aberration \nInit +1; Senses blindsight (electromagnetic broadcast) 60 ft., \nsightless; Perception +15\nDEFENSE HP  52\nEAC 16; KAC 18 \nFort +6; Ref +6; Will +5 \nDefensive Abilities fast healing 5 (becomes regeneration 5 \nin irradiated areas); Immunities mind-affecting effects, \nradiation, vacuum; Resistances cold 5, fire 5\nWeaknesses force field blindness\nOFFENSE\nSpeed 35 ft.\nMelee claw +12 (1d6+9 S plus ultraviolet infection) \nRanged cylindrical lens pistol +9 (1d8+4 F; critical burn 1d4)\nSTATISTICS\nStr +5; Dex +1; Con +3; Int +0; Wis +1; Cha +0\nSkills Athletics +10 (+14 to jump), Intimidate +10\nFeats Cleave\nLanguages Paralithi\nGear cylindrical lens pistolAR with 1 battery (20 charges)\nECOLOGY \nEnvironment any forests or jungles \nOrganization solitary, pair, or pack (3–15)",
+    "abilities": [
+      {
+        "name": "Force Field Blindness (Ex)",
+        "text": "Force fields interfere with a \nparalith’s perception. A paralith takes a –4 penalty to \nattack rolls and Perception checks against a creature \nthat has an active force field armor upgrade or \nenergy shield gained from the mechanic trick of \nthe same name."
+      },
+      {
+        "name": "Ultraviolet Infection (Su)",
+        "text": "A creature struck \nby a paralith’s melee attack must attempt a \nDC 13 Fortitude save. Failure means the wound \nbecomes infected by ultraviolet light for 24 hours. \nAn infected wound glows, dealing a –4 penalty \n(that doesn’t stack) to the victim’s Stealth checks. \nIf another creature restores Hit Points to the \ninfected victim using the Medicine skill, the creature \nadministering the healing takes an amount of untyped \ndamage equal to the number of Hit Points restored."
+      }
+    ],
+    "lore": "A paralith is a hulking humanoid-shaped creature with broad \nclaws and a thick blue hide. Its neck is short, \nand its horselike head has only one feature—  \na mouth with large, blunt teeth.\nWhere these creatures originally come from \nis unknown. They prefer hot jungles, \nthough an individual paralith might \nventure into a civilized area. Such \nventuresome paraliths rarely cause \ntrouble beyond their apparent inability to \nunderstand social mores, so they are more of a curiosity than \na threat. Paraliths encountered in the jungle are much more \naggressive and dangerous, traveling in packs and often found \naround ruined temples and monoliths.\nXenolinguists have yet to gather enough information to be \nable to understand and reproduce the Paralithi language. Even \nwhen they’re able to communicate with paraliths through \nmagical means, conversations are difficult and confusing. \nParaliths punctuate their sentences with seemingly random \nstrings of numbers, the significance of which is still a mystery.\nParaliths are an asexual species. A paralith reproduces by \nreleasing a few buds from a biological opening in its back. \nEach of these sprouts grows into a mature paralith in a matter \nof days.",
+    "artwork": "data/starfinder-art/escape-from-the-prison-moon/paralith.webp"
+  },
+  {
+    "name": "Void Palm",
+    "family": "Void Palm",
+    "cr": "7",
+    "xp": 3200,
+    "type": "Large plant",
+    "page": 60,
+    "source": "Against the Aeon Throne: Escape from the Prison Moon",
+    "core": "N Large plant\nInit +4; Senses darkvision 60 ft., low-light vision; \nPerception +14\nDEFENSE HP 100\nEAC 19; KAC 20\nFort +10; Ref +8; Will +6\nDefensive Abilities void fronds;  Immunities \nplant immunities\nOFFENSE\nSpeed 10 ft.\nMelee lash +15 (1d8+9 S)\nMultiattack  3 lashes +9 (1d4+9 S)\nSpace 10 ft.; Reach 10 ft.\nOffensive Abilities  gravity void\nSTATISTICS\nStr +2; Dex +4; Con +5; Int –2; Wis +1; Cha +0\nSkills Acrobatics +19, Athletics +19, Stealth +14, Survival +19\nECOLOGY\nEnvironment any land\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Gravity Void (Su)",
+        "text": "Once per day as a full action, a void palm \ncan create a dark, zero-gravity area in a 20-foot-radius \nsphere centered on itself, negating the effects of gravity \nand nonmagical light sources in that area. Magical \nlight sources in the area work normally. When the void \npalm uses this ability, each other creature in the area \nmust succeed at a DC 17 Reflex saving throw or become \noff-kilter. The effect doesn’t move with the void palm and \nlasts for 10 minutes."
+      },
+      {
+        "name": "Void Fronds (Su)",
+        "text": "When seen in black and white, such as \nwith darkvision in darkness, the pattern on a void palm’s \nfronds resembles a dim and distant field of stars. The \neffect is disorienting. As long as the void palm is in an \narea of darkness, it has concealment against creatures \nobserving it with darkvision, and such creatures are \nflat-footed against the palm’s attacks."
+      }
+    ],
+    "lore": "The fan-shaped void palm’s broad fronds are a deep, mottled \nred, and they are in constant motion, as though stirred by \na gentle breeze. This plant creature is exceedingly rare, and \nthe lack of information about its biology allows it to surprise \noblivious explorers. When a suitably large living creature \nwanders nearby, a void palm plunges the area around it into \nmagical darkness while simultaneously interrupting gravity’s \nnormal function. Creatures caught in this area might become \nunable to propel themselves out of range of the void palm’s \nlashing fronds—something the plant deliberately makes more \ndifficult by using its leaves to sweep the area around it clear \nof debris that might be used as handholds or counterbalance.\nThough they are rare, void palms are found across the \ngalaxy. Their unique method of reproduction lends itself well \nto a slow but inexorable colonization of the stars. Once a year, \na void palm produces a brilliant blue seed at the end of each \nof its stalks over the course of a week, and then it flings its \nprogeny into the sky. The remarkable seeds each carry the \nvoid palm’s supernatural ability to ignore gravity, allowing \nthe momentum imparted from their parent to carry them off  \nthe void palm’s planet and onto new ones. This unique ability \nmakes void palm seeds rare and expensive curios.\nThe typical void palm is 15 feet tall and weighs around \n1,000 pounds.",
+    "artwork": "data/starfinder-art/escape-from-the-prison-moon/void-palm.webp"
+  },
+  {
+    "name": "Xaarb",
+    "family": "Xaarb",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Medium magical beast",
+    "page": 61,
+    "source": "Against the Aeon Throne: Escape from the Prison Moon",
+    "core": "N Medium magical beast \nInit +3; Senses blindsense (scent), darkvision 60 ft., \nlow-light vision; Perception +11\nDEFENSE HP 72\nEAC 17; KAC 19\nFort +9; Ref +9; Will +4 \nOFFENSE\nSpeed 40 ft., climb 20 ft.\nMelee slam +15 (1d6+10 B) or\nbite +15 (1d6+10 P plus swallow whole) \nRanged frostbite-class zero pistol +12 (1d6+5 C; critical \nstaggered [DC 15]) or\nscreamer grenade I +11 (explode [15 ft., 1d10 So plus \ndeafened 1d4 minutes, DC 15])\nOffensive Abilities oversized maw, swallow whole (1d6+10 A, \nEAC 17, KAC 15, 18 HP)\nSTATISTICS\nStr +5; Dex +3; Con +2; Int +0; Wis –2; Cha +0 \nSkills Athletics +11 (+19 to climb), Intimidate +16, Physical \nScience +11\nLanguages  Azlanti, Vesk, Xaarb (can’t speak any language)\nGear frostbite-class zero pistol with 1 battery (20 charges), \nscreamer grenades I (2)\nECOLOGY\nEnvironment any (Arybus system) \nOrganization solitary, pair, crew (3–12), or squadron (13–30)",
+    "abilities": [
+      {
+        "name": "Oversized Maw (Ex)",
+        "text": "A xaarb can use its swallow whole \nability on creatures up to its own size."
+      }
+    ],
+    "lore": "Xaarbs are a surprisingly vicious predator race from the \nbinary star system of Arybus. At first glance, a xaarb \nappears to be an innocuous spherical lump of short, \ndark fur. Xaarbs have large eyes and four stout \nappendages, which they use to alternate \nbetween walking on all fours and standing \nupright. When frightened or riled, \nhowever, xaarbs can open their massive \nmouths to reveal jaws that take up most of \ntheir bodies, filled with long, pointy teeth. \nXaarb society is based entirely on physical \ndominance over other xaarbs—or anyone \nelse they encounter. Xaarbs who have \nestablished supremacy over others can \ndemand both obedience and tribute \nfrom their lessers, which is the expected \nmethod of gaining wealth and status; \nhaving to bargain or pay for something \nis considered an unspeakable shame. \nOnly wars against other sapient species \nin Arybus allowed the xaarbs to stay \nunited enough to become a starfaring race. Xaarbs eventually \nconquered their star system, but when interstellar travel via the \nDrift opened up the rest of the galaxy, xaarbs found themselves \nencountering—and outmatched by—both the Veskarium and \nthe Azlanti Star Empire. This sobering paradigm shift shattered \nxaarb culture into three major factions. “Lesser” xaarbs accept \nthat the vesk and Azlanti are dominant over them, and dutifully \nserve those races. “Greater” xaarbs muster their forces in \norder to some day conquer the other empires and reassert \nxaarb authority. “Unspoken” xaarbs—the most scattered of the \nspecies—feel that xaarb society has proven insufficient and now \nattempt to assimilate into and cooperate with other cultures. \nUnspoken xaarbs are considered the most reasonable of their \nkind by outside races, though their instinctual need to assert \ndominance at all occasionally surfaces.\nXaarbs are a species with only one gender, making gender \nroles a strange curiosity to them. They can understand the \ncommon languages of other species but can’t speak them. \nTheir own language consists of a series of hand gestures and \nsilent movements of their jaws. A particularly communicative \nxaarb might use a text-to-speech generator to talk to \nother species.",
+    "artwork": "data/starfinder-art/escape-from-the-prison-moon/xaarb.webp"
+  },
+  {
+    "name": "Archon, Power",
+    "family": "Archon, Power",
+    "cr": "5",
+    "xp": 1600,
+    "type": "Medium outsider (archon, extraplanar, good, lawful)",
+    "page": 55,
+    "source": "Against the Aeon Throne: The Rune Drive Gambit",
+    "core": "LG Medium outsider (archon, extraplanar, good, lawful)\nInit +5; Senses darkvision 60 ft., low-light vision; \nPerception +11\nAura aura of menace (20 ft., DC 15)\nDEFENSE HP 65 RP 1\nEAC 17; KAC 18\nFort +4; Ref +8; Will +6; +4 vs. poison\nImmunities electricity, petrification\nOFFENSE\nSpeed 30 ft., fly 30 ft. (Su, perfect)\nMelee electric bolt +13 (1d4+5 E; critical arc 1d4)\nRanged electric bolt +13 (1d4+5 E; critical arc 1d4)\nSpell-Like Abilities (CL 5th; melee +13)\n1/day—discharge (DC 15), recharge (DC 15)\n3/day—jolting surge, supercharge weapon\nAt will—detect tech, teleport (self only), transfer charge \n(DC 13)\nSTATISTICS\nStr +0; Dex +5; Con +0; Int +3; Wis +2; Cha +2\nSkills Acrobatics +11 (+19 to fly), Computers +16, \nDiplomacy +11, Engineering +16, Intimidate +11\nLanguages Celestial, Common; truespeech\nOther Abilities remote operations\nECOLOGY\nEnvironment any (Heaven)\nOrganization solitary, pair, or team (3–5)",
+    "abilities": [
+      {
+        "name": "Aura of Menace (Su)",
+        "text": "Any creature hostile to the power \narchon within its aura of menace must attempt a Will \nsaving throw. A creature that fails the save takes a \n–2 penalty to AC, attack rolls, and saving throws for \n24 hours or until it deals damage to the archon. When the \neffect ends for a creature, that creature can’t be affected \nagain by the same archon’s aura for 24 hours."
+      },
+      {
+        "name": "Electric Bolt (Su)",
+        "text": "The power archon can unleash an electric \nbolt as a melee attack or ranged attack. Both versions \ncan be used to deal nonlethal damage without penalty. \nThe ranged attack has a range increment of 30 feet."
+      },
+      {
+        "name": "Remote Operations (Su)",
+        "text": "A power archon can attempt \nComputers and Engineering checks at a range of 30 feet. \nA creature targeted by the archon or a creature attending \nor observing the archon’s target can discern what the \narchon is doing with a successful DC 15 Perception check."
+      }
+    ],
+    "lore": "The powers of Heaven have watched technological and magical \nprogress in the mortal realm with skeptical eyes. Knowledge is \npower, after all, and power corrupts. In this age of advanced \nscience and technomagical prowess, that corrupting influence \nis more threatening than ever.\nPower archons are servitors of the Outer Planes tasked with \ntempering mortals’ obsession with technology. These virtuous \nengineers travel to the Material Plane to disable or destroy \ntechnology their celestial masters consider to be too corrupting \nto leave in the hands of mortals. What warrants such intervention \nis as mysterious as any other instance of celestial meddling. Once \npower archons are set on a mission, though little can dissuade \nthem, but they talk first and fight only when they must.\nPower archons can control the energy that powers \ntechnological devices, leading some to refer to them as “battery \narchons.” They are skilled techs and hackers who lend their skills \nto good causes, including missions led by barachius angels."
+  },
+  {
+    "name": "Carnivorous Crystal",
+    "family": "Carnivorous Crystal",
+    "cr": "11",
+    "xp": 12800,
+    "type": "Medium ooze (earth, extraplanar)",
+    "page": 56,
+    "source": "Against the Aeon Throne: The Rune Drive Gambit",
+    "core": "N Medium ooze (earth, extraplanar)\nInit –1; Senses blindsense (vibration) 60 ft., sightless; \nPerception +20\nAura infrasonic hum (60 ft., DC 18)\nDEFENSE HP 180\nEAC 25; KAC 25\nFort +15; Ref +8; Will +11\nImmunities cold, electricity, ooze immunities, radiation; \nResistances fire 15\nWeaknesses vulnerability to bludgeoning and sonic\nOFFENSE\nSpeed 20 ft., climb 20 ft.\nMelee slam +23 (4d6+17 S plus grab; critical bleed 2d6)\nSTATISTICS\nStr +6; Dex –1; Con +7; Int —; Wis +0; Cha –5\nOther Abilities mindless, no breath\nECOLOGY\nEnvironment any (Plane of Earth)\nOrganization solitary, pair, or cluster (3–5)",
+    "abilities": [
+      {
+        "name": "Crystallize (Su)",
+        "text": "A creature made of flesh that ends its turn \ngrappled by a carnivorous crystal must succeed at a \nDC 18 Fortitude save or become staggered. If a creature \nalready staggered from this ability fails this save, it \nbecomes paralyzed. A creature staggered or paralyzed \nby this ability but not grabbed by a carnivorous crystal \nrecovers completely at the end of its next turn.\nA creature that remains grabbed while paralyzed \nby this ability must attempt a third saving throw; on \na failure, it becomes an amalgam of crystal and flesh, \nunconscious but alive. A creature in this crystallized state \nmust succeed at a DC 18 Fortitude saving throw each \nday or die. If receiving successful long-term care, the \ncreature gains a +4 bonus to this saving throw and needs \nto attempt it only once every 3 days. The crystallization \nis cured after two successful saving throws. Remove \naffliction allows a creature to automatically succeed at \nthe saving throw, but an affected creature can benefit \nfrom this spell only once every 24 hours. Flesh to stone \nreverses this effect immediately."
+      },
+      {
+        "name": "Infrasonic Hum (Su)",
+        "text": "A carnivorous crystal emits infrasonic \nvibrations that act like static for any sense that relies \non vibration, rendering it useless, although carnivorous \ncrystals are immune to this effect. In addition, any \ncreature that can hear must succeed at a DC 18 \nFortitude saving throw within the aura or become dazed \nfor 1 round. A creature that successfully saves or \nbecomes dazed by the aura can’t be dazed by \nany carnivorous crystal’s infrasonic hum for \n24 hours."
+      }
+    ],
+    "lore": "Rare natives of the Elemental Plane of Earth, \ncarnivorous crystals feed on minerals and metals, \ntransforming them into crystalline substances. They can alter \nflesh in a similar way and then consume it, but carnivorous \ncrystals are predators only in the sense that an amoeba is, \nas these creatures are both mindless and indiscriminate \nabout their prey. They reproduce through fission, but \nonly very slowly and in areas with ample food.\nAmoral technomancers capture carnivorous crystals \nand implant them with magitech that stimulates the \ncreatures’ aggression. The agitated oozes are confined \nto breakaway containers, which allow them to be \ndropped safely into enemy territory. The augmented \noozes then kill any fleshy creatures in the vicinity. This \nmagitech burns out in a few days, so the creatures can \neither be recovered for further use or left in their new \nhomes. This practice means carnivorous crystals can \nbe found in unexpected places, such as abandoned space \nstations, derelict freighters, and planetoid mines."
+  },
+  {
+    "name": "Comanide",
+    "family": "Comanide",
+    "cr": "7",
+    "xp": 3200,
+    "type": "Medium fey",
+    "page": 57,
+    "source": "Against the Aeon Throne: The Rune Drive Gambit",
+    "core": "N Medium fey\nInit +2; Senses low-light vision; Perception +14\nAura icy crown (30 ft., DC 17)\nDEFENSES HP  90\nEAC 18; KAC 19\nFort +8; Ref +8; Will +10\nDefensive Abilities void adaptation; Immunities cold\nOFFENSE\nSpeed 30 ft., fly 60 ft. (Su, average)\nMelee claw +14 (1d8+7 C & S; critical bleed 1d8)\nOffensive Abilities comet form\nSpell-Like Abilities (CL 7th; melee +14)\n1/day—bestow curse (DC 20), probability prediction\n3/day—augury, fog cloud\nAt will— mind thrust  (DC 18), telepathic message  \n(system-wide)\nSTATISTICS\nStr +0; Dex +2; Con +0; Int +4; Wis +5; Cha +2\nSkills Acrobatics +14, Culture +19, Mysticism +19\nOther Abilities spaceflight\nLanguages Common; telepathy 100 ft. \nECOLOGY\nEnvironment any\nOrganization solitary, pair, or group (3–5)",
+    "abilities": [
+      {
+        "name": "Comet Form (Su)",
+        "text": "As a full action, a comanide can fly up to \n240 feet in a straight line, trailing a dazzling jet of \nplasma. This movement doesn’t provoke attacks \nof opportunity, and the comanide can make \none claw attack against each creature it can \nreach during this movement, taking a –4 penalty to each \nattack roll. A creature within 30 feet of the comanide \nthat can see it during this movement must succeed at \na DC 17 Will saving throw or become fascinated for 1 \nround. Once the comanide uses this ability, it can’t \nuse it again until after it rests for 10 minutes."
+      },
+      {
+        "name": "Icy Crown (Su)",
+        "text": "While a comanide wears its icy \ncrown, the fey emanates a glowing cloud of \nfrigid plasma in a spherical radius of 30 feet. This \naura casts normal light in a 30-foot radius, and dim \nlight for an additional 30 feet. While within the aura, \nthe comanide has fire resistance 10. Creatures other \nthan comanides that end their turns in the aura take \n3d6 cold damage (Fortitude DC 17 half). A comanide \ncan apply or remove its crown as a move action. The \ncrown can be sundered (hardness 2, HP 35), and it \ncan be taken from the comanide with a successful \ndisarm combat maneuver or when a foe successfully \nrenews a grapple. A non-comanide wearing the crown \nemits light and gains cold resistance 10 so long as the \ncomanide lives."
+      }
+    ],
+    "lore": "Comanides are fey born from comets. A comanide can outlive its \nparent comet, and over the span of wakeful centuries, these fey \nnotice mystical patterns in the movements of astronomical bodies \nand mortal affairs. Comanides have been known to telepathically \ncontact people or visit planets to caution that a current course of \naction is likely to lead to chaos or severe imbalance, and so they \nappear in historical annals on numerous worlds. In some cases, \na comanide’s advice has raised a person to prophet status or \nshaped long-term cultural beliefs. In others, proof of a comanide’s \ncounsel exists only in records buried deep within the ruins left by \na society that didn’t heed a comanide’s advice.\nAs retiring fey, comanides avoid violence. They can become \nangry when they or their warnings are disrespected. A comanide’s \nfull fury is reserved for those who dare to touch its icy crown."
+  },
+  {
+    "name": "Entropy Slug",
+    "family": "Entropy Slug",
+    "cr": "4",
+    "xp": 1200,
+    "type": "Medium magical beast",
+    "page": 58,
+    "source": "Against the Aeon Throne: The Rune Drive Gambit",
+    "core": "NE Medium magical beast\nInit –1; Senses blindsense (scent) 60 ft., darkvision 60 ft., \nlow-light vision; Perception +10\nDEFENSE HP 50\nEAC 16; KAC 18\nFort +8; Ref +3; Will +6\nImmunities acid\nWeaknesses susceptible to salt\nOFFENSE\nSpeed 20 ft.\nMelee slam +13 (1d6+9 B plus entropic mucus; critical \ndeteriorate [DC 13])\nRanged corrosive spittle +10 (1d6+3 A; critical corrode 1d6)\nSTATISTICS\nStr +5; Dex –1; Con +4; Int –3; Wis +0; Cha +0\nSkills Athletics +10, Stealth +10\nOther Abilities  entropic mucus\nECOLOGY\nEnvironment underground or urban (Great Shadar)\nOrganization solitary, pair, or cornucopia (3–30)",
+    "abilities": [
+      {
+        "name": "Corrosive Spittle (Ex)",
+        "text": "An entropy slug can spit acid as a \nranged attack with a range increment of 30 feet."
+      },
+      {
+        "name": "Deteriorate (Su)",
+        "text": "When an entropy slug deals a critical hit \nwith its slam attack, the target must succeed at a DC 13 \nReflex saving throw or all its hybrid and technological \nweapons, armor, and gear gain the broken condition for \n1d4 rounds. Items with the analog property are unaffected."
+      },
+      {
+        "name": "Entropic Mucus (Ex)",
+        "text": "When an entropy slug hits with a slam \nattack or moves, it leaves behind mucus on the creature it \nhit or in every square the slug moved through. A creature \nhit by the slug’s slam attack or that enters a square covered \nin entropic mucus must succeed at a DC 13 Reflex save or \neach battery in the creature’s possession loses 1d4 charges. \nThis mucus remains active until it forces one such saving \nthrow or 1 minute has passed, whichever comes first."
+      },
+      {
+        "name": "Susceptible to Salt (Ex)",
+        "text": "A handful or more of salt or a splash \nof salt water deals 1d6 damage to an entropy slug, and full \nimmersion in salt water deals 4d6 damage per round."
+      }
+    ],
+    "lore": "Originating from Great Shadar (Starfinder Core Rulebook 468), \nentropy slugs are large, terrestrial mollusks infused with \nthe force of the gradual decline of order. They naturally \ncongregate in abandoned industrial complexes, derelict slums, \nor junkyards where neglected sources of technology linger. \nHowever, draeliks and other species like to use them as guard \nanimals, taking care to keep them away from any important \nelectronic devices.\nA typical entropy slug is about 5 feet long from eyestalk to \ntail and weighs 300 pounds."
+  },
+  {
+    "name": "Hulsa",
+    "family": "Hulsa",
+    "cr": "10",
+    "xp": 9600,
+    "type": "Medium fey",
+    "page": 59,
+    "source": "Against the Aeon Throne: The Rune Drive Gambit",
+    "core": "CN Medium fey\nInit +0; Senses see invisibility; Perception +19\nDEFENSE HP  142 RP 5\nEAC 23; KAC 24\nFort +11; Ref +9; Will +13\nDefensive Abilities solar adaptation, soul furnace, void \nadaptation; Immunities electricity, fire\nOFFENSE\nSpeed 30 ft., fly 60 ft. (Su, perfect)\nMelee solar weapon +21 (3d6+11 F or S; critical burn 1d6)\nRanged light ray +20 (3d6+11 E & F; critical burn 1d6)\nOffensive Abilities flashing strikes, kaleidoscopic glow, \nminiature star (10-ft. radius, 5d6 F), \nsupernova (15-ft. radius, 10d6 F; DC 19)\nSpell-Like Abilities (CL 10th)\nAt will—life bubble (DC 19)\nConstant—see invisibility\nSTATISTICS\nStr +1; Dex +0; Con +1; Int +3; Wis +5; Cha +8\nSkills Acrobatics +19 (+27 \nto fly), Life Science +24, \nMysticism +24, Physical Science +24\nLanguages Common; electromagnetic communication\nOther Abilities life-giving glow, solar \nmanifestation (solar weapon), stellar \nalignment (photon)\nECOLOGY\nEnvironment any\nOrganization solitary, pair, or constellation (3–5)",
+    "abilities": [
+      {
+        "name": "Electromagnetic Communication (Su)",
+        "text": "A hulsa can \ncommunicate with other creatures within the \nsame star system. With other hulsas, this ability \nfunctions as telepathy. Otherwise, the hulsa \nmentally broadcasts to technological comm units."
+      },
+      {
+        "name": "Kaleidoscopic Glow (Su)",
+        "text": "A hulsa is supernaturally luminous, \nshining bright light out to a range of 30 feet, normal light \nfor another 30 feet, and dim light for another 30 feet. A \nmagical effect can reduce the light in this area only if its \nsource has a higher level or CR than the hulsa. A hulsa can \nextinguish its light or relight it as a move action.\nIn addition, the hulsa can spend 1 Resolve Point to \noscillate the bright light from this ability for as long as the \nfey maintains concentration (Starfinder Core Rulebook \n271). Creatures within 90 feet of the hulsa that can see \nthis light must succeed at a DC 19 Will saving throw or \nbecome fascinated while the effect lasts and for 1 round \nafter it ends. The hulsa can instead focus the glow on one \ncreature, working like the hypnotic glow stellar revelation \nof a 10th-level solarian (DC 19, 10 rounds). Hulsas are \nimmune to these mind-affecting effects."
+      },
+      {
+        "name": "Life-Giving Glow (Su)",
+        "text": "A hulsa can spend 1 Resolve Point to heal \nliving creatures within its bright light. It can heal itself or one \nother living creature as a standard action, or itself and other \ncreatures of its choice in its bright light as a full action. Each \ntarget regains 8d8 Hit Points. When using this ability as a \nfull action, the hulsa can spend 1 additional Resolve Point to \nalso harm undead in the area, dealing 8d8 electricity and fire \ndamage to each one (Fortitude DC 19 half)."
+      },
+      {
+        "name": "Light Ray (Su)",
+        "text": "A hulsa’s light ray has a range increment of 90 \nfeet and the bright special property."
+      }
+    ],
+    "lore": "Hulsas are stout, kaleidoscopically radiant fey connected to \nremote stars. They love to teach others about the physical \nphenomena of the universe, and they use their powers to bless \nthe respectful and punish the insolent."
+  },
+  {
+    "name": "Robot, Azlanti Battle",
+    "family": "Robot, Azlanti Battle",
+    "cr": "6",
+    "xp": 2400,
+    "type": "Medium construct (technological)",
+    "page": 60,
+    "source": "Against the Aeon Throne: The Rune Drive Gambit",
+    "core": "N Medium construct (technological)\nInit +3; Senses darkvision 60 ft., low-light vision;  \nPerception +18\nDEFENSE HP 90\nEAC 18; KAC 20\nFort +6; Ref +6; Will +3\nImmunities construct immunities; SR 17\nWeakness Azlanti programming, vulnerable to electricity\nOFFENSE\nSpeed 40 ft.\nMelee slam +17 (1d8+11 B)\nRanged disintegrator beam +14 (2d6+6 A; critical  \ncorrode 1d6)\nOffensive Abilities self-destruct (3d6 P, DC 14)\nSTATISTICS\nStr +5; Dex +3; Con —; Int +0; Wis +2; Cha +0\nSkills Engineering +13, Intimidate +13\nLanguages Azlanti\nOther Abilities embedded aeon stone (purple sphere aeon \nstoneAA), unliving\nECOLOGY\nEnvironment any urban (Azlanti Star Empire)\nOrganization solitary, pair, or patrol (3–7)",
+    "abilities": [
+      {
+        "name": "Azlanti Programming (Ex)",
+        "text": "An Azlanti battle robot’s \nprogramming is so meticulous that it is incapable of \nattacking an Azlanti human. However, its sensors aren’t \nfoolproof and a creature can deceive the robot with a \nsuccessful Disguise check."
+      },
+      {
+        "name": "Disintegrator Beam (Ex)",
+        "text": "An Azlanti battle robot has a \ndisintegrator beam as a natural weapon built into one of \nits arms. This beam has a range increment of 30 feet and \nprevents the robot from wielding any other weapon that \nrequires two hands."
+      },
+      {
+        "name": "Embedded Aeon Stone (Ex)",
+        "text": "As a full action, an aeon stone \ncan be slotted into (or removed from) an Azlanti battle \nrobot’s forehead while the robot is helpless, pinned, or \nwilling. The robot gains the benefit of a slotted aeon stone \nprovided the stone’s item level is no greater than the \nrobot’s CR + 1."
+      },
+      {
+        "name": "Self-Destruct (Ex)",
+        "text": "When an Azlanti battle robot’s Hit Points \nare reduced to 10 or fewer, it explodes on its next turn \nin a 10-foot-radius burst, even if it has already been \ndestroyed. Creatures within range take 3d6 piercing \ndamage (Reflex DC 14 half). As a full action that provokes \nattacks of opportunity, a creature adjacent to the robot \ncan attempt a DC 24 Engineering check to disarm the \nself-destruct mechanism before it detonates."
+      }
+    ],
+    "lore": "Azlanti battle robots can be found at the front of most \nAzlanti Star Empire advances. Their unwavering loyalty \nand disposability, coupled with their propensity to self-\ndestruct amid enemy soldiers, makes them invaluable on the \nbattlefield. These robots resemble members of the iconic Aeon \nGuard with exposed gears and pistons, which call back to the \nwondrous clockwork creations of the ancient Azlanti people \nof lost Golarion. Further, these constructs are incapable of \ndirectly assaulting anyone of pure Azlanti heritage. However, \nfield tests have shown that exceptional disguises can trick the \nrobots. Azlanti roboticists are hard at work correcting this flaw.\nMass-produced in imperial factories, each Azlanti \nrobot stands 7 feet tall and weighs 500 pounds."
+  },
+  {
+    "name": "Twinsoul",
+    "family": "Twinsoul",
+    "cr": "8",
+    "xp": 4800,
+    "type": "Large aberration",
+    "page": 61,
+    "source": "Against the Aeon Throne: The Rune Drive Gambit",
+    "core": "N Large aberration\nInit +2; Senses darkvision 60 ft.; Perception +21\nDEFENSE HP  125\nEAC 20; KAC 22\nFort +10; Ref +10; Will +9\nDefensive Abilities unflankable, void adaptation; \nImmunities cold, radiation\nWeaknesses ethereal vulnerability\nOFFENSE\nSpeed fly 60 ft. (Su, clumsy)\nMelee tentacle +19 (1d6+14 B) or\nethereal tentacle +19 (1d6+14 C)\nMultiattack 2 tentacles +13 (1d6+14 B), 2 ethereal \ntentacles +13 (1d6+14 C)\nSpace 10 ft.; Reach 10 ft.\nSTATISTICS\nStr +6; Dex +2; Con +0; Int –2; Wis +4; Cha +0\nSkills Acrobatics +16 (+8 to fly), Survival +16\nLanguages Aklo; telepathy 100 ft.\nOther Abilities dual existence, planar melding\nECOLOGY\nEnvironment any vacuum (Material and Ethereal Planes)\nOrganization solitary",
+    "abilities": [
+      {
+        "name": "Dual Existence (Su)",
+        "text": "A twinsoul exists simultaneously on the \nEthereal and Material Planes, occupying both planes at \nthe same time. These two forms are always coterminous \nwith one another, and if the twinsoul is reduced to 0 \nHit Points on either plane, it dies. Because of its dual \nexistence, as a move action a \ntwinsoul can grant itself the \nbenefit of flanking one target \nwithin its reach until the \nstart of its next turn."
+      },
+      {
+        "name": "Ethereal Vulnerability (Ex)",
+        "text": "A \ntwinsoul takes half again as much \ndamage (+50%) from kinetic attacks against its \nethereal form originating on the \nEthereal Plane. It also takes \nhalf again as much damage \nfrom force effects."
+      },
+      {
+        "name": "Planar Melding (Su)",
+        "text": "Once per \nday as a standard action, \na twinsoul can meld its two \nforms until the start of its next turn, \nphasing slightly out of existence. While \nmelded, a twinsoul has concealment and can pass \nthrough solid objects (excluding force effects such as \nforce fields) on the Material Plane as long as it ends this \nmovement outside any object. When the twinsoul returns \nto normal, it regains 8d6 Hit Points."
+      }
+    ],
+    "lore": "A dweller in two worlds, a twinsoul is an aberration that floats \nsimultaneously through the vacuum of space and the void of \nthe Ethereal Plane, seeking out thinning planar barriers. No \none is certain where twinsouls originated or what purpose \nthey serve, but many scholars of cosmic phenomena find \nthem fascinating.\nTwinsouls have two bodies, one on each plane. These bodies \nremain close together across planar boundaries. However, \nthey can separate, the ethereal twinsoul providing its physical \ncounterpart a ghostly partner in battle. The ethereal portion is \nparticularly ephemeral, and thus vulnerable to ethereal attack \nand force effects.\nNormally, a twinsoul melds with its ethereal half once per \nday, and only for a fleeting moment. However, when a twinsoul \ndiscovers a rift between the Material Plane and Ethereal Plane, \nit can perform an extended meld known as the joining. During \nthis period of togetherness, the twinsoul mates with itself and \ncreates a single spawn. Such an offspring stays with its parent \nfor several decades before attaining maturity and departing on \nits own ineffable mission.\nA twinsoul resembles a floating sphere of fluid about 12 feet \nin diameter with several probing tentacles, and weighs only a \nfew pounds."
+  }
+]

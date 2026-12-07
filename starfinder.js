@@ -34,8 +34,9 @@ function filtered() {
 const formatXp = (xp) => Number(xp).toLocaleString("en-US");
 function render() {
  const list = filtered(); count.textContent = list.length.toLocaleString();
- rowsEl.replaceChildren(...list.map(c => { const tr=document.createElement("tr"); tr.tabIndex=0; tr.setAttribute("role","button"); tr.setAttribute("aria-label",`View ${c.name}, CR ${c.cr}`); tr.dataset.id=String(creatures.indexOf(c));
-  for(const [value,cls] of [[c.name,"creature-name"],[`CR ${c.cr}`,""],[c.type,"creature-type"],[c.xp == null ? "—" : formatXp(c.xp),""]]) {const td=document.createElement("td");td.textContent=value;td.className=cls;tr.append(td);} return tr; }));
+ const nameCounts=new Map();for(const creature of creatures)nameCounts.set(creature.name,(nameCounts.get(creature.name)||0)+1);
+ rowsEl.replaceChildren(...list.map(c => { const rating=c.tier?`Tier ${c.tier}`:`CR ${c.cr}`; const tr=document.createElement("tr"); tr.tabIndex=0; tr.setAttribute("role","button"); tr.setAttribute("aria-label",`View ${c.name}, ${rating}`); tr.dataset.id=String(creatures.indexOf(c));
+  for(const [value,cls] of [[c.name,"creature-name"],[rating,""],[c.type,"creature-type"],[c.xp == null ? "—" : formatXp(c.xp),""]]) {const td=document.createElement("td");td.textContent=value;td.className=cls;if(cls==="creature-name"&&nameCounts.get(c.name)>1){const source=document.createElement("small");source.className="creature-source";source.textContent=c.source||`Alien Archive ${c.archive||1}`;td.append(source);tr.setAttribute("aria-label",`View ${c.name}, ${rating}, ${source.textContent}`);}tr.append(td);} return tr; }));
  document.querySelector("#empty-state").hidden = list.length > 0;
 }
 function linkedRules(text) {
@@ -99,6 +100,7 @@ function stripLorePageFurniture(text,family) {
   .replace(/([^\n.!?])\n(?:[ \t]*\n)+(?=[a-z])/g,"$1\n");
 }
 function sourceParts(c) {
+ if(c.source)return{core:c.core,abilities:c.abilities,lore:c.lore||"",className:c.className||null};
  const override=creatureOverrides.find(item=>item.archive===c.archive&&item.page===c.page&&item.name===c.name);
  if(override)return{core:override.core,abilities:override.abilities,lore:override.lore||"",className:null};
  const text=c.mechanics||"";
@@ -470,14 +472,17 @@ function openCreature(c) {
  document.querySelector("#detail-name").textContent=c.name;
  const meta=document.querySelector("#detail-meta"); meta.replaceChildren();
  const source=sourceParts(c);
- for(const val of [`CR ${c.cr}`,c.xp == null ? null : `${formatXp(c.xp)} XP`,c.type,`ALIEN ARCHIVE ${c.archive||1} · P. ${c.page}`].filter(Boolean)){const s=document.createElement("span");s.className="detail-chip";s.textContent=val.toUpperCase();meta.append(s);}
+ for(const val of [c.tier?`Tier ${c.tier}`:`CR ${c.cr}`,c.xp == null ? null : `${formatXp(c.xp)} XP`,c.type,`${c.source||`Alien Archive ${c.archive||1}`} · P. ${c.page}`].filter(Boolean)){const s=document.createElement("span");s.className="detail-chip";s.textContent=val.toUpperCase();meta.append(s);}
  if(source.className) {const classChip=document.createElement("button");classChip.type="button";classChip.className="detail-chip class-chip";classChip.textContent=`CLASS · ${source.className}`;classChip.addEventListener("click",()=>showClass(classes.find(item=>item.name===source.className)));meta.append(classChip);}
  const body=document.querySelector("#detail-body");body.replaceChildren();
- const art=document.createElement("div");art.className="art-placeholder";art.textContent="Artwork · Coming soon";art.setAttribute("role","img");art.setAttribute("aria-label","Creature artwork coming soon");body.append(art);
+ const art=document.createElement("div");art.className="art-placeholder";
+ const showArtPlaceholder=()=>{art.replaceChildren();art.classList.remove("has-artwork");art.textContent="Artwork · Coming soon";art.setAttribute("role","img");art.setAttribute("aria-label","Creature artwork coming soon");};
+ if(c.artwork){const img=document.createElement("img");img.className="creature-art";img.src=c.artwork;img.alt=`${c.name} artwork`;img.addEventListener("error",showArtPlaceholder,{once:true});art.classList.add("has-artwork");art.append(img);}else showArtPlaceholder();
+ body.append(art);
  const core=source.core;
  const statblock=document.createElement("div");statblock.className="formatted-statblock";
  const top=document.createElement("div");top.className="statblock-topline";
- const cr=document.createElement("span");cr.className="statblock-cr";cr.textContent=`CR ${c.cr}`;top.append(cr);
+ const cr=document.createElement("span");cr.className="statblock-cr";cr.textContent=c.tier?`TIER ${c.tier}`:`CR ${c.cr}`;top.append(cr);
  if(c.xp!=null){const xp=document.createElement("span");xp.className="statblock-xp";xp.textContent=`XP ${formatXp(c.xp)}`;top.append(xp);}
  const book=document.createElement("button");book.type="button";book.className="lore-toggle";book.innerHTML="📖";book.title="Show or hide creature lore";book.setAttribute("aria-label","Show creature lore");book.setAttribute("aria-expanded","false");top.append(book);
  statblock.append(top);
@@ -486,12 +491,12 @@ function openCreature(c) {
  const boundaries=["DEFENSE","OFFENSE","STATISTICS","ECOLOGY"];
  const starts=boundaries.map(label=>({label,index:core.indexOf(label)})).filter(x=>x.index>=0).sort((a,b)=>a.index-b.index);
  if(starts.length){
-  const profile=core.slice(0,starts[0].index).replace(identity,"").trim();addStatSection(statblock,"SENSES & INITIATIVE",profile);
+  const profile=core.slice(0,starts[0].index).replace(identity,"").trim();addStatSection(statblock,/starship/i.test(c.type)?"STARSHIP":"SENSES & INITIATIVE",profile);
   for(let i=0;i<starts.length;i++)addStatSection(statblock,starts[i].label,core.slice(starts[i].index+starts[i].label.length,starts[i+1]?.index??core.length));
  } else addStatSection(statblock,"STAT BLOCK",core||"Stat block not available for this entry.");
  body.append(statblock);
  if(source.abilities.length){const abilities=document.createElement("section");abilities.className="special-abilities";const heading=document.createElement("h2");heading.textContent="SPECIAL ABILITIES";abilities.append(heading);for(const ability of source.abilities){const card=document.createElement("article");card.className="ability-card";const title=document.createElement("h3");title.textContent=ability.name;const copy=document.createElement("p");addRuleText(copy,normalizeAbilityText(resolvedAbilityText(ability)));card.append(title,copy);abilities.append(card);}body.append(abilities);}
- const lorePeer=source.lore?null:creatures.find(other=>other!==c&&other.archive===c.archive&&other.page===c.page&&other.family===c.family&&sourceParts(other).lore);
+ const lorePeer=source.lore?null:creatures.find(other=>other!==c&&other.source===c.source&&other.archive===c.archive&&other.page===c.page&&other.family===c.family&&sourceParts(other).lore);
  const sharedLore=source.lore||(lorePeer?sourceParts(lorePeer).lore:"");
  const lore=document.createElement("section");lore.className="lore-panel";lore.hidden=true;const loreHeading=document.createElement("h2");loreHeading.textContent="LORE";const loreCopy=document.createElement("p");loreCopy.textContent=formatLoreText(source.lore||sharedLore,c.family);lore.append(loreHeading,loreCopy);body.append(lore);
  book.addEventListener("click",()=>{lore.hidden=!lore.hidden;book.setAttribute("aria-expanded",String(!lore.hidden));book.setAttribute("aria-label",lore.hidden?"Show creature lore":"Hide creature lore");book.title=lore.hidden?"Show creature lore":"Hide creature lore";});
@@ -561,7 +566,9 @@ document.querySelector("#class-close").addEventListener("click",()=>classDialog.
 window.addEventListener("popstate",showCurrentRoute);
 // Universal rules are resolved on demand from the appendix. Clickable references appear as small chips in stat text.
 try {
- [creatures,rules,spells,classes,creatureOverrides,abilityReferenceExtras] = await Promise.all([fetch("data/starfinder-bestiary.json").then(r=>r.json()),fetch("data/starfinder-universal-rules.json").then(r=>r.json()),fetch("data/starfinder-spells.json").then(r=>r.json()),fetch("data/starfinder-classes.json").then(r=>r.json()),fetch("data/starfinder-creature-overrides.json").then(r=>r.json()),fetch("data/starfinder-ability-reference-extras.json").then(r=>r.json())]);
+ let gallery,pactWorlds,aeonThrone,swarm,signal,devastation,threefold,dawn,hackers,deadSuns,flyFree,horizons,crashers,mechageddon,scouredStars;
+ [creatures,rules,spells,classes,creatureOverrides,abilityReferenceExtras,gallery,pactWorlds,aeonThrone,swarm,signal,devastation,threefold,dawn,hackers,deadSuns,flyFree,horizons,crashers,mechageddon,scouredStars] = await Promise.all([fetch("data/starfinder-bestiary.json").then(r=>r.json()),fetch("data/starfinder-universal-rules.json").then(r=>r.json()),fetch("data/starfinder-spells.json").then(r=>r.json()),fetch("data/starfinder-classes.json").then(r=>r.json()),fetch("data/starfinder-creature-overrides.json").then(r=>r.json()),fetch("data/starfinder-ability-reference-extras.json").then(r=>r.json()),fetch("data/starfinder-interstellar-species.json").then(r=>r.json()),fetch("data/starfinder-pact-worlds.json").then(r=>r.json()),fetch("data/starfinder-aeon-throne.json").then(r=>r.json()),fetch("data/starfinder-attack-of-the-swarm.json").then(r=>r.json()),fetch("data/starfinder-signal-of-screams.json").then(r=>r.json()),fetch("data/starfinder-devastation-ark.json").then(r=>r.json()),fetch("data/starfinder-threefold-conspiracy.json").then(r=>r.json()),fetch("data/starfinder-dawn-of-flame.json").then(r=>r.json()),fetch("data/starfinder-drift-hackers.json").then(r=>r.json()),fetch("data/starfinder-dead-suns.json").then(r=>r.json()),fetch("data/starfinder-fly-free-or-die.json").then(r=>r.json()),fetch("data/starfinder-horizons-of-the-vast.json").then(r=>r.json()),fetch("data/starfinder-drift-crashers.json").then(r=>r.json()),fetch("data/starfinder-mechageddon.json").then(r=>r.json()),fetch("data/starfinder-scoured-stars.json").then(r=>r.json())]);
+ creatures.push(...gallery,...pactWorlds,...aeonThrone,...swarm,...signal,...devastation,...threefold,...dawn,...hackers,...deadSuns,...flyFree,...horizons,...crashers,...mechageddon,...scouredStars);
  indexReferences();
  indexAbilityReferenceText();
  const types=[...new Set(creatures.map(c=>cleanType(c.type)).filter(type => type && type !== "See stat block" && !/^Starship /i.test(type)))].sort((a,b)=>a.localeCompare(b));
