@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101714" />
+    <title>Pathfinder 2 rules reference — Relic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="pf2e-actions.css" />
+    <script type="module" src="pf2e-rules.js"></script>
+  </head>
+  <body class="actions-page rules-page">
+    <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Relic home"><span class="brand-mark">✳</span><span>relic<span class="brand-period">.</span></span></a>
+      <nav class="system-nav" aria-label="Pathfinder compendiums">
+        <a href="pf2e.html">Items</a><a href="pf2e-actions.html">Actions</a><a href="pf2e-rules.html" aria-current="page">Rules</a>
+      </nav>
+    </header>
+    <main>
+      <p class="eyebrow"><span></span> PLAYER CORE · CHAPTER 8</p>
+      <h1>Pathfinder 2 <em>rules reference</em></h1>
+      <section class="actions-browser" aria-label="Rules topics">
+        <div class="action-filters">
+          <div class="action-field">
+            <label for="rule-search">Search rules</label>
+            <input id="rule-search" type="search" placeholder="Search topics or rules text…" autocomplete="off" disabled />
+          </div>
+          <div class="action-field">
+            <label for="rule-category">Category</label>
+            <select id="rule-category" disabled><option value="">All categories</option></select>
+          </div>
+        </div>
+        <p id="rule-status" class="result-count" role="status">Loading rules…</p>
+        <div id="rule-results"></div>
+      </section>
+    </main>
+  </body>
+</html>

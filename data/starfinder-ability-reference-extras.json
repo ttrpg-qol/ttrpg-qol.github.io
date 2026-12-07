@@ -1,0 +1,20 @@
+[
+  {
+    "archive": 1,
+    "page": 51,
+    "name": "Formian Toxin",
+    "text": "Type: poison (injury); Saving Throw: Fortitude DC 12; Track: Dexterity; Frequency: 1/round for 6 rounds; Cure: 1 save."
+  },
+  {
+    "archive": 3,
+    "page": 149,
+    "name": "Merge with Ward",
+    "text": "A kami has a specific ward—a creature with an Intelligence of –4 or lower, an object, or a location—listed in parentheses in the kami’s stat block. As a full action, a kami adjacent to its ward can merge body and mind with that ward. While merged, the kami can observe the surrounding region with its senses as if it were using its own body, as well as via any senses its ward might have. Typically, this trait allows a kami no control over its ward, although some kami (such as the tsukumogami) are exceptions. If the kami has no control over its ward, it can take no actions while merged other than to emerge from its ward as an action. The kami can emerge adjacent to the ward, provided the kami’s body is at least one size smaller than the ward. If the ward is a location, the kami can emerge at any point within that location. If the ward is destroyed while a kami is merged with it, the kami dies. If the ward is destroyed while the kami is not merged with it, the kami loses its merge with ward and fast healing traits, and the kami becomes sickened. It can take on a new ward by spending 7 days doing so, and it regains its traits and loses the sickened condition once it does. Some kami have additional abilities and limitations relative to their wards."
+  },
+  {
+    "archive": 4,
+    "page": 153,
+    "name": "Ferocious Charge",
+    "text": "When the creature charges, it can attempt a trip combat maneuver in place of the normal melee attack. In addition, the creature can charge without taking the normal charge penalties to its attack roll or AC. If the creature has another ability that allows it to charge without taking these penalties (such as the charge attack ability from the soldier’s blitz fighting style), it also gains the ability to charge through difficult terrain."
+  }
+]

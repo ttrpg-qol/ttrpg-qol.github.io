@@ -1,6 +1,7 @@
 const search = document.querySelector("#action-search");
 const skill = document.querySelector("#action-skill");
 const proficiency = document.querySelector("#action-proficiency");
+const category = document.querySelector("#action-category");
 const results = document.querySelector("#action-results");
 const status = document.querySelector("#action-status");
 
@@ -10,6 +11,7 @@ function normalize(text) {
 
 function actionCost(action) {
   if (action.cost) return action.cost === 1 ? "1 action" : `${action.cost} actions`;
+  if (action.timing) return action.timing;
   if (action.encounterCost) return "Exploration / 1 action";
   if (action.traits.includes("exploration")) return "Exploration";
   if (action.traits.includes("downtime")) return "Downtime";
@@ -104,12 +106,17 @@ function costBadge(action) {
     icons.setAttribute("aria-hidden", "true");
     for (let count = 0; count < iconCount; count++) icons.append(element("span"));
     cost.append(icons);
+  } else if (action.timing) {
+    const symbol = element("span", action.timing === "Reaction" ? "↶" : "◇", "action-symbol");
+    symbol.setAttribute("aria-hidden", "true");
+    cost.append(symbol);
   }
   cost.append(actionCost(action));
   return cost;
 }
 
 function actionMetadata(action) {
+  if (action.category) return action.category;
   return [...action.skills, action.trained ? "Trained" : "Untrained"].join(" · ");
 }
 
@@ -187,9 +194,12 @@ function searchableRules(block) {
 }
 
 async function loadActions() {
-  const response = await fetch("./data/pf2e-actions.json");
-  if (!response.ok) throw new Error(`Action data request returned ${response.status}`);
-  const actions = await response.json();
+  const datasets = await Promise.all(["pf2e-actions", "pf2e-playing-actions"].map(async name => {
+    const response = await fetch(`./data/${name}.json`);
+    if (!response.ok) throw new Error(`Action data request returned ${response.status}`);
+    return response.json();
+  }));
+  const actions = datasets.flat();
   actions.sort((a, b) => a.name.localeCompare(b.name));
   const params = new URLSearchParams(location.search);
   const requestedAction = params.get("action");
@@ -207,6 +217,8 @@ async function loadActions() {
     }
     document.title = `${action.name} — Pathfinder 2 actions — Relic`;
     heading.textContent = action.name;
+    document.querySelector("#action-chapter").lastChild.textContent = action.category
+      ? " PLAYER CORE · CHAPTER 8" : " PLAYER CORE · CHAPTER 4";
     const metadata = element("div", "", "action-detail-meta");
     metadata.append(element("p", actionMetadata(action), "action-meta"), costBadge(action));
     heading.after(metadata);
@@ -217,17 +229,21 @@ async function loadActions() {
 
   const skills = [...new Set(actions.flatMap(action => action.skills))].sort();
   for (const name of skills) skill.add(new Option(name, name));
+  const categories = [...new Set(actions.map(action => action.category ?? "Skill action"))].sort();
+  for (const name of categories) category.add(new Option(name, name));
+  if (categories.includes(params.get("category"))) category.value = params.get("category");
   const requestedSkill = params.get("skill");
   const initialSkill = skills.find(name => name.toLowerCase() === requestedSkill?.toLowerCase());
   if (initialSkill) skill.value = initialSkill;
 
   const entries = actions.map(action => ({
     skills: action.skills,
-    proficiency: action.trained ? "trained" : "untrained",
+    category: action.category ?? "Skill action",
+    proficiency: action.trained === null ? "" : action.trained ? "trained" : "untrained",
     node: actionEntry(action),
     text: normalize([
       action.name, ...action.skills, ...action.traits, actionCost(action),
-      action.trained ? "trained" : "untrained",
+      actionMetadata(action),
       ...action.blocks.map(searchableRules),
     ].join(" ")),
   }));
@@ -239,6 +255,7 @@ async function loadActions() {
     for (const entry of entries) {
       const matches = (!skill.value || entry.skills.includes(skill.value))
         && (!proficiency.value || entry.proficiency === proficiency.value)
+        && (!category.value || entry.category === category.value)
         && terms.every(term => entry.text.includes(term));
       entry.node.hidden = !matches;
       if (matches) count++;
@@ -249,9 +266,11 @@ async function loadActions() {
   search.disabled = false;
   skill.disabled = false;
   proficiency.disabled = false;
+  category.disabled = false;
   search.addEventListener("input", filter);
   skill.addEventListener("change", filter);
   proficiency.addEventListener("change", filter);
+  category.addEventListener("change", filter);
   filter();
 }
 

@@ -1,0 +1,1989 @@
+[
+  {
+    "name": "Envoy",
+    "chapter": 4,
+    "page": 60,
+    "features": [
+      {
+        "name": "Expertise",
+        "kind": "EX",
+        "text": "1st Level You are an expert at dealing with challenges that test your, be the challenges social or otherwise. At 1st level, when attempting a Sense Motive check, you can roll 1d6 (your expertise die) and add the result of the roll to your check as an insight bonus. You can use this and other expertise abilities as long as you have at least 1 Resolve Point remaining. At 5th level, anytime you roll your expertise die, you gain a +1 bonus to the result. At 9th, 17th, and 20th levels, this bonus increases by 1. At 13th level, you roll 1d8 as your expertise die instead of 1d6. Beginning at 9th level, you have even greater expertise with to which you can add your expertise die that you have also selected with the Skill Focus. For each such skill, once per day when rolling your expertise die to add to that skill, you may roll the expertise die twice and take the better of the two results.",
+        "page": 61
+      },
+      {
+        "name": "Skill Expertise",
+        "kind": "EX",
+        "text": "1st Level At 1st level and every 4 levels thereafter, you can use expertise A with one additional class skill. You must have at least 1 rank in SPELL a skill to select it, and it must come from the following list: Bluff (Cha), Computers (Int), Culture (Int), Diplomacy (Cha), Disguise MASTER (Cha), Engineering (Int), Intimidate (Cha), and Medicine (Int). EXPERTISE TALENT 3rd Level At 3rd level and every 4 levels thereafter, you choose an expertise talent, which gives you an extra option when using a PATHFIND LEGAC skill with which you have expertise. The list of expertise talents appears on pages 64–65.",
+        "page": 61
+      },
+      {
+        "name": "Weapon Specialization",
+        "kind": "EX",
+        "text": "3rd Level You gain the Weapon Specialization as a bonus for each weapon type with which this class grants you proficiency.",
+        "page": 61
+      },
+      {
+        "name": "True Expertise",
+        "kind": "EX",
+        "text": "20th Level You gain total mastery over one of your envoy improvisations and can use it with but a thought. When you gain this ability, choose one improvisation you know that has an effect when you spend 1 Resolve Point. As long as you have at least 1 Resolve Point remaining, you can gain the improvisation’s effect without spending the Resolve Point. This ability has no benefit if the improvisation requires more than 1 Resolve Point. In addition, when you roll your expertise die, you can add 2d8 rather than 1d8+4 to the result of your skill check. If, for some reason, your bonus gained from expertise isn’t 1d8+4, you can’t use this option.",
+        "page": 61
+      },
+      {
+        "name": "Clever Feint",
+        "kind": "EX",
+        "text": "As a standard action, you can fake out an enemy within 60 feet, making that enemy open to your attacks. Attempt a Bluff check with the same DC as a check to feint against that enemy (though this isn’t a standard check to feint, so Improved Feint and Greater Feint don’t apply). Even if you fail, that enemy is flat-footed against your attacks (see page 276) until the end of your next turn. If you succeed, the enemy is also flat-footed against your allies’ attacks until the end of your next turn. You can’t use clever feint against a creature that lacks an Intelligence score. At 6th level, you can spend 1 Resolve Point to treat a failed Bluff check for clever feint as if it were a success.",
+        "page": 62
+      },
+      {
+        "name": "Dispiriting Taunt",
+        "kind": "EX",
+        "text": "As a standard action, you can taunt an enemy within 60 feet. Attempt an Intimidate check with the same DC as a check to demoralize that enemy (though this isn’t a check to demoralize, so you can’t use abilities that would apply to a demoralization attempt, like the rattling presence expertise talent). If you fail, that enemy is off-target (see page 276) until the end of your next turn. If you succeed, that enemy is instead shaken (see page 277) until the end of your next turn. This is an emotion and fear effect. At 6th level, you can spend 1 Resolve Point to treat a failed Intimidate check for dispiriting taunt as if it were a success.",
+        "page": 62
+      },
+      {
+        "name": "Don’T Quit",
+        "kind": "EX",
+        "text": "As a standard action, you can signal a single ally within 60 feet. That ally ignores one condition (see page 273) of your choice until the start of your next turn, chosen from the following list: confused, fascinated, fatigued, shaken, sickened, and staggered. While your ally doesn’t suffer the effects of the condition during that period, the condition is merely suppressed, not removed, and its effects resume at the start of your next turn. The condition can still be removed with, technology, and other effects as normal. At 6th level, add the following conditions to the list: cowering, dazed, exhausted, frightened, nauseated, panicked, paralyzed, and stunned.",
+        "page": 62
+      },
+      {
+        "name": "Expanded Attunement",
+        "kind": "EX",
+        "text": "You can use beneficial mind-affecting envoy improvisations to aid allies who usually would not be able to gain benefits from mind-affecting effects, such as constructs, robots, and undead. If the improvisation grants a morale bonus, even allies who can’t normally benefit from morale bonuses gain that bonus.",
+        "page": 62
+      },
+      {
+        "name": "Get ’Em",
+        "kind": "EX",
+        "text": "As a move action, you can choose one enemy within 60 feet. Until the start of your next turn, you and your allies gain a +1 morale bonus to attack rolls made against that enemy. The bonus persists even if the enemy moves beyond 60 feet or out of line of sight or hearing. At 6th level, you can spend 1 Resolve Point to grant this bonus to attack rolls and damage rolls against all enemies who are within 60 feet.",
+        "page": 62
+      },
+      {
+        "name": "Inspiring Boost",
+        "kind": "EX",
+        "text": "As a standard action, you can signal an ally within 30 feet who has taken damage from any attack made by a significant enemy (see page 242) at any point after your last turn ended. That ally regains a number of Stamina Points (up to his maximum) equal to twice your envoy level + your Charisma modifier; at 15th level, this increases to three times your envoy level + your Charisma modifier. Once an ally has benefited from your inspiring boost, that ally can’t gain the benefits of your inspiring boost again until he takes a 10-minute rest to recover Stamina Points. At 6th level, you can spend 1 Resolve Point to add your envoy level to the number of Stamina Points regained.",
+        "page": 62
+      },
+      {
+        "name": "Look Alive",
+        "kind": "EX",
+        "text": "When you spend a Resolve Point to regain Stamina Points after a 10-minute rest, all allies who stay within 60 feet of you throughout the rest gain a +2 morale bonus to Perception and initiative checks for the next hour or until the next 10-minute rest to recover Stamina Points, whichever comes first.",
+        "page": 62
+      },
+      {
+        "name": "Not In The Face",
+        "kind": "EX",
+        "text": "As a move action, you can choose one enemy within 60 feet. That enemy must succeed at a Will save or take a –4 penalty to all attacks it makes against you until the end of your next turn. At 6th level, you can spend 1 Resolve Point to make the enemy take the penalty with no saving throw allowed.",
+        "page": 62
+      },
+      {
+        "name": "Universal Expression",
+        "kind": "EX",
+        "text": "When using a language-dependent improvisation that affects an enemy, you can use the improvisation against that enemy even if the two of you do not share a language.",
+        "page": 62
+      },
+      {
+        "name": "Dd Watch Your Step",
+        "kind": "EX",
+        "text": "When an ally within 60 feet must succeed at a Reflex save to avoid a harmful effect, as a reaction before your ally attempts the saving throw, you can grant the ally a +2 bonus to that saving throw. At 6th level, you can spend 1 Resolve Point to have the ally roll twice on the saving throw and take the better result. Both of those rolls benefit from the +2 bonus provided by this ability. 4th Level You must be at least 4th level to choose the following envoy improvisations.",
+        "page": 63
+      },
+      {
+        "name": "Clever Attack",
+        "kind": "EX",
+        "text": "You can make an attack that throws your enemy off-balance. As a standard action, you can make a single attack against a target within 60 feet and gain the benefits of clever feint (attempting a Bluff check against the target as normal). Apply the effects of clever feint before resolving your attack. You must have the clever feint envoy improvisation to choose this improvisation.",
+        "page": 63
+      },
+      {
+        "name": "Duck Under",
+        "kind": "EX",
+        "text": "You can duck under a foe’s melee attack, causing it to overextend and move into a position more favorable to you. You must take the total defense action (see page 247) to use this ability. If, before the start of your next turn, a foe misses you with a melee attack, as a reaction you can attempt a reposition combat maneuver with a +8 bonus to your attack roll against that foe.",
+        "page": 63
+      },
+      {
+        "name": "Focus",
+        "kind": "EX",
+        "text": "As a standard action, you can encourage a single ally within 60 feet to focus on the danger at hand. If that ally is flat-footed or off-target, you end that condition. If circumstances would cause the ally to immediately become flat-footed or off-target again, you instead suppress that condition for 1 round.",
+        "page": 63
+      },
+      {
+        "name": "Hurry",
+        "kind": "EX",
+        "text": "As a standard action, you can grant a single move action to an ally within 60 feet. The ally can use that move action during her next turn to take a guarded step, move up to her speed, or draw or sheathe a weapon. The ally can use her extra move action in between her other actions, and she can even use it before or after a full action. A can use no more than one extra action from hurry in a single round.",
+        "page": 63
+      },
+      {
+        "name": "Long-Range Improvisation",
+        "kind": "EX",
+        "text": "Double the range of your improvisations with ranges of at least 30 feet.",
+        "page": 63
+      },
+      {
+        "name": "Quick Dispiriting Taunt",
+        "kind": "EX",
+        "text": "You can use dispiriting taunt as a move action instead of a standard action. You must have the dispiriting taunt envoy improvisation to choose this improvisation.",
+        "page": 63
+      },
+      {
+        "name": "Quick Inspiring Boost",
+        "kind": "EX",
+        "text": "You can use inspiring boost as a move action instead of a standard action, though when you do so, the number of Stamina Points your ally recovers is reduced by your envoy level. You must have the inspiring boost envoy improvisation to choose this improvisation.",
+        "page": 63
+      },
+      {
+        "name": "Watch Out",
+        "kind": "EX",
+        "text": "As a reaction, when an enemy makes a ranged attack against an ally within 60 feet of you, you can warn that ally of the danger. You must spend your reaction when the enemy CLASSE declares the attack but before it makes the attack roll. Your ally can spend a reaction to gain a +4 to AC against the triggering attack. Once the triggering attack is resolved, the ally falls prone. At 8th level, you can spend 1 Resolve Point to prevent your ally from falling prone after the attack. 6th Level You must be at least 6th level to choose the following envoy improvisations. TACTICA",
+        "page": 63
+      },
+      {
+        "name": "Clever Improvisations",
+        "kind": "EX",
+        "text": "The first time you would spend Resolve Points on one of your STARSH envoy improvisations, reduce the cost by 1 Resolve Point (minimum 0). This ability refreshes whenever you take a A 10-minute rest to recover Stamina Points and after an 8-hour SPELL rest to recover Resolve Points, reducing the Resolve Point cost of your next envoy improvisation after the rest. MASTER",
+        "page": 63
+      },
+      {
+        "name": "Draw Fire",
+        "kind": "EX",
+        "text": "As a standard action, you can spend 1 Resolve Point to make all enemies within 100 feet take a –4 penalty to all ranged attacks they make that don’t target you until the end of your next turn. PATHFIND LEGAC This penalty remains even if you and an enemy move more than 100 feet away from each other, and enemies that weren’t within 100 feet when you used draw fire don’t take the penalty if they later come within range.",
+        "page": 63
+      },
+      {
+        "name": "Heads Up",
+        "kind": "EX",
+        "text": "When you succeed at a Perception check, as a reaction, you can signal a single ally within 60 feet. That ally can act as if he had also succeeded at the Perception check with the same result.",
+        "page": 63
+      },
+      {
+        "name": "Improved Get ’Em",
+        "kind": "EX",
+        "text": "Your morale bonus from get ’em increases to +2. As a standard action, you can make a single attack against a target within 60 feet. You and your allies within 60 feet gain the benefits of get ’em against that target (applying these effects before making the attack roll). If you spend 1 Resolve Point when using this ability, you grant a +2 morale bonus to attack and damage rolls against all enemies who are within 60 feet. You must have the get ’em envoy improvisation to choose this improvisation.",
+        "page": 63
+      },
+      {
+        "name": "Desperate Defense",
+        "kind": "EX",
+        "text": "As a move action, you can cause one ally adjacent to you to not be considered helpless (see page 276) for the purpose of actions that can be used only against helpless creatures (such as a coup de grace). This effect ends if the creature ceases to be adjacent to you or at the beginning of your next turn, whichever comes first.",
+        "page": 64
+      },
+      {
+        "name": "Expert Attack",
+        "kind": "EX",
+        "text": "As a move action, you can spend 2 Resolve Points to add your bonus from expertise to your next attack roll before the end of your turn.",
+        "page": 64
+      },
+      {
+        "name": "Hidden Agenda",
+        "kind": "EX",
+        "text": "You’re an expert at veiling your true thoughts and goals. Whenever a creature attempts a Sense Motive check to detect a deception of yours, the creature must roll twice and take the worse of the two results. When you attempt a saving throw against an effect or ability that would read your thoughts or reveal your motives, you can roll twice and take the better of the two results.",
+        "page": 64
+      },
+      {
+        "name": "Improved Hurry",
+        "kind": "EX",
+        "text": "You can use the hurry envoy improvisation as a move action instead of a standard action. You must have the hurry envoy improvisation to choose this improvisation. At 12th level, you can use hurry as a standard action and spend 1 Resolve Point to grant a standard action instead of a move action.",
+        "page": 64
+      },
+      {
+        "name": "Situational Awareness",
+        "kind": "EX",
+        "text": "If you ready an action, once before the trigger you selected occurs, you can spend 1 Resolve Point to change both the trigger and the action you have ready. You must ready an action that takes the same kind of action as your originally readied action, or you must ready a lesser action. (For example, if you readied a standard action, you could switch to another standard action, a move action, or a swift action, and if you readied a move action, you could switch to another move action or a swift action.)",
+        "page": 64
+      },
+      {
+        "name": "Sustained Determination",
+        "kind": "EX",
+        "text": "As a move action, you can spend 2 Resolve Points to grant an ally within 60 feet 1 Resolve Point that he can spend to empower one of his abilities, even if he has spent all of his own Resolve Points. The ally must spend the Resolve Point before the start of your next turn; if he does not do so, he loses the Resolve Point and you still lose the Resolve Points you spent. You can’t grant the same ally the benefits of this ability again until both you and your ally have recovered your Resolve Points after an 8-hour rest or its equivalent.",
+        "page": 64
+      },
+      {
+        "name": "Additional Skill Expertise",
+        "kind": "EX",
+        "text": "Choose another skill in which you have at least 1 rank from the list of you can choose with the expertise class feature; you can use expertise with that skill. You can choose this talent up to three times, choosing a different skill each time. Altered Bearing (Ex; Disguise) You can quickly adjust your posture, your stride, your demeanor, and the way your clothes and gear fit, causing casual observers to fail to recognize your true appearance. When you attempt a Disguise check to alter minor details of your appearance, you can forgo your expertise die to attempt the check as a move action. You don’t reduce the DC by 5 for attempting to alter only minor details, and if an observer succeeds at an opposed Perception check that pierces your disguise, he also realizes your true race and what features you have disguised. You can’t use this ability for more complex disguises. Analyst (Ex; Sense Motive) You have been taught to carefully consider your own assumptions, making it much less likely you assign false motives to other creatures. When using Sense Motive to detect deception or discern a secret message, as long as your expertise die roll result is not a 1, you don’t think a truthful statement contains deceptions or infer false information from a secret message even if you fail your check by 5 or more. Cautious Expertise (Ex; see below) Choose a skill you have selected with the skill expertise class feature. When you take 20 (see page 133) with this skill, you can roll your expertise die twice and take the better result. You can choose this talent up to three times, choosing a different skill selected with the skill expertise class feature each time. Convincing Liar (Ex; Bluff) When you attempt a Bluff check, you can choose not to roll your expertise die until later. After you determine what the check’s result would be, you can choose to either roll your expertise die and add the result to the total or forgo the expertise die and reroll the check (see page 243). At 9th level, you can spend 1 Resolve Point to reroll the check and add the result of your expertise die. Cultural Savant (Ex; Culture) As long as you have enough time, you can take 20 on Culture checks to recall knowledge, even if you don’t have access to a computer terminal or other means of research.",
+        "page": 64
+      }
+    ]
+  },
+  {
+    "name": "Mechanic",
+    "chapter": 4,
+    "page": 68,
+    "features": [
+      {
+        "name": "Artificial Intelligence",
+        "kind": "EX",
+        "text": "1st Level You construct an artificial intelligence (or AI), a sophisticated program of self-motivated code that you can access for help in a variety of endeavors. This AI is the product of your own genius, far more advanced and complicated than any available for sale to consumers (though it falls short of being truly self-aware), and only you know the secrets of its and operation. Your AI can take one of two forms: a drone or an exocortex. You must pick one of these forms upon taking your first level of mechanic, and once this choice is made, it cannot be changed. Drone You begin play with a powerful robotic drone to house your AI. You build and control this drone, which accompanies you on your adventures and is capable of combat, espionage, and other specialized tasks. As you gain levels, your drone advances in sophistication and gain additional abilities. While the value of your drone is immense, only you, with your extensive knowledge of its quirks and security measures, can ever hope to operate or repair it. Drones are detailed in Drones beginning on page 74. Exocortex You begin play with an exocortex, an artificial processor that interacts with and augments your biological brain’s cognitive functions, which can aid you in a variety of tasks, from combat to digital infiltration. Your exocortex is implanted within your physical body or brain, similar to a piece of cybernetic hardware, allowing your AI to access your mind and feed you information. As you gain levels, your exocortex advances in sophistication and processing power—see Exocortex on page 79. Only you can access or interact with your exocortex.",
+        "page": 69
+      },
+      {
+        "name": "Overload",
+        "kind": "EX",
+        "text": "3rd Level As a standard action, you can cause a short in an electronic device, including most ranged energy weapons, melee weapons with the powered special property, or a single armor upgrade. This makes the device nonfunctional for 1 round. Overload doesn’t cause a locked door, safe, or other device to open, but it prevents anyone from opening it for 1 round. You must be adjacent to the device to use this ability. If you have a drone, you can instead use this ability on an electronic device adjacent to your drone. If you have an exocortex with the wireless hack ability, you can instead use this ability on any electronic device within range of your exocortex’s wireless hack. If you use overload on an item or armor upgrade in someone’s possession, the owner can attempt a Reflex saving throw to negate the effect (DC = 10 + half your mechanic level + your Intelligence modifier). Overload doesn’t affect androids, cybernetics, drones, powered armor, robots, or creatures with the technological subtype (all of which have shielding against this sort of attack), or items larger than Medium. Once a device has been successfully overloaded, a residual static charge prevents that device from being overloaded again for 1 minute.",
+        "page": 70
+      },
+      {
+        "name": "Weapon Specialization",
+        "kind": "EX",
+        "text": "3rd Level You gain the Weapon Specialization as a bonus for each weapon type this class grants you proficiency with.",
+        "page": 70
+      },
+      {
+        "name": "Remote Hack",
+        "kind": "EX",
+        "text": "5th Level You can use your custom rig to attempt Computers and Engineering skill checks at a range of 20 feet. At 7th level and every 2 levels thereafter, this range increases by 10 feet. A target of this ability (or a creature attending or observing your target) can attempt a Perception or Sense Motive check (DC = 10 + 1-1/2 × your mechanic level + your Intelligence modifier) to determine that you are the origin of this activity.",
+        "page": 70
+      },
+      {
+        "name": "Expert Rig",
+        "kind": "EX",
+        "text": "7th Level Your custom rig has improved. Whenever you use your custom rig to successfully hack into a computer, you can also disable one countermeasure installed in the system (except firewalls). In addition, your custom rig can now be used as any engineering or hacking specialty kit of item level 6th or lower, and it has",
+        "page": 70
+      },
+      {
+        "name": "Miracle Worker",
+        "kind": "EX",
+        "text": "7th Level As a move action, you can repair damage to a starship’s systems or modify a suit of armor or weapon to function more efficiently. To use this ability, you must be able to handle the item affected without impediment. You can use this ability once per day at 7th level, plus one additional time per day for every 4 mechanic levels you have beyond 7th. The exact effect of this ability depends on the object or system you are modifying. Armor: You grant a +2 enhancement bonus to a suit of armor’s EAC and KAC for 1 minute. Weapon: You grant a +2 enhancement bonus to a weapon’s attack and damage rolls for 1 minute. Damaged Ship: You restore a number of Hull Points equal to the starship's base frame HP increment. If this raises the ship’s HP over a multiple of its Critical Threshold, you can repair critical damage to one system per multiple, reducing its severity by one step. For example, if your starship’s Critical Threshold is 8 and you restore 10 HP, reducing the damage to the hull from 17 HP to 7 HP, you could restore one system from wrecked to glitching. Using this ability during starship combat is your action for the turn, and you can do it only during the engineering phase. See page 292 for more on ship construction and page 320 for more on damage to ships.",
+        "page": 70
+      },
+      {
+        "name": "Override",
+        "kind": "EX",
+        "text": "9th Level Your overload class feature now affects androids, drones, robots, and creatures with the technological subtype, which must succeed at a Will saving throw (DC = 10 + half your mechanic level + your Intelligence modifier) or be dazed for 1 round. If the target fails its saving throw by 10 or more, it is not dazed and you can dictate its actions for 1 round, though these actions can’t be obviously self-destructive. Once a creature has attempted a saving throw against this attack (regardless of the result), it is immune to this attack for 24 hours.",
+        "page": 70
+      },
+      {
+        "name": "Coordinated Assault",
+        "kind": "EX",
+        "text": "11th Level If you have a drone, whenever both you and your drone make attacks against the same target, you each receive a +1 circumstance bonus to your attack rolls. If you have an exocortex instead, whenever you and your exocortex are both attempting to hack a system, you each receive a +1 circumstance bonus to the checks to gain access. In either case, these bonuses increase to +2 at 17th level.",
+        "page": 70
+      },
+      {
+        "name": "Advanced Rig",
+        "kind": "EX",
+        "text": "13th Level Your custom rig’s computer functions gain a bonus firewall",
+        "page": 70
+      },
+      {
+        "name": "Control Net",
+        "kind": "EX",
+        "text": "17th Level You are capable of operating multiple AIs, one in a drone and one in an exocortex. You must divide up your mechanic level between these different AIs, and each gains abilities based on the number of levels you assign to it. Every time you gain a level in mechanic, you can change the distribution of levels between these AIs using your custom rig after 24 hours of uninterrupted work. While each AI can act independently to the limits of its ability, you can control them as normal (although you can directly control only one AI at a time). If the number of levels assigned to your exocortex is less than your mechanic level, your exocortex grants a smaller increase to your base attack bonus when using combat tracking (see page 79), as noted in the table below. You gain additional exocortex abilities, such as wireless hack and multitasking, based upon the level you assign to it as normal. INCREASE TO BASE LEVELS ASSIGNED ATTACK BONUS 1–4 +1 5–8 +2 9–12 +3 13–16 +4 17–20 +5",
+        "page": 71
+      },
+      {
+        "name": "Ghost In The Machine",
+        "kind": "EX",
+        "text": "19th Level When using your override class feature to affect an android, drone, robot, or creature with the technological subtype, a target that fails its saving throw by any amount is not dazed, and you can instead dictate its actions for the next round. These actions can’t be obviously self-destructive. Once a creature has attempted a saving throw against this attack (regardless of the result), it is immune to this attack for 24 hours unless you spend 1 Resolve Point. You can continue to spend Resolve Points in this manner each round to make the creature susceptible to override again.",
+        "page": 71
+      },
+      {
+        "name": "Superior Rig",
+        "kind": "EX",
+        "text": "19th Level Your custom rig’s computer functions now gain bonus lockout and wipe countermeasures. You can use your custom rig normally even when its lockout is active (you have special authorization no one else can access under any circumstances), and while any wiped data cannot be recovered by anyone else (as if the data module were destroyed), you can automatically recover it with 8 hours of work. These countermeasures have no additional cost and do not count against the maximum number of countermeasures your custom rig can have.",
+        "page": 71
+      },
+      {
+        "name": "Tech Master",
+        "kind": "EX",
+        "text": "20th Level You are a master of technology. You can spend 1 Resolve Point to craft any technological weapon, armor, or item at a rate of CLASSE 1 minute per item level or spend 1 Resolve Point to convert any existing technological armor or weapon into another suit of armor or another weapon of equal or lesser value at a rate of 1 minute per item level. This uses the normal crafting presented on page 235, but the item being converted counts as its full value in crafting components. You cannot convert a one- handed weapon into a two-handed weapon. When converting an item into a cheaper item, any excess value is lost and cannot be reclaimed by converting the item back. TACTICA MECHANIC TRICKS You learn your first mechanic trick at 2nd level and an additional trick every 2 levels thereafter. Mechanic tricks all require you STARSH to meet a minimum mechanic level, and they are organized accordingly. Some mechanic tricks require you to satisfy other A prerequisites, such as having other tricks. SPELL 2nd Level MASTER You must be 2nd level or higher to choose these mechanic tricks. Distracting Hack (Ex) You can hack a computer within 30 feet of a foe to distract that foe, such as with a sudden noise or an image. You must be PATHFIND LEGAC able to access the computer (whether it is your own computer or you are within range to access one manually or via remote hack). This functions as a feint action except that it uses your Computers skill instead of Bluff, so you can apply the benefits of Improved Feint and Greater Feint if you have them.",
+        "page": 71
+      },
+      {
+        "name": "Energy Shield",
+        "kind": "EX",
+        "text": "As a standard action, you can use your custom rig to activate an energy shield around yourself. This shield provides you with a number of temporary Hit Points equal to your Intelligence modifier plus your mechanic level. The shield remains active for 1 minute per mechanic level or until all of its temporary Hit Points are depleted, whichever comes first. Once used, you cannot use this ability again until you spend 1 Resolve Point to regain Stamina Points after a 10-minute rest; your shield automatically shuts off during this period of rest.",
+        "page": 71
+      },
+      {
+        "name": "Hack Directory",
+        "kind": "EX",
+        "text": "Whenever you attempt to hack a system and fail the check, you immediately become aware of any countermeasures that were activated due to your failure. You can then select one",
+        "page": 71
+      },
+      {
+        "name": "Neural Shunt",
+        "kind": "EX",
+        "text": "Once per day, as a reaction when you fail a saving throw against a mind-affecting effect, you can shunt that effect into your exocortex instead. When you do so, you are not affected by the mind-affecting effect, but for the normal duration of that effect, you lose the Skill Focus granted by your exocortex’s memory module and cannot use any of the exocortex’s abilities in any way (including any proficiencies and mods it grants you). When a mind-affecting effect is shunted into the exocortex, such as dispel or break enchantment can be cast on you to end the effect as if you were affected by it. Once the duration of the mind- affecting effect has ended, your exocortex resumes its normal functions. You must have an exocortex to learn this trick.",
+        "page": 72
+      },
+      {
+        "name": "Nightvision Processor",
+        "kind": "EX",
+        "text": "Your visual data processor allows you to see better in conditions of poor lighting, granting you low-light vision and darkvision to a range of 60 feet. You must have the visual data processor mechanic trick to learn this trick.",
+        "page": 72
+      },
+      {
+        "name": "Overcharge",
+        "kind": "EX",
+        "text": "As a standard action, you can use your custom rig to overcharge and attack with a ranged energy weapon or a melee weapon with the powered special property (see page 181) that you’re holding. If you hit, you deal 1d6 additional damage of the same type the weapon normally deals. This attack uses three times as many charges from the battery or power cell as normal and can’t be used if the weapon doesn’t have enough charges. This trick has no effect on a weapon without a battery or power cell. You can instead use this ability as a move action on a touched powered weapon that is unattended or attended by an ally to grant the same effect to that weapon’s next attack before the beginning of your next turn.",
+        "page": 72
+      },
+      {
+        "name": "Overclocking",
+        "kind": "EX",
+        "text": "You have augmented the performance of your AI for maximum response timing. You gain a +2 insight bonus to initiative checks, and either you (if you have an exocortex) or your drone (if you have a drone) gains a +2 insight bonus to Reflex saves.",
+        "page": 72
+      },
+      {
+        "name": "Overload Weapon",
+        "kind": "EX",
+        "text": "As a full action or as a move action by spending 1 Resolve Point, you can cause a powered weapon (either a ranged energy weapon or a melee weapon with the powered special property) in your possession to explode. You can use the weapon as if it were a grenade of the weapon’s item level or lower dealing the weapon’s normal damage type, except the weapon has a range increment of only 10 feet unless it is a thrown weapon. If someone tries to attack with the",
+        "page": 72
+      },
+      {
+        "name": "Portable Power",
+        "kind": "EX",
+        "text": "You can use your custom rig to supply limited power for up to 1 minute to a computer or starship system that lacks power. If this system is part of a much larger network, this trick does not supply power to the entire network, just to a limited point of access (typically a terminal), which might greatly limit functionality. Once you have used portable power on a system, you cannot do so again on that system for 24 hours.",
+        "page": 72
+      },
+      {
+        "name": "Quick Patch",
+        "kind": "EX",
+        "text": "When you attempt to patch a system on a starship, you reduce the number of actions required to do so by one. This does not reduce the time needed to patch a glitching system, but you can patch two systems with one action.",
+        "page": 72
+      },
+      {
+        "name": "Quick Repair",
+        "kind": "EX",
+        "text": "When you attempt to repair an item, you can do so in half the time normally required (to a minimum of a full action).",
+        "page": 72
+      },
+      {
+        "name": "Repair Drone",
+        "kind": "EX",
+        "text": "When you repair your drone in either manner described on page 74, you repair 25% of its maximum Hit Points instead of 10%. You must have a drone to learn this trick.",
+        "page": 72
+      },
+      {
+        "name": "Visual Data Processor",
+        "kind": "EX",
+        "text": "You notice even the smallest shifts in movement, temperature, and vibration, gaining the insight bonus from your bypass class feature to Perception skill checks. 8th Level You must be 8th level or higher to choose these mechanic tricks.",
+        "page": 72
+      },
+      {
+        "name": "Boost Shield",
+        "kind": "EX",
+        "text": "Your energy shield grants you a number of temporary Hit Points equal to your Intelligence modifier + double your mechanic level. In addition, if you have already used your shield, you can spend 1 Resolve Point to use it again without having to regain Stamina Points first. This replenishes your shield’s temporary Hit Points to full. You must have the energy shield mechanic trick to learn this trick.",
+        "page": 72
+      },
+      {
+        "name": "Drone Meld",
+        "kind": "EX",
+        "text": "As a full action while in contact with your drone, you can reconfigure it into a mechanical drone suit (or a backpack-like apparatus, for the Tiny hover drone) that you can wear. While in this form, the drone can’t take any actions or use any of its abilities, but you gain either the drone’s flight system",
+        "page": 72
+      },
+      {
+        "name": "Engineer’s Eye",
+        "kind": "EX",
+        "text": "When you are within 10 feet of a trapped or malfunctioning machine or computer, you receive a free Computers, Engineering, or Perception check (as decided by the GM) to notice the trap or defect, whether or not you are actively looking. In addition, due to your intimate knowledge of your ship, you receive one of these checks whenever you board your ship to notice if anything is wrong with the ship’s systems.",
+        "page": 73
+      },
+      {
+        "name": "Ghost Intrusion",
+        "kind": "EX",
+        "text": "Whenever you use the Computers skill to access a system and you fail to overcome its defenses by 4 or less, you do not trigger any countermeasures and there is no log of your attempt. If you fail by 5 or more, any countermeasures take effect against you as normal.",
+        "page": 73
+      },
+      {
+        "name": "Holographic Projector",
+        "kind": "EX",
+        "text": "Your custom rig can project holographic images as a standard action as often as you like, as per 2nd-level holographic image except it can create speech and has a range of only 120 feet.",
+        "page": 73
+      },
+      {
+        "name": "Hyperclocking",
+        "kind": "EX",
+        "text": "You further improve the response time of your AI. If you have a drone, your drone gains a +1 insight bonus to AC. In addition, if your drone is subjected to an attack that normally allows a Reflex save for half damage, it takes no damage if it succeeds at its saving throw. If you have an exocortex, you gain a +1 insight bonus to AC. In addition, whenever you fail a Reflex saving throw, you can spend 1 Resolve Point to reroll the saving throw (see page 243) and take the higher result. You must have the overclocking mechanic trick to learn this trick.",
+        "page": 73
+      },
+      {
+        "name": "Improved Overcharge",
+        "kind": "EX",
+        "text": "The additional damage of the overcharge mechanic trick increases to 2d6. You must have the overcharge mechanic trick to learn this trick.",
+        "page": 73
+      },
+      {
+        "name": "Invisibility Bypass Processor",
+        "kind": "EX",
+        "text": "Your visual data processor now allows you to see invisible creatures as per see invisibility. You must have the visual data processor mechanic trick to learn this trick.",
+        "page": 73
+      },
+      {
+        "name": "Resistant Energy",
+        "kind": "EX",
+        "text": "Even when your energy shield is inactive, the ambient energy protects you from a particular type of energy attack. Choose acid, cold, electricity, fire, or sonic. You gain resistance 5 against that energy type. You must have the energy shield mechanic trick to learn this trick.",
+        "page": 73
+      },
+      {
+        "name": "Scoutbot",
+        "kind": "EX",
+        "text": "You’re always crafting rudimentary bots in your spare time, and can use them to scout. It takes you 10 minutes and 1 Resolve Point to create a scoutbot. A scoutbot is a Small technological construct, its EAC and KAC are equal to 10 + your mechanic level, and it has 1 Hit Point per mechanic level you have (and no Stamina Points). It has a land speed of 30 feet, and you can control its movements with your custom rig as a move action. It has a camera that streams visual and auditory data back to your rig. The scoutbot uses your saving throw bonuses if necessary. It is untrained in all and has a +0 bonus in all of them, though you can use your own Perception skill when examining the feed from its stream. CLASSE Once created, the scoutbot lasts for 1 minute per mechanic level you have before falling apart unless otherwise destroyed. 14th Level You must be 14th level or higher to choose these mechanic tricks.",
+        "page": 73
+      },
+      {
+        "name": "Extra Mod",
+        "kind": "EX",
+        "text": "If you have a drone, your drone gains an additional basic mod. If you have an exocortex, you gain an additional basic mod. It can’t be a basic mod taken a second time as an TACTICA advanced mod. You can rebuild this extra mod when you gain a mechanic level as with any other mod, but you can’t rebuild this mod to convert it into the advanced version of the mod. STARSH",
+        "page": 73
+      },
+      {
+        "name": "Improved Resistant Energy",
+        "kind": "EX",
+        "text": "A Choose an additional energy type from resistant energy. You SPELL gain resistance 15 against both this and your original energy type. You must have the energy shield and resistant energy MASTER mechanic tricks to learn this trick. Invisibility-Hampering Projector (Ex) As a move action, you can use your custom rig’s holographic projector to project a holographic image in a direct overlay PATHFIND LEGAC over an invisible creature within 120 feet, and your custom rig’s computer moves the image to follow the invisible creature, effectively negating the creature’s invisibility as long as it remains within 120 feet of you. If it moves beyond that range, it breaks the effect until you use this ability again. You must have the holographic projector, invisibility bypass processor, and visual data processor mechanic tricks to learn this trick.",
+        "page": 73
+      },
+      {
+        "name": "Mod Tinkerer",
+        "kind": "EX",
+        "text": "You can spend 24 hours of uninterrupted work to exchange all your drone or exocortex mods at any time, even if you haven’t gained a level. Any other drone features (such as its chassis or bonus ) can still be exchanged only when you gain a level.",
+        "page": 73
+      },
+      {
+        "name": "Saboteur",
+        "kind": "EX",
+        "text": "Whenever you use the Engineering skill to sabotage or disable a device, you can roll twice and take the better result. In addition, if you have the appropriate tools (including your custom rig), performing these tasks takes half the normal amount of time, to a minimum of 1 move action.",
+        "page": 73
+      },
+      {
+        "name": "Superior Overcharge",
+        "kind": "EX",
+        "text": "The additional damage of the overcharge mechanic trick increases to 4d6. You must have the overcharge and improved overcharge mechanic tricks to learn this trick. You can select this trick multiple times. Each time you do after the first, increase the damage by 1d6 (to a maximum of 7d6 if you select it all four times).",
+        "page": 74
+      },
+      {
+        "name": "Ultraclocking",
+        "kind": "EX",
+        "text": "If you have a drone, you can grant the effects of haste to your drone for 1 minute as a move action. If you have an exocortex, you can gain the effects of haste for 1 minute as a move action. Once you or your drone has used this ability, you cannot use it again until you spend 1 Resolve Point to regain Stamina Points from a 10-minute rest. You must have the overclocking and hyperclocking mechanic tricks to learn this trick. DRONES If you choose the drone option for your artificial intelligence, you begin play with a robotic drone that you design. See Building Your Drone below for instructions on creating your drone. All drones have a neutral alignment and the same senses as an ordinary human. A drone is considered a construct with the technological subtype for the purposes of and effects targeting it. Drones have the construct immunities and unliving universal creature (see Starfinder Alien Archive). Your drone speaks all of the languages that you do. Your drone is proficient in your choice of small arms or basic melee weapons, and it gains specialization in that weapon type once you reach 3rd level. Like most constructs, a drone cannot recover from damage on its own. If a drone is reduced to 0 Hit Points, it becomes inactive until it is restored to 1 Hit Point or more. If a drone takes damage from a single attack equal to or greater than its maximum Hit Points while it has 0 current HP, the drone is destroyed. Once per day, you can take 10 minutes to repair your drone, which then recovers 10% of its Hit Point maximum. Additionally, when you take a 10-minute rest and spend a Resolve Point to recover Stamina Points, you can also choose to repair your drone as part of that same time period. If your drone is ever destroyed or lost, you retain its mind and all its subroutines in your custom rig and can replace its body for free using your custom rig after 24 hours of uninterrupted work. You can take a single 8-hour rest during each 24 hours spent working, but any other interruption greater than a moment of conversation requires you to add 12 hours to the time required to rebuild your drone. In addition, every time you gain a mechanic level, you can rebuild your drone from scratch with the same amount of work, allowing you to change any or all of the choices you made for your drone (including ability scores, chassis,, mods, and ). BUILDING YOUR DRONE To build a drone, first choose the drone’s chassis, which along with your mechanic level determines its base statistics. Next, choose your drone’s special abilities and. Finally, select your drone’s modifications (“mods”), which grant your drone additional abilities and allow you to fully customize it. The exact details of your drone’s appearance and personality are up to you.",
+        "page": 74
+      },
+      {
+        "name": "Limited Ai",
+        "kind": "EX",
+        "text": "1st Level Each round on your turn, after you have acted, your drone can take either a move action or a standard action to attack (your CLASSE drone doesn’t make a separate initiative roll). You must be able to issue simple commands to your drone, but you don’t have to spend actions to issue these commands. To receive these commands, your drone must be able to see or hear you or be within range of your custom rig. If you become unconscious or otherwise unresponsive, or if your drone is ever out of range, your drone cannot take any actions until you are again able to command it or it is once more within range.",
+        "page": 75
+      },
+      {
+        "name": "Master Control",
+        "kind": "EX",
+        "text": "1st Level As a move action, you can directly control your drone. This TACTICA allows the drone to take both a move action and any standard action this turn (one from your control, and one from its limited AI). If you also take a swift action, your drone can take a swift STARSH A SPELL MASTER STEALTH DRONE he smallest chassis Sleek and covered in a light-absorbing miniature hoverjets alloy, the stealth drone prowls along PATHFIND LEGAC opulsion (legs or the ground on multiple small legs, lsion on land). This silenced wheels, an air cushion, or void obstacles but some similar form of propulsion. hover drone with This drone specializes in stealth and or weapon mounts infiltration and can vanish almost igned for Small or entirely from sight as long as it hout penalty. remains perfectly still. Starting Statistics Size Small 0 feet (perfect) Speed 40 feet, climb 20 feet AC EAC 10, KAC 12 Good Save Reflex, Will Poor Saves Fortitude, Will Dex 16, Con —, Ability Scores Str 12, Dex 14, Con —, 6 Int 6, Wis 10, Cha 6 xterity, Wisdom Ability Increases Dexterity, Wisdom obatics Bonus Skill Unit Stealth stem (×2, included Initial Mods climbing claws, reactive on mount camouflage, weapon mount",
+        "page": 75
+      },
+      {
+        "name": "Skill Unit",
+        "kind": "EX",
+        "text": "1st Level Choose one of the following: Acrobatics, Athletics, Computers, Engineering, Perception, or Stealth. This is a class skill for your drone, and it gains a number of ranks in the chosen skill equal to your class level. Your drone can use this skill when not under your direct control. You can change your drone’s skill unit whenever you rebuild your drone from scratch. Additionally, whenever you are directly controlling your drone, it can use any of your skill ranks if you wish, assuming it has the appropriate tools to do so (a drone without manipulator arms cannot use Engineering to disable a device, for example).",
+        "page": 76
+      },
+      {
+        "name": "Expert Ai",
+        "kind": "EX",
+        "text": "7th Level Your drone’s AI has grown more sophisticated, giving it a more robust combat routine when not under your direct control. Each round on your turn, the drone can take a move action, take a standard action to attack, or make a full attack (this last option allows it to shoot more than once if it has the necessary weapons to do so). The drone takes a –6 penalty to full attacks made without your direct control instead of the normal –4 penalty. Like limited AI, you must still be conscious and within range.",
+        "page": 76
+      },
+      {
+        "name": "Upgraded Power Core",
+        "kind": "EX",
+        "text": "10th Level Your drone gains a pool of Resolve Points equal to 1 per 2 levels it has (minimum 1). Your drone can spend 1 Resolve Point to make a full attack without requiring your direct control and at only the normal –4 penalty for a full attack instead of the –6 penalty. Your drone regains Resolve Points after a full 8-hour rest as normal.",
+        "page": 76
+      },
+      {
+        "name": "True Ai",
+        "kind": "EX",
+        "text": "20th Level Your drone’s AI can act with complete autonomy. Each round on your turn, your drone can take a full suite of actions (either a full action or else a move action, a standard action, and a swift action) without requiring your direct control, and it makes full attacks without your direct control with the normal –4 penalty. You don’t need to issue commands to your drone for it to take actions. You must still directly control the drone for it to use your skill ranks. DRONE When choosing for your drone, you can choose from the following: Blind-Fight, Cleave, Deadly Aim, Far Shot, Great Cleave, Great Fortitude, Improved Combat Maneuver, Improved Critical, Iron Will, Jet Dash, Kip Up, Lightning Reflexes, Lunge, Mobility, Multi-Weapon Fighting, Nimble Moves, Opening Volley, Penetrating Attack, Shot on the Run, Skill Focus, Skill Synergy, Slippery Shooter, Spring Attack, Strike Back, Suppressive Fire, Versatile Focus, Versatile Specialization, Weapon Focus, and Weapon Specialization. At 10th level, when the drone has an upgraded power core, you can also choose Extra Resolve, Improved Great Fortitude, Improved Iron Will, and Improved Lightning Reflexes. GMs can expand this list to include from other sources. DRONE MODS As you gain levels, your drone gains custom modifications,",
+        "page": 76
+      },
+      {
+        "name": "Armor Slot",
+        "kind": "EX",
+        "text": "Your drone gains an armor upgrade slot for an armor upgrade (see page 204). If you do not already have an armor upgrade to install, you must purchase one separately. You can install the armor upgrade only if your drone has enough open upgrade slots to meet the upgrade’s requirements. You can select this mod up to four times, each time adding an additional slot.",
+        "page": 77
+      },
+      {
+        "name": "Camera",
+        "kind": "EX",
+        "text": "Your drone has a camera that you can see through using your custom rig as long as your drone is within range. The camera has ordinary sight, and is capable of seeing whatever an ordinary human could see. The camera can also record up to 1 hour of footage, which can be downloaded and viewed using your custom rig.",
+        "page": 77
+      },
+      {
+        "name": "Cargo Rack",
+        "kind": "EX",
+        "text": "Your drone is outfitted with cargo space. The drone’s Strength score counts as 4 higher for the purpose of how determining much bulk it can carry, but all of this extra bulk must be stored gear and cargo, not mounted weapons, armor mods, or the like. This does not affect the drone’s actual Strength score in any way, merely how much it can carry. Due to its size, a drone might still be unable to carry awkward or unwieldy items.",
+        "page": 77
+      },
+      {
+        "name": "Climbing Claws",
+        "kind": "EX",
+        "text": "Your drone gains a climb speed equal to half its land speed. This mod can be applied to only combat and stealth drones.",
+        "page": 77
+      },
+      {
+        "name": "Enhanced Armor",
+        "kind": "EX",
+        "text": "Your drone gains a +2 bonus to its AC. At 11th level, you can choose this mod a second time as an advanced mod.",
+        "page": 77
+      },
+      {
+        "name": "Enhanced Senses",
+        "kind": "EX",
+        "text": "Your drone gains low-light vision, darkvision to 60 feet, and a +2 insight bonus to Perception skill checks. If your drone has the camera mod, the camera gains these senses as well.",
+        "page": 77
+      },
+      {
+        "name": "Extra Ammo",
+        "kind": "EX",
+        "text": "One of your drone’s weapon mounts can hold two additional batteries, magazines, or other type of ammunition in addition",
+        "page": 77
+      },
+      {
+        "name": "Hardened Ai",
+        "kind": "EX",
+        "text": "Your drone’s AI is secured against outside influence. Any attempt to hack your drone takes a –4 penalty, and your drone receives a +4 insight bonus to saving throws against or effects that attempt to take control of the drone or otherwise dictate its actions. Hydrojets (Ex) CLASSE Your drone is equipped with miniature marine jet engines, granting it a swim speed equal to half its land speed. This mod can be applied to only combat drones and stealth drones. Jump Jets (Ex) Your drone is equipped with powerful miniature jets. It can use these jets to jump up to 30 feet as a move action (either vertically, horizontally, or in any combination that does not exceed 30 feet). If applied to a hover drone, these jets instead allow your drone to increase its fly speed by 30 feet for 1 TACTICA round. Once used, these jets must cool down for 1 minute before they can be used again. STARSH",
+        "page": 77
+      },
+      {
+        "name": "Manipulator Arms",
+        "kind": "EX",
+        "text": "Your drone is equipped with two robotic arms with simple A hands. They can perform most functions that your arms can SPELL perform (such as opening doors, typing on a keypad, wielding a weapon, or attempting skill checks that require manual MASTER dexterity), but attacks made with them take a –4 penalty. Melee Weapon Arm (Ex) Your drone is equipped with a robotic arm to which you can affix a one-handed melee weapon, allowing your drone to PATHFIND LEGAC wield that weapon and attack with it. This weapon cannot be disarmed. Wielding a two-handed melee weapon requires two melee weapon arms. If you do not already have a weapon to equip, you must purchase it separately. Swapping out a weapon in a melee weapon arm requires use of your custom rig and 1 hour of work. You can select this mod multiple times, each time adding an additional melee weapon arm to the drone.",
+        "page": 77
+      },
+      {
+        "name": "Resistance",
+        "kind": "EX",
+        "text": "Your drone gains resistance to an energy type of your choice— acid, cold, electricity, fire, or sonic—equal to your mechanic level, to a maximum of 10. You can select this mod multiple times. Its effects do not stack; each time you select this mod, it must apply to a different energy type from the list above.",
+        "page": 77
+      },
+      {
+        "name": "Riding Saddle",
+        "kind": "EX",
+        "text": "Your drone is equipped with a seat and programming to carry a rider as a combat-trained mount. If you ride your drone, it must be at least your size or larger. To carry another rider, the drone must be at least one size larger than the rider. You no",
+        "page": 77
+      },
+      {
+        "name": "Skill Subroutines",
+        "kind": "EX",
+        "text": "Choose another skill from the skill unit list. This is a class skill for your drone, which gains a number of ranks in that skill equal to your mechanic level. Your drone also increases its Intelligence score by 2. At 11th level, you can choose this mod a second time as an advanced mod. If you do, choose an additional skill to become a class skill for your drone (this skill doesn’t have to be on the skill unit list). Your drone gains ranks in the skill equal to your mechanic level. Your drone also increases its Intelligence score again by 2.",
+        "page": 78
+      },
+      {
+        "name": "Smuggler’s Compartment",
+        "kind": "EX",
+        "text": "Your drone has a secret compartment that can hold a single item of light bulk or smaller. A successful Perception check (DC = 15 + your mechanic level) is needed to notice or find the compartment. Accessing this compartment is a move action.",
+        "page": 78
+      },
+      {
+        "name": "Tool Arm",
+        "kind": "EX",
+        "text": "Select one technological item from Chapter 7: of no more than light bulk and an item level no higher than your mechanic level. Your drone is equipped with a robotic arm with that item attached and the proper programming to use the item, although it cannot use a tool that requires skill checks unless it also has ranks in the relevant skill (or you have ranks in the relevant skill and the drone is under your direct control).",
+        "page": 78
+      },
+      {
+        "name": "Weapon Mount",
+        "kind": "EX",
+        "text": "You can affix a small arm or another one-handed ranged weapon on your drone, allowing it to wield that weapon and attack with it. This weapon cannot be disarmed. Mounting a longarm, a heavy weapon, or another two-handed ranged weapon requires two weapon mounts. A weapon mount can hold up to two batteries, two magazines, or two of another type of ammunition for the affixed weapon, provided this ammunition is of light bulk or less. Multiple weapon mounts used to affix a single two-handed weapon count as a single weapon mount for the purpose of how much ammunition it can hold. The drone reloads these batteries or magazines automatically, which takes the usual amount of time for the weapon. Spent batteries or magazines are stored within the drone. You can replace all of a weapon mount’s batteries or magazines as a move action. You must purchase separately or already have the weapon and ammunition for use with a weapon mount. You can replace the weapon with any other weapon that meets the criteria for your mount (for example, if you have two weapon mounts, you could replace a longarm with a heavy weapon). Swapping out a weapon in a weapon mount requires use of your custom rig and 1 hour of work. You can select this mod multiple times, each time adding an additional weapon mount to the drone.",
+        "page": 78
+      },
+      {
+        "name": "Weapon Proficiency",
+        "kind": "EX",
+        "text": "Your drone gains one of the following as a bonus (it must meet all the prerequisites of the chosen ): Advanced Melee Weapon Proficiency, Basic Melee Weapon Proficiency, Heavy Weapon Proficiency, Longarm Proficiency, Small Arm Proficiency, or Special Weapon Proficiency. You can select this mod multiple times; each time, your drone gains another of the available proficiency as a bonus. Advanced Mods 11th Level You must be 11th level or higher to choose these mods.",
+        "page": 78
+      },
+      {
+        "name": "Echolocators",
+        "kind": "EX",
+        "text": "Your drone uses basic echolocation to notice unseen foes. The drone gains blindsense (sound) with a range of 60 feet.",
+        "page": 78
+      },
+      {
+        "name": "Energy Shield",
+        "kind": "EX",
+        "text": "Your drone gains an energy shield that provides it with a number of temporary Hit Points equal to your mechanic level. This shield remains active until all of its temporary Hit Points are depleted. The drone can replenish the shield’s Hit Points to full by spending 1 Resolve Point when you rest to regain Stamina Points. You can select this mod a second time to double the energy shield’s temporary Hit Points.",
+        "page": 78
+      },
+      {
+        "name": "Excavator",
+        "kind": "EX",
+        "text": "Your drone gains a burrow speed equal to half its land speed. It can use this speed to move through clay, dirt, earth, and sand. It does not leave a hole behind, nor is its passage marked on the surface.",
+        "page": 78
+      },
+      {
+        "name": "Flight System",
+        "kind": "EX",
+        "text": "Your drone gains a fly speed equal to half its land speed with average maneuverability for up to 10 minutes per day. This duration need not be continuous, but it must be used in 1-minute increments. You can select this mod a second time; in this case, the drone’s fly speed has perfect maneuverability and increases to its full land speed, and there is no limit on the amount of time it can fly.",
+        "page": 78
+      },
+      {
+        "name": "Greater Resistance",
+        "kind": "EX",
+        "text": "Choose one type of energy for which your drone already has the resistance mod. Increase your drone’s resistance to that energy type by 5. You can select this mod multiple times. Its effects do not stack. Each time you select this mod, it applies to a different energy type for which your drone has the resistance mod.",
+        "page": 78
+      },
+      {
+        "name": "Invisibility Field",
+        "kind": "EX",
+        "text": "Once per day as a standard action, your drone can turn invisible for 10 minutes, as per the invisibility spell. If it makes an attack during this time, the invisibility ends. Your drone can spend 2 Resolve Points to use this ability again on the same day. Your drone must have the reactive camouflage mod to select this.",
+        "page": 78
+      },
+      {
+        "name": "Medical Subroutine",
+        "kind": "EX",
+        "text": "Your drone is equipped with first aid capabilities. If you are",
+        "page": 78
+      },
+      {
+        "name": "Reactive Camouflage",
+        "kind": "EX",
+        "text": "Your drone is equipped with a thin coating that can change color to match the drone’s surroundings. Whenever your drone stays stationary for 1 round, it gains a +10 bonus to Stealth checks (this bonus doesn’t stack with the invisibility spell or similar effects). If your drone takes any action, it loses this bonus until it once again spends 1 round remaining still.",
+        "page": 79
+      },
+      {
+        "name": "Reductive Plating",
+        "kind": "EX",
+        "text": "Your drone gains damage reduction 1/—. This increases to DR 2/— at 7th level and increases by 1 again at 13th level and every 3 levels thereafter.",
+        "page": 79
+      },
+      {
+        "name": "Shock Wave",
+        "kind": "EX",
+        "text": "Whenever your drone is reduced to fewer than 10 HP, it immediately shuts down and unleashes a shock wave of electricity as a reaction (even if it is deactivated or destroyed by the attack). This deals 1d6 electricity damage per level to every creature within 10 feet (except the drone). An affected creature can attempt a Reflex save to take half damage (DC = 10 + half your mechanic level + your Intelligence modifier). EXOCORTEX Your exocortex grants you all of the following abilities as you advance in level.",
+        "page": 79
+      },
+      {
+        "name": "Combat Tracking",
+        "kind": "EX",
+        "text": "1st Level Your exocortex provides you with enhanced combat ability, granting you proficiency with heavy armor and longarms. At 3rd level, you gain weapon specialization in longarms just as if your class granted proficiency. As a move action during combat, you can designate a foe for your exocortex to track. As long as that target is in sight, the exocortex feeds you telemetry, vulnerabilities, and combat tactics, allowing you to make attacks against that target as if your base attack bonus from your mechanic levels were equal to your mechanic level. Designating another target causes you to immediately lose this bonus against the previous target.",
+        "page": 79
+      },
+      {
+        "name": "Memory Module",
+        "kind": "EX",
+        "text": "1st Level You can use your exocortex’s memory module to enhance your own knowledge. Once per day, as a reaction while not in combat, you can reroll a failed skill check (see page 243) to",
+        "page": 79
+      },
+      {
+        "name": "Multitasking",
+        "kind": "EX",
+        "text": "15th Level You can designate three targets for your exocortex to track (and designate them all as a single move action). In addition, the range of your exocortex’s wireless hack increases to 40 feet. Your exocortex can also engage in combat tracking and hack a nearby computer at the same time, but the computer counts as one of the exocortex’s designated targets (allowing you to track only two targets at the same time while wirelessly hacking the computer). Lastly, you can access your exocortex’s memory module in combat, even while it is engaged in combat tracking.",
+        "page": 79
+      },
+      {
+        "name": "Quad Tracking",
+        "kind": "EX",
+        "text": "20th Level Your exocortex can track four targets simultaneously, and hacking a nearby computer doesn’t count against that limit.",
+        "page": 79
+      }
+    ]
+  },
+  {
+    "name": "Mystic",
+    "chapter": 4,
+    "page": 82,
+    "features": [
+      {
+        "name": "Healing Touch",
+        "kind": "SU",
+        "text": "1st Level Once per day, you can spend 10 minutes to magically heal an ally up to 5 Hit Points per mystic level.",
+        "page": 84
+      },
+      {
+        "name": "Channel Skill",
+        "kind": "SU",
+        "text": "You draw strange feelings, instincts, knowledge, and urges from your connection, augmenting your prowess in certain tasks. Each connection has two associated with it. You gain a +1 insight bonus to skill checks with your connection’s associated. This bonus increases by 1 at 5th level and every 3 levels thereafter.",
+        "page": 84
+      },
+      {
+        "name": "Mindlink",
+        "kind": "SP",
+        "text": "2nd Level You can form a mental link with creatures you touch, communicating information rapidly through it. You can use mindlink at will as a spell-like ability, though only once per day on any given individual.",
+        "page": 84
+      },
+      {
+        "name": "Weapon Specialization",
+        "kind": "EX",
+        "text": "3rd Level You gain Weapon Specialization as a bonus for each weapon type this class grants you proficiency with.",
+        "page": 84
+      },
+      {
+        "name": "Telepathic Bond",
+        "kind": "SP",
+        "text": "11th Level As a standard action, you can form a telepathic link with up to six other willing creatures, allowing you to communicate telepathically at great distances. This functions as telepathic bond, except the duration is permanent. You can have only one telepathic bond active in this way at any given time; creating a new telepathic bond immediately ends the previous one.",
+        "page": 84
+      },
+      {
+        "name": "Transcendence",
+        "kind": "SP",
+        "text": "19th Level You are close to becoming one with your connection. You can cast each of your connection once per day without consuming a spell slot. In addition, you learn how to temporarily transcend your physical form. Once per day, you can spend 1 Resolve Point to project your consciousness outside of your physical body in the form of an intangible psychic image of yourself. This counts as a 6th-level illusion effect and lasts for a number of rounds equal to your mystic level. While your consciousness is projected, your physical body is considered blind, deaf, and helpless, but you can return to your body as a swift action. You control your psychic image as though it was your own body, and your senses perceive only what the image can see and hear. You move with a fly speed of 60 feet and perfect maneuverability. You can pass through solid objects as though you were incorporeal, but you can’t go farther into a solid object than your space (5 feet for a Medium creature). You can’t directly affect physical objects. Your projected consciousness is immune to most attacks or effects, whether or not they affect incorporeal creatures, but mind- affecting effects have their full effect on you. You can cast any mystic spell or spell-like ability with a range of touch or greater from your projected consciousness. The affect other targets normally. You can’t cast any on your projected consciousness except for illusion. You need not maintain line of effect to your projected consciousness, but if you cross into another plane, even momentarily (including via Drift travel), your mind immediately returns to your physical body.",
+        "page": 84
+      },
+      {
+        "name": "Enlightenment",
+        "kind": "SU",
+        "text": "20th Level You achieve enlightenment, becoming a living incarnation of your connection. You no longer age, nor do you die of old",
+        "page": 84
+      },
+      {
+        "name": "Akashic Knowledge",
+        "kind": "EX",
+        "text": "1st Level You gain the channel skill ability at 1st level (instead of 2nd level). Each day when you recover your spell slots, you can tap into the Akashic Record, enabling you to choose one Profession skill and add that to your list of associated for the channel skill class feature.",
+        "page": 85
+      },
+      {
+        "name": "Access Akashic Record",
+        "kind": "SU",
+        "text": "3rd Level You can access the Akashic Record to augment your. You can spend 1 Resolve Point to attempt a skill check as if you had ranks in that skill equal to your mystic level.",
+        "page": 85
+      },
+      {
+        "name": "Peer Into The Future",
+        "kind": "SU",
+        "text": "6th Level Once per day, you can spend 10 minutes in uninterrupted meditation to receive visions of possible futures. At any point over the next 24 hours, you can declare that you are using the benefit of this ability before rolling one initiative check, saving throw, or skill check. You gain a +4 insight bonus to that check. At 11th level, you can use this ability twice per day, though you can’t use it again until after you’ve used your first bonus.",
+        "page": 85
+      },
+      {
+        "name": "Mind Probe",
+        "kind": "SP",
+        "text": "9th Level You can use mind probe as a spell-like ability a number of times per day equal to your mystic level, lasting for 1 round. A creature that successfully saves against your mind probe is immune to further uses of this ability for 24 hours.",
+        "page": 85
+      },
+      {
+        "name": "Telepathic Memories",
+        "kind": "SU",
+        "text": "12th Level You can share memories at will with allies linked by your telepathic bond class feature. As a full action, you or a linked",
+        "page": 85
+      },
+      {
+        "name": "Memory Palace",
+        "kind": "SU",
+        "text": "15th Level You assemble an extradimensional library to house mental constructs representing your accumulated knowledge. This memory palace has a single shimmering entrance. You can access your memory palace once per day; when you do, the entrance appears within close range. If any CLASSE creatures or objects that were not part of the memory palace when it was created remain inside it, the entrance remains where it first appeared. Only those you designate can enter the memory palace, and the entrance closes and becomes invisible behind you when you enter. Anyone inside can open the entrance and exit the memory palace at will. The only way to enter and exit the memory palace is via the entrance; even plane shift and similar do not access it. You can create any floor plan you desire for your memory palace, up to a number of 10-foot cubes equal to your mystic TACTICA level. Inside, the atmosphere is clean, fresh, and warm; outside conditions don’t affect the memory palace, nor do conditions inside it pass beyond. There is no furniture other STARSH than bookcases, computers, and a few desks and sofas. A number of unseen servants (as per the spell of the same A name) equal to half your mystic level serve as librarians. The SPELL library keeps the same layout each time you access it, though you can alter its appearance each time you gain a level or MASTER by spending 15 minutes concentrating—you don’t need to be inside it to alter it. When you gain this ability, choose one skill that can be used with the recall knowledge task. Consulting your memory palace gives anyone who studies within—including PATHFIND LEGAC you—a +4 enhancement bonus to skill checks to recall knowledge of that type, and creatures inside the memory palace can attempt checks of that type untrained. At 16th level, and at each level thereafter, choose another skill that can be used with the recall knowledge task to which your memory palace’s skill bonus applies.",
+        "page": 85
+      },
+      {
+        "name": "Glean Spell",
+        "kind": "SU",
+        "text": "18th Level Once per day, you can delve into the Akashic Record to cast a spell from either the mystic or technomancer spell list as if it were on your list of known. The spell consumes a spell slot 1 level higher than the level of the spell. Empath Your connection helps you sense emotions and notice details others can’t. You might be a diplomat, an investigator, a mind- reading bodyguard, a ship’s psychologist, or a psychic con artist. Associated Deities: Abadar, Hylax, Iomedae, Sarenrae, Talavet, Triune (Casandalee) Associated: Perception and Sense Motive",
+        "page": 85
+      },
+      {
+        "name": "Empathy",
+        "kind": "SU",
+        "text": "1st Level As a full action, you can attempt a Sense Motive check to read the emotions of a particular creature (DC = 20 or 10 + its Bluff modifier, whichever is higher). If you succeed, you learn its general disposition and attitude toward creatures within 30 feet of it, and you gain a +2 circumstance bonus to Bluff, Diplomacy, Intimidate, and Sense Motive checks against that creature for 1 hour. Whether you succeed or fail, after opening your mind to read emotions, you take a –2 penalty to saving throws against mind-affecting effects for 1 minute.",
+        "page": 86
+      },
+      {
+        "name": "Greater Mindlink",
+        "kind": "SU",
+        "text": "3rd Level You can use your mindlink ability on the same creature as many times per day as you wish, and the communication can be both ways, though the maximum of 10 minutes of communication per round still applies.",
+        "page": 86
+      },
+      {
+        "name": "Emotionsense",
+        "kind": "SU",
+        "text": "6th Level You can detect and locate creatures within 60 feet that have emotions, as if you had blindsense (emotion); see page 262. A creature can keep its emotions calm to avoid detection by this ability by succeeding at a Bluff check with a DC equal to 10 + your Sense Motive modifier, but a creature under the influence of an emotion effect cannot try to avoid detection. Creatures under the effects of nondetection or similar effects automatically avoid detection by this ability. Unless otherwise stated, constructs and creatures with Intelligence scores of 2 or lower don’t have emotions and can’t be sensed this way.",
+        "page": 86
+      },
+      {
+        "name": "Discern Lies",
+        "kind": "SP",
+        "text": "9th Level You can use discern lies as a spell-like ability a number of times per day equal to your mystic level, each time targeting a single creature. This effect lasts 1 round. Once a creature successfully saves against this ability, it becomes immune to further uses of this ability for 24 hours.",
+        "page": 86
+      },
+      {
+        "name": "Greater Emotionsense",
+        "kind": "SU",
+        "text": "12th Level Your emotionsense is far more discerning, as if you had blindsight (emotion); see page 262.",
+        "page": 86
+      },
+      {
+        "name": "Retrocognition",
+        "kind": "SP",
+        "text": "15th Level You can use retrocognition as a spell-like ability at will. When doing so, you take a –2 penalty to saving throws against mind-affecting effects for as long as you concentrate on retrocognition and an equal amount of time afterward. You can spend 1 Resolve Point to negate this penalty.",
+        "page": 86
+      },
+      {
+        "name": "Empathic Mastery",
+        "kind": "SP",
+        "text": "18th Level You can spend 1 Resolve Point to use psychic surgery as a spell-like ability. If you are incapacitated by an effect that psychic surgery could remove and have at least 1 Resolve Point",
+        "page": 86
+      },
+      {
+        "name": "Healing Channel",
+        "kind": "SU",
+        "text": "1st Level You can heal yourself and your allies. You can spend 1 Resolve Point to channel this energy. Healing yourself with channeled energy is a move action, healing an ally you touch is a standard action, and healing all allies within 30 feet is a full action. This energy restores 2d8 Hit Points and increases by 2d8 at 3rd level and every 3 levels thereafter.",
+        "page": 86
+      },
+      {
+        "name": "Lifelink",
+        "kind": "SU",
+        "text": "3rd Level At the start of each turn, you can choose an ally within 30 feet who has taken Hit Point damage and transfer her wounds to yourself, dealing an amount of damage up to your mystic level to your Hit Points (bypassing any Stamina Points you may have) and healing the ally’s Hit Points an equal amount. This doesn’t require any action on your part. You can’t prevent or reduce the damage you take from lifelink.",
+        "page": 86
+      },
+      {
+        "name": "Healer’s Bond",
+        "kind": "SP",
+        "text": "6th Level As a standard action, you can form a bond with up to three allies, allowing you to constantly sense their condition as per the status spell. This bond lasts until dispelled or until you create a new healer’s bond, which immediately ends the previous one. At 11th level, when you gain the telepathic bond class feature, you also gain the effects of status on all creatures linked by your telepathic bond.",
+        "page": 86
+      },
+      {
+        "name": "Steal Life",
+        "kind": "SU",
+        "text": "9th Level As a standard action, you can spend 1 Resolve Point to steal part of a creature’s life force and transfer it to yourself or others. You must touch the target (requiring a successful melee attack against its EAC), which deals 1d6 damage for every 2 mystic levels you have (maximum 10d6). Choose an ally within 30 feet; that ally recovers an amount of Hit Points equal to the damage dealt (to a maximum of the foe’s remaining Hit Points). Alternatively, you can heal yourself instead, but you restore only a number of Hit Points equal to half the damage dealt. If this heals the recipient (you or your ally) up to maximum Hit Points, any excess persists for 1 hour as temporary Hit Points. If your attack misses, you don’t lose the Resolve Point.",
+        "page": 86
+      },
+      {
+        "name": "Channel Bond",
+        "kind": "SU",
+        "text": "When you use healing channel as a standard action, you can heal an ally linked by your telepathic bond class feature as if you were touching that ally, as long as the ally is within 120 feet. When you use healing channel as a full action, it heals all allies linked by your telepathic bond class feature within 120 feet (as well as all other allies within 30 feet).",
+        "page": 87
+      },
+      {
+        "name": "Channel Life",
+        "kind": "SU",
+        "text": "15th Level If you use healing channel on a creature that has died within 1 round, you can bring it back to life as per a 5th- level mystic cure spell.",
+        "page": 87
+      },
+      {
+        "name": "Deny Death",
+        "kind": "SU",
+        "text": "18th Level You are immune to death effects and negative levels. If you would normally die from damage, as long as you have at least 1 Resolve Point remaining, you can immediately spend all of your remaining Resolve Points to instead stay alive. If your Hit Points would have been reduced to 0, you now have 1 Hit Point instead. Once you use this ability, you can’t regain Resolve Points again until you rest for 8 hours, even if you have another means to do so. Mindbreaker You use your raw will and understanding of the mind’s structure to crush and demoralize your enemies. You might be a special ops assassin, a psychic interrogator, or a righteous military crusader breaking the enemy’s spirit on the battlefield. Associated Deities: Besmara, Damoritosh, The Devourer, Iomedae, Urgathoa, Zon-Kuthon Associated: Bluff and Intimidate: 1st—6th mind thrust; replaced by 1st—lesser confusion, 2nd—inflict pain, 3rd—synaptic pulse, 4th—confusion, 5th— feeblemind",
+        "page": 87
+      },
+      {
+        "name": "Share Pain",
+        "kind": "SU",
+        "text": "1st Level Whenever a foe deals damage to you, you can spend 1 Resolve Point as a reaction to shift some of the pain back onto that foe. Unless the foe succeeds at a Will save, reduce the damage you take from the attack by your mystic level (to a maximum of the attack’s damage), and the foe takes an equal amount of damage. This is a mind-affecting pain effect.",
+        "page": 87
+      },
+      {
+        "name": "Backlash",
+        "kind": "SU",
+        "text": "3rd Level Whenever a foe succeeds at a Will save against one of your and completely negates the effect, that foe takes 1 nonlethal damage for each mystic level you have. This is a mind-affecting pain effect.",
+        "page": 87
+      },
+      {
+        "name": "Sow Doubt",
+        "kind": "SU",
+        "text": "6th Level As a standard action, you can spend 1 Resolve Point to create uncertainty in the mind of a foe within 30 feet. You choose whether the target becomes flat-footed, becomes off-target, takes a –2 penalty to saving throws, or takes a –2 penalty to skill checks. The effect lasts for a number of rounds equal to half your mystic level, unless the target succeeds at a Will",
+        "page": 87
+      },
+      {
+        "name": "Mental Anguish",
+        "kind": "SU",
+        "text": "9th Level As a standard action, you can tweak the pain centers in the brain of a foe within 60 feet, causing it to suffer intense agony. The target must succeed at a Will save or be nauseated for 1 round. Regardless of the save, the creature becomes immune to this ability for 24 hours. This is a mind- affecting pain effect. CLASSE",
+        "page": 87
+      },
+      {
+        "name": "Mindbreaking Link",
+        "kind": "SU",
+        "text": "12th Level Whenever you or an ally linked by your telepathic bond class feature scores a critical hit against a foe, you can spend 1 Resolve Point as a reaction to confuse that foe. The foe must succeed at a Will save or become confused for 1 round. Whether or not it succeeds at this save, the target is affected by your sow doubt ability for 1 round. This is a mind-affecting effect. Mindkiller (Su) TACTICA 15th Level As a standard action, you can mold the subconscious fear of a foe within 60 feet into a psychic image of the most disturbing creature imaginable to the target. Only the target can see STARSH the mindkiller, and if the target succeeds at a Will save to recognize the image as unreal, the mindkiller has no effect. A If the target fails this Will save, the mindkiller touches the SPELL target, which must then succeed at a Fortitude save or die from fear. On a successful Fortitude save, the target instead MASTER takes 3d6 damage. Once a creature succeeds at either save against this ability, it becomes immune to this ability for 24 hours. This is a mind-affecting fear effect. Explode Head (Su) PATHFIND 18th Level LEGAC You can spend 1 Resolve Point as a standard action to psychically assault the brain of a foe within 60 feet, causing incredible pressure to build in its head. If the target has 20 Hit Points or fewer, its head explodes, instantly killing the target and spreading debris in a 10-foot radius. Each creature in the area must succeed at a Reflex saving throw or take 2d6 slashing damage from the flying debris. A target with more than 20 Hit Points takes 1d6 damage per mystic level you have (maximum 20d6), but can attempt a Fortitude save to take only half damage. If this damage would reduce the target to 0 HP, the target’s head explodes as described above. This ability works only on a creature that has a head and would die from the loss of a head. Overlord You realize that not all connections are symmetrical, and seek to be the dominant force in any situation. You aren’t necessarily evil; perhaps you consider yourself a benevolent philosopher- monarch who takes control for the good of your charges. You might also be a cult leader, a criminal mastermind, or a hypnotist.",
+        "page": 87
+      },
+      {
+        "name": "Inexplicable Commands",
+        "kind": "SU",
+        "text": "1st Level When one of your mind-affecting charm or compulsion or spell-like abilities ends, the target loses all memory that it was magically controlled or influenced. That creature still remembers the actions it took, but may be confused by them.",
+        "page": 88
+      },
+      {
+        "name": "Forced Amity",
+        "kind": "SP",
+        "text": "3rd Level You can spend 1 Resolve Point as a standard action to shunt positive emotions and thoughts through your connection, forcing a humanoid creature to become friendly to you for a time. This functions as charm person.",
+        "page": 88
+      },
+      {
+        "name": "Echoes Of Obedience",
+        "kind": "SU",
+        "text": "6th Level Even creatures that resist your dominance can’t shake the lingering echoes of your mind. When a creature succeeds at a saving throw against one of your mind-affecting charm or compulsion or spell-like abilities and negates the effect, it takes a –1 penalty to AC, attack rolls, and skill checks until the beginning of your next turn. This is a mind-affecting effect.",
+        "page": 88
+      },
+      {
+        "name": "Greater Forced Amity",
+        "kind": "SP",
+        "text": "9th Level Your forced amity ability functions as charm monster.",
+        "page": 88
+      },
+      {
+        "name": "Jealous Overlord",
+        "kind": "SU",
+        "text": "12th Level When an ally linked by your telepathic bond class feature is subject to mind-affecting effect that issues commands, as a reaction you can issue a countermand allowing the linked ally to act normally. When you do, attempt an opposed Charisma check against the originator of the mind-affecting effect; if you succeed, your ally can act normally.",
+        "page": 88
+      },
+      {
+        "name": "Forceful Commands",
+        "kind": "SU",
+        "text": "15th Level When you use a mind-affecting charm or compulsion spell or spell-like ability against a target benefiting from an active spell that protects against your attack, you automatically become aware of the presence of such defenses, and can spend 1 Resolve Point as part of casting the spell to attempt a caster level check to dispel the highest-level such spell, as if you had cast dispel.",
+        "page": 88
+      },
+      {
+        "name": "Absolute Control",
+        "kind": "SU",
+        "text": "18th Level When you issue a command to a dominated creature that would force it to act against its nature, you can spend 1 Resolve Point to deny it a new saving throw against your domination. The dominated creature still won’t carry out an obviously self-destructive order. Star Shaman Your connection channels the energy of the cosmos, its celestial bodies, and the dark voids between them. You might be a",
+        "page": 88
+      },
+      {
+        "name": "Walk The Void",
+        "kind": "SU",
+        "text": "1st Level You are immune to the harmful environmental effects of outer space and vacuum. You also gain a fly speed of 20 feet while in space. In addition, whenever you can see the, you can determine your precise location. Finally, add Piloting to your list of class.",
+        "page": 88
+      },
+      {
+        "name": "Starlight Form",
+        "kind": "SU",
+        "text": "3rd Level You can transform yourself into blazing starlight as a standard action. Your body sheds normal light in a 30-foot radius, and you gain the benefits of concealment (20% miss chance). At 7th level, a creature that ends its turn adjacent to your starlight form must succeed at a Fortitude save or be blinded for 1 round. You can maintain your starlight form for a number of minutes per day equal to your mystic level; this duration does not need to be continuous, but it must be used in 1-minute increments. You can forgo the ability's concealment and blinding aspects to instead simply shed light, though this still counts against the ability’s duration for the day.",
+        "page": 88
+      },
+      {
+        "name": "Stargazer",
+        "kind": "SU",
+        "text": "6th Level You can study the to gain a bit of good luck. Twice per day, if you are outdoors and can see the, you can reroll a failed ability check, attack roll, saving throw, or skill check (see page 243).",
+        "page": 88
+      },
+      {
+        "name": "Starflight",
+        "kind": "SU",
+        "text": "9th Level While in starlight form, you gain the ability to fly as per the flight spell (spell level 3rd or lower).",
+        "page": 88
+      },
+      {
+        "name": "Starry Bond",
+        "kind": "SU",
+        "text": "12th Level You can share the good fortune of your stargazer class feature with your allies. Whenever an ally linked by your telepathic bond class feature fails an ability check, attack roll, saving throw, or skill check, you can spend 1 Resolve Point as a reaction to enable your ally to reroll the failed check (see page 243). This ability otherwise functions as the stargazer class feature.",
+        "page": 88
+      },
+      {
+        "name": "Meteor Shower",
+        "kind": "SU",
+        "text": "15th Level You can spend 1 Resolve Point as a full action to call down a rain of meteorites in a 10-foot-radius vertical cylinder, 40 feet high, at a range of up to 250 feet. The meteorites deal 12d6 damage to every creature in the area (Reflex half). Half the damage is bludgeoning damage; the other half is fire damage. If you are outdoors and can see, the meteorites instead deal 12d10 damage.",
+        "page": 88
+      },
+      {
+        "name": "Interplanetary Teleport",
+        "kind": "SP",
+        "text": "At 18th level, once per day, you can spend 1 Resolve Point as a full action to use interplanetary teleport as a spell-like ability. If you have been to a location in another star system before, you can spend 2 Resolve Points to use interplanetary teleport to travel there, even though it exceeds the spell’s normal range. Xenodruid You channel the energy inherent in the ecosystems around you, taking inspiration from the endless cycles of the natural world. You might be a corporate biotech researcher, a hermitic shaman of the Green Faith, or one of the legendary Xenowardens. Associated Deities: Green Faith (philosophy), Oras Associated: Life Science and Survival: 1st—life bubble, 2nd—fog cloud, 3rd—entropic grasp, 4th—reincarnate, 5th—commune with nature, 6th—terraform",
+        "page": 89
+      },
+      {
+        "name": "Speak With Animals",
+        "kind": "SU",
+        "text": "1st Level You can communicate with any creature of the animal type, though this doesn’t make it friendly. If an animal is friendly toward you, it may do you favors. This ability allows you to use Intimidate to bully animals, and you can use any other language-dependent effect against animals.",
+        "page": 89
+      },
+      {
+        "name": "Grasping Vines",
+        "kind": "SU",
+        "text": "3rd Level You can spend 1 Resolve Point as a standard action to cause an area within 100 feet to sprout writhing vines in a 20-foot- radius spread. The target surface must be solid but does not need to be capable of sustaining plants normally. The vines have a reach of 5 feet and attempt to wrap around creatures in the area of effect or those that enter the area; such a creature must succeed at a Reflex save or gain the entangled condition. Creatures that successfully save can move as normal, but those that remain in the area must attempt a new save at the end of your turn each round. Creatures moving into the area must attempt a save immediately; failure ends their movement and they become entangled. An entangled creature can break free as a move action with a successful Acrobatics check or DC 15 Strength check. The vines last for a number of rounds equal to your mystic level, and the entire area is difficult terrain while the effect lasts. At 11th level, the vines can reach 10 feet and sprout thorns that deal 1d6 piercing damage each round to creatures in the area.",
+        "page": 89
+      },
+      {
+        "name": "Animal Adaptation",
+        "kind": "SU",
+        "text": "6th Level As a standard action, you can modify your body. Choose one of the following to gain the noted benefit: elongated legs (increase your land speed by 10 feet), fins and webbed digits (granting you a swim speed equal to half your land speed), suckers on wrists and feet (granting you a climb speed equal to half your land speed), or vertical-slit pupils (granting you darkvision 60 feet). This ability lasts for a number of minutes per day equal to your mystic level; this duration doesn’t need to be continuous, but it must be used in 1-minute increments. Your base form and size are largely unchanged, but some of your body parts are altered. Armor and gear you are wearing adjusts to your",
+        "page": 89
+      },
+      {
+        "name": "Reactive Resistance",
+        "kind": "SU",
+        "text": "The first time each day you would take energy damage, you immediately gain resistance 10 to that energy type for the remainder of the day. (If you are damaged by more than one CLASSE energy type simultaneously, choose which type you resist.) Share Resistance (Su) 12th Level As a standard action, you can spend 1 Resolve Point to grant allies linked by your telepathic bond class feature resistance 5 to the same energy type that you can resist through your reactive resistance class feature for 1 minute. You can’t use this ability if your reactive resistance class feature has not yet been activated for the day. Plant Transport (Su) 15th Level TACTICA Once per day as a full action, you can enter any living plant equal to your size or larger and exit from another plant of the same kind in the same solar system, regardless of the distance STARSH separating the two. The destination plant does not need to be familiar to you. If you are uncertain of the location of a A particular kind of destination plant, you merely designate SPELL direction and distance and this ability moves you as close as possible to the desired location. If a particular destination MASTER plant is desired but the plant is not living, this ability fails and you are ejected from the entry plant. You cannot travel through plant creatures. You can bring along objects as long as their bulk doesn’t exceed your Strength score. You can also bring up to five willing Medium or smaller creatures PATHFIND LEGAC (each carrying no more bulk than their Strength scores) with you, provided they are linked to you with joined hands.",
+        "page": 89
+      },
+      {
+        "name": "Guided Rebirth",
+        "kind": "SU",
+        "text": "As long as you have at least 1 Resolve Point remaining, you can spend all your remaining Resolve Points as a full action to surround yourself with an organic cocoon. While enclosed in the cocoon, you are considered helpless. Eight hours later, you emerge having changed your type to animal, humanoid (of any subtype), or your original type, gaining superficial physical characteristics as appropriate. This change does not alter your ability scores, Hit Points, Stamina Points, saving throws, skill points, class, or proficiencies. Each time you make this transformation, you are cleansed of all poisons and diseases, are restored to full Hit Points and Stamina Points, and heal all ability damage. You must select a type other than your current type every time you make the transformation. You can use this ability once per day. Once you use this ability, you can’t regain Resolve Points until you rest for 8 hours, even if you have another means to do so.",
+        "page": 89
+      }
+    ]
+  },
+  {
+    "name": "Operative",
+    "chapter": 4,
+    "page": 92,
+    "features": [
+      {
+        "name": "Operative’s Edge",
+        "kind": "EX",
+        "text": "1st Level Your diverse training as an operative grants you a +1 insight bonus to initiative checks and to skill checks. This bonus increases by 1 at 3rd level and every 4 levels thereafter. SPECIALIZATION 1st Level Your specialization represents your primary area of expertise. Pick one specialization upon taking your 1st level of the operative class. Once made, this choice cannot be changed. Descriptions of the specializations appear on page 94. Your specialization grants you the Skill Focus (see page 161) in your specialization’s associated, and you gain a free skill rank in each of those at each operative level (this does not allow you to exceed the maximum number of skill ranks in a single skill). Specialization Exploit 5th Level You gain your specialization’s listed exploit as a bonus operative exploit, even if you don’t meet the prerequisites. Specialization Skill Mastery 7th Level You become so confident in certain that you can use them reliably even under adverse conditions. When attempting a skill check with a skill in which you have the Skill Focus, you can take 10 even if stress or distractions would normally prevent you from doing so. Specialization Power 11th Level You gain a special power depending on your specialization.",
+        "page": 93
+      },
+      {
+        "name": "Trick Attack",
+        "kind": "EX",
+        "text": "1st Level You can trick or startle a foe and then attack when she drops her guard. As a full action, you can move up to your speed.",
+        "page": 93
+      },
+      {
+        "name": "Evasion",
+        "kind": "EX",
+        "text": "2nd Level If you succeed at a Reflex save against an effect that normally has a partial effect on a successful save, you instead suffer no effect. You gain this benefit only when unencumbered and wearing light armor or no armor, and you lose the benefit when you are helpless or otherwise unable to move. OPERATIVE EXPLOIT 2nd Level As you gain experience, you learn special tricks called operative exploits. You learn your first operative exploit at 2nd level, and you learn an additional exploit every 2 levels thereafter. If an operative exploit allows a saving throw to resist its effects, the DC is equal to 10 + half your operative level + your Dexterity modifier. If it requires an enemy to attempt a skill check, the DC is equal to 10 + 1-1/2 × your operative level + your Dexterity modifier. The list of operative exploits appears on page 95. You cannot learn the same exploit more than once unless it specially says otherwise.",
+        "page": 93
+      },
+      {
+        "name": "Quick Movement",
+        "kind": "EX",
+        "text": "3rd Level As long as you are unencumbered and wearing light armor or no",
+        "page": 93
+      },
+      {
+        "name": "Weapon Specialization",
+        "kind": "EX",
+        "text": "3rd Level You gain the Weapon Specialization as a bonus for each weapon type with which this class grants you proficiency.",
+        "page": 94
+      },
+      {
+        "name": "Debilitating Trick",
+        "kind": "EX",
+        "text": "4th Level When you succeed at both the skill check and attack roll of your trick attack, you can make the target flat-footed or off-target until the beginning of your next turn. You might learn exploits that grant you additional options for your debilitating trick, but you can select only one option each time you hit with a trick attack.",
+        "page": 94
+      },
+      {
+        "name": "Uncanny Agility",
+        "kind": "EX",
+        "text": "7th Level You are immune to the flat-footed condition, and your opponent doesn’t gain any bonuses to attack rolls against you from flanking you or attacking you when you’re prone. Furthermore, covering fire and harrying fire don’t provide any advantage against you.",
+        "page": 94
+      },
+      {
+        "name": "Triple Attack",
+        "kind": "EX",
+        "text": "8th Level When making a full attack using only melee weapons with the operative special property or small arms, you can make up to three attacks instead of two.",
+        "page": 94
+      },
+      {
+        "name": "Quad Attack",
+        "kind": "EX",
+        "text": "13th Level When making a full attack using only melee weapons with the operative special property or small arms, you can make up to four attacks instead of two.",
+        "page": 94
+      },
+      {
+        "name": "Double Debilitation",
+        "kind": "EX",
+        "text": "17th Level When you succeed at both the skill check and attack roll of your trick attack, you can apply two of your debilitating trick effects.",
+        "page": 94
+      },
+      {
+        "name": "Supreme Operative",
+        "kind": "EX",
+        "text": "20th Level Whenever you attempt a skill check with your specialization’s associated, you can roll twice and take the higher result. Once per day as a move action, you can temporarily trade out one of your operative exploits for another operative exploit requiring the same level or lower. This trade lasts 24 hours. If the exploit you trade away is a prerequisite for any of your other abilities, you lose all abilities that require it as a prerequisite for the duration. OPERATIVE SPECIALIZATIONS The following are some common operative specializations. Daredevil You specialize in missions requiring courage and athleticism. Associated: Acrobatics and Athletics. You can attempt an Acrobatics check to make a trick attack. Specialization Exploit: Versatile movement. Terrain Attack (Ex): At 11th level, when you and a foe are both balancing, climbing, flying, or swimming, you automatically succeed at any Bluff check required to make a trick attack against that foe.",
+        "page": 94
+      },
+      {
+        "name": "Alien Archive",
+        "kind": "EX",
+        "text": "Your vast experience makes identifying new creatures easier for you. Double your operative’s edge bonus to your skill checks when identifying a creature and its abilities.",
+        "page": 95
+      },
+      {
+        "name": "Field Treatment",
+        "kind": "EX",
+        "text": "You can take 1 minute to tend your wounds and spend 1 Resolve Point to recover a number of Hit Points equal to three times your operative level. CLASSE",
+        "page": 95
+      },
+      {
+        "name": "Holographic Clone",
+        "kind": "EX",
+        "text": "You can create holographic duplicates or psychic projections of yourself that conceal your true location. Once per day as a standard action, you can create 1d4 images of yourself that last for 1 minute per operative level. This ability otherwise functions as mirror image. You can use this exploit an additional time per day at 6th level, and again at 10th level.",
+        "page": 95
+      },
+      {
+        "name": "Inoculation",
+        "kind": "EX",
+        "text": "You’ve trained to resist various chemical and biological TACTICA weapons, toxins, and pathogens you come across in the course of your missions. You add your operative’s edge bonus to Fortitude saves against poison and disease. STARSH",
+        "page": 95
+      },
+      {
+        "name": "Jack Of All Trades",
+        "kind": "EX",
+        "text": "A You’ve learned how to handle any situation. You can use all SPELL untrained, and you double your operative’s edge bonus when using a skill in which you have no ranks. MASTER",
+        "page": 95
+      },
+      {
+        "name": "Nightvision",
+        "kind": "EX",
+        "text": "You can see in the dark as if you had low-light vision and darkvision with a range of 60 feet. PATHFIND Quick Disguise (Ex) LEGAC Once per day as a standard action, you can quickly change your appearance. This functions as disguise self and lasts for 1 minute per operative level. You can use this exploit an additional time per day at 6th level, and again at 10th level.",
+        "page": 95
+      },
+      {
+        "name": "Uncanny Mobility",
+        "kind": "EX",
+        "text": "When you make a trick attack, if you choose the target of your attack before you move, your movement doesn’t provoke attacks of opportunity from that target. When you use your standard action to move, you can choose one creature; you don’t provoke attacks of opportunity from that creature for this movement.",
+        "page": 95
+      },
+      {
+        "name": "Uncanny Pilot",
+        "kind": "EX",
+        "text": "When you attack while you’re driving a vehicle, you halve the vehicle’s penalty to your attack roll (to a minimum of no penalty if the vehicle normally imposes a –1 penalty). When you’re in a chase, you gain a +2 bonus to skill checks you attempt when taking the evade or trick pilot actions.",
+        "page": 95
+      },
+      {
+        "name": "Bleeding Shot",
+        "kind": "EX",
+        "text": "For your debilitating trick, you can afflict your target with an amount of bleed damage equal to your operative level.",
+        "page": 96
+      },
+      {
+        "name": "Certainty",
+        "kind": "EX",
+        "text": "You can spend 1 Resolve Point as a reaction to reroll one of your specialization’s associated skill checks (see page 243).",
+        "page": 96
+      },
+      {
+        "name": "Debilitating Sniper",
+        "kind": "EX",
+        "text": "You can use trick attack with sniper weapons; this counts as aiming the weapon properly for the purposes of the sniper weapon special property. You do not add trick attack damage to your attack, but the target can still be made flat-footed, and you can use debilitating tricks.",
+        "page": 96
+      },
+      {
+        "name": "Enhanced Senses",
+        "kind": "EX",
+        "text": "You can sense your surroundings without needing to see them. You gain blindsense with a range of 60 feet. You must have darkvision and low-light vision, or the nightvision exploit, to learn this exploit.",
+        "page": 96
+      },
+      {
+        "name": "Hampering Shot",
+        "kind": "EX",
+        "text": "For your debilitating trick, you can reduce your target’s speeds by half and prevent it from using the guarded step action until the beginning of your next turn.",
+        "page": 96
+      },
+      {
+        "name": "Improved Quick Movement",
+        "kind": "EX",
+        "text": "You can move even faster than other operatives. You gain double the benefits of your quick movement ability, up to a maximum additional increase of +20 feet. You must have quick movement to learn this exploit.",
+        "page": 96
+      },
+      {
+        "name": "Interfering Shot",
+        "kind": "EX",
+        "text": "For your debilitating trick, you can prevent your target from using reactions (see page 244) until the end of your next turn.",
+        "page": 96
+      },
+      {
+        "name": "Mentalist’s Bane",
+        "kind": "EX",
+        "text": "If you fail your Will saving throw against a mind-affecting effect with a duration of 1 round or more, you can attempt another saving throw against the effect 1 round later at the same DC. You get only one extra chance to save per effect. If you succeed at a saving throw against a charm or compulsion effect, you can prevent the effect’s originator from knowing you succeeded. You gain basic knowledge of what the mental effect would have made you do or feel, and you can attempt a Bluff check to pretend you are under that effect. If the mental effect would provide a link between you and the originator (like the dominate person spell), you can choose to allow the link without the control.",
+        "page": 96
+      },
+      {
+        "name": "Speed Hacker",
+        "kind": "EX",
+        "text": "You can disable mechanical devices with Engineering and computer systems with Computers in half the usual time. In the",
+        "page": 96
+      },
+      {
+        "name": "Staggering Shot",
+        "kind": "EX",
+        "text": "For your debilitating trick, you can attempt to stagger your target. The target must succeed at a Fortitude save or be staggered until the beginning of your next turn. Once you’ve used this ability to attempt to stagger a creature, that creature is immune to your staggering shot for 24 hours.",
+        "page": 96
+      },
+      {
+        "name": "Stalwart",
+        "kind": "EX",
+        "text": "If you succeed at a Fortitude save against an effect that normally requires multiples successful saves to cure (such as a disease or poison), that effect immediately ends and is cured with a single successful save.",
+        "page": 96
+      },
+      {
+        "name": "Sure-Footed",
+        "kind": "EX",
+        "text": "You move at your full speed when moving over difficult terrain, and without penalty when using Acrobatics or Stealth at your full speed.",
+        "page": 96
+      },
+      {
+        "name": "Uncanny Shooter",
+        "kind": "EX",
+        "text": "Your ranged attacks with small arms do not provoke attacks of opportunity. 10th Level You must be at least 10th level to choose these exploits.",
+        "page": 96
+      },
+      {
+        "name": "Cloaking Field",
+        "kind": "EX",
+        "text": "You can bend light around yourself and muffle any minor sounds you make, allowing you to nearly vanish when not moving. Even when you move, you appear only as an outline with blurry features. This cloaking field doesn’t make you invisible, but it does make it easier to sneak around. Activating the cloaking field is a move action. While the cloaking field is active, you can use Stealth to hide, even while being directly observed and with no place to hide. Attacking doesn’t end the cloaking field, but it does end that particular attempt to hide. If you remain perfectly still for at least 1 round, you gain a +10 bonus to Stealth checks (which doesn’t stack with invisibility) until you move. Your cloaking field lasts for up to 10 rounds before it becomes inactive. While inactive, the cloaking field recharges automatically at the rate of 1 round of cloaking per minute.",
+        "page": 96
+      },
+      {
+        "name": "Deactivating Shot",
+        "kind": "SU",
+        "text": "For your debilitating trick, you can attempt to temporarily suppress one item or deactivate one weapon, piece of, or armor upgrade worn or carried by the target. Roll 1d20 + your operative level; the DC is equal to 10 + the item level. If you succeed, you deactivate the device (or suppress the item’s magical properties) until the beginning of your next turn. The device’s owner can spend a move action and attempt an Engineering check (for technological devices) or a Mysticism check (for items) against your operative",
+        "page": 96
+      },
+      {
+        "name": "Elusive Hacker",
+        "kind": "EX",
+        "text": "Your hacking make your code incredibly difficult for countermeasures to pin down. Whenever you would trigger a system’s countermeasure while hacking the system, there is a 50% chance that you manage to elude the countermeasure and it doesn’t trigger. You still haven’t disarmed the countermeasure, and it might trigger in the future.",
+        "page": 97
+      },
+      {
+        "name": "Ever Vigilant",
+        "kind": "EX",
+        "text": "You’ve been on enough solo missions to know that you can’t let your guard down, even while sleeping. You take no penalties to Perception checks for being asleep, though you still can’t succeed at purely visual Perception checks while asleep. You can always act on the surprise round, though if you choose to do so when you would otherwise be surprised, you use your initiative result or the initiative result of the first creature that would have surprised you – 1, whichever is lower.",
+        "page": 97
+      },
+      {
+        "name": "Glimpse The Truth",
+        "kind": "EX",
+        "text": "By picking up on subtle clues and hidden traces in your immediate surroundings, you can see things as they really are. As a full action, you can spend 1 Resolve Point to gain the effects of true seeing for 1 round with a range of 60 feet.",
+        "page": 97
+      },
+      {
+        "name": "Holographic Distraction",
+        "kind": "EX",
+        "text": "As a standard action, you can spend 1 Resolve Point to create a single holographic duplicate or psychic projection of yourself that moves away from you for 1 round per operative level. The double climbs walls, jumps across pits, or simply passes through obstacles, moving at twice your speed in one direction indicated by you when the ability is activated. Its course cannot be changed. Those who interact with the double can attempt a Will save to recognize that it is not real. You must have the holographic clone exploit to learn this exploit.",
+        "page": 97
+      },
+      {
+        "name": "Improved Evasion",
+        "kind": "EX",
+        "text": "When you fail a Reflex save against an effect that has a partial effect on a successful save, you take the partial effect instead of the full effect. You must have evasion to learn this exploit.",
+        "page": 97
+      },
+      {
+        "name": "Improved Uncanny Mobility",
+        "kind": "EX",
+        "text": "When you use the trick attack action or take a standard action to move up to your speed, your movement doesn’t provoke attacks of opportunity. You still provoke attacks of opportunity normally when making ranged attacks or casting. You must have the uncanny mobility exploit to learn this exploit.",
+        "page": 97
+      },
+      {
+        "name": "Master Of Disguise",
+        "kind": "EX",
+        "text": "You can take on the appearances of other creatures and even specific individuals. This functions as the quick disguise exploit, but the duration increases to 10 minutes per operative level. Alternatively, for 1 minute per operative level, you can take on the appearance of a specific individual that you have seen before. If you have heard the individual talk and can speak her language, you can also modulate your speech to match hers. This disguise is so convincing that creatures familiar with the individual must succeed at a Will saving throw before they can attempt a Perception check to pierce the disguise. You must have the quick disguise exploit to learn this exploit. CLASSE",
+        "page": 97
+      },
+      {
+        "name": "Stunning Shot",
+        "kind": "EX",
+        "text": "For your debilitating trick, you can try to stun your target. The target must succeed at a Fortitude save or be stunned until the start of your next turn. Once you’ve used this ability to try to stun a creature, it’s immune to your stunning shot for 24 hours. You must have the staggering shot exploit to learn this exploit. Versatile Movement (Ex) You gain a climb speed and a swim speed equal to your land speed. This speed is not increased by the quick movement TACTICA class feature or improved quick movement exploit. STARSH 14th Level You must be at least 14th level to choose these exploits. A SPELL",
+        "page": 97
+      },
+      {
+        "name": "Efficient Cloaking Field",
+        "kind": "EX",
+        "text": "Your cloaking field lasts for up to 100 rounds (10 minutes), MASTER and it recharges at the rate of 2 rounds of cloaking per minute while inactive. You can spend 1 Resolve Point as a move action to recharge 20 rounds immediately, and you can do this even while the cloaking field is active. You must have the cloaking field exploit to learn this exploit. PATHFIND LEGAC",
+        "page": 97
+      },
+      {
+        "name": "Knockout Shot",
+        "kind": "EX",
+        "text": "For your debilitating trick, you can attempt to knock the target out in one blow. The target must succeed at a Fortitude save or fall unconscious for 1 minute. Once you’ve used this ability to attempt to knock a creature out, that creature is immune to your knockout shot for 24 hours. You must have the staggering shot and stunning shot exploits to learn this exploit.",
+        "page": 97
+      },
+      {
+        "name": "Multiattack Mastery",
+        "kind": "EX",
+        "text": "When you use triple attack or quad attack to attack the same target with all of your attacks, after your full attack is complete, if at least two of your attacks hit, you can apply a debilitating trick to the target.",
+        "page": 97
+      },
+      {
+        "name": "Uncanny Senses",
+        "kind": "EX",
+        "text": "Your enhanced senses grow even more discerning. Your blindsense becomes blindsight with a range of 60 feet. If you have darkvision, its range increases by 30 feet. You must have the enhanced senses exploit to learn this exploit.",
+        "page": 97
+      }
+    ]
+  },
+  {
+    "name": "Solarian",
+    "chapter": 4,
+    "page": 100,
+    "features": [
+      {
+        "name": "Solar Manifestation",
+        "kind": "SU",
+        "text": "1st Level At 1st level, you gain a physical manifestation of your stellar power. The base form of your solar manifestation, when not actively in use, is a mote of stellar energy slightly smaller than your fist that hovers near your head. Beyond the solar mote, your manifestation can take one of two additional forms: armor or a weapon. You must pick one solar manifestation (either armor or a weapon) upon taking your first level of solarian. You also choose whether your solar manifestation (in any form) either glows brightly with one color common to (including blue, red, white, or yellow) or is the perfect darkness of a black hole. A glowing solar manifestation, regardless of its form, sheds dim light in a 20-foot radius. You can shut off the light or darkness as a standard action in order to blend in or assist in stealth, but whenever you enter a stellar mode (see page 102), the glow or darkness returns immediately. Once made, these choices cannot be changed. Only you can interact with your solar manifestation, whether in mote, armor, or weapon form. No other creature or effect can affect your solar manifestation in any way, including disarming or sundering it. Solar Armor You can form your solar mote into a suit of armor made out of stellar energy that outlines your body. This armor appears to",
+        "page": 101
+      },
+      {
+        "name": "Stellar Mode",
+        "kind": "SU",
+        "text": "1st Level The stellar forces you call on are attuned to either photons (representing the power of to emit heat, light, and plasma) or gravitons (representing the power of to attract and imprison objects through gravity). The ultimate expression of photon power is the supernova, when all of a star’s energy is exerted outward, while the ultimate expression of graviton power is the black hole, where gravity is so strong that nothing, not even light, can escape it. The balance between these two opposing cosmic forces is the source of your power, and your stellar mode represents the strength of your connection with one or both of these forces—a relationship that shifts from one moment to the next as you use your stellar revelations. When in battle, you enter a state of metaphysical alignment with cosmic forces. At the start of your first turn in combat, if you are conscious, you must choose one of three stellar modes: graviton, photon, or unattuned (see below). At the start of each subsequent turn of combat, you must choose to either stay in your current stellar mode or to become unattuned. If you choose to stay in your mode, you gain another attunement point for that mode. As long as you have 1 or 2 attunement points in a mode, you are attuned to that mode. Once you reach 3 attunement points in a mode, you become fully attuned to that mode. Some of your stellar revelations are zenith revelations, which can be used only when you’re fully attuned to one mode or the other. When you are fully attuned, you cannot gain more points in your mode, but you stay fully attuned until combat ends, your stellar mode ends, or you become unattuned. If you choose to become unattuned, you lose all attunement points you’ve accrued so far. At the start of your next turn, you can enter a new stellar mode or stay unattuned. At the end of combat, your stellar mode ends. If you fall unconscious during an encounter, you become unattuned. If you regain consciousness while still under threat, you can enter a stellar mode on your first turn after regaining consciousness, as if it were the first round of combat; if combat ends before you regain consciousness, your stellar mode ends. If you are not in a stellar mode, for any reason, you are considered unattuned for the purposes of your stellar revelations.",
+        "page": 102
+      },
+      {
+        "name": "Sidereal Influence",
+        "kind": "SU",
+        "text": "3rd Level You can tap into stellar forces outside of battle, using the properties of gravitons or photons to affect your skill use. At 3rd level, choose two from the lists below, one from the graviton list and one from the photon list. At 11th level and again at 19th level, choose two more. Each time you pick, choose one from the graviton list and one from the photon list. To use your sidereal influence, you must spend 1 minute in meditation, then choose either graviton or photon. When attempting a skill check with one of your selected of the chosen type (either graviton or photon), you can roll 1d6 and add the result as an insight bonus to your check. This ability lasts until you enter combat, fall unconscious, sleep, or meditate again to choose a different skill type. You can reactivate this ability by meditating again for 1 minute. Graviton: Bluff (Cha), Disguise (Cha), Mysticism (Wis), Sense Motive (Wis), Stealth (Dex) Photon: Culture (Int), Diplomacy (Cha), Intimidate (Cha), Medicine (Int), Survival (Wis)",
+        "page": 103
+      },
+      {
+        "name": "Weapon Specialization",
+        "kind": "EX",
+        "text": "3rd Level You gain Weapon Specialization as a bonus for each weapon type for which this class grants you proficiency. If you selected solar weapon as your solar manifestation, it gains the benefit of Weapon Specialization as if it were an advanced melee weapon.",
+        "page": 103
+      },
+      {
+        "name": "Flashing Strikes",
+        "kind": "EX",
+        "text": "7th Level Your mastery of melee combat allows you to make multiple attacks more accurately. When making a full attack entirely with melee weapons, you take a –3 penalty to each attack roll instead of the normal –4 penalty. ZENITH REVELATIONS 9th Level At 9th level and again at 17th level, you gain two powerful stellar revelations. Choose two revelations from the zenith revelations list: one graviton revelation and one photon revelation. The list of zenith revelations begins on page 107. Zenith revelations are powerful stellar revelations that require you to be fully attuned in a stellar mode. After using a zenith revelation, your stellar mode immediately becomes unattuned.",
+        "page": 103
+      },
+      {
+        "name": "Solarian’s Onslaught",
+        "kind": "EX",
+        "text": "13th Level When making a full attack, you can make up to three attacks instead of two attacks. You take a –6 penalty to these attacks instead of a –4 penalty. If you have the flashing strikes class feature, you instead take a –5 penalty to these attacks as long as they are all melee attacks.",
+        "page": 103
+      },
+      {
+        "name": "Stellar Paragon",
+        "kind": "SU",
+        "text": "20th Level You are the spiritual kin of the themselves. As a move action, you can raise or lower light levels within 30 feet of yourself by one step. When you enter a stellar mode, you gain 2 attunement",
+        "page": 103
+      },
+      {
+        "name": "Black Hole",
+        "kind": "SU",
+        "text": "When you’re fully graviton-attuned, as a standard action, you can pull any number of creatures within 20 feet of you closer. You choose which creatures are affected and which ones aren’t. PATHFIND LEGAC Each target must succeed at a Fortitude save or be pulled 10 feet toward you. The range of this revelation and the distance pulled increase by 5 feet at 5th level and every 4 levels thereafter. Solid objects do not block this ability, but any creature that runs into a solid object ceases moving closer to you. Creatures moved by this ability do not provoke attacks of opportunity from this movement. After you use this revelation, you immediately become unattuned. Black hole functions as a zenith revelation for the purposes of abilities that reference them.",
+        "page": 103
+      },
+      {
+        "name": "Supernova",
+        "kind": "SU",
+        "text": "When you’re fully photon-attuned, as a standard action, you can deal 1d6 fire damage plus 1d6 additional fire damage per solarian level to all creatures within 10 feet of you. A creature that succeeds at a Reflex save takes half damage. At 9th level, you can increase the radius to 15 feet, and at 17th level, you can increase the radius to 20 feet. After you use this revelation, you immediately become unattuned. Supernova functions as a zenith revelation for the purposes of abilities that reference them.",
+        "page": 103
+      },
+      {
+        "name": "Dark Matter",
+        "kind": "SU",
+        "text": "As a move action, you can draw on the properties of dark matter to increase your density, allowing you to resist physical damage. You gain damage reduction 1/—. This increases to DR 2/— at 6th level and increases by 1 again every 3 solarian levels thereafter. This benefit lasts for 1 round or until you leave graviton mode. When you are attuned or fully attuned, your DR from dark matter is equal to half your solarian level.",
+        "page": 104
+      },
+      {
+        "name": "Flare",
+        "kind": "SU",
+        "text": "As a move action, you can shed light in a 30-foot radius for 1 minute. You choose dim, normal, or bright light each time you activate this revelation. As a standard action, you can create a flash of brilliant light, forcing one creature within 30 feet to succeed at a Reflex save or be blinded for 1 round. Once you’ve targeted a creature with flare, you can’t target it with this revelation again for 10 minutes. Blind or sightless creatures are not affected by this use of this revelation. When you create a flash of light as a standard action and you are attuned or fully attuned, you can instead choose to make all enemies within range dazzled for 1 round (no save).",
+        "page": 104
+      },
+      {
+        "name": "Gravity Anchor",
+        "kind": "SU",
+        "text": "As a move action, you can form a gravitational bond between yourself and either the surface you’re standing on or the objects you are holding. This grants you a +4 bonus to your AC against bull rush, reposition, and trip combat maneuvers if you choose the surface underfoot, or against disarm combat maneuvers if you choose objects. The bonus lasts for 1 round or until you leave graviton mode. You can have only one gravity anchor active at a time. When you are attuned or fully attuned, you can activate this revelation as a reaction when targeted by a bull rush, disarm, reposition, or trip combat maneuver, in which case it defends against only that attack.",
+        "page": 104
+      },
+      {
+        "name": "Gravity Boost",
+        "kind": "SU",
+        "text": "You can increase or reduce the gravitational attraction between yourself and the terrain around you. You can add a bonus equal to one-third your solarian level (minimum +1) to Athletics checks to climb, jump, or swim as part of the action you take to attempt the skill check. In addition, as a reaction when you are falling, you can reduce the falling damage you take by half. At 6th level, you can move along vertical surfaces and even upside down along ceilings for 1 round. This functions as spider climb, but it leaves your hands free and you can also run. You must end your movement on a surface that can support you normally. If you end your movement while you are standing on a vertical surface or ceiling, you fall unless you succeed at an Athletics check to climb to remain in position. When you are attuned or fully attuned, the bonus you gain from this revelation to checks to climb, jump, or swim doubles.",
+        "page": 104
+      },
+      {
+        "name": "Gravity Hold",
+        "kind": "SU",
+        "text": "This revelation allows you to move objects at a distance as per psychokinetic hand (see page 370). When you are attuned or fully attuned, you can use the psychokinetic hand ability of your gravity hold to immobilize, lift, or move a Medium or smaller creature. The creature can attempt a Fortitude save to negate the effect. While under this effect, the target creature cannot move, but can take any other normal actions. This ability follows all of the restrictions of the spell other than the weight limit, but you can’t lift a creature higher than 5 feet off the ground. When you spend a standard action concentrating to maintain the gravity hold, the target can attempt a new save to end the effect. Once a creature successfully saves against this ability, it becomes immune to further uses of this revelation for 24 hours.",
+        "page": 104
+      },
+      {
+        "name": "Plasma Sheath",
+        "kind": "SU",
+        "text": "As a move action, you can cause all of your melee attacks to deal fire damage instead of their normal damage type. (The attacks are still made against the target’s EAC or KAC as normal for the weapon.) This benefit lasts for 1 round or until you leave photon mode. When you are attuned or fully attuned, your attacks with plasma sheath deal additional fire damage equal to half your level.",
+        "page": 104
+      },
+      {
+        "name": "Radiation",
+        "kind": "SU",
+        "text": "As a standard action, you can emit an aura of low-level radiation. Creatures within 5 feet of you must succeed at a Fortitude save or be sickened. A sickened creature recovers as soon as it moves out of your aura, and a creature that succeeds at its saving throw is immune to your radiation for 24 hours. This is a poison effect (see page 415). The radiation lasts for 1 round or until you leave photon mode. When you are attuned or fully attuned, the size of your aura increases to 10 feet.",
+        "page": 104
+      },
+      {
+        "name": "Stellar Rush",
+        "kind": "SU",
+        "text": "As a standard action, you can wreathe yourself in stellar fire and make a charge without the penalties (see page 248).",
+        "page": 104
+      },
+      {
+        "name": "Astrologic Sense",
+        "kind": "SU",
+        "text": "You can sense the movement of all objects influencing you to gain insight into upcoming events. Once per day as a full action, you can try to determine whether a particular action of yours will bring good or bad results for you in the immediate future. This functions as augury (see page 340) with your effective caster level equal to your solarian level. You can spend 1 Resolve Point to use this revelation again on the same day, but you still can’t use it more than once per hour. When you are attuned or fully attuned, you can see 1 hour into the future (instead of half an hour as is normal for augury) when you use this revelation.",
+        "page": 105
+      },
+      {
+        "name": "Blazing Orbit",
+        "kind": "SU",
+        "text": "As a move action, you can move up to your speed, gaining concealment against any attack made against you during the move, and you can leave a trail of flames in every square you pass through. The flames last for 1 round and deal 2d6 fire damage to anyone who moves into them. You can’t move through another creature’s space during this movement. If you use blazing orbit again, any flames you previously created with it go out. The damage from the flames increases by 1d6 at 8th level and every 2 levels thereafter. When you are attuned or fully attuned, any creature damaged by the flames also gains the burning condition (1d6 fire damage; see page 273).",
+        "page": 105
+      },
+      {
+        "name": "Corona",
+        "kind": "SU",
+        "text": "As a standard action, you can surround your body with an envelope of fiery plasma. You gain cold resistance 10, and any adjacent creature that hits you with a natural weapon or a melee weapon takes 2d6 fire damage. The corona lasts for 1 round or until you leave photon mode. At 12th level, the damage increases to 3d6 and the cold resistance increases to 15. At 18th level, the damage increases to 4d6 and the cold resistance increases to 20. When you are attuned or fully attuned, any creature that starts its turn adjacent to you while your corona is in effect takes fire damage equal to half your solarian level.",
+        "page": 105
+      },
+      {
+        "name": "Crush",
+        "kind": "SU",
+        "text": "As a standard action, you can increase the effects of gravity on the internal organs or workings of a target within 30 feet, causing it to have difficulty maintaining its normal functionality. The target must succeed at a Fortitude save or become staggered for 1 round. This revelation also",
+        "page": 105
+      },
+      {
+        "name": "Defy Gravity",
+        "kind": "SU",
+        "text": "As a move action, you can fly up to your speed. You must CLASSE end this movement on solid ground or you fall. At 12th level or higher, you don’t have to land if you immediately follow your flight with another move action to use defy gravity. On your last move action of the turn, you still have to land or fall. When you are attuned or fully attuned, your fly speed from this revelation increases by 10 feet. Glow of Life (Su) As a move action, you can spend 1 Resolve Point to recover a number of Hit Points equal to twice your solarian level. Once TACTICA you use this revelation, you can’t use it again until the next time you regain Stamina Points after a 10-minute rest. When you are attuned or fully attuned, increase the STARSH amount you heal with this revelation to three times your solarian level. A SPELL",
+        "page": 105
+      },
+      {
+        "name": "Gravity Surge",
+        "kind": "SU",
+        "text": "As a full action, you can perform a disarm or trip combat MASTER maneuver against a target within 30 feet. Use your Charisma modifier on your attack roll instead of your Strength modifier, and you gain a +4 bonus to this attack roll that doesn’t stack with the bonus from the Improved Combat Maneuver. PATHFIND LEGAC When you are attuned or fully attuned, if you disarm a target with gravity surge and have a hand free, the dropped item flies toward you and you can snatch it from the air. If you trip a target with gravity surge, you can pull the target up to 10 feet closer to you.",
+        "page": 105
+      },
+      {
+        "name": "Hypnotic Glow",
+        "kind": "SU",
+        "text": "As a standard action, you can convince one living creature that you are to be trusted. This functions as charm person (see page 342), but with a duration of 1 round per solarian level you have. When the effect ends, if you are out of line of sight and the target is not engaged in an activity it wouldn’t have begun without being charmed, the target does not realize it was charmed or has acted unusually unless someone else points it out. You can’t use this revelation again while you currently have a creature charmed via this ability, and once you’ve attempted to charm a creature, whether or not the attempt was successful, you can’t charm the same creature again for 24 hours. Your influence over the creature ends once the duration has expired, and at that time the target likely ceases doing anything you’ve",
+        "page": 105
+      },
+      {
+        "name": "Reflection",
+        "kind": "SU",
+        "text": "You can reflect ranged attacks back at your enemies. If you took the total defense action on your last turn, or if you were fighting defensively and spend 1 Resolve Point, as a reaction you can redirect a ranged attack that misses you. Select a new target within 30 feet and make a ranged attack roll with a –4 penalty. If your attack hits, the new target is damaged as if it had been the intended target of the original ranged attack. When you are attuned or fully attuned, you don't take a –4 penalty to your redirected attack roll. 10th Level You must be at least 10th level to choose these stellar revelations.",
+        "page": 106
+      },
+      {
+        "name": "Soul Furnace",
+        "kind": "SU",
+        "text": "You can stoke the internal energy of your entire physiology, allowing you to boost your life processes. As a move action, you can spend 1 Resolve Point. If you are suffering from an affliction (a curse, disease, drug or poison), you can immediately attempt an additional saving throw at the affliction’s normal save DC. If you succeed at this saving throw, the affliction ends (regardless of how many successful saving throws it normally takes to end the affliction). Once you have used this revelation, you can’t use it again until the next time you regain Stamina Points after a 10-minute rest. When you are attuned or fully attuned, you can also use this revelation to end any one of the following conditions you have: bleeding, blinded, burning, cowering, dazzled, exhausted, fatigued, frightened, panicked, shaken, or sickened.",
+        "page": 106
+      },
+      {
+        "name": "Stealth Warp",
+        "kind": "SU",
+        "text": "You can bend light, sound, and even vibrations around your body, making you harder to notice. As a move action, you can grant yourself a +4 bonus to Stealth checks. This lasts for 1 round or until you leave graviton mode. When you are attuned or fully attuned, you can use this revelation to reduce your sensory output so much that you can attempt a Stealth check even when you’re directly observed and lack cover or a distraction. You are not invisible, simply difficult to see clearly, and if a creature was observing you prior to your Stealth check, it remains aware of your location until you successfully reach cover or concealment. Your stealth warp ends if you make an attack or cause another creature to attempt a saving throw, or at the beginning of your next turn unless you immediately take another move action to use this revelation.",
+        "page": 106
+      },
+      {
+        "name": "Gravity Shield",
+        "kind": "SU",
+        "text": "As a move action, you can create a minor shield of compressed gravity waves, granting you a +1 circumstance bonus to your AC. The shield lasts for 1 round or until you leave graviton mode. When you are attuned or fully attuned, as a move action, you can create a disk of massive gravitational energies that is capable of deflecting incoming attacks. Choose one edge of your space. The shield extends along three continuous edges in a straight line centered on the chosen edge. The shield provides cover against attacks coming from its far side, but not against attacks originating from the side you’re on. If you move, you can reposition your shield as part of your move action, moving it to a different edge of your space. You must use one of your hands to direct and maintain an active gravity shield. You cannot use this version of the gravity shield at the same time you use this revelation to gain a circumstance bonus to your AC. This gravity shield also lasts 1 round or until you leave graviton mode.",
+        "page": 106
+      },
+      {
+        "name": "Sunbolt",
+        "kind": "SU",
+        "text": "As a standard action, you can fire a bolt of concentrated solar energy at one target within long range (400 feet + 40 feet per solarian level you have) as a ranged attack targeting the foe’s EAC. If you hit, you deal 9d6 fire damage. If you have a solarian crystal (see Solarian Weapon Crystals on page 170) that changes the type of damage dealt by a solar weapon, you can use it to change the type of damage you deal with your sunbolt. Once you have used this revelation, you can’t use it again until the next time you regain Stamina Points after a 10-minute rest. When you are attuned or fully attuned, you gain a +2 bonus to your ranged attack roll to use this revelation. 16th Level You must be at least 16th level to choose these stellar revelations.",
+        "page": 106
+      },
+      {
+        "name": "Ultimate Graviton",
+        "kind": "SU",
+        "text": "As your ability to manipulate powers of gravity expands, the range of any graviton revelation (but not zenith revelation) you have with a range doubles. Any graviton revelation (but not zenith revelation) you have that targets a single creature can now simultaneously target two creatures, who must be within 20 feet of each other. You also increase the power of any of the following gravity revelations you have. Defy Gravity: Your fly speed increases by 20 feet. Gravity Anchor: As a move action, you can gain both types of gravity anchor simultaneously. Gravity Boost: Your bonus applies to all Acrobatics checks, and you take no damage from any fall. Reflection: If you successfully redirect an attack as a reaction, you can continue to reflect additional attacks until",
+        "page": 106
+      },
+      {
+        "name": "Ultimate Photon",
+        "kind": "SU",
+        "text": "Your ability to manipulate powers of light and energy expand greatly. The radius of any photon revelation (but not zenith revelation) you have with a radius expands by 10 feet. Any photon revelation (but not zenith revelation) that lasts for 1 round or until you leave photon mode now lasts for 1d4 rounds if you are not in photon mode. You also increase the power of any of the following photon revelations you have. Astrologic Sense: You can see twice as far into the future as normal. Glow of Life: You can use this revelation as a swift action, rather than a move action. Hypnotic Glow: The charm’s duration doubles. Stellar Rush: You gain a +2 bonus to your EAC until the beginning of your next turn. Zenith Revelations You can choose these stellar revelations only when you gain the zenith revelations class feature.",
+        "page": 107
+      },
+      {
+        "name": "Miniature Star",
+        "kind": "SU",
+        "text": "When you’re fully photon-attuned, you can create a simulacrum of a star as a standard action. The star is a 10-foot-radius sphere that fills your square (or one square of your space, if you’re larger than Medium) and all squares within 5 feet of that space. Any creature that starts its turn in the same space as the star takes 1d6 fire damage for every 2 solarian levels you have, and any creature that starts its turn outside the star but within 5 feet of it takes half that damage. At 17th level, you can create your star simulacrum as a 15-foot-radius sphere that affects your square and all squares within 10 feet of that space (a total of 21 squares). Creatures can move through the star, but it exerts a gravitational pull, and any creature inside it or within 5 feet of it must spend twice as much movement for each square of movement that takes it away from the center of the star. The star remains for 1d4+1 rounds, and stays in place even if you later move. You are immune to all effects of your own miniature star.",
+        "page": 107
+      },
+      {
+        "name": "Ray Of Light",
+        "kind": "SU",
+        "text": "When you’re fully photon-attuned, as a move action, you can transform yourself into a ray of light and move at light speed to any space you can see within long range. Any barrier that would block, reflect, or scatter light prevents you from moving through it. No creature can use a reaction to interfere with your movement or make attacks of opportunity against you unless it’s capable of reacting faster than the",
+        "page": 107
+      },
+      {
+        "name": "Time Dilation",
+        "kind": "SU",
+        "text": "A When you’re fully graviton-attuned, you can make time SPELL pass more slowly for your enemies. As a standard action, you can project a gravitational wave in a 30-foot cone. You MASTER choose which creatures in the cone are affected and which ones aren’t. Each target must succeed at a Fortitude save or by affected by slow (see page 377) for a number of rounds equal to your solarian level. At 17th level, even targets that succeed at their saving throws are affected by slow for PATHFIND LEGAC 1 round.",
+        "page": 107
+      },
+      {
+        "name": "Wormholes",
+        "kind": "SU",
+        "text": "When you’re fully graviton-attuned, you can create two linked wormholes as a standard action. One wormhole must be adjacent to you, and the other appears anywhere in line of sight within medium range (100 feet + 10 feet per solarian level). Each wormhole is 5 feet across and appears at an intersection between two squares. You and any Large or smaller creatures you mentally designate (you can designate “all creatures,” “all lashuntas,” or similar categories) can travel between the wormholes. This is considered extradimensional travel. Entering a wormhole instantly transports a creature to a square adjacent to the other wormhole’s intersection, where the creature can continue its movement. The wormholes remain for 1 round for every 2 solarian levels you have. At 17th level, you can create three wormholes using this ability, and upon entering the wormhole, a creature can decide which of the other two wormholes to exit.",
+        "page": 107
+      }
+    ]
+  },
+  {
+    "name": "Soldier",
+    "chapter": 4,
+    "page": 110,
+    "features": [
+      {
+        "name": "Armored Advantage",
+        "kind": "EX",
+        "text": "When you are wearing armor, you gain a +1 insight bonus to your Kinetic Armor Class.",
+        "page": 111
+      },
+      {
+        "name": "Brutal Blast",
+        "kind": "EX",
+        "text": "You gain a +2 insight bonus to damage rolls with weapons that have the blast special property (such as a scattergun). This extra damage applies only to creatures within 10 feet of you; creatures farther away take the normal amount of damage. This bonus increases by 1 for every 4 soldier levels you have.",
+        "page": 111
+      },
+      {
+        "name": "Bullet Barrage",
+        "kind": "EX",
+        "text": "You gain a +1 insight bonus to damage rolls for weapons in the projectile category. This bonus increases by 1 for every 4 soldier levels you have.",
+        "page": 111
+      },
+      {
+        "name": "Laser Accuracy",
+        "kind": "EX",
+        "text": "You gain a +1 insight bonus to attack rolls with weapons in the laser category.",
+        "page": 112
+      },
+      {
+        "name": "Melee Striker",
+        "kind": "EX",
+        "text": "Add an additional bonus equal to half your Strength bonus to damage rolls with melee weapons. Plasma Immolation (Ex; 7th level) You are expert at things on fire with plasma. If your attack roll with a weapon in the plasma category is a 19 (the d20 shows a 19), and the attack hits your target, the target gains the burning condition. The condition deals 1d4 fire damage if the weapon has an item level of 1st-6th, 1d8 if its item level is 7th-14th, and 2d8 if its item level is 15th or higher. Powerful Explosive (Ex; 7th level) When you attack with a weapon with the explode special property and a radius of 10 feet or greater, you can increase the radius of the explosion by 5 feet. Sonic Resonance (Ex; 7th level) When you hit a creature within 30 feet of you using a weapon in the sonic category, the sonic energy continues to resonate within that creature, giving it the flat-footed condition for 1 round. If you hit multiple creatures at the same time (such as with an automatic, blast, or explode weapon), only the creature nearest to you or to the center of the explosion (your choice if multiple creatures are equidistant) is affected.",
+        "page": 112
+      },
+      {
+        "name": "Weapon Specialization",
+        "kind": "EX",
+        "text": "You gain Weapon Specialization as a bonus for each weapon type this class grants you proficiency with. SECONDARY FIGHTING STYLE 9th Level You choose another fighting style. Once you choose this second style, it cannot be changed. SECONDARY STYLE TECHNIQUE 9th Level At 9th level and every 4 levels thereafter, you gain a style technique unique to your secondary fighting style. For the purposes of these style techniques, treat your soldier level as equal to your soldier level – 8.",
+        "page": 112
+      },
+      {
+        "name": "Soldier’s Onslaught",
+        "kind": "EX",
+        "text": "11th Level When you make a full attack, you can make up to three attacks instead of two attacks. You take a –6 penalty to these attacks instead of a –4 penalty.",
+        "page": 112
+      },
+      {
+        "name": "Kill Shot",
+        "kind": "EX",
+        "text": "20th Level As a standard action, you can make a single attack against an enemy. If the attack hits and does not kill your enemy, you can expend 1 Resolve Point to force the creature to succeed at a Fortitude save or die. Once you’ve used this ability on a creature (regardless of whether or not you forced it to attempt a Fortitude save), that creature is immune to your kill shot for 24 hours. FIGHTING STYLES The following fighting styles represent those most commonly chosen by soldiers. Each fighting style lists the style techniques you learn as you gain levels. Arcane Assailant The arcane assailant fighting style supplements its combat effectiveness with powers, drawing on traditions of warrior-wizards dating back to well before the Gap. This allows you to use runes to augment your weapons and call on legendary powers, giving you access to arcane options even when you don’t have a weapon in your possession.",
+        "page": 112
+      },
+      {
+        "name": "Rune Of The Eldritch Knight",
+        "kind": "SU",
+        "text": "You can imbue a weapon with a sigil, the rune of the eldritch knight, allowing the weapon to act as a weapon for the purposes of bypassing DR and affecting incorporeal creatures. This takes 10 minutes, and you can imbue only a single weapon at a time. If you imbue a new weapon with the rune of the eldritch knight, any previously imbued weapon loses this benefit. When calculating the Hit Points and hardness of a weapon imbued with the rune of the eldritch knight, treat its item level as 5 higher.",
+        "page": 112
+      },
+      {
+        "name": "Secret Of The Magi",
+        "kind": "SU",
+        "text": "When you imbue a weapon with the rune of the eldritch knight, in addition to its normal benefits, the rune grants the weapon one of the following weapon fusions of your choice: flaming, frost, ghost killer, merciful, or shock. The weapon can’t gain a fusion it already has, and this bonus fusion",
+        "page": 112
+      },
+      {
+        "name": "Power Of Legend",
+        "kind": "SU",
+        "text": "You can call on the link between you and the legendary heroes who wielded powerful weapons eons ago to overcome adversity. As a move action when wielding a weapon or a weapon imbued with the rune of the eldritch knight, you can spend 1 Resolve Point to end one of the following conditions affecting you: bleeding, burning, confused, exhausted, fatigued, flat-footed, off-target, shaken, or sickened. Alternatively, you can spend 1 Resolve Point to change the cowering condition to the frightened condition or change the frightened condition to the shaken condition. In this case, the new condition lasts for the same duration the original condition would have and can’t be further affected by this ability.",
+        "page": 113
+      },
+      {
+        "name": "Secret Of The Archmagi",
+        "kind": "SU",
+        "text": "You can imbue two weapons with the rune of the eldritch knight. If you attempt to imbue a third weapon, the weapon infused first loses its rune and all benefits. In addition to the normal benefits, the runes grant the weapons one or more of the following weapon fusions (see page 191) of your choice: bane, corrosive, ethereal, flaming, frost, holy, merciful, shock, thundering, or unholy. You can grant no more than 10 total levels’ worth of fusions between the two weapons, and the bane fusion counts as a 10th-level fusion for this purpose.",
+        "page": 113
+      },
+      {
+        "name": "Arcane Attack",
+        "kind": "SU",
+        "text": "As a standard action, you can spend 1 Resolve Point to use a weapon imbued with the rune of the eldritch knight to make an attack that strikes true. This attack ignores all cover and concealment, including total concealment (though you must at least be aware of a creature’s presence to target it with this attack). If the attack is a ranged attack, the target must be within the first range increment. The attack only affects your selected target, even if it normally affects an area or multiple targets. You still must make a normal attack roll, and if your attack misses, it has no effect. Armor Storm The armor storm fighting style focuses on using armor as a weapon by maximizing the damage of armor-based weapons while withstanding enemy fire. You learn to increase the effectiveness of attacks made with your armor and to add normally beyond your armor’s capacity.",
+        "page": 113
+      },
+      {
+        "name": "Hammer Fist",
+        "kind": "EX",
+        "text": "You treat any unarmed strike you make while wearing heavy or powered armor as being made with a battleglove (see page 187) with an item level equal to or lower than your soldier level, and you calculate damage for these attacks as if you had the melee striker gear boost (see page 112). If you have the melee striker gear boost, you gain a +2 bonus to damage rolls with",
+        "page": 113
+      },
+      {
+        "name": "Rapid Response",
+        "kind": "EX",
+        "text": "You gain a +4 bonus to initiative checks and increase your land speed by 10 feet.",
+        "page": 114
+      },
+      {
+        "name": "Charge Attack",
+        "kind": "EX",
+        "text": "As a standard action, you can make a charge without the charge penalties (see page 248), and you can substitute a bull rush for the melee attack at the end of the charge. When you gain the soldier’s onslaught class feature, you can make two attacks instead of one at the end of your charge, both with a –4 penalty.",
+        "page": 114
+      },
+      {
+        "name": "Keep Fighting",
+        "kind": "EX",
+        "text": "As a move action, you can spend 1 Resolve Point to regain Stamina Points equal to 2d6 + your soldier level. You can’t use this ability again until after you regain Stamina Points from a 10-minute rest. The number of Stamina Points you regain increases by 1d6 at 10th level, 15th level, and 20th level.",
+        "page": 114
+      },
+      {
+        "name": "Perfect Opportunity",
+        "kind": "EX",
+        "text": "When you hit a creature with an attack of opportunity, that creature can’t move out of the squares you threaten until the start of its next turn. In addition, when an enemy takes a guarded step (see page 247) out of a square you threaten, you can make an attack of opportunity against it with a –2 penalty to the attack roll. If the target provoked an attack of opportunity by moving, hitting with your attack of opportunity ends the target’s movement immediately, preventing it from carrying out the rest of its movement.",
+        "page": 114
+      },
+      {
+        "name": "Against The Odds",
+        "kind": "EX",
+        "text": "You gain a bonus to melee damage rolls equal to double the number of enemies within 10 feet of you. Enemies who don’t constitute a significant threat (those with a CR equal to your level – 4 or less, or as determined by the GM) don’t count when calculating this bonus. Bombard The bombard fighting style emphasizes attacking multiple targets, often using grenades, and leverages substantial physical strength to control large weapons with significant recoil. At higher levels, you can use launchers, missiles, and other heavy weapons.",
+        "page": 114
+      },
+      {
+        "name": "Grenade Expert",
+        "kind": "EX",
+        "text": "You increase the range increment of your thrown grenades by 5 × your Strength bonus. In addition, you’re able to salvage enough materials to create a grenade without paying for it. Creating a grenade takes 10 minutes. You can create any grenade whose item level is less than or equal to your soldier level, but this grenade is unstable and only you can use it effectively. If anyone else tries to use the grenade, it is a dud. You can have only one grenade created by this ability at one time (if you create a new grenade using this ability, the old grenade no longer works).",
+        "page": 114
+      },
+      {
+        "name": "Heavy Fire",
+        "kind": "EX",
+        "text": "You can use your physical power to steady your weapon and make your attacks more dangerous. As a full action, you can make a single ranged attack that deals additional damage equal to your Strength bonus to all targets. You can use this ability in conjunction with the automatic, explode, or unwieldy special property (see pages 180–182).",
+        "page": 114
+      },
+      {
+        "name": "Debilitating Attack",
+        "kind": "EX",
+        "text": "When you hit an enemy with a ranged attack or an attack with a weapon with the blast or explode special property, you can spend 1 Resolve Point to inflict a debilitating effect on that enemy for a number of rounds equal to your Strength bonus. You can choose to make the target deafened, flat- footed, or off-target (see pages 275–277), or to reduce its speeds by half (to a minimum of 10 feet). The target can negate this effect with a successful Fortitude save (DC = 10 + half your soldier level + your Strength modifier).",
+        "page": 114
+      },
+      {
+        "name": "Explosives Acumen",
+        "kind": "EX",
+        "text": "You increase the DC to avoid attacks you make using weapons with the explode special property by 1. You reduce the amount of any damage you take from any weapon with the explode special property by an amount equal to your Strength bonus.",
+        "page": 114
+      },
+      {
+        "name": "Impactful Attack",
+        "kind": "EX",
+        "text": "As a full action, you can make a ranged attack that knocks enemies back. Targets you hit are knocked back 5 feet from you. If you use a weapon with the explode special property, all targets that fail their saving throws are instead knocked back 5 feet from the center of the explosion. An enemy that you critically hit or that rolls a natural 1 on its saving throw is also knocked prone. You can’t make an impactful attack with an automatic weapon, but you can use this ability with a weapon that has the blast special property. Guard The guard fighting style focuses on defense. You become adept at wearing armor, protecting against attacks, and enduring damage and other setbacks from attacks that get through your defenses.",
+        "page": 114
+      },
+      {
+        "name": "Armor Training",
+        "kind": "EX",
+        "text": "You reduce the armor check penalty of armor you wear by 1 (to a minimum of 0) and increase the maximum Dexterity bonus allowed by your armor by 1.",
+        "page": 114
+      },
+      {
+        "name": "Guard’s Protection",
+        "kind": "EX",
+        "text": "When an ally adjacent to you is damaged by an attack, you can use your reaction to intercede. You take half the damage, and your ally takes the other half. This has no effect on, and any conditions delivered by the attack apply to both of you. In addition, you are now proficient with powered armor.",
+        "page": 114
+      },
+      {
+        "name": "Rapid Recovery",
+        "kind": "EX",
+        "text": "You can spend Resolve Points to ignore detrimental conditions. As a move action, you can spend 1 Resolve Point to suppress one of the following conditions for 10 minutes: exhausted, fatigued, frightened, nauseated, shaken, sickened, or staggered (see pages 276–277). After 10 minutes, if the condition’s duration hasn’t ended, the condition’s effects return. You can suppress only one condition at a time; if you are both fatigued and shaken, you can avoid the effects of only one of them, and if you are affected by two different instances of the same condition, you’re still affected by the second one.",
+        "page": 115
+      },
+      {
+        "name": "Kinetic Resistance",
+        "kind": "EX",
+        "text": "You gain DR 3/—. At 17th level, this DR increases to 5/—.",
+        "page": 115
+      },
+      {
+        "name": "Impenetrable Defense",
+        "kind": "EX",
+        "text": "As a standard action, you can set up a strong defense for yourself and an adjacent ally. Until the start of your next turn, you gain three benefits: your damage reduction increases to DR 10/—; you and the chosen ally each gain a +4 bonus to AC; and if you use guard’s protection, you direct all the damage to yourself such that your ally takes none. Hit-and-Run The hit-and-run fighting style focuses on movement as you move in and out of combat. You use ranged weapons but fight close up, and you can even mix ranged and melee attacks. Your abilities allow you to move even when you make full attacks and to avoid getting locked down by your enemies.",
+        "page": 115
+      },
+      {
+        "name": "Opening Volley",
+        "kind": "EX",
+        "text": "You gain Opening Volley as a bonus. If you already have this, choose a bonus combat instead. At 9th level, you can use Opening Volley on both your first and second turns in combat.",
+        "page": 115
+      },
+      {
+        "name": "Nimble Fusillade",
+        "kind": "EX",
+        "text": "When you make a full attack, you can also either take a guarded step or move up to half your speed. This movement can come before, between, or after your attacks, but it can’t be split up.",
+        "page": 115
+      },
+      {
+        "name": "Duck And Weave",
+        "kind": "EX",
+        "text": "When you move or make a ranged attack, you can spend 1 Resolve Point to avoid provoking attacks of opportunity from that movement or ranged attack.",
+        "page": 115
+      },
+      {
+        "name": "Elusive Target",
+        "kind": "EX",
+        "text": "On any turn in which you move, you gain a +1 insight bonus to your AC until the start of your next turn.",
+        "page": 115
+      },
+      {
+        "name": "Harrying Shot",
+        "kind": "EX",
+        "text": "As a full action, you can make one attack and give the benefit of harrying fire (see page 247) against any creature you hit with that attack. If you use a blast weapon or automatic weapon, the benefit applies against all targets hit. You can",
+        "page": 115
+      },
+      {
+        "name": "Sniper’s Aim",
+        "kind": "EX",
+        "text": "When you make a ranged attack against a target with cover, CLASSE reduce the AC bonus from cover by 2. You can’t use sniper’s aim against an enemy with total cover.",
+        "page": 115
+      },
+      {
+        "name": "Focus Fire",
+        "kind": "EX",
+        "text": "When you make a full attack with a ranged weapon, you can make both attacks with a –3 penalty instead of a –4 penalty as long as they both target the same creature. If your first attack kills or knocks out the target, you can instead make the second attack against a different creature at a –4 penalty. Once you have the soldier’s onslaught class feature (see page 112), you can use this ability with it, making three TACTICA attacks against the same creature at a –5 penalty; if your first or second attack kills or knocks out your target, you can make your remaining attacks against a different creature at STARSH a –6 penalty. A Intense Focus (Ex) 9th Level SPELL When you make a ranged attack against a target with cover or concealment, you can spend 1 Resolve Point to negate MASTER its AC bonus from cover and reduce its concealment by one category (from total concealment to concealment or from concealment to no concealment). This benefit applies to all ranged attacks you make against that target this round. You can’t use intense focus more than once per round, nor can PATHFIND LEGAC you use it against an enemy with total cover.",
+        "page": 115
+      },
+      {
+        "name": "Focused Damage",
+        "kind": "EX",
+        "text": "When you use focus fire, each attack against the first target deals 2d6 additional damage. Additional creatures you attack after killing or knocking out your first target don’t take this extra damage.",
+        "page": 115
+      },
+      {
+        "name": "Prepared Shot",
+        "kind": "EX",
+        "text": "As a standard action, you can study a target before you attack. The target must be within line of sight of you and either flat-footed or unaware of your presence. On the first attack you make against that target on your next turn, you gain a +2 bonus to your attack roll. If your attack hits, the target is staggered for 1 round; if you score a critical hit, the target is instead stunned for 1 round. Once you make a prepared shot, you can’t use this ability again against the same target for 24 hours. You can’t make an attack on the same round you study the target, even if an ability would let you attack without spending a standard or full action.",
+        "page": 115
+      }
+    ]
+  },
+  {
+    "name": "Technomancer",
+    "chapter": 4,
+    "page": 118,
+    "features": [
+      {
+        "name": "Techlore",
+        "kind": "EX",
+        "text": "3rd Level You rewire your mind to give you greater insight into the nature of and technology. You gain a +1 insight bonus to Computers and Mysticism checks. This bonus increases by 1 at 6th level and every 3 levels thereafter.",
+        "page": 120
+      },
+      {
+        "name": "Weapon Specialization",
+        "kind": "EX",
+        "text": "3rd Level You gain the Weapon Specialization as a bonus for each weapon type this class grants you proficiency with.",
+        "page": 120
+      },
+      {
+        "name": "Cache Capacitor",
+        "kind": "SU",
+        "text": "6th Level You expand your spell cache into a cache capacitor. As part of regaining your each day, you can cast a single spell into",
+        "page": 120
+      },
+      {
+        "name": "Resolve Attunement",
+        "kind": "EX",
+        "text": "19th Level You recover Resolve Points when you use powerful. Each time you cast a 6th-level spell, you regain 1 Resolve Point, up to your normal maximum. This applies only to you cast using your normal 6th-level spell slots, not to those you cast using items or other methods such as fuse.",
+        "page": 120
+      },
+      {
+        "name": "Fuse Spells",
+        "kind": "EX",
+        "text": "20th Level You can combine lower-level spell slots to cast higher-level. As part of casting a spell, you can spend 1 Resolve Point to exchange a number of unused spell slots for a single spell slot of a higher level; this expends the lower-level spell slots. Add up the levels of the expended slots to determine which higher level of spell you can cast (maximum 6th). For instance, you could exchange three 1st-level slots to cast a 3rd-level spell, or you could exchange two 3rd-level slots to cast a 6th-level spell. If you combine spell slots to cast a 6th-level spell, it doesn’t count as such for resolve attunement. Furthermore, you can spend 2 Resolve Points to combine two 6th-level spell slots to cast wish. HACKS You learn your first hack at 2nd level and an additional hack every 3 levels thereafter. hacks require you to be a certain level and are organized accordingly. See page 119 for more information on the hack class feature. You must be 2nd level or higher to choose these hacks.",
+        "page": 120
+      },
+      {
+        "name": "Countertech",
+        "kind": "SU",
+        "text": "As a reaction when you take damage from an attack by a technological weapon or source within medium range that specifically targets you, you can expend an unused spell slot to disrupt the attack. With a spell slot of 1st to 5th level, you can counter an attack from a technological weapon whose item level is equal to or less than the level of the expended spell slot × 3, to a maximum of your caster level. 6th-level spell slots can counter any weapon with a level equal to",
+        "page": 120
+      },
+      {
+        "name": "Empowered Weapon",
+        "kind": "SU",
+        "text": "As a move action, you can expend an unused spell slot to reconfigure and enhance a weapon you’re wielding. Until the start of your next turn, your attacks with the enhanced weapon gain a bonus to attack rolls equal to the level of the spell slot you expended. In addition, your attacks with that weapon deal 1d6 additional damage per level of the expended spell slot. This damage is of the same type the weapon normally deals.",
+        "page": 121
+      },
+      {
+        "name": "Energize Spell",
+        "kind": "EX",
+        "text": "Once per day as a move action, you can use a battery or a weapon’s power cell to power your spellcasting, enabling you to cast one spell you know without using a spell slot. This expends 20 charges per spell level from the battery or power cell and requires you to touch the battery, power cell, or weapon. You must cast the spell before the start of your next turn, or the charges are wasted with no effect.",
+        "page": 121
+      },
+      {
+        "name": "Fabricate Tech",
+        "kind": "SP",
+        "text": "As a full action, you can expend an unused spell slot to temporarily construct a piece of technological gear from raw. You can create any single technological item with a level equal to or less than the level of the expended spell slot × 3, to a maximum of your caster level. The item appears in your hands or in an adjacent square. You can use fuse with this hack. The size of the item cannot exceed 10 bulk or Medium size, and the quality of the item is average. Treat this as a spell of the same level as the expended spell slot. For example, at 4th level, you could expend a 1st-level spell slot to fabricate an item of up to 3rd level, or you could expend a 2nd-level spell slot to fabricate an item of up to 4th level. The item persists for a number of minutes equal to your technomancer level. At the end of this duration, the item disappears. You can’t create armor, weapons, items, or items with limited uses or charges (such as batteries, drugs, or fuel) with this hack.",
+        "page": 121
+      },
+      {
+        "name": "Harmful Spells",
+        "kind": "EX",
+        "text": "When you cast an instantaneous spell that deals damage, you can increase the spell’s damage by half your technomancer level. This increased damage applies to all creatures damaged by an area spell, but for that target multiple creatures with multiple rays or other attacks (such as missile), the increased damage applies only to a single ray or missile. This increased damage doesn’t apply to ongoing damage from the spell (such as bleed or burn). This hack",
+        "page": 121
+      },
+      {
+        "name": "Quick Scan",
+        "kind": "SU",
+        "text": "As a standard action, you can get a general sense of what information is stored on drives or other digital storage media. You must pass your hand in the air near the data source, but don’t have to touch it or connect to it. The information you get is very general, such as “financial records,” “military records,” or “.” Getting detailed information requires interfacing with the data more directly. If you attempt a quick scan on a creature that stores its memories in a digital medium—to get CLASSE a sense of the memories stored in a robot, for example—the target can attempt a Will save to negate the scan and prevent you from trying against it again for 24 hours.",
+        "page": 121
+      },
+      {
+        "name": "Robot Influence",
+        "kind": "EX",
+        "text": "You can affect constructs, robots, and other creatures that have the technological subtype with your mind-affecting, even if they’re mindless or normally immune to such effects. However, they receive a +2 bonus to their Will saves against your mind-affecting. TACTICA Selective Targeting (Ex) When you cast an instantaneous spell with an area effect, you can shape the spell so it doesn’t affect one of your STARSH allies. Choose one 5-foot square within the spell’s area to be unaffected by the spell. At 5th level, you can spend 1 Resolve A Point to exclude any number of squares with this ability. SPELL Spell Countermeasures (Ex) MASTER You gain a +2 bonus to saving throws against and other magical effects.",
+        "page": 121
+      },
+      {
+        "name": "Technomantic Proficiency",
+        "kind": "EX",
+        "text": "As a standard action, you can spend 1 Resolve Point to PATHFIND LEGAC temporarily learn how to use a weapon in combat. Choose a single weapon; you gain proficiency with it (and any identical weapon) for a number of minutes equal to your class level. Each round you use the weapon reduces this hack’s duration by 1 minute. For example, at 4th level, you could gain proficiency with corona laser rifles for 4 minutes. If you fire such a weapon for 2 rounds, you remain proficient with it for 2 more minutes. 5th Level You must be 5th level or higher to choose these hacks.",
+        "page": 121
+      },
+      {
+        "name": "Charging Jolt",
+        "kind": "SU",
+        "text": "As a move action, you can expend an unused spell slot to refill charges in a weapon’s power cell. This requires you to touch the weapon or its power cell. The power cell regains 10 charges per spell level, up to its capacity. You can also use this ability to jump-start or short out an electronic device, allowing you to attempt an Engineering check to disable a device with a bonus equal to double the level of the spell you expended.",
+        "page": 121
+      },
+      {
+        "name": "Debug Spell",
+        "kind": "EX",
+        "text": "Any piece of code has bugs, but you can turn the bugs in your spellcode into features. After rolling damage for an instantaneous spell that deals Hit Point damage, you can spend 1 Resolve Point to reroll one die with a result of 1 (see page 243). At 11th level, you can reroll up to two dice with a result of 1, and at 17th level, you can reroll up to three dice with a result of 1. For example, if you were 17th level and cast disintegrate, you could spend 1 Resolve Point to reroll up to three dice that rolled 1s, after rolling and seeing how many 1s you rolled.",
+        "page": 122
+      },
+      {
+        "name": "Distant Spell",
+        "kind": "EX",
+        "text": "When you cast a spell with a range of close, medium, or long, you can spend 1 Resolve Point to double its range. whose ranges are not defined by distance, as well as whose ranges are not close, medium, or long, do not benefit from this hack. If the spell affects an area, doubling its range doesn’t alter the size of its area.",
+        "page": 122
+      },
+      {
+        "name": "Extended Spell",
+        "kind": "EX",
+        "text": "When you cast a spell, you can spend 1 Resolve Point to double its duration. This has no effect on with a duration of concentration, instantaneous, 1 round or less, or permanent, nor can it increase a spell’s duration to more than 24 hours.",
+        "page": 122
+      },
+      {
+        "name": "Fabricate Arms",
+        "kind": "SU",
+        "text": "As a full action, you can expend an unused spell slot to temporarily construct a technological weapon or suit of armor out of raw. You can create one suit of armor or weapon with a level equal to or less than the level of the expended spell slot × 3, to a maximum of your caster level. The item appears in your hands, on your person, or in an adjacent square. You can use fuse with this hack. A weapon can’t be larger than two-handed, and the size of the item can’t exceed 10 bulk. The quality of the item is average for its type. Treat this as a spell of the same level as the expended spell slot. For example, at 10th level, you could expend a 3rd-level spell slot to fabricate a weapon of 9th level or lower, or expend a 4th- level spell slot to fabricate a suit of armor of 10th level or lower. The armor or weapon persists for a number of rounds equal to your technomancer level. At the end of this duration, the item disappears. You are proficient with (but not specialized in) any weapons you create with this ability. You can’t create items, weapons made from a special material, or weapons that are expended with use (such as arrows, grenades, or missiles) with this hack.",
+        "page": 122
+      },
+      {
+        "name": "Magic Negation",
+        "kind": "SP",
+        "text": "As a standard action, you can spend 1 RP to temporarily suppress, as if using dispel. Choose either an ongoing spell or a item within 30 feet of you. The magical effects of the spell or item are suppressed for 1d4 rounds, and then they return. If the spell’s level is higher than you can cast or the item’s level is greater than your level, you can’t suppress it. If you target a spell affecting a creature, the creature can attempt a Will save to stop you from suppressing the spell.",
+        "page": 122
+      },
+      {
+        "name": "Spell Grenade",
+        "kind": "SP",
+        "text": "You can spend 1 Resolve Point to store a spell with a range of touch in a grenade, allowing you to affect a target within the grenade’s blast radius with the spell. Casting a spell with spell grenade uses the spell’s standard casting time, and throwing the spell grenade is a standard action. You must throw the grenade before the end of your next turn, or the spell is wasted. You are considered proficient with the grenade for this attack. Choose a single target within the grenade’s blast radius; that target is affected by the spell as if you had successfully touched it. The grenade goes off as normal, with all of its usual effects within its blast radius. If you miss the targeted intersection with the grenade, you must choose a target within the grenade’s new blast radius. If there are no suitable targets within the grenade’s blast radius, the spell is wasted. whose ranges are not touch don't benefit from this hack. 8th Level You must be 8th level or higher to choose these hacks.",
+        "page": 122
+      },
+      {
+        "name": "Diviner’s Tap",
+        "kind": "SU",
+        "text": "You can hack a computer to set up magical surveillance. This takes 10 minutes and requires a successful Computers check against the device’s DC. If you fail, you can’t try again on the same device. On a success, your tap lasts for a number of days equal to your caster level. You can program your tap either to give you general information about user activity on the device or to receive a mental alarm when a user accesses or transmits data about a specific topic (getting an idea of the information found). For instance, a user might hold a video call to talk about your exploits. If you chose to receive general information, you might know that a video call took place but not the call’s topic. If you chose to have the tap receive an alarm when the topic is you, you’d get the gist of the conversation (but not a complete transcript). up a new diviner’s tap ends the duration of any previous one still in effect.",
+        "page": 122
+      },
+      {
+        "name": "Flash Teleport",
+        "kind": "SP",
+        "text": "As a move action, you can spend 1 Resolve Point to teleport up to 30 feet. You must have line of sight to your destination. This movement doesn’t provoke attacks of opportunity.",
+        "page": 122
+      },
+      {
+        "name": "Mental Mark",
+        "kind": "SU",
+        "text": "When an enemy fails a Will save against one of your technomancer, it takes a –2 penalty to saving throws and AC for 1 round. When an enemy succeeds at a Will save against one of your technomancer, it takes a –1 penalty to saving throws against your for 1 round. A creature can take only one penalty from a mental mark at a time.",
+        "page": 122
+      },
+      {
+        "name": "Spellshot",
+        "kind": "SP",
+        "text": "You can cast an area spell with a casting time of 1 standard action or less through a ranged weapon, allowing you to use the weapon’s range rather than the spell’s range. You must target a single creature with your attack, and the spell’s area is centered",
+        "page": 122
+      },
+      {
+        "name": "Tech Countermeasures",
+        "kind": "SU",
+        "text": "As a move action, you can spend 1 Resolve Point to make it more difficult for enemies to target you with technological weapons for 1 round. Until the start of your next turn, as a reaction just before an enemy attacks you with a technological weapon, you can force that enemy to roll the attack twice and take the lower result; if the weapon allows a Reflex save instead of requiring an attack roll, you instead gain the benefit of evasion (as the operative’s class feature; see page 93) against the attack. This hack has no effect on that target you or on weapons or attacks that are not technological in nature.",
+        "page": 123
+      },
+      {
+        "name": "Widened Spell",
+        "kind": "EX",
+        "text": "When you cast a spell with a burst, emanation, or spread, you can spend 2 Resolve Points to double its radius. For instance, a spell with a 30-foot burst would have a 60-foot burst instead. that don’t have an area of one of these three types are not affected by this hack. 11th Level You must be 11th level or higher to choose these hacks.",
+        "page": 123
+      },
+      {
+        "name": "Countertech Sentinel",
+        "kind": "SU",
+        "text": "You can spend 1 Resolve Point to use your countertech hack to counter a direct attack against an ally within 15 feet. You can't use countertech sentinel against attacks that target an area. You must have the countertech hack to choose this hack.",
+        "page": 123
+      },
+      {
+        "name": "Eternal Spell",
+        "kind": "EX",
+        "text": "Choose one 1st-level spell you know from the list of technomancer in the Starfinder Core Rulebook. You can cast it at will, as though it were a 0-level spell. It still counts as one of your 1st-level known, not one of your 0-level known. You can choose a 1st-level spell from a source other than the Core Rulebook with the GM’s permission.",
+        "page": 123
+      },
+      {
+        "name": "Reboot Mind",
+        "kind": "SU",
+        "text": "You can free someone from magical mental control or conditions. As a standard action, you can spend 1 Resolve Point and touch a willing creature. This restarts the subject’s brain, ending all mind-affecting effects affecting it, as well as all conditions that could be removed by greater remove condition that were imparted on the creature by mind- affecting effects, but the subject becomes stunned until the",
+        "page": 123
+      },
+      {
+        "name": "Seeking Shot",
+        "kind": "SU",
+        "text": "As a standard action, you can spend 1 Resolve Point to fire a single shot from a ranged weapon at a target known to you within range. The shot travels to the target, even around corners. Only an unavoidable obstacle or the limit of the weapon’s range prevents the shot from reaching the target. This ability negates cover and concealment modifiers, but otherwise the attack is rolled normally. TACTICA 14th Level You must be 14th level or higher to choose these hacks. STARSH",
+        "page": 123
+      },
+      {
+        "name": "Phase Shot",
+        "kind": "SU",
+        "text": "As a standard action, you can spend 1 Resolve Point to fire a A single shot from a ranged weapon at a target known to you SPELL within range. The shot travels straight to the target, passing through any nonmagical barrier in its way, ignoring hardness MASTER and Hit Points (any magical barrier, such as a wall of force, stops the shot). This ability negates cover and concealment modifiers, but otherwise the attack is rolled normally. Quickened Spell (Ex) PATHFIND LEGAC You can cast a spell as a move action. You can spend 2 Resolve Points to cast a quickened 0-level spell or 4 Resolve Points to cast a quickened 1st-level spell. You can quicken only with a casting time of 1 full action or shorter. At 16th level, you can spend 6 Resolve Points to cast a quickened 2nd-level spell.",
+        "page": 123
+      },
+      {
+        "name": "Rain Of Fire",
+        "kind": "SU",
+        "text": "Once per day as a full action, you can spend 2 Resolve Points to shoot a ranged weapon at multiple targets within range; the maximum number of targets is equal to half your technomancer level or the number of shots in your weapon, whichever is lower. Each attack uses your highest attack bonus, and each enemy can be targeted only by a single shot.",
+        "page": 123
+      },
+      {
+        "name": "Spell Library",
+        "kind": "EX",
+        "text": "You gain one extra spell known for each level of spell you can cast. You must choose the new when you gain this hack. If you gain access to a higher level of spell after choosing this hack, you gain one extra spell known for that spell level.",
+        "page": 123
+      },
+      {
+        "name": "Phrenic Awakening",
+        "kind": "SU",
+        "text": "2nd Level You gain limited telepathy, as per the lashunta racial trait (see page 48). If your race already grants you limited telepathy (such as with the lashunta and shirren ), you instead increase the range of your limited telepathy by 60 feet. You can also select two additional languages to act as languages that you can use only to communicate telepathically with creatures that know the language. If you learn the full version of a language in which you can only communicate telepathically through other means (such as investing ranks in the Culture skill), you can select a new language to be able to communicate telepathically in at the same time. Additionally, you no longer need to meet the minimum Charisma requirement of the Minor Psychic Power or of any that has Minor Psychic Power as a prerequisite.",
+        "page": 128
+      },
+      {
+        "name": "Phrenic Defense",
+        "kind": "EX",
+        "text": "4th Level Your psychic powers give you additional defenses against mental attacks. The first time you fail a saving throw against a spell or effect with the emotion, fear, mind-affecting, or pain descriptor (see page 269), you can spend 1 Resolve Point as a reaction to immediately reroll the failed saving throw. Even if the second saving throw fails, your stronger defenses might reduce the effect of the spell or ability. If the spell or ability deals damage, reduce the damage done by an amount equal to your class level. If the spell or ability has a duration of 2 rounds or longer, reduce its duration by half.",
+        "page": 128
+      },
+      {
+        "name": "Phrenic Senses",
+        "kind": "SP",
+        "text": "6th Level You gain the power to sense mental abilities and the creatures who have them. As a standard action, you can spend 1 Resolve Point to activate your phrenic senses. This acts as the spell arcane sight, except you see only sources with the emotion, fear, mind-affecting, or pain descriptor. If you succeed at a Mysticism check to determine a source’s school of, you also learn which of these descriptors apply to it. If you concentrate on a specific creature within 120 feet of you as a",
+        "page": 128
+      },
+      {
+        "name": "Lesser Phrenic Power",
+        "kind": "SP",
+        "text": "9th Level Your psychic abilities have grown strong enough to allow you to duplicate the effects of a few specific. Once per day, you can cast a spell from the following list as a spell-like ability: charm monster, clairaudience/clairvoyance, and psychokinetic strangulation. At 13th level, you can use this ability twice per day, and at 17th level, you can use this ability three times per day. The save DC of these is equal to 10 + the spell level + your key ability score modifier.",
+        "page": 128
+      },
+      {
+        "name": "Phrenic Power",
+        "kind": "EX",
+        "text": "12th Level Your psychic abilities have significantly strengthened, allowing you to duplicate the effects of specific higher-level. Once per day, you can cast a spell from the following list as a spell- like ability: confusion, mind probe, and telepathic bond. At 16th level, you can use this ability twice per day, and at 20th level, you can use this ability three times per day. The save DC of these is equal to 10 + the spell level + your key ability score’s modifier.",
+        "page": 128
+      },
+      {
+        "name": "Greater Phrenic Power",
+        "kind": "SU",
+        "text": "18th Level Your psychic powers have grown to grant you potent mental abilities. Once per day you can use one of the following abilities. The save DC of these abilities is equal to 10 + half your class level + your key ability score modifier. Mass Synesthesia: As a standard action, you can scramble the senses of creatures, causing their sensory input to be processed by the wrong senses, such that noises trigger bursts of color, smells are perceived as sounds, and so on. You can target one creature per 2 class levels, no two of which can be more than 30 feet apart and all of which must be within 100 feet of you. Each target must succeed at a Will save or be staggered and forced to treat all creatures as having concealment (see page 253) for 1 round per class level you have. Abilities that negate or reduce the effects of concealment have no effect on mass synesthesia. This is a mind-affecting ability. Psychic Crush: As a standard action, you can invade the mind of a single creature within 60 feet of you. You deal 15d8 nonlethal damage and cause the target to be sickened for 1 round per class level you have. If the target succeeds at a Fortitude save, it takes half damage and is not sickened. This is a pain effect. Thought Shield: As a move action, you can grant yourself a +5 enhancement bonus to saving throws against mind- affecting effects for 1 round per class level you have. For this duration, you are also immune to and effects that allow creatures to read your thoughts.",
+        "page": 128
+      },
+      {
+        "name": "Trained For Trouble",
+        "kind": "EX",
+        "text": "2nd Level You gain Culture and Survival as class. For each of these that is already a class skill for you (or becomes a class skill) from a source other than this archetype, once per day you can choose to roll a check with that skill twice and take the best result. You can attempt Engineering, Life Science, and Mysticism skill checks to identify creatures (see page 133) even if you are not trained in those. You can attempt Survival skill checks to endure severe weather while moving at your full overland speed and receive the bonus you would normally receive for moving at half your overland speed. You can also attempt Survival checks to live off the land while moving at your full overland speed.",
+        "page": 129
+      },
+      {
+        "name": "Ready For Anything",
+        "kind": "EX",
+        "text": "4th Level As an advance scout and planner for larger expeditions, you have trained yourself to be ready for nearly anything. This experience and expertise at planning gives you a number of abilities. When you are able to act in the surprise round of a combat, you gain a +2 bonus to your initiative check for that combat. When you successfully identify a creature with a skill check (see page 133), you learn one more useful piece of information than normal. When you reach 11th level in the class with which you took this archetype, you instead learn two more pieces of useful information than normal. When you attempt a Culture check to decipher writing (see page 139), there is no chance you will misconstrue the message (though you might still be unable to translate it), and you can take 20 (see page 133) on Culture checks to decipher writing even if you are not trained in Computers and don’t have access to a computer or downloaded dataset.",
+        "page": 129
+      },
+      {
+        "name": "Field Fix",
+        "kind": "EX",
+        "text": "You’ve spent enough time in strange lands, far from the safety of known civilization, to learn to patch up technology and vehicles— and even yourself and fellow travelers—using whatever is at hand. Once per day as a standard action, you can spend 1 Resolve Point to regain a number of Stamina Points equal to your class level (up to your maximum). Alternatively, you can take 10 minutes and spend 1 Resolve Point to restore Hit Points equal to your class level to one vehicle, piece of, or creature. It is assumed you have gathered whatever materials you need to perform this action in your normal activities. CLASSE TACTICA STARSH A SPELL MASTER PATHFIND LEGAC",
+        "page": 129
+      }
+    ]
+  }
+]

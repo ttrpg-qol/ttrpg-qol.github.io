@@ -17,11 +17,11 @@
     <header class="topbar">
       <a class="brand" href="index.html" aria-label="Relic home"><span class="brand-mark">✳</span><span>relic<span class="brand-period">.</span></span></a>
       <nav class="system-nav" aria-label="Pathfinder compendiums">
-        <a href="pf2e.html">Items</a><a href="pf2e-actions.html" aria-current="page">Actions</a>
+        <a href="pf2e.html">Items</a><a href="pf2e-actions.html" aria-current="page">Actions</a><a href="pf2e-rules.html">Rules</a>
       </nav>
     </header>
     <main>
-      <p class="eyebrow"><span></span> PLAYER CORE · CHAPTER 4</p>
+      <p id="action-chapter" class="eyebrow"><span></span> PLAYER CORE · CHAPTERS 4 &amp; 8</p>
       <h1 id="action-heading">Pathfinder 2 <em>actions</em></h1>
       <section class="actions-browser" aria-label="Skill actions">
         <div class="action-filters">
@@ -40,6 +40,10 @@
               <option value="trained">Trained</option>
               <option value="untrained">Untrained</option>
             </select>
+          </div>
+          <div class="action-field">
+            <label for="action-category">Action type</label>
+            <select id="action-category" disabled><option value="">All action types</option></select>
           </div>
         </div>
         <p id="action-status" class="result-count" role="status">Loading actions…</p>

@@ -1,0 +1,533 @@
+[
+  {
+    "category": "Rules overview",
+    "topics": [
+      {
+        "title": "Making Choices",
+        "pages": "397",
+        "paragraphs": [
+          "Describe what your character wants to do. The GM determines how the world responds, whether a rule applies, and whether a check is needed."
+        ]
+      },
+      {
+        "title": "The Pathfinder Baseline",
+        "pages": "397",
+        "paragraphs": [
+          "The game assumes a cooperative adventure. Discuss expectations, subjects to avoid, and how the group will handle uncomfortable situations."
+        ]
+      },
+      {
+        "title": "Modes of Play",
+        "pages": "398",
+        "paragraphs": [
+          "Use encounter mode when individual actions and their timing matter, exploration for travel and investigation, and downtime for activities measured in days or longer."
+        ]
+      },
+      {
+        "title": "Game Conventions",
+        "pages": "399",
+        "paragraphs": [
+          "Specific rules override general rules. Round fractional results down unless a rule says otherwise. When rules are ambiguous, the GM adjudicates.",
+          "When combining multipliers for the same value, each after the first adds its value minus 1. Two effects that each double a value therefore triple it."
+        ]
+      },
+      {
+        "title": "Spells and Skills",
+        "pages": "399",
+        "paragraphs": [
+          "A spell can call for a spell attack roll or a target’s saving throw. Skill actions use skill modifiers and sometimes require a minimum proficiency rank."
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Checks",
+    "topics": [
+      {
+        "title": "Rolling a Check",
+        "pages": "400–401",
+        "paragraphs": [
+          "Roll a d20, then add the applicable modifier, bonuses, and penalties. Compare the total to the Difficulty Class (DC) and determine the degree of success.",
+          "A DC calculated from a modifier is 10 plus that modifier."
+        ]
+      },
+      {
+        "title": "Degrees of Success",
+        "pages": "401",
+        "paragraphs": [
+          "A result at least 10 above the DC is a critical success. A result equal to or above the DC is a success. A result below the DC is a failure, and one at least 10 below is a critical failure.",
+          "A natural 20 improves the degree by one step. A natural 1 worsens it by one step. Apply those adjustments before other effects that change the degree."
+        ]
+      },
+      {
+        "title": "Bonuses and Penalties",
+        "pages": "400–401",
+        "paragraphs": [
+          "Circumstance, item, and status bonuses can combine with each other. When multiple bonuses have the same type, use only the highest. Use only the worst penalty of each type. Untyped penalties stack."
+        ]
+      },
+      {
+        "title": "Fortune and Misfortune",
+        "pages": "401",
+        "paragraphs": [
+          "Only one fortune effect and one misfortune effect can apply to a roll. If both would apply, they cancel and you roll normally."
+        ]
+      },
+      {
+        "title": "Attack Rolls and Armor Class",
+        "pages": "402, 404",
+        "paragraphs": [
+          "Compare an attack roll to the target’s Armor Class (AC). Melee attacks usually use Strength and ranged attacks usually use Dexterity. Traits such as finesse can change the attribute used.",
+          "AC starts at 10 and includes armor proficiency, Dexterity up to the armor’s cap, and applicable bonuses and penalties."
+        ]
+      },
+      {
+        "title": "Multiple Attack Penalty",
+        "pages": "402",
+        "paragraphs": [
+          "On your turn, the second check with the attack trait takes a –5 penalty. The third and later attacks take –10. Use –4 and –8 for attacks made with an agile weapon or attack. Determine the penalty from the attack you are making."
+        ]
+      },
+      {
+        "title": "Range Penalty",
+        "pages": "403",
+        "paragraphs": [
+          "Ranged attacks within the first range increment take no range penalty. Each additional increment adds a cumulative –2. A ranged attack can usually reach up to six range increments."
+        ]
+      },
+      {
+        "title": "Spell Attack Rolls and Spell DC",
+        "pages": "403",
+        "paragraphs": [
+          "A spell attack modifier combines spellcasting proficiency, your spellcasting attribute modifier, and applicable bonuses and penalties. Compare the result to the target’s AC. A spell DC is 10 plus the spell attack modifier, subject to modifiers that specifically apply to the roll or DC."
+        ]
+      },
+      {
+        "title": "Saving Throws",
+        "pages": "404",
+        "paragraphs": [
+          "Fortitude uses Constitution, Reflex uses Dexterity, and Will uses Wisdom. Add the save’s proficiency and applicable modifiers, then compare the result to the effect’s DC. A save is usually automatic when an effect calls for it."
+        ]
+      },
+      {
+        "title": "Basic Saving Throws",
+        "pages": "404",
+        "paragraphs": [
+          "Against an effect that calls for a basic save, take no damage on a critical success, half damage on a success, full damage on a failure, and double damage on a critical failure."
+        ]
+      },
+      {
+        "title": "Perception",
+        "pages": "404",
+        "paragraphs": [
+          "Perception uses Wisdom and Perception proficiency. It commonly determines initiative, detects hidden things, and opposes attempts to lie or sneak. A Perception DC is 10 plus the Perception modifier."
+        ]
+      },
+      {
+        "title": "Skill Checks",
+        "pages": "405",
+        "paragraphs": [
+          "Add the skill’s key attribute modifier, proficiency bonus, and applicable bonuses and penalties to the d20. A skill DC is 10 plus its modifier. Some actions require training or a higher rank."
+        ]
+      },
+      {
+        "title": "Flat Checks",
+        "pages": "405",
+        "paragraphs": [
+          "Roll a d20 and compare the die itself to the DC. No modifiers apply. If several flat checks would prevent or cause the same thing, roll once against the highest DC."
+        ]
+      },
+      {
+        "title": "Secret Checks",
+        "pages": "405",
+        "paragraphs": [
+          "The GM rolls a secret check and describes what your character learns or experiences. The roll and degree of success are generally kept from the player."
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Damage and defenses",
+    "topics": [
+      {
+        "title": "Damage Rolls",
+        "pages": "406–407",
+        "paragraphs": [
+          "Roll the damage dice and add modifiers to find damage by type. Apply immunity, weakness, and resistance in that order. Subtract the remaining damage from the target’s Hit Points.",
+          "When damage is doubled or halved, roll normally and modify the total. Damage added specifically because of a critical hit is excluded from doubling."
+        ]
+      },
+      {
+        "title": "Damage Types",
+        "pages": "407, 409",
+        "paragraphs": [
+          "Bludgeoning, piercing, and slashing are physical damage. Energy types include acid, cold, electricity, fire, sonic, force, vitality, and void. Other types include bleed, mental, poison, and spirit. Type matters for immunity, weakness, and resistance."
+        ]
+      },
+      {
+        "title": "Persistent Damage",
+        "pages": "406",
+        "paragraphs": [
+          "Apply persistent damage at the end of the affected creature’s turn, then attempt a DC 15 flat check to end it. Appropriate assistance can grant an extra check or lower the DC, depending on the GM’s ruling. Player Core p. 445 has the complete condition rules."
+        ]
+      },
+      {
+        "title": "Immunity",
+        "pages": "408",
+        "paragraphs": [
+          "An immunity to a damage type prevents that damage. Immunity to a condition or effect prevents the specified condition or effect, while unrelated parts of the same ability can still apply."
+        ]
+      },
+      {
+        "title": "Weakness",
+        "pages": "408",
+        "paragraphs": [
+          "If a damage instance triggers several weaknesses, use the highest applicable weakness and add that amount to the damage."
+        ]
+      },
+      {
+        "title": "Resistance",
+        "pages": "408",
+        "paragraphs": [
+          "Subtract the highest applicable resistance from the relevant damage, to a minimum of 0. For mixed damage, apply resistance to all damage separately to each damage type."
+        ]
+      },
+      {
+        "title": "Hit Points and Healing",
+        "pages": "410",
+        "paragraphs": [
+          "Damage reduces current Hit Points. Healing restores them up to your maximum. Temporary Hit Points absorb damage before ordinary Hit Points, expire as specified, and do not stack."
+        ]
+      },
+      {
+        "title": "Getting Knocked Out",
+        "pages": "410–411",
+        "paragraphs": [
+          "When reduced to 0 HP by lethal damage, a player character normally becomes unconscious and gains dying 1, or dying 2 if the knockout was caused by the attacker’s critical success or your critical failure. Add any wounded value. Move your initiative to immediately before the turn on which you were knocked out.",
+          "Nonlethal damage can leave you unconscious at 0 HP without giving you the dying condition."
+        ]
+      },
+      {
+        "title": "Dying and Recovery Checks",
+        "pages": "411–412",
+        "paragraphs": [
+          "At the start of your turn while dying, attempt a flat check with DC 10 + your dying value. Critical success reduces dying by 2, success reduces it by 1, failure increases it by 1, and critical failure increases it by 2.",
+          "Taking damage while dying increases dying by 1, or by 2 if the damage came from a critical hit or your critical failure. Losing dying increases wounded by 1. Regaining HP generally ends dying and unconsciousness."
+        ]
+      },
+      {
+        "title": "Death, Doomed, and Massive Damage",
+        "pages": "411–412",
+        "paragraphs": [
+          "Dying 4 normally means death. Doomed reduces the dying value at which you die by its value. Damage in a single blow equal to or greater than twice your maximum HP causes instant death. Some death effects can also kill without using the normal dying process."
+        ]
+      },
+      {
+        "title": "Hero Points",
+        "pages": "413",
+        "paragraphs": [
+          "Spend 1 Hero Point to reroll a check and use the new result. This is a fortune effect. Spend all your Hero Points, at least 1, to avoid death when your dying value would increase, lose dying, and stabilize at 0 HP. This use does not increase wounded.",
+          "You can hold at most 3 Hero Points and normally lose unspent points at the end of the session."
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Actions",
+    "topics": [
+      {
+        "title": "Action Costs and Icons",
+        "pages": "414",
+        "paragraphs": [
+          "Single actions cost one action. Activities can require two or three actions or take longer than a turn. Reactions use a reaction and have a trigger. Free actions cost no actions and may also have a trigger."
+        ]
+      },
+      {
+        "title": "Activities and Subordinate Actions",
+        "pages": "414–415",
+        "paragraphs": [
+          "An activity can include subordinate actions such as Stride or Strike. Pay the activity’s listed cost. The subordinate actions keep their normal traits and effects unless the activity modifies them."
+        ]
+      },
+      {
+        "title": "Actions with Triggers",
+        "pages": "414",
+        "paragraphs": [
+          "A triggered reaction or free action must be used at the specified trigger. You can generally use only one triggered action in response to a given trigger."
+        ]
+      },
+      {
+        "title": "Gaining, Losing, and Disrupting Actions",
+        "pages": "415",
+        "paragraphs": [
+          "An effect such as quickened can give extra actions subject to restrictions. Slowed and stunned can reduce your actions. If an action is disrupted, the actions or reaction spent and any resources used are lost and the action’s effects do not occur."
+        ]
+      },
+      {
+        "title": "Speaking",
+        "pages": "419",
+        "paragraphs": [
+          "You can generally speak briefly without spending an action, even outside your turn. Uses of speech with their own rules, such as Lie, still have their stated costs and requirements."
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Movement",
+    "topics": [
+      {
+        "title": "Movement Types",
+        "pages": "420–421",
+        "paragraphs": [
+          "Land Speed usually governs Stride. Burrow and Fly use their respective Speeds, while Climb and Swim use their skill actions and can work differently when you have the corresponding Speed."
+        ]
+      },
+      {
+        "title": "Falling",
+        "pages": "421",
+        "paragraphs": [
+          "A fall of more than 5 feet deals bludgeoning damage equal to half the distance fallen. If you take damage, you land prone. Grab an Edge or Arrest a Fall can help stop or slow a fall when their requirements are met."
+        ]
+      },
+      {
+        "title": "Tactical Movement, Size, and Reach",
+        "pages": "421–423",
+        "paragraphs": [
+          "On a grid, squares are 5 feet. Count diagonals as 5 feet for the first, 10 for the second, and repeat that pattern across your movement on that turn. Size determines occupied space and helps determine typical reach.",
+          "You can usually move through an ally’s space, but an enemy’s space normally requires an ability such as Tumble Through. The move trait and leaving a square can trigger reactions. Step specifically avoids these triggers."
+        ]
+      },
+      {
+        "title": "Terrain",
+        "pages": "423",
+        "paragraphs": [
+          "Moving into difficult terrain costs 5 extra feet per square. Greater difficult terrain costs 10 extra feet. Hazardous terrain harms creatures moving through it, and uneven ground can require Balance. You cannot Step into difficult terrain."
+        ]
+      },
+      {
+        "title": "Cover",
+        "pages": "424",
+        "paragraphs": [
+          "Lesser cover grants +1 circumstance to AC. Standard cover grants +2 to AC, Reflex saves against area effects, and relevant Stealth checks. Greater cover increases those standard bonuses to +4.",
+          "Check cover from a line between spaces or from the origin of an area effect. Take Cover can improve existing cover or grant standard cover in an appropriate position."
+        ]
+      },
+      {
+        "title": "Flanking",
+        "pages": "425",
+        "paragraphs": [
+          "Two allies can flank a creature from opposite sides or corners when both can act and can make a melee attack against it within reach. The creature is off-guard to the flanking allies’ melee attacks."
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Effects and afflictions",
+    "topics": [
+      {
+        "title": "Duration",
+        "pages": "426",
+        "paragraphs": [
+          "An effect can be instantaneous or last for a stated period. In an encounter, an effect lasting a number of rounds generally counts down at the start of the turn of the creature that created it. Sustained effects follow the Sustain rules."
+        ]
+      },
+      {
+        "title": "Range, Reach, and Targets",
+        "pages": "426",
+        "paragraphs": [
+          "Range measures how far an effect can be used. Reach measures how far you can physically reach, including with a weapon. Choose only targets that satisfy the effect’s targeting restrictions."
+        ]
+      },
+      {
+        "title": "Line of Effect and Line of Sight",
+        "pages": "426–427",
+        "paragraphs": [
+          "A solid barrier can block line of effect even if you can see through it. Line of sight also depends on what you can see, including lighting and visual obstructions. Check both when an effect calls for them."
+        ]
+      },
+      {
+        "title": "Areas: Burst, Cone, Emanation, and Line",
+        "pages": "428–429",
+        "paragraphs": [
+          "A burst spreads around a point, a cone widens outward from an origin, an emanation extends out from the sides of the source’s space, and a line extends in the chosen direction. Use the chapter’s diagrams for the exact squares."
+        ]
+      },
+      {
+        "title": "Afflictions and Stages",
+        "pages": "430–431",
+        "paragraphs": [
+          "Curses, diseases, and poisons can have an initial save, an onset, a maximum duration, and stages. After the stage interval, a success generally lowers the stage by 1 and a critical success by 2. Failure raises it by 1 and critical failure by 2. Reaching stage 0 ends the affliction."
+        ]
+      },
+      {
+        "title": "Multiple Exposures and Virulent Afflictions",
+        "pages": "430–431",
+        "paragraphs": [
+          "Repeat exposure to a poison can increase its stage if the new initial save fails. Multiple instances of the same curse or disease follow different rules. Virulent afflictions require two consecutive successes to reduce the stage by 1, and a critical success reduces it by only 1."
+        ]
+      },
+      {
+        "title": "Removing Afflictions",
+        "pages": "431",
+        "paragraphs": [
+          "An affliction can end through successful stage saves, expiration, or an ability that removes it. Read the removal effect to see which afflictions it works on and whether it calls for a counteract check."
+        ]
+      },
+      {
+        "title": "Counteracting",
+        "pages": "431",
+        "paragraphs": [
+          "Roll your counteract modifier against the target’s DC. Critical success can counteract up to 3 ranks higher, success up to 1 rank higher, and failure only a lower rank. Critical failure never counteracts the effect.",
+          "A spell’s counteract rank normally equals its spell rank. For a non-spell effect, the rank is usually half its level rounded up."
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Perception and detection",
+    "topics": [
+      {
+        "title": "Light and Darkness",
+        "pages": "432",
+        "paragraphs": [
+          "Bright light allows ordinary sight. Dim light generally leaves creatures concealed to observers without suitable vision. Darkness blocks ordinary visual detection. Low-light vision handles dim light, while darkvision also works in darkness."
+        ]
+      },
+      {
+        "title": "Precise, Imprecise, and Vague Senses",
+        "pages": "432–433",
+        "paragraphs": [
+          "A precise sense, usually sight, can make a creature observed. An imprecise sense, usually hearing, can locate a creature but generally leaves it hidden. A vague sense can alert you that something is present without pinpointing it."
+        ]
+      },
+      {
+        "title": "Special Senses",
+        "pages": "433",
+        "paragraphs": [
+          "Darkvision, low-light vision, scent, and tremorsense change what a creature can detect. Check the sense’s range, precision, and what it needs to function. For example, tremorsense depends on vibrations through a suitable surface."
+        ]
+      },
+      {
+        "title": "Detection States",
+        "pages": "434",
+        "paragraphs": [
+          "Observed means you can perceive the creature precisely. Hidden means you know its space. Undetected means you do not know its space. Unnoticed means you are unaware it is present. These states can differ for each observer."
+        ]
+      },
+      {
+        "title": "Concealed and Hidden Targets",
+        "pages": "434",
+        "paragraphs": [
+          "Targeting a concealed creature generally requires a DC 5 flat check. Targeting a hidden creature generally requires a DC 11 flat check. To target an undetected creature you must guess its square, and the GM resolves the attempt secretly."
+        ]
+      },
+      {
+        "title": "Detecting Creatures",
+        "pages": "434",
+        "paragraphs": [
+          "Seek to find a creature or object. Hide usually changes observed to hidden, while Sneak can change hidden to undetected. Cover, concealment, and the observer’s available senses affect how those actions work."
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Encounter mode",
+    "topics": [
+      {
+        "title": "Initiative and Rounds",
+        "pages": "435",
+        "paragraphs": [
+          "Roll initiative at the start of an encounter, usually with Perception. The GM can use another statistic when it fits what a creature was doing. Creatures take turns from highest to lowest initiative, and a round represents about 6 seconds."
+        ]
+      },
+      {
+        "title": "Start, During, and End of Your Turn",
+        "pages": "435–436",
+        "paragraphs": [
+          "Resolve start-of-turn effects, then use your actions. You normally regain 3 actions and 1 reaction at the start of your turn. At the end, resolve end-of-turn effects such as persistent damage and discard unused actions."
+        ]
+      },
+      {
+        "title": "Activities and Reactions in Encounters",
+        "pages": "436",
+        "paragraphs": [
+          "You normally complete an activity’s action cost on the same turn. Reactions and triggered free actions can occur outside your turn if their trigger occurs. The GM decides whether you have a reaction before your first turn."
+        ]
+      },
+      {
+        "title": "Mounted, Aerial, and Aquatic Combat",
+        "pages": "437",
+        "paragraphs": [
+          "Mounted combat shares space with your mount and uses the mounted combat rules for movement and attacks. Flight adds vertical distance and uses Fly. Aquatic combat changes how movement, attacks, and some effects work underwater."
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Exploration mode",
+    "topics": [
+      {
+        "title": "Travel Speed",
+        "pages": "438",
+        "paragraphs": [
+          "Over clear terrain, a 25-foot Speed typically yields 250 feet per minute, 2½ miles per hour, or 20 miles per day. Difficult terrain halves overland travel speed, and greater difficult terrain reduces it to one-third."
+        ]
+      },
+      {
+        "title": "Exploration Activities",
+        "pages": "438–439",
+        "paragraphs": [
+          "Tell the GM what you do while traveling. The GM matches your approach to an activity, such as Scout, Search, or Follow the Expert. Many activities reduce travel speed or affect what happens when an encounter starts."
+        ]
+      },
+      {
+        "title": "Rest and Daily Preparations",
+        "pages": "439",
+        "paragraphs": [
+          "You can usually rest for 8 hours once per 24 hours, regaining HP equal to your level × Constitution modifier (minimum modifier 1). Going more than 16 hours without resting causes fatigue. Sleeping in armor can leave you fatigued.",
+          "Daily preparations take about 1 hour after resting and refresh spell slots, Focus Points, and other daily abilities. You can select prepared spells and invest up to 10 worn magic items."
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Downtime mode",
+    "topics": [
+      {
+        "title": "Earning Income",
+        "pages": "440",
+        "paragraphs": [
+          "Use a skill such as Crafting, Lore, or Performance to do paid work. The GM sets the task level and DC. The Earn Income action uses the result and proficiency rank to determine pay."
+        ]
+      },
+      {
+        "title": "Long-Term Rest",
+        "pages": "440",
+        "paragraphs": [
+          "Spend an entire day and night resting to recover Hit Points equal to twice your level × Constitution modifier (minimum modifier 1)."
+        ]
+      },
+      {
+        "title": "Retraining",
+        "pages": "440–441",
+        "paragraphs": [
+          "Work with the GM to change eligible choices, such as a feat, skill increase, or class feature. Feats and skill increases normally take a week each. You must still meet the new option’s prerequisites and maintain any choices that depend on the old one."
+        ]
+      },
+      {
+        "title": "Shopping, Crafting, and Cost of Living",
+        "pages": "441",
+        "paragraphs": [
+          "The GM determines what items and services are available in a settlement. Craft uses the Crafting rules to produce items during downtime. The cost of living table gives typical expenses by standard of living."
+        ]
+      },
+      {
+        "title": "Other Downtime Activities",
+        "pages": "441",
+        "paragraphs": [
+          "Downtime can cover research, managing property, or other long-term projects. The GM determines the time, checks, costs, and possible outcomes for activities without a predefined action."
+        ]
+      }
+    ]
+  }
+]
