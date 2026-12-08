@@ -10,5 +10,6 @@
 .creature-source{display:block;margin-top:3px;color:#91a092;font-size:10px;font-weight:400}
 .art-placeholder.has-artwork{min-height:180px;padding:12px;border-style:solid;background:radial-gradient(ellipse at center,#324337 0%,#101714 75%)}
 .creature-art{display:block;max-width:100%;width:auto;height:auto;max-height:360px;object-fit:contain}
+.art-placeholder.has-artwork{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:16px}.art-placeholder.has-artwork .creature-art{max-width:min(100%,360px)}
 .bestiary-filters label{font-size:10px;color:#aab8aa}.creature-table th button{font-size:10px;color:#aab8aa}.creature-table td{font-size:13px}
 @media(max-width:560px){.creature-table{min-width:0}.creature-table thead{display:none}.creature-table tr{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:12px 14px;border-bottom:1px solid #ffffff14}.creature-table td{padding:0;border:0}.creature-table td:nth-child(3){grid-column:1}.creature-table td:nth-child(4){grid-column:2;grid-row:2;text-align:right}.creature-table td:nth-child(4)::after{content:' XP'}}

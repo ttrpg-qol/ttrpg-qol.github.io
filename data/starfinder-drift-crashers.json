@@ -348,7 +348,8 @@
         "text": "A psychemental that moves through a \ncreature can erase the memories and experiences of \nthat creature. When it does so, the target loses one \nrandomly determined spell, as if the spell had been \ncast, and the psychemental regains 5 Hit Points. A \npsychemental can affect a given creature only once per \nday with this ability."
       }
     ],
-    "lore": "Psychementals are born on the Astral Plane from strong, \nconcentrated emotions, especially those experienced by a \nnumber of creatures in close proximity to one another. They \nroam ceaselessly throughout the Astral Plane, drawn to \nemotions and thoughts similar to those which created them, \nand often slip through into the Material Plane in search of \nthese sensations. Panic is only one of the many emotions \nthat can cause psychementals to form, but it’s one of the \nmost common.\nThe formation of psychementals is often mistaken for \nmass delusions or hallucinations, and their activity often \ngoes undetected. A panicking crowd that erupts into violence \nand later can’t recall taking these actions might have been \ninfluenced by psychementals clouding their minds. \nNight hags and other beings who traffic in emotions \ntrap psychementals in magical glass and lead containers, \nthen offer these bottled emotions for sale to clients with \nunusual and supernatural tastes. Purchasing bottled joy, \nrage, or fear is especially appealing to emotivores and other \ncreatures that feed on emotion, so this trade can be quite \nlucrative. Some Eoxian cities host shops catering to this \nmarket, run by night hags with easy access to the Astral \nPlane. Though many purveyors claim their emotions are \n“ethically sourced,” rumors whisper of emotion-farms in \nwhich imprisoned sapient beings are repeatedly exposed \nto extreme situations—typically through virtual reality \nprograms—to produce psychementals for easy harvesting."
+    "lore": "Psychementals are born on the Astral Plane from strong, \nconcentrated emotions, especially those experienced by a \nnumber of creatures in close proximity to one another. They \nroam ceaselessly throughout the Astral Plane, drawn to \nemotions and thoughts similar to those which created them, \nand often slip through into the Material Plane in search of \nthese sensations. Panic is only one of the many emotions \nthat can cause psychementals to form, but it’s one of the \nmost common.\nThe formation of psychementals is often mistaken for \nmass delusions or hallucinations, and their activity often \ngoes undetected. A panicking crowd that erupts into violence \nand later can’t recall taking these actions might have been \ninfluenced by psychementals clouding their minds. \nNight hags and other beings who traffic in emotions \ntrap psychementals in magical glass and lead containers, \nthen offer these bottled emotions for sale to clients with \nunusual and supernatural tastes. Purchasing bottled joy, \nrage, or fear is especially appealing to emotivores and other \ncreatures that feed on emotion, so this trade can be quite \nlucrative. Some Eoxian cities host shops catering to this \nmarket, run by night hags with easy access to the Astral \nPlane. Though many purveyors claim their emotions are \n“ethically sourced,” rumors whisper of emotion-farms in \nwhich imprisoned sapient beings are repeatedly exposed \nto extreme situations—typically through virtual reality \nprograms—to produce psychementals for easy harvesting.",
+    "artwork": "data/starfinder-art/drift-crashers/page-61-218.webp"
   },
   {
     "name": "Cherubic Squire",
@@ -551,7 +552,8 @@
         "text": "A hellhound has a cybernetic flamethrower \ninstalled in its throat. The flamethrower has a range of \n60 feet."
       }
     ],
-    "lore": "Favored companions of powerful hellknights and diabolists, \nhellhounds are loyal pack hunters that stalk the infernal plane \nof Hell. Though vaguely canine in appearance, hellhounds \naren’t really dogs or wolves. Often, a mortal or infernal master \naugments a hellhound servant with cybernetic grafts."
+    "lore": "Favored companions of powerful hellknights and diabolists, \nhellhounds are loyal pack hunters that stalk the infernal plane \nof Hell. Though vaguely canine in appearance, hellhounds \naren’t really dogs or wolves. Often, a mortal or infernal master \naugments a hellhound servant with cybernetic grafts.",
+    "artwork": "data/starfinder-art/drift-crashers/page-59-219.webp"
   },
   {
     "name": "Hellhound Ravager",
@@ -572,6 +574,7 @@
         "text": "Hellhound ravagers have three heads; one \nbreathes cold, one breathes electricity, and one breathes \nfire. The hellhound ravager can use their breath weapon \nonly once every 1d4 rounds, but they can use any of their \nheads to do so, dealing the appropriate damage type."
       }
     ],
-    "lore": "Favored companions of powerful hellknights and diabolists, \nhellhounds are loyal pack hunters that stalk the infernal plane \nof Hell. Though vaguely canine in appearance, hellhounds \naren’t really dogs or wolves. Often, a mortal or infernal master \naugments a hellhound servant with cybernetic grafts."
+    "lore": "Favored companions of powerful hellknights and diabolists, \nhellhounds are loyal pack hunters that stalk the infernal plane \nof Hell. Though vaguely canine in appearance, hellhounds \naren’t really dogs or wolves. Often, a mortal or infernal master \naugments a hellhound servant with cybernetic grafts.",
+    "artwork": "data/starfinder-art/drift-crashers/page-59-219.webp"
   }
 ]

@@ -1,6 +1,7 @@
 import { addStatSection as appendStatSection } from "./starfinder-stat-display.js";
 import { resolveGraftAbility } from "./starfinder-grafts.js";
 import { stripStatPageFurniture } from "./starfinder-page-furniture.js";
+import { creatureArtwork } from "./starfinder-artwork.js";
 const rowsEl = document.querySelector("#creature-rows");
 const nameFilter = document.querySelector("#name-filter");
 const typeFilter = document.querySelector("#type-filter");
@@ -457,7 +458,8 @@ function openCreature(c) {
  const body=document.querySelector("#detail-body");body.replaceChildren();
  const art=document.createElement("div");art.className="art-placeholder";
  const showArtPlaceholder=()=>{art.replaceChildren();art.classList.remove("has-artwork");art.textContent="Artwork · Coming soon";art.setAttribute("role","img");art.setAttribute("aria-label","Creature artwork coming soon");};
- if(c.artwork){const img=document.createElement("img");img.className="creature-art";img.src=c.artwork;img.alt=`${c.name} artwork`;img.addEventListener("error",showArtPlaceholder,{once:true});art.classList.add("has-artwork");art.append(img);}else showArtPlaceholder();
+ const artwork=creatureArtwork(c,creatures);
+ if(artwork.length){art.classList.add("has-artwork");for(const [index,path] of artwork.entries()){const img=document.createElement("img");img.className="creature-art";img.src=path;img.alt=artwork.length>1?`${c.name} artwork ${index+1}`:`${c.name} artwork`;img.addEventListener("error",()=>{img.remove();if(!art.children.length)showArtPlaceholder();},{once:true});art.append(img);}}else showArtPlaceholder();
  body.append(art);
  const core=stripStatPageFurniture(source.core||"");
  const statblock=document.createElement("div");statblock.className="formatted-statblock";

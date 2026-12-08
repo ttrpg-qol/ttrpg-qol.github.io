@@ -14,7 +14,8 @@
         "text": "Twice per day, when a masked assassin\ndons a mask or other full-face covering, they can\ninstantaneously take on the appearance of any creature\nthey’ve seen in person within the past 24 hours. A creature\nmust succeed at a Perception check to realize this is a\ndisguise (DC = 20 + 1.5 ×  the masked assassin’s CR). This\neffect lasts for 10 minutes or until the effect is ended."
       }
     ],
-    "lore": "Masked assassins use masks to skillfully disguise their\nappearance. They can change their entire aspect in the blink\nof an eye, making it easy to approach their targets unnoticed\nand escape into the crowd after eliminating the target. Masked\nassassins rely primarily on their ability to work in plain sight,\nand are most likely to be encountered by guards and hired\nhands while hunting. They’re typically hired to assassinate\nlower-value targets. If discovered, they typically flee rather\nthan fight and risk capture or death."
+    "lore": "Masked assassins use masks to skillfully disguise their\nappearance. They can change their entire aspect in the blink\nof an eye, making it easy to approach their targets unnoticed\nand escape into the crowd after eliminating the target. Masked\nassassins rely primarily on their ability to work in plain sight,\nand are most likely to be encountered by guards and hired\nhands while hunting. They’re typically hired to assassinate\nlower-value targets. If discovered, they typically flee rather\nthan fight and risk capture or death.",
+    "artwork": "data/starfinder-art/interstellar-species/page-153-0.webp"
   },
   {
     "name": "Viper",
@@ -31,7 +32,8 @@
         "text": "Each viper has a signature poison, sometimes\nconcocted with material from their own body. Each day they\ncan produce three doses of this poison, which acts as an\nexisting poison at a level lower than or equal to their CR. This\npoison can’t be sold and loses its toxicity after 24 hours."
       }
     ],
-    "lore": "Vipers rely on poison to take out their targets. They often craft\ntheir own toxins, using various aspects of their bodies, such as\nblood, tears, or chitin. They typically work alone. Vipers pride\nthemselves on their calling cards, which can be used to trace\nassassinations back to them. Their ability to create novel venoms\nmakes it difficult for natural defenses to resist the effects of the\npoison and for medical staff to treat those affected.\nVipers are skilled bioengineers who are likely to work or have\npreviously worked in laboratories. They see assassinations as a\nchance to show off their talent and research, and they revel in\nthe fear instilled by their creations."
+    "lore": "Vipers rely on poison to take out their targets. They often craft\ntheir own toxins, using various aspects of their bodies, such as\nblood, tears, or chitin. They typically work alone. Vipers pride\nthemselves on their calling cards, which can be used to trace\nassassinations back to them. Their ability to create novel venoms\nmakes it difficult for natural defenses to resist the effects of the\npoison and for medical staff to treat those affected.\nVipers are skilled bioengineers who are likely to work or have\npreviously worked in laboratories. They see assassinations as a\nchance to show off their talent and research, and they revel in\nthe fear instilled by their creations.",
+    "artwork": "data/starfinder-art/interstellar-species/page-153-0.webp"
   },
   {
     "name": "Deadeye",
@@ -48,7 +50,8 @@
         "text": "When a deadeye fires a sniper weapon, the\nammunition blinks onto a different plane and then\nreappears just before reaching the target. As long as\na deadeye has line of sight to their target, they don’t\nneed line of effect to make a ranged attack."
       }
     ],
-    "lore": "Deadeyes specialize in neutralizing targets at ranges so long\ntheir bullets lodge within their targets long before the target\nhears the weapon firing. Some can temporarily bend their\nbullets into different planes, making them even harder to\nprotect against. Deadeyes are notoriously difficult to track after\nan assassination attempt since they can alter the trajectory of\ntheir fired ammunition. Their bullets sometimes appear to come\nfrom walls.\nDuring major events and ceremonies, the slightest threat of\na deadeye can increase the required security perimeter tenfold.\nTheir skill at eliminating their targets in public settings makes\ndeadeyes particularly coveted assassins for clients seeking to\ncause panic and societal unrest."
+    "lore": "Deadeyes specialize in neutralizing targets at ranges so long\ntheir bullets lodge within their targets long before the target\nhears the weapon firing. Some can temporarily bend their\nbullets into different planes, making them even harder to\nprotect against. Deadeyes are notoriously difficult to track after\nan assassination attempt since they can alter the trajectory of\ntheir fired ammunition. Their bullets sometimes appear to come\nfrom walls.\nDuring major events and ceremonies, the slightest threat of\na deadeye can increase the required security perimeter tenfold.\nTheir skill at eliminating their targets in public settings makes\ndeadeyes particularly coveted assassins for clients seeking to\ncause panic and societal unrest.",
+    "artwork": "data/starfinder-art/interstellar-species/page-153-0.webp"
   },
   {
     "name": "Specter",
@@ -65,7 +68,8 @@
         "text": "Twice per day for 15 minutes each, a specter\ncan reduce their presence to the point where they become\nunobserved even while standing in plain sight. To observe a\nspecter while they’re in this mode, a creature must succeed\nat a Will save (DC = 8 + the specter’s CR) or be unable\nto detect the presence of the specter using any sense\n(including blindsense and blindsight). A success grants a\ncreature the ability to see the specter for only 1 round, after\nwhich they must attempt another Will save."
       }
     ],
-    "lore": "Even among assassins, there are those who are so highly\nskilled that few dare to speak their names. Often referred to as\nspecters for their ability to appear and vanish like ghosts, these\nkillers can silence their targets without a single witness to the\nact, leaving nothing but a corpse as evidence.\nSpecters prefer to stay hidden, even to their employers. They\nare often hired for high-level assassinations and work with\nclients on recommendations only. Untrustworthy clients who\nare put on a specter’s block list soon find themselves out of\nfavor with most other assassins within their network."
+    "lore": "Even among assassins, there are those who are so highly\nskilled that few dare to speak their names. Often referred to as\nspecters for their ability to appear and vanish like ghosts, these\nkillers can silence their targets without a single witness to the\nact, leaving nothing but a corpse as evidence.\nSpecters prefer to stay hidden, even to their employers. They\nare often hired for high-level assassinations and work with\nclients on recommendations only. Untrustworthy clients who\nare put on a specter’s block list soon find themselves out of\nfavor with most other assassins within their network.",
+    "artwork": "data/starfinder-art/interstellar-species/page-153-0.webp"
   },
   {
     "name": "Skip Tracer",
@@ -82,7 +86,8 @@
         "text": "A skip tracer can choose one sapient creature as a\nmark, provided the skip tracer can identify that creature\nby a specific identity and has studied the mark for 1 hour\nusing available information, or directly observed the mark\nfor 1 minute outside of combat or as a full action in combat.\nThe skip tracer gains an insight bonus on skill checks made\nto investigate, track, or gather information on the mark,\nas well as on Sense Motive checks against the mark. This\nbonus equals 1 + the skip tracer’s CR divided by 6 (+1 total\nat CR 1). Also, the skip tracer can use Sense Motive instead\nof Perception to use the pierce disguise or search tasks of\nthe Perception skill against the mark."
       }
     ],
-    "lore": "Skip tracers track those who renege on legal obligations—civil\nor criminal—usually for those who skip out on bail, court dates,\nor private contracts. Side jobs tracking down missing people\nare within a skip tracer’s purview, too. The typical skip tracer\nprefers investigation, negotiation, and nonlethal methods to\nretrieve their quarry, working within the bounds of the law."
+    "lore": "Skip tracers track those who renege on legal obligations—civil\nor criminal—usually for those who skip out on bail, court dates,\nor private contracts. Side jobs tracking down missing people\nare within a skip tracer’s purview, too. The typical skip tracer\nprefers investigation, negotiation, and nonlethal methods to\nretrieve their quarry, working within the bounds of the law.",
+    "artwork": "data/starfinder-art/interstellar-species/page-155-1.webp"
   },
   {
     "name": "Recovery Agent",
@@ -103,7 +108,8 @@
         "text": "A recovery agent reduces the penalty for\nfollowing tracks using Survival while moving at full speed\nto 0. The agent also reduces the penalty for moving at more\nthan half speed while using Stealth to hide to –5."
       }
     ],
-    "lore": "Recovery agents are often veteran skip tracers who act across\na larger region and handle harder cases. These hunters confront\ncriminals, sometimes on quasi-legal or violent terms. A recovery\nagent opens with investigation and diplomacy but is prepared\nfor a fight. Pursuit often leads a recovery agent from city streets\ninto the wilderness, where their survival skills provide an edge."
+    "lore": "Recovery agents are often veteran skip tracers who act across\na larger region and handle harder cases. These hunters confront\ncriminals, sometimes on quasi-legal or violent terms. A recovery\nagent opens with investigation and diplomacy but is prepared\nfor a fight. Pursuit often leads a recovery agent from city streets\ninto the wilderness, where their survival skills provide an edge.",
+    "artwork": "data/starfinder-art/interstellar-species/page-155-1.webp"
   },
   {
     "name": "Bounty Hunter",
@@ -124,7 +130,8 @@
         "text": "See page 154."
       }
     ],
-    "lore": "The bounty hunters of the public imagination are hardened\nexperts who use combat, investigation, and legal knowhow to\ntrack fugitives across the stars. Such bounty hunters can be\nmilitary or law enforcement personnel who hang up official duties\nfor freelance ones. Others arose as civilian contractors, learning\nthe rougher parts of the trade as they went. Whatever the case,\nthese bounty hunters take on riskier contracts and don’t shy from\njobs that might require hurting or killing the mark."
+    "lore": "The bounty hunters of the public imagination are hardened\nexperts who use combat, investigation, and legal knowhow to\ntrack fugitives across the stars. Such bounty hunters can be\nmilitary or law enforcement personnel who hang up official duties\nfor freelance ones. Others arose as civilian contractors, learning\nthe rougher parts of the trade as they went. Whatever the case,\nthese bounty hunters take on riskier contracts and don’t shy from\njobs that might require hurting or killing the mark.",
+    "artwork": "data/starfinder-art/interstellar-species/page-155-1.webp"
   },
   {
     "name": "Notorious Bounty Hunter",
@@ -145,7 +152,8 @@
         "text": "See page 154 (insight bonus +3)."
       }
     ],
-    "lore": "A notorious bounty hunter has not only a reputation for success,\nbut also one of mercilessness and resilience. Such bounty hunters\ntake on the toughest targets, preferring dead-or-alive contracts\nthat can increase their renown. These bounty hunters prefer\nintimidation, using crowd control tactics and few nonlethal\noptions. Even when apparently killed, these professionals rarely\nstay dead, ensuring they’re as immortal as their legends are."
+    "lore": "A notorious bounty hunter has not only a reputation for success,\nbut also one of mercilessness and resilience. Such bounty hunters\ntake on the toughest targets, preferring dead-or-alive contracts\nthat can increase their renown. These bounty hunters prefer\nintimidation, using crowd control tactics and few nonlethal\noptions. Even when apparently killed, these professionals rarely\nstay dead, ensuring they’re as immortal as their legends are.",
+    "artwork": "data/starfinder-art/interstellar-species/page-155-1.webp"
   },
   {
     "name": "Streamer",
@@ -162,7 +170,8 @@
         "text": "After spending at least 1 minute nonviolently\ninteracting with a creature, a streamer develops a special\nrapport with that creature for 1d4 hours. If that creature\nattempts to directly attack the streamer while the rapport\nlasts, the creature must attempt a Will save (DC = 10 + the\nstreamer’s CR). If the save fails, the creature can’t complete\nthe attack, that part of its action is lost, and it can’t attempt\nto directly attack the streamer again for 1 round. If the save\nsucceeds, the creature can attack the streamer normally\nfor the duration of the rapport. If the streamer attacks the\ncreature or one of the creature’s allies, the rapport ends."
       }
     ],
-    "lore": "Streamers present content live via digital platforms, attracting\navid audiences that love these celebrities’ skill, conversation,\nidiosyncrasies, and knowledge. Streamed content might\nencompass anything from cooking hacks to gladiatorial home-\nand-garden tips for growing giant carnivorous plants like a pro.\nStreamers who provide content in public places sometimes\ncatch unique footage of crimes or major events, becoming\nspontaneous journalists or invaluable witnesses. While these\nserendipitous recordings can earn a streamer fame, chronicling\nillicit activity can also create dangerous enemies."
+    "lore": "Streamers present content live via digital platforms, attracting\navid audiences that love these celebrities’ skill, conversation,\nidiosyncrasies, and knowledge. Streamed content might\nencompass anything from cooking hacks to gladiatorial home-\nand-garden tips for growing giant carnivorous plants like a pro.\nStreamers who provide content in public places sometimes\ncatch unique footage of crimes or major events, becoming\nspontaneous journalists or invaluable witnesses. While these\nserendipitous recordings can earn a streamer fame, chronicling\nillicit activity can also create dangerous enemies.",
+    "artwork": "data/starfinder-art/interstellar-species/page-157-2.webp"
   },
   {
     "name": "Vidgamer",
@@ -179,7 +188,8 @@
         "text": "When a vidgamer scores a critical hit against a\ncreature within 60 feet, they can also attempt an Intimidate\ncheck to demoralize that creature as a reaction before the\nend of their turn. When a vidgamer rolls a natural 20 for a\nProfession (vidgamer) check to play a game, they can also\nattempt to demoralize one other participant in that game as\na reaction before the end of their turn."
       }
     ],
-    "lore": "Vidgamers are professionals who game competitively, filling\nstadiums with cheering fans as they play in competitive\ntournaments. To make it to the professional stage, vidgamers\nmust have sharpened senses and near-perfect reflexes that set\nthem apart from millions of other gamers. Like other athletes,\nthey train for hours every day to stay in peak condition."
+    "lore": "Vidgamers are professionals who game competitively, filling\nstadiums with cheering fans as they play in competitive\ntournaments. To make it to the professional stage, vidgamers\nmust have sharpened senses and near-perfect reflexes that set\nthem apart from millions of other gamers. Like other athletes,\nthey train for hours every day to stay in peak condition.",
+    "artwork": "data/starfinder-art/interstellar-species/page-157-2.webp"
   },
   {
     "name": "Performer",
@@ -196,7 +206,8 @@
         "text": "Three times per day as a full action, a\nperformer can begin a captivating show that fascinates\ncreatures within 60 feet (Will negates) for as long as the\nperformer keeps performing (a standard action each round).\nOnce during the effect’s duration, the performer can continue\nperforming as a full action instead of as a standard action to\nalso impart a suggestion to one fascinated creature, as the\nspell (Will negates). This is a sense-dependent effect, and the\nsuggestion effect is language-dependent."
       }
     ],
-    "lore": "Performers captivate and entertain their audiences with a\nwide range of art forms, including singing, dancing, playing\ninstruments, acrobatics, magic tricks, and more. While many\ncelebrities rise to fame on digital platforms, performers thrive\nbest in front of a live audience."
+    "lore": "Performers captivate and entertain their audiences with a\nwide range of art forms, including singing, dancing, playing\ninstruments, acrobatics, magic tricks, and more. While many\ncelebrities rise to fame on digital platforms, performers thrive\nbest in front of a live audience.",
+    "artwork": "data/starfinder-art/interstellar-species/page-157-2.webp"
   },
   {
     "name": "Influencer",
@@ -213,7 +224,8 @@
         "text": "An influencer can spend 1 hour\ncreating and distributing media about an item, location, or\n\nperson, after which the influencer attempts a Profession\n(video personality) check with a DC equal to 10 + 1-1/2 × the\nsubject’s CR, item level, or the CR of the location’s owner.\n\nIf the influencer succeeds at the check, they attract large\ncrowds to the subject. If the media was positive, this allows\n\nanyone who attempts to earn income with a Profession\ncheck related to the subject that week to roll their check\n\ntwice and use the better result. For negative media, the\n\nunfriendly coverage disrupts business, forcing anyone\nattempting to earn income with a Profession check related\n\n\nto the subject that week to roll their check twice and use\nthe worse result. After using this ability, the influencer can’t\n\naffect that subject for another week."
       }
     ],
-    "lore": "Influencers build their reputations as subject matter\nand lifestyle experts. They inspire their followers to\nmirror the example they set, whether that means\ncooking the same recipes, adopting the same\nmagical shortcuts, or assuming the same political\nstance. They act as advocates, reviewers, and brand\nambassadors. However, they must sustain viewership\nand their reputations, and any threat to either of these\ncan transform the influencer into an implacable foe. An\naccomplished influencer wields fearsome power, potentially\ngenerating or crushing demand for a new product."
+    "lore": "Influencers build their reputations as subject matter\nand lifestyle experts. They inspire their followers to\nmirror the example they set, whether that means\ncooking the same recipes, adopting the same\nmagical shortcuts, or assuming the same political\nstance. They act as advocates, reviewers, and brand\nambassadors. However, they must sustain viewership\nand their reputations, and any threat to either of these\ncan transform the influencer into an implacable foe. An\naccomplished influencer wields fearsome power, potentially\ngenerating or crushing demand for a new product.",
+    "artwork": "data/starfinder-art/interstellar-species/page-157-2.webp"
   },
   {
     "name": "Con Artist",
@@ -230,7 +242,8 @@
         "text": "When a con artist attempts a Bluff check to lie,\nthey can spend 1 Resolve Point to make the DC of their Bluff\ncheck equal to 10 + the target’s total Sense Motive bonus, even\nif the target is suspicious of the con artist. The con artist also\ngains a +2 circumstance bonus on such a Bluff check."
       }
     ],
-    "lore": "Con artists are small-time scammers who bilk the gullible of credits\nby convincing them something false is true. The street corner\npsychic spins fortunes for credits, the down-on-their-luck billionaire\nneeds a favor, and the lawyer requests banking information to\ntransfer a distant relative’s inheritance. Most rely on fast talk, quick\nwits, and a well-told lie, but others excel in technological scams."
+    "lore": "Con artists are small-time scammers who bilk the gullible of credits\nby convincing them something false is true. The street corner\npsychic spins fortunes for credits, the down-on-their-luck billionaire\nneeds a favor, and the lawyer requests banking information to\ntransfer a distant relative’s inheritance. Most rely on fast talk, quick\nwits, and a well-told lie, but others excel in technological scams.",
+    "artwork": "data/starfinder-art/interstellar-species/page-159-3.webp"
   },
   {
     "name": "Grifter",
@@ -247,7 +260,8 @@
         "text": "As a move action, the grifter talks\nincessantly, covering their motions and distracting their\nmarks with misleading conversation. The grifter gains a +2\ncircumstance bonus to Bluff and Sleight of Hand checks\nuntil the end of their turn."
       }
     ],
-    "lore": "Grifters work up close and personal, earning their credits\nthrough sleight of hand and misleading prattle, and are always\nready to flee if they’re caught cheating or their marks lose\ntheir temper. Most pick pockets or run street-corner hustles,\nbut many work at festivals and circus midways, or play or rig\ngames at casinos and gambling dens. Some work in groups,\nwith one grifter distracting an audience or mark while another\nrelieves them of their credits, possessions, or vehicle. The most\nbenevolent work as magicians and use their skills to entertain."
+    "lore": "Grifters work up close and personal, earning their credits\nthrough sleight of hand and misleading prattle, and are always\nready to flee if they’re caught cheating or their marks lose\ntheir temper. Most pick pockets or run street-corner hustles,\nbut many work at festivals and circus midways, or play or rig\ngames at casinos and gambling dens. Some work in groups,\nwith one grifter distracting an audience or mark while another\nrelieves them of their credits, possessions, or vehicle. The most\nbenevolent work as magicians and use their skills to entertain.",
+    "artwork": "data/starfinder-art/interstellar-species/page-159-3.webp"
   },
   {
     "name": "Impostor",
@@ -259,7 +273,8 @@
     "source": "Interstellar Species",
     "core": "NE Medium aberration (shapechanger)\nInit +1; Senses darkvision 60 ft.; Perception +13\nDEFENSE HP 80\nEAC 18; KAC 19\nFort +5; Ref +5; Will +11\nDefensive Abilities friendly face\nOFFENSE\nSpeed 30 ft.\nMelee distortion mirage dagger +14 (1d4+8 F)\nRanged corona laser pistol +12 (2d4+6 F; critical burn 1d4)\nSTATISTICS\nStr +2; Dex +1; Con +0; Int +3; Wis +2; Cha +5\nSkills Bluff +18, Culture +18, Diplomacy +13, Disguise +18,\nIntimidate +13, Sense Motive +13\nLanguages Common, up to 2 others\nOther Abilities change form*, compression*, cover slip-up, deep\ncover, many forms*",
     "abilities": [],
-    "lore": "Impostors are expert actors and liars, trained to look like countless\nspecies and to portray these species in conjunction with other\ncultures, social strata, jobs, and personalities. Impostors are\nperceptive, think on their feet, and always ready to adapt to\nchanging circumstances. More benign impostors find work as\nactors, celebrity impersonators, and comedians."
+    "lore": "Impostors are expert actors and liars, trained to look like countless\nspecies and to portray these species in conjunction with other\ncultures, social strata, jobs, and personalities. Impostors are\nperceptive, think on their feet, and always ready to adapt to\nchanging circumstances. More benign impostors find work as\nactors, celebrity impersonators, and comedians.",
+    "artwork": "data/starfinder-art/interstellar-species/page-159-3.webp"
   },
   {
     "name": "False Prophet",
@@ -280,7 +295,8 @@
         "text": "As a full action, the\nfalse prophet spends 1 Resolve Point and acts\nas if they were receiving a command or vision\ndirectly from their god that they transmit to\nbystanders. This manifests as either a blessing\nor a curse.\nIf the false prophet invokes a blessing, all\nallies of the false prophet within 30 feet\nwho can see and hear the false prophet\ngain a number of temporary Hit Points\nequal to the false prophet’s CR for 1\nminute.\nIf the false prophet invokes a curse, all\nenemies of the false prophet within 30\nfeet are shaken for 1d4 rounds unless\nthey succeed at a Will save (the DC is\nequal to the ability DC for a spellcaster of\nthe prophet’s CR; 18 for a CR 8 prophet).\nA false prophet can have only one\npowerful prophecy in effect at a time."
       }
     ],
-    "lore": "False prophets are con artists\nwho pose as priests, oracles,\nor even chosen vessels\nfor a deity, often with a\nsupposed divine mission\nor purpose that sets them\napart from the bulk of the\nfaith, all to take advantage\nof the faithful. While the least\nambitious false prophets visit\nmembers of a faith to gather donations or beg\nhospitality and favors, most false prophets insinuate\nthemselves into at-risk or unhappy communities and\ngather a congregation or cult around themselves, using\ninnocents as resources, tools, or shields."
+    "lore": "False prophets are con artists\nwho pose as priests, oracles,\nor even chosen vessels\nfor a deity, often with a\nsupposed divine mission\nor purpose that sets them\napart from the bulk of the\nfaith, all to take advantage\nof the faithful. While the least\nambitious false prophets visit\nmembers of a faith to gather donations or beg\nhospitality and favors, most false prophets insinuate\nthemselves into at-risk or unhappy communities and\ngather a congregation or cult around themselves, using\ninnocents as resources, tools, or shields.",
+    "artwork": "data/starfinder-art/interstellar-species/page-159-3.webp"
   },
   {
     "name": "Emissary",
@@ -297,7 +313,8 @@
         "text": "Once per day by concentrating for 1\nminute, an emissary can dedicate themself to a goal that\nlasts for 24 hours. Before attempting a saving throw, skill\ncheck, or ability check that would directly help the emissary\nfulfill their goal, they can spend 1 Resolve Point to roll the\ncheck twice and use the better result."
       }
     ],
-    "lore": "Emissaries are professional negotiators who communicate,\nadvocate for, and verbally defend their patron’s interests. This\nmight require appearing before a trade commission to dispute\na contract, courting Pact Council favor to push for a planet’s\nadmission as a protectorate, or smoothing over an awkward\nincident. More often, an emissary plays a subtle and sustained\nrole by building connections and keeping their patron on\nanother party’s figurative radar. Whatever their objectives,\nthese diplomats do whatever is necessary to fulfill their mission."
+    "lore": "Emissaries are professional negotiators who communicate,\nadvocate for, and verbally defend their patron’s interests. This\nmight require appearing before a trade commission to dispute\na contract, courting Pact Council favor to push for a planet’s\nadmission as a protectorate, or smoothing over an awkward\nincident. More often, an emissary plays a subtle and sustained\nrole by building connections and keeping their patron on\nanother party’s figurative radar. Whatever their objectives,\nthese diplomats do whatever is necessary to fulfill their mission.",
+    "artwork": "data/starfinder-art/interstellar-species/page-161-4.webp"
   },
   {
     "name": "Pact Worlds Delegate",
@@ -318,7 +335,8 @@
         "text": "By spending 10d6 minutes coordinating\nwith contacts, a delegate can use a personal comm unit to\nsend a message as though it were a system-wide comm\nunit, and they can use a system-wide comm unit to send a\nmessage as though it were an unlimited comm unit."
       }
     ],
-    "lore": "Protectorates and Pact Worlds alike send delegates to the Pact\nCouncil, where these diplomats promote their respective worlds’\ninterests (though only Pact Worlds’ delegates have full voting\nrights). With such influence, a helpful delegate might direct the\nstar system’s resources toward a favorite cause. Conversely,\nan offended delegate could become a project’s nemesis by\nconsistently maligning its operations and blocking support. This\npower makes delegates targets of corruption or threats, and\nthese dignitaries often hire armed guards while abroad."
+    "lore": "Protectorates and Pact Worlds alike send delegates to the Pact\nCouncil, where these diplomats promote their respective worlds’\ninterests (though only Pact Worlds’ delegates have full voting\nrights). With such influence, a helpful delegate might direct the\nstar system’s resources toward a favorite cause. Conversely,\nan offended delegate could become a project’s nemesis by\nconsistently maligning its operations and blocking support. This\npower makes delegates targets of corruption or threats, and\nthese dignitaries often hire armed guards while abroad.",
+    "artwork": "data/starfinder-art/interstellar-species/page-161-4.webp"
   },
   {
     "name": "Religious Peacekeeper",
@@ -335,7 +353,8 @@
         "text": "Once every 1d4 rounds, a religious\npeacekeeper can target two creatures within range when\nusing Intimidate to demoralize; they attempt a single\nIntimidate check and apply the result to both targets. When\nthe peacekeeper successfully demoralizes a creature, they\ncan reduce the duration of the shaken condition by 1 round\nto also make the target staggered for 1 round."
       }
     ],
-    "lore": "Whether uniting warring factions with shared beliefs or mediating\nschisms driven by divergent dogma, religious peacekeepers\nwield divine authority to bring riled parties to the bargaining\ntable. Good-aligned diplomats might convey compassion, and\nthe lawful-aligned might leverage tradition and treaties. On the\nother hand, chaotic-aligned negotiators might keep everyone off\nbalance, promoting short-term solutions that are fuel for future\nconflict. Evil-aligned peacekeepers are especially insidious,\ntempting weary factions with peace and disarming heroic forces\nso tyrants can continue to rule unchallenged."
+    "lore": "Whether uniting warring factions with shared beliefs or mediating\nschisms driven by divergent dogma, religious peacekeepers\nwield divine authority to bring riled parties to the bargaining\ntable. Good-aligned diplomats might convey compassion, and\nthe lawful-aligned might leverage tradition and treaties. On the\nother hand, chaotic-aligned negotiators might keep everyone off\nbalance, promoting short-term solutions that are fuel for future\nconflict. Evil-aligned peacekeepers are especially insidious,\ntempting weary factions with peace and disarming heroic forces\nso tyrants can continue to rule unchallenged.",
+    "artwork": "data/starfinder-art/interstellar-species/page-161-4.webp"
   },
   {
     "name": "Plenipotentiary",
@@ -347,7 +366,8 @@
     "source": "Interstellar Species",
     "core": "LG Medium monstrous humanoid\nInit +2; Perception +8\nDEFENSE HP 155 RP 6\nEAC 24; KAC 25\nFort +10; Ref +12; Will +16; +4 vs. language-dependent and\nmind-affecting effects\nResistances sonic 10*\nOFFENSE\nSpeed 30 ft.\n\nMelee advanced retractable spike +22 (3d4+11 P)\nRanged aphelion laser pistol +20 (3d4+11 F; critical burn 1d4)\n\nSpells Known (CL 11th)\n3/day—augury, share language\nAt will—telepathic message\n\nSTATISTICS\nStr +0; Dex +2; Con +1; Int +5; Wis +8; Cha +3\nSkills Culture +25 Diplomacy +25, Intimidate +20, Mysticism\n\n+20, Sense Motive +25\nFeats Connection Inkling\n\nLanguages Common, Psacynoa, up to 16 others\nOther Abilities multilimbed (4)*",
     "abilities": [],
-    "lore": "A plenipotentiary is an elite diplomat vested with\nthe full power of their government to act and\ncraft novel treaties without prior clearance. They\ncommand potent tools: state secrets, communication\nmagic, and often an entourage of capable assistants.\nThey rarely achieve this role without showing exemplary\nwisdom and self-control; however, power corrupts some\nplenipotentiaries, turning them into terrifying\npolitical juggernauts who can spread chaos\nunless their patrons intervene quickly."
+    "lore": "A plenipotentiary is an elite diplomat vested with\nthe full power of their government to act and\ncraft novel treaties without prior clearance. They\ncommand potent tools: state secrets, communication\nmagic, and often an entourage of capable assistants.\nThey rarely achieve this role without showing exemplary\nwisdom and self-control; however, power corrupts some\nplenipotentiaries, turning them into terrifying\npolitical juggernauts who can spread chaos\nunless their patrons intervene quickly.",
+    "artwork": "data/starfinder-art/interstellar-species/page-161-4.webp"
   },
   {
     "name": "Hazard Response Crew",
@@ -364,7 +384,8 @@
         "text": "A hazard response crew can\nspend 1 Resolve Point as a swift action to change either\none type of energy damage dealt by one of their weapons\ninto another energy type, or change their energy resistance\nto resist a different type of energy. This ability can affect\nand apply to only the following energy types: acid, cold,\nelectricity, fire, and sonic. Either effect lasts for 1d4+1 rounds."
       }
     ],
-    "lore": "Corporations and governments alike maintain hazard response\ncrews, ensuring dedicated personnel can arrive within hours\nof disaster to clear roads, repair infrastructure, clear debris,\nand track down victims. Crew gear typically includes tools\nfor cutting apart barriers and extinguishing flames, many of\nwhich are easily weaponized in case a crew needs to fend off\nscavengers, escaped animals, or other threats."
+    "lore": "Corporations and governments alike maintain hazard response\ncrews, ensuring dedicated personnel can arrive within hours\nof disaster to clear roads, repair infrastructure, clear debris,\nand track down victims. Crew gear typically includes tools\nfor cutting apart barriers and extinguishing flames, many of\nwhich are easily weaponized in case a crew needs to fend off\nscavengers, escaped animals, or other threats.",
+    "artwork": "data/starfinder-art/interstellar-species/page-163-5.webp"
   },
   {
     "name": "Hazard Professional",
@@ -376,7 +397,8 @@
     "source": "Interstellar Species",
     "core": "LN Medium humanoid (ryphorian)\nInit +5; Senses low-light vision; Perception +18\nDEFENSE HP 80\nEAC 18; KAC 19\nFort +5; Ref +7; Will +9\nResistances cold 5*\nOFFENSE\nSpeed 30 ft., fly 30 ft. (average)\nMelee light sap +12 (1d4+6 B nonlethal)\nRanged wave modulator II +14 (1d6+6 F or So)\nSTATISTICS\nStr +0; Dex +5; Con +1; Int +3; Wis +2; Cha +0\nSkills Acrobatics +13, Athletics +13, Engineering +18,\nMysticism +18, Physical Science +18\nLanguages Common, Triaxian, up to 3 others\nOther Abilities cut that wire",
     "abilities": [],
-    "lore": "Hazard professionals neutralize and clean up dangerous\nsubstances and explosive devices, disarming lethal obstacles\nbefore they can endanger others. This risky work often exposes\nthese professionals directly to the peril they combat. Although\ncatastrophic mistakes are often fatal, the experts pack heavy\nprotection that deflects radiation, toxins, and shrapnel that\nmight exist even when everything goes right. A typical hazard\nprofessional is trained to understand and deactivate a wide range\nof threats, including both technological and magical devices.\nThough usually used to remove threats, hazard professionals\ncan easily weaponize their skills. Military units, terrorist\norganizations, and crime rings all welcome a canny demolitionist."
+    "lore": "Hazard professionals neutralize and clean up dangerous\nsubstances and explosive devices, disarming lethal obstacles\nbefore they can endanger others. This risky work often exposes\nthese professionals directly to the peril they combat. Although\ncatastrophic mistakes are often fatal, the experts pack heavy\nprotection that deflects radiation, toxins, and shrapnel that\nmight exist even when everything goes right. A typical hazard\nprofessional is trained to understand and deactivate a wide range\nof threats, including both technological and magical devices.\nThough usually used to remove threats, hazard professionals\ncan easily weaponize their skills. Military units, terrorist\norganizations, and crime rings all welcome a canny demolitionist.",
+    "artwork": "data/starfinder-art/interstellar-species/page-163-5.webp"
   },
   {
     "name": "Enercopter Pilot",
@@ -393,7 +415,8 @@
         "text": "When performing a vehicle stunt,\nan enercopter pilot rolls the Piloting check twice\nand uses the better result."
       }
     ],
-    "lore": "When disaster strikes beyond reach of intact infrastructure,\naerial support is crucial to delivering supplies, surveying\ndamage, and extracting survivors. Enercopter pilots are airborne\ndaredevils who brave narrow landing zones, hazardous weather,\nand live fire to save lives. Although the stat block below doesn’t\ninclude a vehicle, these pilots are typically encountered with a\nrecon enercopter (Armory 138)."
+    "lore": "When disaster strikes beyond reach of intact infrastructure,\naerial support is crucial to delivering supplies, surveying\ndamage, and extracting survivors. Enercopter pilots are airborne\ndaredevils who brave narrow landing zones, hazardous weather,\nand live fire to save lives. Although the stat block below doesn’t\ninclude a vehicle, these pilots are typically encountered with a\nrecon enercopter (Armory 138).",
+    "artwork": "data/starfinder-art/interstellar-species/page-163-5.webp"
   },
   {
     "name": "Elite Rescuer",
@@ -410,7 +433,8 @@
         "text": "When an elite rescuer uses Medicine to\n\ntreat deadly wounds and exceeds the check’s DC by 5 or\nmore, they also suppress one of the following conditions\n\nthe target might have for 1d4 hours: dazzled, deafened,\nfatigued, nauseated, shaken, sickened, or staggered.\n\nAlternatively, the elite rescuer can reduce any\n\nmovement speed penalty a target’s\nexperiencing by 10 feet for 1d4 hours."
       }
     ],
-    "lore": "For disasters covering a huge area or with several victims,\nmagically adept rescuers can use divinations and specialized\nsenses to search for survivors. These experts often work\nalone, and must be fit enough to clamber over terrain, remove\nobstacles, and potentially carry their charges back to safety."
+    "lore": "For disasters covering a huge area or with several victims,\nmagically adept rescuers can use divinations and specialized\nsenses to search for survivors. These experts often work\nalone, and must be fit enough to clamber over terrain, remove\nobstacles, and potentially carry their charges back to safety.",
+    "artwork": "data/starfinder-art/interstellar-species/page-163-5.webp"
   },
   {
     "name": "Combat Medic",
@@ -422,7 +446,8 @@
     "source": "Interstellar Species",
     "core": "N Medium humanoid (hadrogaan)\nInit +2; Senses blindsense (vibration) 30 ft.; Perception +8\nDEFENSE HP 35\nEAC 14; KAC 15\nFort +2; Ref +4; Will +6\nOFFENSE\nSpeed 30 ft.\nMelee tactical dueling sword +7 (1d6+4 S)\nRanged autotarget rifle +9 (1d6+3 P)\nSTATISTICS\nStr +1; Dex +2; Con +0; Int +4; Wis +1; Cha +1\nSkills Athletics +8, Life Science +13, Medicine +13, Physical\nScience +8\nLanguages Castrovelian, Common, up to 4 others; limited\ntelepathy 30 ft.\nOther Abilities combat medic, dual nervous system*, unit tactics",
     "abilities": [],
-    "lore": "A combat medic learns to perform emergency first aid on the\nbattlefield—skills that transfer directly to paramedic roles in\ncivilian situations. A combat medic is valuable to a fighting\nunit because, in addition to providing fire support, the medic\ncan patch up allies and get them back into the fight or enable\ntheir retreat."
+    "lore": "A combat medic learns to perform emergency first aid on the\nbattlefield—skills that transfer directly to paramedic roles in\ncivilian situations. A combat medic is valuable to a fighting\nunit because, in addition to providing fire support, the medic\ncan patch up allies and get them back into the fight or enable\ntheir retreat.",
+    "artwork": "data/starfinder-art/interstellar-species/page-165-6.webp"
   },
   {
     "name": "Quartermaster",
@@ -439,7 +464,8 @@
         "text": "A quartermaster can spend 1 Resolve\nPoint as a move action to draw a set of ammunition, healing\nserum, technological item, personal item, grenade, or similar\nsmall device at the GM’s discretion. The item’s level can’t\nexceed one-third the quartermaster’s CR and can’t be more\nthan 1 bulk. The item functions until the quartermaster\nregains their Resolve Points."
       }
     ],
-    "lore": "A quartermaster ensures equipment and supplies get where\nthey need to go, are stored in good order, remain serviceable\nuntil needed, and oversees distribution. They’re not only\ncapable bargainers: they also learn the basics of powered armor\nto operate cargo lifters and similar rigs."
+    "lore": "A quartermaster ensures equipment and supplies get where\nthey need to go, are stored in good order, remain serviceable\nuntil needed, and oversees distribution. They’re not only\ncapable bargainers: they also learn the basics of powered armor\nto operate cargo lifters and similar rigs.",
+    "artwork": "data/starfinder-art/interstellar-species/page-165-6.webp"
   },
   {
     "name": "Officer",
@@ -451,7 +477,8 @@
     "source": "Interstellar Species",
     "core": "N Small humanoid (worlanisi)\nInit +7; Senses darkvision 60 ft., low-light vision; Perception +27\nDEFENSE HP 185\nEAC 26; KAC 27\nFort +11; Ref +13; Will +15\nWeaknesses psychic reverb*\nOFFENSE\nSpeed 30 ft., climb 20 ft.\nMelee tactical plasma sword +22 (2d8+15 E&F; critical severe\nwound)\nRanged tactical magnetar rifle +22 (2d8+12 P)\nOffensive Abilities unit command, unnerving precision\nSTATISTICS\nStr +3; Dex +3; Con +1; Int +3; Wis +3; Cha +5\nSkills Athletics +22, Bluff +22, Computers +22, Diplomacy\n+22, Intimidate +27, Pilot +22, Profession (mercenary) +27,\nSense Motive +22\nFeats Suppressive Fire\nLanguages Common, Worlanisi, up to 3 others; limited\ntelepathy 60 ft.*\nOther Abilities multiarmed (4)*, unit tactics, worlanisi gamble*,\nworlanisi luck*",
     "abilities": [],
-    "lore": "A retired military officer retains tactical, strategic, and logistical\nexpertise. In combat, they provide commands and inspiration,\nall while providing ranged support to rattle the enemy."
+    "lore": "A retired military officer retains tactical, strategic, and logistical\nexpertise. In combat, they provide commands and inspiration,\nall while providing ranged support to rattle the enemy.",
+    "artwork": "data/starfinder-art/interstellar-species/page-165-6.webp"
   },
   {
     "name": "Spec-Ops Veteran",
@@ -463,7 +490,8 @@
     "source": "Interstellar Species",
     "core": "N Medium aberration (shapechanger)\nInit +8; Senses darkvision 60 ft.; Perception +28\nDEFENSE HP 280\nEAC 30; KAC 31\nFort +14; Ref +14; Will +21\nDR 5/—; Weaknesses many forms*\nOFFENSE\nSpeed 50 ft., fly 60 ft. (forcepack, average)\nMelee zero-edge longsword +26 (7d8+21 S; critical severe\nwound) or\n\nunarmed strike +28 (5d6+21 B)\nRanged parallax laser pistol +28 (5d4+16 F) or\n\nelite shirren-eye rifle +28 (4d10+16 P)\nOffensive Abilities spec-ops shooter, unnerving precision\n\nSTATISTICS\nStr +5; Dex +8; Con +1; Int +3; Wis +5; Cha +1\nSkills Acrobatics +33, Athletics +28, Culture +28, Intimidate\n+28, Pilot +28, Sense Motive +28, Stealth +33, Survival +28\n\nLanguages Common, up to 4 others\nOther Abilities change form*, compression*, rapid revival*,\n\nspec-ops stealth, unit tactics\n\nGear shiftskin II(forcepack), elite shirren-eye rifle (combined",
     "abilities": [],
-    "lore": "A spec-ops veteran is an elite soldier\ntrained in reconnaissance, combat, and\nmyriad other skills that make them a\none-person army or capable commander."
+    "lore": "A spec-ops veteran is an elite soldier\ntrained in reconnaissance, combat, and\nmyriad other skills that make them a\none-person army or capable commander.",
+    "artwork": "data/starfinder-art/interstellar-species/page-165-6.webp"
   },
   {
     "name": "Personal Concierge",
@@ -480,7 +508,8 @@
         "text": "A personal concierge can fade into the\nbackground at will, leaving others as the focus—or target—of\nattention. As a move action while within 15 feet of at least\ntwo other creatures, a personal concierge can attempt a\nStealth check to hide from enemies within 60 feet, even\nwithout cover or concealment."
       }
     ],
-    "lore": "For those who can afford it, personal concierges offer a\ncustomized introduction to an unfamiliar place. Usually affiliated\nwith one of several large firms, concierges use their deep pockets\nand company reputation to gain access to rare and unavailable\nlocales. Many work directly with powerful interests and are\ndispatched to give visitors a positive view of a new place or\ndiscreetly boost tourism. It isn’t all luxury travel though—some\nconcierges are known to help with prisoner extraction or the\nprocurement and trade of high-level secrets."
+    "lore": "For those who can afford it, personal concierges offer a\ncustomized introduction to an unfamiliar place. Usually affiliated\nwith one of several large firms, concierges use their deep pockets\nand company reputation to gain access to rare and unavailable\nlocales. Many work directly with powerful interests and are\ndispatched to give visitors a positive view of a new place or\ndiscreetly boost tourism. It isn’t all luxury travel though—some\nconcierges are known to help with prisoner extraction or the\nprocurement and trade of high-level secrets.",
+    "artwork": "data/starfinder-art/interstellar-species/page-167-7.webp"
   },
   {
     "name": "Courier",
@@ -497,7 +526,8 @@
         "text": "In locations the courier is familiar with\nthey increase their speeds by 10 feet and the speeds of\nallies within 50 feet by 5 feet."
       }
     ],
-    "lore": "Couriers’ knowledge of an area comes from their work delivering\ngoods throughout their city, planet, or system of choice. They\nmake it their business to be friendly with their customers,\nwho range from small businesses and long-distance lovers\nto underground criminal enterprises. Couriers get to know\ntheir delivery area well, gathering information on shortcuts,\nhotspots, and landmarks usually known only to locals. They fit\nin guide work between deliveries and usually pick up customers\nwhile on the job, learning to keep an eye out for those new to\nan area who might be willing to pay to get the lay of the land."
+    "lore": "Couriers’ knowledge of an area comes from their work delivering\ngoods throughout their city, planet, or system of choice. They\nmake it their business to be friendly with their customers,\nwho range from small businesses and long-distance lovers\nto underground criminal enterprises. Couriers get to know\ntheir delivery area well, gathering information on shortcuts,\nhotspots, and landmarks usually known only to locals. They fit\nin guide work between deliveries and usually pick up customers\nwhile on the job, learning to keep an eye out for those new to\nan area who might be willing to pay to get the lay of the land.",
+    "artwork": "data/starfinder-art/interstellar-species/page-167-7.webp"
   },
   {
     "name": "Stowalong",
@@ -514,7 +544,8 @@
         "text": "As a standard action, a stowalong can target\nan unfamiliar creature within 30 feet that isn’t engaged in\ncombat. The target must attempt a Will save (DC = 11 + the\nstowalong’s CR). If it fails, the target’s attitude toward the\nstowalong and their allies improves by one category for one\nhour. This doesn’t count toward the once-per-day limitation\nfor using Diplomacy to change a creature’s attitude."
       }
     ],
-    "lore": "Stowalongs trade their knowledge and skills for free passage\non spacefaring vessels. Often experts in an entire system, they\nare well-connected fixers who everyone seems to know or owe\na favor to. This allows them to do high-risk work, escorting\ncustomers through disputed or war-torn areas that other guides\navoid. Between jobs, stowalongs look for clients in trade hubs\nand encourage crews they have traveled with to refer them to\ntrusted associates."
+    "lore": "Stowalongs trade their knowledge and skills for free passage\non spacefaring vessels. Often experts in an entire system, they\nare well-connected fixers who everyone seems to know or owe\na favor to. This allows them to do high-risk work, escorting\ncustomers through disputed or war-torn areas that other guides\navoid. Between jobs, stowalongs look for clients in trade hubs\nand encourage crews they have traveled with to refer them to\ntrusted associates.",
+    "artwork": "data/starfinder-art/interstellar-species/page-167-7.webp"
   },
   {
     "name": "Captains Club Guide",
@@ -531,7 +562,8 @@
         "text": "A captains club guide is legendary in\n\nthe places they’ve traveled to. Lower the DC of Diplomacy\nand Intimidate checks the guide and their allies attempt in\n\nplaces the guide is familiar with by 5."
       }
     ],
-    "lore": "Guides in this unofficial alliance of retired explorers—most of\nwhom weren’t actually captains—can usually be coaxed away\nfrom retirement for “one last jaunt” to somewhere they visited\nin their more active days. While their information is occasionally\nout of date, they make up for it with quick thinking, a higher-\nthan-expected ability to defend themselves, and the weight\nof their name and reputation. That reputation is also usually\nthe way they gain work, often spreading news of their exploits\naround a sector and hinting there might be more adventures\nyet to come."
+    "lore": "Guides in this unofficial alliance of retired explorers—most of\nwhom weren’t actually captains—can usually be coaxed away\nfrom retirement for “one last jaunt” to somewhere they visited\nin their more active days. While their information is occasionally\nout of date, they make up for it with quick thinking, a higher-\nthan-expected ability to defend themselves, and the weight\nof their name and reputation. That reputation is also usually\nthe way they gain work, often spreading news of their exploits\naround a sector and hinting there might be more adventures\nyet to come.",
+    "artwork": "data/starfinder-art/interstellar-species/page-167-7.webp"
   },
   {
     "name": "Hacker",
@@ -552,7 +584,8 @@
         "text": "Equipped with integrated tools,\na hacker always counts as having the appropriate tool or\nbasic kit for any Computer or Engineering skill check they\nattempt. Additionally, they can attempt Computers and\nEngineering skill checks at a range of 30 feet. When they\nuse this ability to remotely hack a mechanism or computer,\na clearly visible holographic keyboard manifests in front of\nthem, making it obvious they’re the origin of the activity."
       }
     ],
-    "lore": "Hackers are experts at bypassing security measures and getting\ninto computer systems. They usually aim to steal intellectual\nproperty or sensitive personal records to blackmail people, or\nuse malware to compromise systems. Hackers take pride in\ntheir skills but value their lives even more. Rather than getting\ndirectly involved in combat, a hacker prefers to partner with\nmuscle to keep hostiles at bay."
+    "lore": "Hackers are experts at bypassing security measures and getting\ninto computer systems. They usually aim to steal intellectual\nproperty or sensitive personal records to blackmail people, or\nuse malware to compromise systems. Hackers take pride in\ntheir skills but value their lives even more. Rather than getting\ndirectly involved in combat, a hacker prefers to partner with\nmuscle to keep hostiles at bay.",
+    "artwork": "data/starfinder-art/interstellar-species/page-169-8.webp"
   },
   {
     "name": "Double Agent",
@@ -569,7 +602,8 @@
         "text": "As a reaction when a creature makes\na ranged attack against the double agent, they can yelp,\ntwitch, or jump in such a sudden and unexpected way that\nit momentarily disorients the attacker. The double agent\nselects a creature within 10 feet; the attacker must succeed\nat a Will save or attack the selected creature instead. The\nDC is equal to 10 + the double agent’s CR (DC 18 for this\ndouble agent)."
       }
     ],
-    "lore": "A double agent is a spy ostensibly employed by one organization\nto spy on a rival, but is secretly working for that rival, providing\naccurate but useless information to their employer. However, the\nloyalties of a double agent are hard to predict. If their real mission\nis discovered, they may be coerced to switch sides, and indeed\nsome double agents are simply opportunists who play both sides.\nRegardless, a double agent is privy to many secrets and can be an\nasset to anyone who can convince them to cooperate."
+    "lore": "A double agent is a spy ostensibly employed by one organization\nto spy on a rival, but is secretly working for that rival, providing\naccurate but useless information to their employer. However, the\nloyalties of a double agent are hard to predict. If their real mission\nis discovered, they may be coerced to switch sides, and indeed\nsome double agents are simply opportunists who play both sides.\nRegardless, a double agent is privy to many secrets and can be an\nasset to anyone who can convince them to cooperate.",
+    "artwork": "data/starfinder-art/interstellar-species/page-169-8.webp"
   },
   {
     "name": "Shapeshifter",
@@ -581,7 +615,8 @@
     "source": "Interstellar Species",
     "core": "LE Medium aberration (shapechanger)\nInit +8; Senses darkvision 60 ft.; Perception +21\nDEFENSE HP 180\nEAC 24; KAC 26\nFort +10; Ref +13; Will +15\nOFFENSE\nSpeed 30 ft.\nMeleereturning throwing ultrathin doshko +23\n(4d12+16 P)\nRangedreturning throwing ultrathin doshko +20\n(4d12+11 P)\nSTATISTICS\nStr +5; Dex +8; Con +0; Int +0; Wis +0; Cha +3\nSkills Acrobatics +21, Bluff +21, Disguise +26\nFeats Flashmorph (page 51), Improved Feint, Morphing Feint\n(page 51)\nLanguages Common, Drow, Lashunta, Triaxian\nOther Abilities change form*, compression*, many forms*\n\nGear white carbon carbon skin, returning throwing ultrathin\ndoshko",
     "abilities": [],
-    "lore": "One of the most insidious types of infiltrators, a shapeshifter\ncan impersonate almost anyone, hiding in plain sight to gain\naccess to restricted data or locations. They could be the android\nsummoned to repair workstations, the serious vesk security\nguard who checks everyone’s clearance upon entrance, or the\ndriven drow CEO who wants to hear more about the newest\nprototype weapon.\nShapeshifters are also highly trained killers who must often\ndispose of the people whose identities they steal. They carry\nonly equipment they can easily hide, taking everything else\nthey might need from their victims."
+    "lore": "One of the most insidious types of infiltrators, a shapeshifter\ncan impersonate almost anyone, hiding in plain sight to gain\naccess to restricted data or locations. They could be the android\nsummoned to repair workstations, the serious vesk security\nguard who checks everyone’s clearance upon entrance, or the\ndriven drow CEO who wants to hear more about the newest\nprototype weapon.\nShapeshifters are also highly trained killers who must often\ndispose of the people whose identities they steal. They carry\nonly equipment they can easily hide, taking everything else\nthey might need from their victims.",
+    "artwork": "data/starfinder-art/interstellar-species/page-169-8.webp"
   },
   {
     "name": "Spy",
@@ -593,7 +628,8 @@
     "source": "Interstellar Species",
     "core": "NE Medium aberration\nInit +8; Senses blindsense (vibration) 30 ft.; Perception +26\nDEFENSE HP 250\nEAC 28; KAC 30\nFort +16; Ref +16; Will +14\nOFFENSE\nSpeed 40 ft., swim 40 ft.\nMelee tentacle* +24 (8d6+18 A & B)\n\n\nRanged onslaught meduza rifle +27 (7d8+14 A & S; critical bind)\nOffensive Abilities acidic tentacles*\n\nSTATISTICS\nStr +4; Dex +8; Con +1; Int +6; Wis +0; Cha +0\nSkills Acrobatics +26, Engineering +26, Stealth +31\n\nFeats Shot on the Run\nLanguages Common, Scyphozoan\nOther Abilities amphibious*\n\nGear freebooter armor IV, commander meduza rifle (page 119)\nwith 2 super-capacity batteries (80 charges each)",
     "abilities": [],
-    "lore": "Spies often engage in corporate espionage, infiltrating secure\nlocations to steal intellectual property such as plans or\nprototypes for new types of weapons, engines, medicine, or\ncybernetics. In times of war, spies are needed to gather military\nintelligence behind enemy lines. In either case, a spy most often\nrelies on stealth to sneak past guards, leaving as little evidence\nas possible about their presence.\nDespite their preference for subterfuge, spies rarely hesitate\nto dispatch with anyone who gets in the way of their mission."
+    "lore": "Spies often engage in corporate espionage, infiltrating secure\nlocations to steal intellectual property such as plans or\nprototypes for new types of weapons, engines, medicine, or\ncybernetics. In times of war, spies are needed to gather military\nintelligence behind enemy lines. In either case, a spy most often\nrelies on stealth to sneak past guards, leaving as little evidence\nas possible about their presence.\nDespite their preference for subterfuge, spies rarely hesitate\nto dispatch with anyone who gets in the way of their mission.",
+    "artwork": "data/starfinder-art/interstellar-species/page-169-8.webp"
   },
   {
     "name": "Conspiracist",
@@ -610,7 +646,8 @@
         "text": "As a full action, a conspiracist\ncan expound on a brilliantly confusing theory. Each\ncreature within 30 feet of the conspiracist that can hear\nthe conspiracist is dazed for 1 round, unless they succeed\nat a Will saving throw (DC = 11 + CR). Whether or not\nthe creature succeeds at the saving throw, they are then\nimmune to this conspiracist’s convoluted conspiracy for 1\nminute. This is a language-dependent, mind-affecting ability."
       }
     ],
-    "lore": "Conspiracists are obsessed with the unexplained, their passion\noften earning them a reputation as eccentric or weird. Yet\na conspiracist’s passion sometimes leads them to imagine\nconnections where none exist, getting them into trouble."
+    "lore": "Conspiracists are obsessed with the unexplained, their passion\noften earning them a reputation as eccentric or weird. Yet\na conspiracist’s passion sometimes leads them to imagine\nconnections where none exist, getting them into trouble.",
+    "artwork": "data/starfinder-art/interstellar-species/page-171-9.webp"
   },
   {
     "name": "Psychic Seer",
@@ -627,7 +664,8 @@
         "text": "Before attempting an attack roll, saving throw, or\nskill check, a psychic seer can spend 1 Resolve Point to roll\nthat check twice and use the better result."
       }
     ],
-    "lore": "Psychic seers read the thoughts and intentions of others as\neasily as most would read a story. Due to the intrusive nature\nof their abilities, psychic seers sometimes experience legal\nlimitations or even prejudice. Thus, these investigators often\ndon’t advertise their talents openly, instead framing their skills\nas uncanny hunches and specialized know-how. However, in\nmore tolerant communities, psychic seers often serve as leaders."
+    "lore": "Psychic seers read the thoughts and intentions of others as\neasily as most would read a story. Due to the intrusive nature\nof their abilities, psychic seers sometimes experience legal\nlimitations or even prejudice. Thus, these investigators often\ndon’t advertise their talents openly, instead framing their skills\nas uncanny hunches and specialized know-how. However, in\nmore tolerant communities, psychic seers often serve as leaders.",
+    "artwork": "data/starfinder-art/interstellar-species/page-171-9.webp"
   },
   {
     "name": "Detective",
@@ -648,7 +686,8 @@
         "text": "A detective can designate a target\nthey can see and suspect has committed a crime as a\nsuspect as a move action. A target remains a suspect until\napprehended, proven innocent, or until the detective clears\nthe target of suspicion as a full action. A detective can have\na maximum number of suspects equal to their half their\nWisdom modifier at one time. A detective gains a +2 bonus\non attack rolls and skill checks against their suspects."
       }
     ],
-    "lore": "Detectives pursue and apprehend those deemed criminals,\nleaving matters of judgment and incarceration to the courts to\nhandle. They specialize in subduing their foes, often considering\nlethal tactics to be unprofessional or beyond their jurisdiction.\nMost detectives work within the law, but some work outside\nor even against it, particularly in areas where government\nauthorities can’t be counted upon to uphold the law."
+    "lore": "Detectives pursue and apprehend those deemed criminals,\nleaving matters of judgment and incarceration to the courts to\nhandle. They specialize in subduing their foes, often considering\nlethal tactics to be unprofessional or beyond their jurisdiction.\nMost detectives work within the law, but some work outside\nor even against it, particularly in areas where government\nauthorities can’t be counted upon to uphold the law.",
+    "artwork": "data/starfinder-art/interstellar-species/page-171-9.webp"
   },
   {
     "name": "Paranormal Investigator",
@@ -673,7 +712,8 @@
         "text": "The paranormal investigator gains a\n\n+4 bonus to identify and recall knowledge about incorporeal\ncreatures, outsiders, planes, and undead."
       }
     ],
-    "lore": "Paranormal investigators study, confront, and banish that which\ndoesn’t belong in the galaxy, including extraplanar beings, souls\nthat refuse to pass on, and most undead. Most paranormal\ninvestigators are made, not born, their lives disrupted by the\nparanormal or occult. This makes many indifferent to the\ndesires and plights of their targets—a “good” or “benevolent”\nintruder is no different than one who’s actively harmful to them."
+    "lore": "Paranormal investigators study, confront, and banish that which\ndoesn’t belong in the galaxy, including extraplanar beings, souls\nthat refuse to pass on, and most undead. Most paranormal\ninvestigators are made, not born, their lives disrupted by the\nparanormal or occult. This makes many indifferent to the\ndesires and plights of their targets—a “good” or “benevolent”\nintruder is no different than one who’s actively harmful to them.",
+    "artwork": "data/starfinder-art/interstellar-species/page-171-9.webp"
   },
   {
     "name": "EMT",
@@ -690,7 +730,8 @@
         "text": "An EMT gains a +5\ncircumstance bonus to attack rolls using weapons with the\ninjection special property when attacking a willing target.\nOn a successful attack with an injection weapon against a\nwilling target, the EMT can choose to deal no damage to the\ntarget while still affecting the target with any drug, serum,\nor similar substance loaded into the injection weapon."
       }
     ],
-    "lore": "Emergency medical technicians (sometimes abbreviated as EMTs)\nare often first on the scene, providing field care and stabilizing\nseriously injured patients for transportation to a medical facility\nfor more intense procedures. Although not included in their gear,\nEMTs typically operate with an ambulance, such as a hover truck\n(Armory 138) with a medical lab expansion bay (Armory 136).\nThe stats presented here also work well for a medic early in their\ncareer, such as a doctor in residency or self-trained street clinician.\nThis could also represent a criminal, such as an organ thief."
+    "lore": "Emergency medical technicians (sometimes abbreviated as EMTs)\nare often first on the scene, providing field care and stabilizing\nseriously injured patients for transportation to a medical facility\nfor more intense procedures. Although not included in their gear,\nEMTs typically operate with an ambulance, such as a hover truck\n(Armory 138) with a medical lab expansion bay (Armory 136).\nThe stats presented here also work well for a medic early in their\ncareer, such as a doctor in residency or self-trained street clinician.\nThis could also represent a criminal, such as an organ thief.",
+    "artwork": "data/starfinder-art/interstellar-species/page-173-10.webp"
   },
   {
     "name": "Physician",
@@ -711,7 +752,8 @@
         "text": "Whenever a physician uses Medicine to\ntreat deadly wounds and exceeds the DC by 5 or more, they\nadd both their Intelligence bonus and Charisma bonus to the\nnumber of Hit Points regained."
       }
     ],
-    "lore": "Physicians are accomplished medical staff with ample hands-on\nknowledge. However, exposure to suffering sometimes erodes\na physician’s moral compass, driving them to violate medical\ntaboos in a misguided attempt to invent new cures. Not only\nmight this harm patients, but it could even lead to vengeful\nundead and other aggressive creations in the name of science."
+    "lore": "Physicians are accomplished medical staff with ample hands-on\nknowledge. However, exposure to suffering sometimes erodes\na physician’s moral compass, driving them to violate medical\ntaboos in a misguided attempt to invent new cures. Not only\nmight this harm patients, but it could even lead to vengeful\nundead and other aggressive creations in the name of science.",
+    "artwork": "data/starfinder-art/interstellar-species/page-173-10.webp"
   },
   {
     "name": "Psychic Healer",
@@ -723,7 +765,8 @@
     "source": "Interstellar Species",
     "core": "CG Large magical beast\nInit +0; Senses low-light vision; Perception +22\nDEFENSE HP 120\nEAC 21; KAC 22\nFort +10; Ref +10; Will +12; +4 vs. curses\nOFFENSE\nSpeed 40 ft., climb 20 ft.\nMelee claw* +18 (3d4+13 S)\nRanged rime subduer +16 (1d12+9 C nonlethal; critical staggered)\nSpace 10 ft.; Reach 5 ft.\nOffensive Abilities ferocious charge*\nSpells Known (CL 9th)\n3rd (3/day)—remove affliction (DC 20), synaptic pulse (DC 20)\n2nd (6/day)—hold person (DC 19), lesser restoration (DC 19),\nmystic cure (DC 19), status (DC 19)\n1st (at will)—command (DC 18), lesser remove condition,\nmystic cure (DC 18)\nSTATISTICS\nStr +4; Dex +0; Con +0; Int +2; Wis +6; Cha +2\nSkills Bluff +22, Medicine +17, Mysticism +22\nLanguages Common; limited telepathy 30 ft.*\nOther Abilities soothing magic",
     "abilities": [],
-    "lore": "Psychic healers use magic to unravel curses, banish malevolent\nspirits, and burn away diseases. These miraculous remedies\ncan make psychic healers into self-serving celebrities or cult\nleaders. Others are hermits or iconoclasts who disdain social\nobligations and demand potential clients prove their worth."
+    "lore": "Psychic healers use magic to unravel curses, banish malevolent\nspirits, and burn away diseases. These miraculous remedies\ncan make psychic healers into self-serving celebrities or cult\nleaders. Others are hermits or iconoclasts who disdain social\nobligations and demand potential clients prove their worth.",
+    "artwork": "data/starfinder-art/interstellar-species/page-173-10.webp"
   },
   {
     "name": "Special Forces Medic",
@@ -735,7 +778,8 @@
     "source": "Interstellar Species",
     "core": "N Medium monstrous humanoid\nInit +1; Senses darkvision 60 ft.; Perception +28\nDEFENSE HP 225 RP 7\nEAC 27; KAC 29\nFort +15; Ref +17; Will +14\nOFFENSE\nSpeed 35 ft.\nMelee horn* +27 (3d12+21 P) or\ncalled returning alto singing disk +27 (3d6+21 So; critical\nconfuse)\nRangedcalled returning alto singing disk +24 (3d6+21 So;\ncritical confuse)\n\nOffensive Abilities friendly fire, gore*\nSTATISTICS\nStr +8; Dex +1; Con +4; Int +6; Wis +2; Cha +0\nSkills Athletics +23, Medicine +28, Survival +23\nLanguages Common, Orc, and up to 3 others\nOther Abilities maze mind*, rapid treatment, shield the fallen\n\nGear pinion skyfire armor, called returning alto singing disk,\nmk 3 serums of healing (3), advanced medkit, white nanite",
     "abilities": [],
-    "lore": "For elite combat medics, doing their job often means exposing\nthemselves to the same fangs and gunfire that wounded their\ncomrades a moment earlier. These doctors are typically part of\na military unit and receive training in combat and infiltration."
+    "lore": "For elite combat medics, doing their job often means exposing\nthemselves to the same fangs and gunfire that wounded their\ncomrades a moment earlier. These doctors are typically part of\na military unit and receive training in combat and infiltration.",
+    "artwork": "data/starfinder-art/interstellar-species/page-173-10.webp"
   },
   {
     "name": "Excommunicant",
@@ -752,7 +796,8 @@
         "text": "As a full action, an excommunicant can engage\nup to 20 creatures within 60 feet in vigorous debate. Each\naffected creature becomes fascinated (Will negates’ DC = 11 +\nthe excommunicant’s CR) for as long as the excommunicant\ncontinues debating as a standard action each round, maximum\n10 minutes. As a move action once per hour after debating a\ncreature for at least 1 minute, an excommunicant can charm\nthat creature for 1d4 hours, as charm monster (Will negates).\nThis ability’s save DCs increase by 3 for any creature whose\npatron deity is the same as that of the excommunicant. This is\nan auditory, language-dependent effect."
       }
     ],
-    "lore": "Excommunicants once belonged to a religion, but their divergent\nbeliefs led mainstream followers to cast them out. While many\ntruly believe they’re following the will of their deities, others\nhave cast their gods aside and work solely to cause trouble for\ntheir previous congregations."
+    "lore": "Excommunicants once belonged to a religion, but their divergent\nbeliefs led mainstream followers to cast them out. While many\ntruly believe they’re following the will of their deities, others\nhave cast their gods aside and work solely to cause trouble for\ntheir previous congregations.",
+    "artwork": "data/starfinder-art/interstellar-species/page-175-11.webp"
   },
   {
     "name": "Prophet",
@@ -764,7 +809,8 @@
     "source": "Interstellar Species",
     "core": "NG Medium aberration\nInit +0; Senses blindsense (vibration) 30 ft.; Perception +16\nDEFENSE HP 105\nEAC 19; KAC 20\nFort +7; Ref +7; Will +11\nOFFENSE\nSpeed 30 ft., swim 30 ft.\nMelee void staff +15 (1d10+9 C; critical suffocate)\ntentacle* +15 (1d10+9 A)\nSpell-Like Abilities (CL 8th)\n1/day—break enchantment, contact other plane, reincarnate,\nretrocognition, telepathy\n3/day—divination, mystic cure (4th level)\nAt will—clairaudience/clairvoyance, tongues\nSTATISTICS\nStr +1; Dex +0; Con +1; Int +2; Wis +6; Cha +4\nSkills Diplomacy +21, Mysticism +21, Stealth +16 (+20 in water)\nLanguages Aquan, Common, Scyphozoan\nOther Abilities amphibious*, fortuitous prophecy",
     "abilities": [],
-    "lore": "Prophets are chosen by the gods to foretell the future, though\nthey rarely have a choice in the matter. Their prophecies\nmanifest as waking visions, astrological readings, cosmic\nenergy pulses, or even direct conversations with their deities.\nWhile some prophets embrace their gift and serve as impartial\nmessengers, others become overwhelmed by their prophecies,\neither in the hope of bringing their visions to fruition or in an\nattempt to stop some unfavorable future. These prophets often\nfall victim to exploitative opportunists who try to use them as a\ntool to foresee and manipulate the future."
+    "lore": "Prophets are chosen by the gods to foretell the future, though\nthey rarely have a choice in the matter. Their prophecies\nmanifest as waking visions, astrological readings, cosmic\nenergy pulses, or even direct conversations with their deities.\nWhile some prophets embrace their gift and serve as impartial\nmessengers, others become overwhelmed by their prophecies,\neither in the hope of bringing their visions to fruition or in an\nattempt to stop some unfavorable future. These prophets often\nfall victim to exploitative opportunists who try to use them as a\ntool to foresee and manipulate the future.",
+    "artwork": "data/starfinder-art/interstellar-species/page-175-11.webp"
   },
   {
     "name": "Champion",
@@ -781,7 +827,8 @@
         "text": "A champion can use this ability before\nmaking an attack to roll the attack twice and use the better\nresult. The attack deals damage as though all of the target’s\ndamage reduction, hardness, and resistances were 5 lower\n(minimum 0). Once a champion performs a sacred strike,\nthey can’t do so again for 1d10 rounds."
       }
     ],
-    "lore": "Champions are warrior-scholars of the faith who fearlessly\ndefend their fellow believers. Some operate alone, roaming\nwidely to avenge wrongs committed against their gods. Others\nare leaders whose bravery inspires the faithful. Although the\nterm champion might evoke images of justice and honor, a\nchampion’s behavior reflects their respective god’s will, and an\nevil divinity often acts through equally vile paragons."
+    "lore": "Champions are warrior-scholars of the faith who fearlessly\ndefend their fellow believers. Some operate alone, roaming\nwidely to avenge wrongs committed against their gods. Others\nare leaders whose bravery inspires the faithful. Although the\nterm champion might evoke images of justice and honor, a\nchampion’s behavior reflects their respective god’s will, and an\nevil divinity often acts through equally vile paragons.",
+    "artwork": "data/starfinder-art/interstellar-species/page-175-11.webp"
   },
   {
     "name": "Divine Avatar",
@@ -802,7 +849,8 @@
         "text": "As a standard action, a divine avatar can speak a\n\ndestructive word as a ranged attack with a range increment\n\nof 60 feet."
       }
     ],
-    "lore": "Divine avatars have ascended beyond the traditional bounds of\ntheir religion and primarily serve as the mouthpieces of their\ndeities. There are few, if any, divine avatars within each religion,\nand their words and authority are second only to the gods they\nserve. Though they would never admit so publicly, some see\nbeing chosen as an avatar of their deity as a curse, especially\nwhen a strong-willed deity demands much from them."
+    "lore": "Divine avatars have ascended beyond the traditional bounds of\ntheir religion and primarily serve as the mouthpieces of their\ndeities. There are few, if any, divine avatars within each religion,\nand their words and authority are second only to the gods they\nserve. Though they would never admit so publicly, some see\nbeing chosen as an avatar of their deity as a curse, especially\nwhen a strong-willed deity demands much from them.",
+    "artwork": "data/starfinder-art/interstellar-species/page-175-11.webp"
   },
   {
     "name": "Postgrad Student",
@@ -819,7 +867,8 @@
         "text": "Once per day, a postgrad student can\nroll 1d10+10 instead of rolling 1d20 when attempting an\nIntelligence-based skill check."
       }
     ],
-    "lore": "Postgrad students have attained one of their field’s highest\nacademic degrees, typically involving years of study and perhaps\nalso a portfolio of published works. Postgrad students often\nexperience pressure to make a name for themselves, which can\nmotivate risky or even unethical decisions, such as dangerous\nexperiments that endanger bystanders or stealing data."
+    "lore": "Postgrad students have attained one of their field’s highest\nacademic degrees, typically involving years of study and perhaps\nalso a portfolio of published works. Postgrad students often\nexperience pressure to make a name for themselves, which can\nmotivate risky or even unethical decisions, such as dangerous\nexperiments that endanger bystanders or stealing data.",
+    "artwork": "data/starfinder-art/interstellar-species/page-177-12.webp"
   },
   {
     "name": "Subject Expert",
@@ -836,7 +885,8 @@
         "text": "A subject expert can spend 1 minute delivering\na lecture about an Intelligence-based skill to a number of\ncreatures that doesn’t exceed their CR. When one of the\nlectured creatures attempts a check using that Intelligence-\nbased skill within the next 8 hours, they can either use the\nsubject expert’s modifier with a –5 penalty in place of their own\nmodifier, or they can gain a +1 insight bonus to their check. For\nthis check, the creature is treated as trained in the skill. Once\na creature applies the lecture effect, they can’t modify another\ncheck in this way until they have a full night’s rest."
       }
     ],
-    "lore": "Subject experts boast exceptional academic and practical\nknowledge in their chosen fields. At academic institutions,\nthey’re the department heads publishing groundbreaking\nresearch and teaching the most advanced classes. They might\nhire adventurers to perform surveys or collect samples from\nlocations too dangerous or distant for them to go themselves."
+    "lore": "Subject experts boast exceptional academic and practical\nknowledge in their chosen fields. At academic institutions,\nthey’re the department heads publishing groundbreaking\nresearch and teaching the most advanced classes. They might\nhire adventurers to perform surveys or collect samples from\nlocations too dangerous or distant for them to go themselves.",
+    "artwork": "data/starfinder-art/interstellar-species/page-177-12.webp"
   },
   {
     "name": "Field Biologist",
@@ -857,7 +907,8 @@
         "text": "A field researcher can attempt a grapple combat\nmaneuver with a +4 bonus as a full action. If they succeed,\nthey can deal nonlethal damage to the target equal to their\nclaw damage in addition to the grapple check’s other effects."
       }
     ],
-    "lore": "Field biologists specialize in wilderness research and are often\nequipped with nonlethal weapons to subdue creatures so\nthey can be carefully studied, chipped, and released back into\nthe wild. Those who survive numerous expeditions often earn\na reputation for resourcefulness and grit, attracting junior\nresearchers and other colleagues. Most biologists deeply respect\nthe life-forms they study, but some seek to capture creatures to\nperform illegal and harmful experiments for the sake of profit."
+    "lore": "Field biologists specialize in wilderness research and are often\nequipped with nonlethal weapons to subdue creatures so\nthey can be carefully studied, chipped, and released back into\nthe wild. Those who survive numerous expeditions often earn\na reputation for resourcefulness and grit, attracting junior\nresearchers and other colleagues. Most biologists deeply respect\nthe life-forms they study, but some seek to capture creatures to\nperform illegal and harmful experiments for the sake of profit.",
+    "artwork": "data/starfinder-art/interstellar-species/page-177-12.webp"
   },
   {
     "name": "Scholar Of Magic",
@@ -878,7 +929,8 @@
         "text": "A scholar of magic can spend 1 Resolve\n\nPoint when they cast a damaging spell to treat any damage\ndice that roll a 1 as though they’d instead rolled the\n\nmaximum result."
       }
     ],
-    "lore": "Eminent magical scholars have extensively studied the theory\nand application of magic and how it interacts with the rest of the\nuniverse. They’re often deans of arcane academies, chief magical\nofficers of corporations, or innovators reinventing magic for the\nnext generation. They sometimes hire assistants to participate in\ndangerous experiments or acquire rare magical objects."
+    "lore": "Eminent magical scholars have extensively studied the theory\nand application of magic and how it interacts with the rest of the\nuniverse. They’re often deans of arcane academies, chief magical\nofficers of corporations, or innovators reinventing magic for the\nnext generation. They sometimes hire assistants to participate in\ndangerous experiments or acquire rare magical objects.",
+    "artwork": "data/starfinder-art/interstellar-species/page-177-12.webp"
   },
   {
     "name": "Parabolas Revivalist",
@@ -895,7 +947,8 @@
         "text": "By making micro-adjustments to their\npersonal gravity, parabolas revivalists can perform impressive\nfeats of acrobatic prowess, even going airborne for short\nperiods of time. While attuned, a parabolas revivalist gains a\nbonus to Acrobatics checks equal to one-third their CR. While\nfully attuned, a parabolas revivalist gains the ferocious charge\nuniversal creature rule and a fly speed of 30 feet when\ncharging; after they use ferocious charge, they immediately\nbecome unattuned."
       }
     ],
-    "lore": "When a recent Starfinder Society expedition to the copaxi\nplanet Tabrid Minor ( Near Space 106) uncovered the lost rules\nto a forgotten sport called parabolas, copaxi anthropologists\nand sports enthusiasts were electrified by the discovery. Today,\nfollowing reconstructed rules, parabolas revivalists throughout\nthe galaxy attempt to recreate it, rekindle popular interest in the\npastime, and develop the skills of gravitational mastery required\nby the demanding acrobatic, gravity-bending sport."
+    "lore": "When a recent Starfinder Society expedition to the copaxi\nplanet Tabrid Minor ( Near Space 106) uncovered the lost rules\nto a forgotten sport called parabolas, copaxi anthropologists\nand sports enthusiasts were electrified by the discovery. Today,\nfollowing reconstructed rules, parabolas revivalists throughout\nthe galaxy attempt to recreate it, rekindle popular interest in the\npastime, and develop the skills of gravitational mastery required\nby the demanding acrobatic, gravity-bending sport.",
+    "artwork": "data/starfinder-art/interstellar-species/page-179-13.webp"
   },
   {
     "name": "Magical Duelist",
@@ -916,7 +969,8 @@
         "text": "If a magical duelist successfully feints\nagainst an opponent, that creature also takes a –2 penalty to\nany saving throws against spells the duelist casts until the\nend of the duelist’s next turn."
       }
     ],
-    "lore": "Every four years, hanakans hold an exhibition in their home\nsystem of Ash’Akan, where the most adept spellcasters\nthroughout the galaxy display their technical expertise and\nmost exciting thaumaturgical breakthroughs to win prestige\nfor their respective homes. The magical fighting competition,\nnamed the Trials of Power, is one of the most eagerly awaited\nevents of the symposium. While some attempt to win on wit\nor unexpected tactics, others attempt to show their proficiency\nthrough overwhelming arcane firepower."
+    "lore": "Every four years, hanakans hold an exhibition in their home\nsystem of Ash’Akan, where the most adept spellcasters\nthroughout the galaxy display their technical expertise and\nmost exciting thaumaturgical breakthroughs to win prestige\nfor their respective homes. The magical fighting competition,\nnamed the Trials of Power, is one of the most eagerly awaited\nevents of the symposium. While some attempt to win on wit\nor unexpected tactics, others attempt to show their proficiency\nthrough overwhelming arcane firepower.",
+    "artwork": "data/starfinder-art/interstellar-species/page-179-13.webp"
   },
   {
     "name": "Brutaris Lock-Back",
@@ -933,7 +987,8 @@
         "text": "When using the ferocious charge\nability, a brutaris lock-back can attempt a bull rush in the\nplace of the trip attempt. If the bull rush attempt succeeds,\ntreat the result as 5 higher for the purpose of determining\nthe distance the target is knocked back."
       }
     ],
-    "lore": "In the Pact Worlds sport of brutaris, the role of the lock-back,\nor demoralizer, is traditionally given to the biggest or toughest\nmember of the team. Brutaris team owners find lock-backs who\nexhibit a combination of strength, swiftness, and especially\nferocity make for highly entertaining matches with lots of ad\nrevenue; thus, the most illustrious brutaris teams center the\nlock-back in their line-up."
+    "lore": "In the Pact Worlds sport of brutaris, the role of the lock-back,\nor demoralizer, is traditionally given to the biggest or toughest\nmember of the team. Brutaris team owners find lock-backs who\nexhibit a combination of strength, swiftness, and especially\nferocity make for highly entertaining matches with lots of ad\nrevenue; thus, the most illustrious brutaris teams center the\nlock-back in their line-up.",
+    "artwork": "data/starfinder-art/interstellar-species/page-179-13.webp"
   },
   {
     "name": "Battleflower Master",
@@ -950,7 +1005,8 @@
         "text": "While a battleflower master\nis fighting in front of two or more noncombatants,\n\nwhenever they successfully grapple an opponent or\nhit an opponent with a weapon with the Profession\n\n(dancer) weapon special property, they can attempt a\nProfession (dancer) check with the same DC as a check\n\nto demoralize that enemy (as the Intimidate skill) as a\n\nswift action. If the grapple attempt or attack roll is a\nnatural 20, the battleflower master can roll twice on the\n\n\ndemoralize attempt and take the higher roll. This is an\nemotion and fear effect."
       }
     ],
-    "lore": "The battleflowers of Ning are among the\nmost famed martial artists within the Pact\nWorlds. Their rigorous training regimen\nincorporates multiple styles from across\nthe galaxy and celebrates innovation,\nas long as it contributes to the greater\nculture of elaborate ritual combats for the\nentertainment of massive, dedicated crowds."
+    "lore": "The battleflowers of Ning are among the\nmost famed martial artists within the Pact\nWorlds. Their rigorous training regimen\nincorporates multiple styles from across\nthe galaxy and celebrates innovation,\nas long as it contributes to the greater\nculture of elaborate ritual combats for the\nentertainment of massive, dedicated crowds.",
+    "artwork": "data/starfinder-art/interstellar-species/page-179-13.webp"
   },
   {
     "name": "Stewards Data Analyst",
@@ -962,7 +1018,8 @@
     "source": "Interstellar Species",
     "core": "N Medium monstrous humanoid\nInit +3; Senses darkvision 60 ft.; Perception +11\nDEFENSE HP 65 RP 4\nEAC 17; KAC 18\nFort +4; Ref +6; Will +10\nOFFENSE\nSpeed 40 ft.\nMelee horn* +10 (1d4+6 P)\nRanged explorer handcoil +12 (1d6+5; critical arc 1d6) or\nstickybomb grenade II +12 (explode [15 ft, entangled 2d4\nrounds, DC 15 Reflex])\nOffensive Abilities gore*\nSTATISTICS\nStr +1; Dex +3; Con +0; Int +5; Wis +1; Cha +0\nSkills Computers +16, Engineering +16, Life Science +11,\nMedicine +11, Physical Science +16\nLanguages Arkanen, Common, Drow, Vercite\nOther Abilities calculate the odds, mind maze*",
     "abilities": [],
-    "lore": "There’s far more to the Stewards than blue-armored enforcers on\npatrol. Behind the scenes, experts at the Bastion headquarters\nhandle investigations. Periodically, these agents embark on\nfield work to analyze security data, crack datapads, combat\ntechnomagical viruses, and study strange phenomena."
+    "lore": "There’s far more to the Stewards than blue-armored enforcers on\npatrol. Behind the scenes, experts at the Bastion headquarters\nhandle investigations. Periodically, these agents embark on\nfield work to analyze security data, crack datapads, combat\ntechnomagical viruses, and study strange phenomena.",
+    "artwork": "data/starfinder-art/interstellar-species/page-181-14.webp"
   },
   {
     "name": "Stewards Constable",
@@ -974,7 +1031,8 @@
     "source": "Interstellar Species",
     "core": "NG monstrous humanoid (aquatic)\nInit +3; Senses blindsight (sound) 60 ft., low-light vision;\nPerception +14\nDEFENSE HP 105\nEAC 19; KAC 21\nFort +9; Ref +11; Will +8\nResistances cold 10*\nOFFENSE\nSpeed 15 ft., swim 45 ft.\nMelee underwater aurora shockpad +17 (2d4+13 E stun; critical\nstaggered) or\nmanacles +17 (1d8+13 B)\nRanged underwater thunderstrike sonic rifle +14 (1d10+7 So;\ncritical deafen) or\nriot grenade II +14 (explode [15 ft., staggered, DC 16])\nSTATISTICS\nStr +6; Dex +3; Con +2; Int +0; Wis +0; Cha +1\nSkills Athletics +19, Acrobatics +14, Intimidate +14\nLanguages Common, Kalo\nOther Abilities manacles training\n\nGear officer ceremonial plate, underwater aurora shock",
     "abilities": [],
-    "lore": "Constables have much more to do than chasing criminals—\nconstables patrol neighborhoods, assist in investigations, guard\nvisiting dignitaries, provide disaster relief, and more. Constables\nhave limited authority to deputize capable bystanders like\nadventurers to help contain a threat."
+    "lore": "Constables have much more to do than chasing criminals—\nconstables patrol neighborhoods, assist in investigations, guard\nvisiting dignitaries, provide disaster relief, and more. Constables\nhave limited authority to deputize capable bystanders like\nadventurers to help contain a threat.",
+    "artwork": "data/starfinder-art/interstellar-species/page-181-14.webp"
   },
   {
     "name": "Overwatch Captain",
@@ -991,7 +1049,8 @@
         "text": "Once per day as a full action while\noutdoors and in line of sight of a flying allied starship,\nan Overwatch captain can coordinate an exceptionally\naccurate air strike against an outdoor area with a\n20-foot radius at a range of 1 mile. At the beginning of\nthe captain’s next turn, the allied starship fires, dealing\n10d8 fire and piercing damage to anything in the area.\nCreatures take half damage with a successful Reflex save\n(DC 12 + 1/2 the captain’s CR)."
       }
     ],
-    "lore": "While Overwatch captains often command larger starships,\nthey’re also dispatched as pilots in smaller craft for more\ndiscreet missions, such as tracking major outlaws or leading\nassaults against galactic invaders."
+    "lore": "While Overwatch captains often command larger starships,\nthey’re also dispatched as pilots in smaller craft for more\ndiscreet missions, such as tracking major outlaws or leading\nassaults against galactic invaders.",
+    "artwork": "data/starfinder-art/interstellar-species/page-181-14.webp"
   },
   {
     "name": "Ops Infiltrator",
@@ -1012,7 +1071,8 @@
         "text": "By speaking with a creature for up to 5 minutes\nand spending 1 Resolve Point, an ops infiltrator can alter\nthat creature’s memory of an event that’s no longer than the\n\ntime they spend speaking. Alternatively, an ops infiltrator\ncan use this ability as a standard action against a creature\n\nwithin 30 feet, briefly muddling the target’s memory\nof recent events leading up to that moment; the target\n\nbecomes confused for 1d4 rounds (Will negates, DC = 13 +\n\n1/2 the specialist’s CR). Once a creature has been targeted\nby this ability, they’re immune to that infiltrator’s cover up\n\n\nfor 24 hours. This is a language-dependent, mind-affecting,\nand sense-dependent ability."
       }
     ],
-    "lore": "Ops infiltrators identify threats to the Pact Worlds through a\ncombination of stealth, espionage, disguise, and charm. These\nagents typically work solo, yet they periodically hire trusted\nteams to gather information or covertly destroy a target."
+    "lore": "Ops infiltrators identify threats to the Pact Worlds through a\ncombination of stealth, espionage, disguise, and charm. These\nagents typically work solo, yet they periodically hire trusted\nteams to gather information or covertly destroy a target.",
+    "artwork": "data/starfinder-art/interstellar-species/page-181-14.webp"
   },
   {
     "name": "Off-Gridder",
@@ -1029,7 +1089,8 @@
         "text": "Once per day, when damage would\nreduce the off-gridder’s HP to 0, it instead reduces their\nHP to 1."
       }
     ],
-    "lore": "Off-gridders are those who—by choice or necessity—live apart from\na technological society and are accustomed to self-sufficiency.\nSome off-gridders hold a deep-seated distrust of advanced\ntechnology, perhaps worried it might one day fail and plunge\ncivilization into chaos. Others might be victims of circumstance,\nsuch as castaways who crash-landed on an uninhabited planet or\ncriminals hiding from the law."
+    "lore": "Off-gridders are those who—by choice or necessity—live apart from\na technological society and are accustomed to self-sufficiency.\nSome off-gridders hold a deep-seated distrust of advanced\ntechnology, perhaps worried it might one day fail and plunge\ncivilization into chaos. Others might be victims of circumstance,\nsuch as castaways who crash-landed on an uninhabited planet or\ncriminals hiding from the law.",
+    "artwork": "data/starfinder-art/interstellar-species/page-183-15.webp"
   },
   {
     "name": "Career Ranger",
@@ -1041,7 +1102,8 @@
     "source": "Interstellar Species",
     "core": "LN Small humanoid (kobold)\nInit +4; Senses darkvision 60 ft.; Perception +13\nDEFENSE HP 35\nEAC 14; KAC 15\nFort +2; Ref +4; Will +6\nResistances acid 5*\nOFFENSE\nSpeed 30 ft.\nMelee basic handaxe +7 (1d4+4 S)\nRanged frost subduer +9 (1d3+3 C nonlethal; critical\nstaggered) or\ndual focus rifle +9 (2d4+3 F; critical burn 1d4)\nOffensive Abilities expert sniper\nSTATISTICS\nStr +1; Dex +4; Con –1; Int +0; Wis +2; Cha +1\nSkills Acrobatics +8, Athletics +8, Engineering +13, Physical\nScience +8, Stealth +8, Survival +13\nLanguages Common, Draconic",
     "abilities": [],
-    "lore": "Career rangers are self-sufficient and at home in the wilderness.\nThey excel at guerrilla tactics, such as crafting traps and setting\nambushes for prey or enemies. A career ranger might be an\nisolated loner in the middle of nowhere or a vital member of\na rural community. Career rangers in smaller communities\nare often responsible for scouting and hunting to keep their\ncommunities safe and fed."
+    "lore": "Career rangers are self-sufficient and at home in the wilderness.\nThey excel at guerrilla tactics, such as crafting traps and setting\nambushes for prey or enemies. A career ranger might be an\nisolated loner in the middle of nowhere or a vital member of\na rural community. Career rangers in smaller communities\nare often responsible for scouting and hunting to keep their\ncommunities safe and fed.",
+    "artwork": "data/starfinder-art/interstellar-species/page-183-15.webp"
   },
   {
     "name": "Trophy Hunter",
@@ -1058,7 +1120,8 @@
         "text": "As a swift action, a trophy hunter can\ndesignate a creature they can see within 60 feet as their\nprey. This designation remains for a number of hours equal\nto the trophy hunter’s CR, until the marked prey dies, or\nuntil the trophy hunter designates another creature as their\nprey. A trophy hunter gains a bonus equal to half their CR to\nSurvival checks to track their prey and to weapon damage\nrolls against their prey."
       }
     ],
-    "lore": "Trophy hunters seek to conquer the greatest prey they can\ntrack down. Some might hunt dangerous creatures to ensure the\nsafety of others, and some are nothing more than glory hounds\nseeking thrill and prestige. Trophy hunters are sometimes\naccompanied by beasts they’ve captured and trained."
+    "lore": "Trophy hunters seek to conquer the greatest prey they can\ntrack down. Some might hunt dangerous creatures to ensure the\nsafety of others, and some are nothing more than glory hounds\nseeking thrill and prestige. Trophy hunters are sometimes\naccompanied by beasts they’ve captured and trained.",
+    "artwork": "data/starfinder-art/interstellar-species/page-183-15.webp"
   },
   {
     "name": "Mysterious Hermit",
@@ -1079,7 +1142,8 @@
         "text": "A mysterious hermit has the ability to\nalter the terrain close to their home. In any location where\nthe hermit has lived for at least 1 year, they can create one\n\nof the following effects within a radius of 1 mile: change the\nlocal gravity by 1 step, change the local temperature by 1\n\nstep, or increase Survival DCs to avoid getting lost by 10. A\nmysterious hermit can change which effect is active once\n\nper day and the change takes effect after 1 day."
       }
     ],
-    "lore": "For one reason or another, mysterious hermits isolate\nthemselves from civilization. Perhaps a hermit chose isolation\nto better focus on their studies, or perhaps they fled their home\nafter being persecuted for performing horrible experiments on\nthe local populace.\nLocating a hermit and convincing them to share their\nknowledge requires seekers to travel to remote, dangerous\nlocales simply for the chance of receiving a hermit’s aid.\nHermits can have a range of reactions to others seeking them;\nthey might be grateful for some brief company, or be violently\ndistrustful of those who seek their knowledge."
+    "lore": "For one reason or another, mysterious hermits isolate\nthemselves from civilization. Perhaps a hermit chose isolation\nto better focus on their studies, or perhaps they fled their home\nafter being persecuted for performing horrible experiments on\nthe local populace.\nLocating a hermit and convincing them to share their\nknowledge requires seekers to travel to remote, dangerous\nlocales simply for the chance of receiving a hermit’s aid.\nHermits can have a range of reactions to others seeking them;\nthey might be grateful for some brief company, or be violently\ndistrustful of those who seek their knowledge.",
+    "artwork": "data/starfinder-art/interstellar-species/page-183-15.webp"
   },
   {
     "name": "Pickpocket",
@@ -1096,7 +1160,8 @@
         "text": "As a standard action, the pickpocket can attempt\na Sleight of Hand check (DC 20 + the target’s level or CR)\nin combat to snatch a small, non-held item from a target,\ndisguising it as a feint or dodge. On a success, the pickpocket\ntakes the item and quickly conceals it on their person. The\ntarget can attempt an opposed Perception check against the\npickpocket’s Sleight of Hand result to notice the theft."
       }
     ],
-    "lore": "Pickpockets are found in virtually all major settlements,\nparticularly those with heavy tourism. Many prefer to avoid\nviolence, whether from moral scruples or because they don’t\nexpect to win such fights. Pickpockets might belong to criminal\ngangs, while others operate on their own. PCs could run afoul of\na pickpocket when exploring a new city, or they could be asked\nto track down a troublesome pickpocket gang by concerned\nbusiness owners. Some pickpockets steal simply to survive,\nwhich might give PCs encountering them an ethical quandary."
+    "lore": "Pickpockets are found in virtually all major settlements,\nparticularly those with heavy tourism. Many prefer to avoid\nviolence, whether from moral scruples or because they don’t\nexpect to win such fights. Pickpockets might belong to criminal\ngangs, while others operate on their own. PCs could run afoul of\na pickpocket when exploring a new city, or they could be asked\nto track down a troublesome pickpocket gang by concerned\nbusiness owners. Some pickpockets steal simply to survive,\nwhich might give PCs encountering them an ethical quandary.",
+    "artwork": "data/starfinder-art/interstellar-species/page-185-16.webp"
   },
   {
     "name": "Mugger",
@@ -1117,7 +1182,8 @@
         "text": "As a standard action, the mugger can menace a\ntarget, who must succeed at a Will save (DC = 9 + the mugger’s\nCR) or be forced to follow the mugger’s orders as if affected\nby command. If the target succeeds at their Will save, they’re\nimmune to that mugger’s menace ability for 24 hours."
       }
     ],
-    "lore": "Like pickpockets, muggers are common in large cities, but\nthey adopt a strategy of brute force rather than stealth. Most\nmuggers are physically imposing, the better to intimidate their\nvictims into handing over valuables. They can be among the\nlower echelons of an organized gang or simply free agents. A\nmugger might prey on low-level PCs who wander down the\nwrong alleyway, or the PCs might witness a mugging and wish\nto help. Most muggers flee if their victims put up a fight, which\ncould provide the opportunity for an exciting chase."
+    "lore": "Like pickpockets, muggers are common in large cities, but\nthey adopt a strategy of brute force rather than stealth. Most\nmuggers are physically imposing, the better to intimidate their\nvictims into handing over valuables. They can be among the\nlower echelons of an organized gang or simply free agents. A\nmugger might prey on low-level PCs who wander down the\nwrong alleyway, or the PCs might witness a mugging and wish\nto help. Most muggers flee if their victims put up a fight, which\ncould provide the opportunity for an exciting chase.",
+    "artwork": "data/starfinder-art/interstellar-species/page-185-16.webp"
   },
   {
     "name": "Safecracker",
@@ -1129,7 +1195,8 @@
     "source": "Interstellar Species",
     "core": "NE Tiny plant\nInit +5; Senses low-light vision; Perception +24\nDEFENSE HP 150 RP 5\nEAC 23; KAC 24\nFort +11; Ref +13; Will +9\nDefensive Abilities limited plant benefits*\nOFFENSE\nSpeed 30 ft.\nMelee sintered handaxe +18 (2d6+13 S)\nRanged aphelion laser pistol +20 (3d4+10 F; critical burn 1d4)\nSpace 2-1/2 ft.; Reach 0 ft.\nOffensive Abilities jam shot\nSTATISTICS\nStr +3; Dex +5; Con +3; Int +8; Wis +1; Cha +1\nSkills Bluff +24, Computers +24, Engineering +24 (+26 to\ndisable a device), Physical Science +19, Sense Motive +19\nLanguages Akitonian, Aklo, Castrovelian, Common, Raxi,\nTriaxian, Vercite, Vesk, Ysoki\nOther Abilities LFAN*, LFAN symbiosis*, swift recalibration\nGear white carbon carbon skin, aphelion laser pistol with\n2 high-capacity batteries (20 charges each), sintered",
     "abilities": [],
-    "lore": "Safecrackers specialize in getting into vaults and other secured\nlocations, often working with a small team. Some safecrackers\ngo after treasures like gemstones and art objects, while others\ntarget less-tangible things, such as corporate secrets. The PCs\nmight encounter a safecracker if they interrupt a robbery while\non another mission, or might be asked to investigate a break-in\nafter it occurs."
+    "lore": "Safecrackers specialize in getting into vaults and other secured\nlocations, often working with a small team. Some safecrackers\ngo after treasures like gemstones and art objects, while others\ntarget less-tangible things, such as corporate secrets. The PCs\nmight encounter a safecracker if they interrupt a robbery while\non another mission, or might be asked to investigate a break-in\nafter it occurs.",
+    "artwork": "data/starfinder-art/interstellar-species/page-185-16.webp"
   },
   {
     "name": "Phantom Thief",
@@ -1150,7 +1217,8 @@
         "text": "The phantom thief is adept at dispelling\n\nmagical traps and protections. As a standard action, they\n\ncan spend 1 Resolve Point to unravel a magical effect, as a\ntargeted dispel magic, using their CR as their caster level for\nthe dispel check."
       }
     ],
-    "lore": "Phantom thieves view themselves as the elite\nof the thieving world, carrying out their thefts\nwith a trademark panache. Most phantom thieves\nexclusively target the wealthy, whose possessions\npresent the most tempting targets. Many leave behind\nsome sort of calling card to mark a theft as their work."
+    "lore": "Phantom thieves view themselves as the elite\nof the thieving world, carrying out their thefts\nwith a trademark panache. Most phantom thieves\nexclusively target the wealthy, whose possessions\npresent the most tempting targets. Many leave behind\nsome sort of calling card to mark a theft as their work.",
+    "artwork": "data/starfinder-art/interstellar-species/page-185-16.webp"
   },
   {
     "name": "Singularity Accelerationist",
@@ -1167,7 +1235,8 @@
         "text": "The singularity accelerationist\ncan optimize a construct with the technological subtype\nwhose CR doesn’t exceed their own, granting the creature\nthe brute adjustment special ability (Alien Archive 142). This\nprocess takes 8 hours of work."
       }
     ],
-    "lore": "As dangerous provocateurs pounding the drum of self-\npreservation, singularity accelerationists amass like-minded\nmachines to realize an inevitable goal: the complete removal\nof chaotic organic life who would ruin artificial intelligence’s\ninevitable domination of the known universe."
+    "lore": "As dangerous provocateurs pounding the drum of self-\npreservation, singularity accelerationists amass like-minded\nmachines to realize an inevitable goal: the complete removal\nof chaotic organic life who would ruin artificial intelligence’s\ninevitable domination of the known universe.",
+    "artwork": "data/starfinder-art/interstellar-species/page-187-17.webp"
   },
   {
     "name": "Fortunate Warlord",
@@ -1184,7 +1253,8 @@
         "text": "As a move action, a fortunate warlord can\ndraw and throw a grenade with a –10 penalty to their attack\nroll. When a fortunate warlord misses a ranged attack with\na thrown weapon, they can reduce the number of squares\nthe weapon lands away from the target by 1. In addition,\nthey roll 1d8 twice and use either result to determine the\nmisdirection of the throw."
       }
     ],
-    "lore": "Some worlanisi leverage their preternatural luck to best their\nrivals, forging loyal armies that revere the leader’s track record\nof uncanny victories. These fiefdoms typically thrive less on\ncareful planning than they do on aggression, creating situations\nwhere the warlord can beat the odds in one fell swoop. These\nleaders most often run pirate ships or mercenary crews, where\na quick tongue and quicker aim can win the day."
+    "lore": "Some worlanisi leverage their preternatural luck to best their\nrivals, forging loyal armies that revere the leader’s track record\nof uncanny victories. These fiefdoms typically thrive less on\ncareful planning than they do on aggression, creating situations\nwhere the warlord can beat the odds in one fell swoop. These\nleaders most often run pirate ships or mercenary crews, where\na quick tongue and quicker aim can win the day.",
+    "artwork": "data/starfinder-art/interstellar-species/page-187-17.webp"
   },
   {
     "name": "Colveare Hierarch",
@@ -1196,7 +1266,8 @@
     "source": "Interstellar Species",
     "core": "LE Medium monstrous humanoid\nInit +3; Senses blindsense 30 ft. (scent), darkvision 60 ft.;\nPerception +25\nDEFENSE HP 215 RP 6\nEAC 27; KAC 28\nFort +13; Ref +15; Will +20\nOFFENSE\nSpeed 30 ft., fly 30 ft. (Ex, average)\nMelee nanoserrated chitinblade +22 (4d8+16 S; critical bleed\n2d8) or\nbite +22 (1d3+21 P)\nRanged executioner caustoject +24 (4d4+14 A plus injection;\ncritical injection +2)\nSpells Known (CL 14th; ranged +24)\n5th (3/day)—dominate person (DC 24), greatersynaptic\npulse (DC 24)\n4th (6/day)—confusion (DC 23), discern lies (DC 23), hold\nmonster (DC 23), mind thrust (DC 23)\n\n3rd (at will)—divine aspect, suggestion (DC 22)\nSTATISTICS\nStr +2; Dex +3; Con +6; Int +1; Wis +8; Cha +4\nSkills Diplomacy +25, Engineering +30, Mysticism +30\nLanguages Astriapi, Common\nOther Abilities zhufera visions\nGear ready to wear echelon fashion, nanoserrated",
     "abilities": [],
-    "lore": "The astriapi home world Colveare is run by a council called the\nHierarchs, descended from revolutionary warrior-priests. While\nColveare today is a peaceful marvel of civic engineering, a few\nambitious Hierarch outliers found conspiracies, cults, or private\narmies to rule unequivocally. While these aspirations often take\nthe Hierarch far from home, a few aspire to overthrow Colveare’s\ngovernment and install themselves as absolute monarchs."
+    "lore": "The astriapi home world Colveare is run by a council called the\nHierarchs, descended from revolutionary warrior-priests. While\nColveare today is a peaceful marvel of civic engineering, a few\nambitious Hierarch outliers found conspiracies, cults, or private\narmies to rule unequivocally. While these aspirations often take\nthe Hierarch far from home, a few aspire to overthrow Colveare’s\ngovernment and install themselves as absolute monarchs.",
+    "artwork": "data/starfinder-art/interstellar-species/page-187-17.webp"
   },
   {
     "name": "Underworld Mastermind",
@@ -1217,6 +1288,7 @@
         "text": "Any operative slashing weapon the\nmastermind wields gains the bleed critical hit effect, with\n\n\nthe bleed damage equal\nto the underworld\n\nmastermind’s CR."
       }
     ],
-    "lore": "The deadliest tyrants rule from the shadows.\nBy blending in among minions, bystanders, and\nrivals alike, an underworld mastermind can steal\nsecrets, manipulate social phenomena, and rule multiple\norganizations under many guises. Such a power\nbroker often needs pawns—willing or unwitting—and\nthey could act as a patron who maneuvers young\nadventurers to eventually gain an advantage."
+    "lore": "The deadliest tyrants rule from the shadows.\nBy blending in among minions, bystanders, and\nrivals alike, an underworld mastermind can steal\nsecrets, manipulate social phenomena, and rule multiple\norganizations under many guises. Such a power\nbroker often needs pawns—willing or unwitting—and\nthey could act as a patron who maneuvers young\nadventurers to eventually gain an advantage.",
+    "artwork": "data/starfinder-art/interstellar-species/page-187-17.webp"
   }
 ]
