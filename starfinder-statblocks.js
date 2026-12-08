@@ -1,4 +1,5 @@
 // Shared stat-block extraction adapted from the Starfinder bestiary.
+import { stripStatPageFurniture } from './starfinder-page-furniture.js';
 export function createSourceParts(creatureOverrides, classes) {
 function escapeRegExp(value) { return value.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"); }
 function findLoreTransition(text) {
@@ -53,9 +54,9 @@ function stripLorePageFurniture(text,family) {
   .replace(/([^\n.!?])\n(?:[ \t]*\n)+(?=[a-z])/g,"$1\n");
 }
 function sourceParts(c) {
- if(c.source)return{core:c.core,abilities:c.abilities,lore:c.lore||"",className:c.className||null};
+ if(c.source)return{core:stripStatPageFurniture(c.core||""),abilities:c.abilities,lore:c.lore||"",className:c.className||null};
  const override=creatureOverrides.find(item=>item.archive===c.archive&&item.page===c.page&&item.name===c.name);
- if(override)return{core:override.core,abilities:override.abilities,lore:override.lore||"",className:null};
+ if(override)return{core:stripStatPageFurniture(override.core),abilities:override.abilities,lore:override.lore||"",className:null};
  const text=c.mechanics||"";
  const aliases=[c.name,c.family,...c.name.split(",").map(x=>x.trim())].filter(Boolean).map(x=>x.toLowerCase());
  const cr=escapeRegExp(c.cr).replace(/\\\//g,"\\s*\\/\\s*");
@@ -159,7 +160,7 @@ function sourceParts(c) {
    if(description.length>8) {
     const descriptionStart=specials+"SPECIAL ABILITIES".length+m.index+m[0].length;
     abilityRanges.push({start:descriptionStart,end:descriptionStart+description.length});
-    abilities.push({name:m[1].trim(),text:description});
+    if(!abilities.some(ability=>ability.name.toLowerCase()===m[1].trim().toLowerCase()))abilities.push({name:m[1].trim(),text:description});
     if(!inferredLore) {
      const transition=findLoreTransition(abilityText.slice(m.index+m[0].length,end));
      if(transition>=0)inferredLore=abilityText.slice(m.index+m[0].length+transition).trim();
@@ -199,7 +200,7 @@ function sourceParts(c) {
   }
  }
  if(/^(?:[A-Z][A-Z0-9’' -]{3,}\s+(?:C\s*R|CR)\s*[\d/—–-]|(?:LG|NG|CG|LN|N|CN|LE|NE)\s+(?:Fine|Diminutive|Tiny|Small|Medium|Large|Huge|Gargantuan|Colossal)\b|(?:Init|DEFENSE|OFFENSE|STATISTICS|ECOLOGY)\b)/i.test(lore.trim()))lore="";
- return{core:text.slice(start,coreEnd).trim(),abilities,lore,className:candidates[0]?.className||null};
+ return{core:stripStatPageFurniture(text.slice(start,coreEnd)),abilities,lore,className:candidates[0]?.className||null};
 }
 
 return sourceParts;

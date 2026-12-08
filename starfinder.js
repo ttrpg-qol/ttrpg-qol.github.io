@@ -1,4 +1,6 @@
 import { addStatSection as appendStatSection } from "./starfinder-stat-display.js";
+import { resolveGraftAbility } from "./starfinder-grafts.js";
+import { stripStatPageFurniture } from "./starfinder-page-furniture.js";
 const rowsEl = document.querySelector("#creature-rows");
 const nameFilter = document.querySelector("#name-filter");
 const typeFilter = document.querySelector("#type-filter");
@@ -207,7 +209,7 @@ function sourceParts(c) {
    if(description.length>8) {
     const descriptionStart=specials+"SPECIAL ABILITIES".length+m.index+m[0].length;
     abilityRanges.push({start:descriptionStart,end:descriptionStart+description.length});
-    abilities.push({name:m[1].trim(),text:description});
+    if(!abilities.some(ability=>ability.name.toLowerCase()===m[1].trim().toLowerCase()))abilities.push({name:m[1].trim(),text:description});
     if(!inferredLore) {
      const transition=findLoreTransition(abilityText.slice(m.index+m[0].length,end));
      if(transition>=0)inferredLore=abilityText.slice(m.index+m[0].length+transition).trim();
@@ -319,7 +321,9 @@ function indexAbilityReferenceText() {
   if(!abilityReferenceText.has(key))abilityReferenceText.set(key,entry.text);
  }
 }
-function resolvedAbilityText(ability) {
+function resolvedAbilityText(ability, creature) {
+ const graftText=resolveGraftAbility(ability,creature);
+ if(graftText!==ability.text)return graftText;
  if(!/\bSee\s+(?:page\s+\d+|above)\b/i.test(ability.text))return ability.text;
  const normalizedName=normalizeReferenceName(ability.name);
  const correctedName=normalizedName==="vesitigal arms"?"vestigial arms":normalizedName;
@@ -455,7 +459,7 @@ function openCreature(c) {
  const showArtPlaceholder=()=>{art.replaceChildren();art.classList.remove("has-artwork");art.textContent="Artwork · Coming soon";art.setAttribute("role","img");art.setAttribute("aria-label","Creature artwork coming soon");};
  if(c.artwork){const img=document.createElement("img");img.className="creature-art";img.src=c.artwork;img.alt=`${c.name} artwork`;img.addEventListener("error",showArtPlaceholder,{once:true});art.classList.add("has-artwork");art.append(img);}else showArtPlaceholder();
  body.append(art);
- const core=source.core;
+ const core=stripStatPageFurniture(source.core||"");
  const statblock=document.createElement("div");statblock.className="formatted-statblock";
  const top=document.createElement("div");top.className="statblock-topline";
  const cr=document.createElement("span");cr.className="statblock-cr";cr.textContent=c.tier?`TIER ${c.tier}`:`CR ${c.cr}`;top.append(cr);
@@ -471,7 +475,7 @@ function openCreature(c) {
   for(let i=0;i<starts.length;i++)addStatSection(statblock,starts[i].label,core.slice(starts[i].index+starts[i].label.length,starts[i+1]?.index??core.length));
  } else addStatSection(statblock,"STAT BLOCK",core||"Stat block not available for this entry.");
  body.append(statblock);
- if(source.abilities.length){const abilities=document.createElement("section");abilities.className="special-abilities";const heading=document.createElement("h2");heading.textContent="SPECIAL ABILITIES";abilities.append(heading);for(const ability of source.abilities){const card=document.createElement("article");card.className="ability-card";const title=document.createElement("h3");title.textContent=ability.name;const copy=document.createElement("p");addRuleText(copy,normalizeAbilityText(resolvedAbilityText(ability)));card.append(title,copy);abilities.append(card);}body.append(abilities);}
+ if(source.abilities.length){const abilities=document.createElement("section");abilities.className="special-abilities";const heading=document.createElement("h2");heading.textContent="SPECIAL ABILITIES";abilities.append(heading);for(const ability of source.abilities){const card=document.createElement("article");card.className="ability-card";const title=document.createElement("h3");title.textContent=ability.name;const copy=document.createElement("p");addRuleText(copy,normalizeAbilityText(resolvedAbilityText(ability,c)));card.append(title,copy);abilities.append(card);}body.append(abilities);}
  const lorePeer=source.lore?null:creatures.find(other=>other!==c&&other.source===c.source&&other.archive===c.archive&&other.page===c.page&&other.family===c.family&&sourceParts(other).lore);
  const sharedLore=source.lore||(lorePeer?sourceParts(lorePeer).lore:"");
  const lore=document.createElement("section");lore.className="lore-panel";lore.hidden=true;const loreHeading=document.createElement("h2");loreHeading.textContent="LORE";const loreCopy=document.createElement("p");loreCopy.textContent=formatLoreText(source.lore||sharedLore,c.family);lore.append(loreHeading,loreCopy);body.append(lore);
