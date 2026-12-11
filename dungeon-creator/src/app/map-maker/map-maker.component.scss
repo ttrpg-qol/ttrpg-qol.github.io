@@ -1,0 +1,51 @@
+:host {
+  display: block;
+}
+
+.map-maker-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 16px;
+  background: #f1f3f5;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.mode-toggle,
+.reopen-window,
+.save-button,
+.load-button {
+  padding: 6px 14px;
+  border: 1px solid #adb5bd;
+  border-radius: 4px;
+  background: #ffffff;
+  cursor: pointer;
+  font-size: 14px;
+
+  &:hover {
+    background: #e9ecef;
+  }
+}
+
+.dungeon-name-input {
+  padding: 6px 10px;
+  border: 1px solid #adb5bd;
+  border-radius: 4px;
+  font-size: 14px;
+  min-width: 200px;
+}
+
+.hidden-file-input {
+  display: none;
+}
+
+.map-maker-layout {
+  display: flex;
+  height: calc(100vh - 56px);
+  min-height: 400px;
+}
+
+.map-maker-canvas-wrapper {
+  flex: 1;
+  min-width: 0;
+}

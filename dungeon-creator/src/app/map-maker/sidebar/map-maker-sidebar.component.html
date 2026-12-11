@@ -1,0 +1,293 @@
+<aside class="map-maker-sidebar">
+  <ng-container *ngIf="state.mode === 'design'">
+  <div class="tool-group" role="group" aria-label="Tools">
+    <button
+      type="button"
+      class="tool-button"
+      [class.active]="state.activeTool === 'square'"
+      title="Square tool (S)"
+      (click)="selectTool('square')"
+    >⬛<span class="tool-label">Square (S)</span></button>
+
+    <button
+      type="button"
+      class="tool-button"
+      [class.active]="state.activeTool === 'delete'"
+      title="Delete tool (D)"
+      (click)="selectTool('delete')"
+    >🗑️<span class="tool-label">Delete (D)</span></button>
+
+    <button
+      type="button"
+      class="tool-button"
+      [class.active]="state.activeTool === 'text'"
+      title="Text tool (T)"
+      (click)="selectTool('text')"
+    >🔤<span class="tool-label">Text (T)</span></button>
+
+    <button
+      type="button"
+      class="tool-button"
+      [class.active]="state.activeTool === 'door'"
+      title="Door tool (O)"
+      (click)="selectTool('door')"
+    >🚪<span class="tool-label">Door (O)</span></button>
+
+    <button
+      type="button"
+      class="tool-button"
+      [class.active]="state.activeTool === 'art'"
+      title="Art tool (A)"
+      (click)="selectTool('art')"
+    >🪑<span class="tool-label">Art (A)</span></button>
+
+    <button
+      type="button"
+      class="tool-button"
+      [class.active]="state.activeTool === 'hidden-area'"
+      title="Hidden area tool (H)"
+      (click)="selectTool('hidden-area')"
+    >🙈<span class="tool-label">Hidden area (H)</span></button>
+
+    <button
+      type="button"
+      class="tool-button"
+      [class.active]="state.activeTool === 'wall'"
+      title="Wall tool (W)"
+      (click)="selectTool('wall')"
+    >🧱<span class="tool-label">Wall (W)</span></button>
+  </div>
+  <p class="pan-hint" *ngIf="state.activeTool === 'square'">
+    Click or drag to draw squares (or half/quarter/triangle shapes, per the shape option below) in the
+    active color. Hold Ctrl and drag to draw a large filled rectangle spanning multiple cells instead —
+    its size in cells is shown while dragging, and it's only filled in once you release the mouse.
+  </p>
+  <p class="pan-hint" *ngIf="state.activeTool === 'text'">
+    Click empty space to add text. Click an existing label to select and drag it; double-click to edit it.
+    Drag its bottom-right corner to scale, or its right/bottom edge to resize the box.
+  </p>
+  <p class="pan-hint" *ngIf="state.activeTool === 'door'">
+    Hover a wall edge between two drawn squares to preview a door there. Click (or drag across several
+    edges) to toggle doors on and off. Edges next to an empty square can't have a door. Toggle "Mark
+    Hidden" below, then click an existing door to hide it from the player-view until you reveal it in
+    Play mode.
+  </p>
+  <div class="hidden-door-group" *ngIf="state.activeTool === 'door'">
+    <button
+      type="button"
+      class="tool-button"
+      [class.active]="state.armHiddenDoorMode"
+      (click)="toggleHiddenDoorMode()"
+    >🙈 Mark Hidden</button>
+  </div>
+  <p class="pan-hint" *ngIf="state.activeTool === 'art'">
+    Pick an asset below, then click the map to place it (it stays selected so you can stamp more copies).
+    Click an existing piece to select and drag it; drag its bottom-right corner to scale, or its
+    bottom-left corner to rotate.
+  </p>
+  <div class="hidden-art-group" *ngIf="state.activeTool === 'art' && selectedArt as art">
+    <label class="hidden-art-checkbox">
+      <input
+        type="checkbox"
+        [checked]="art.hidden"
+        (change)="toggleSelectedArtHidden($any($event.target).checked)"
+      />
+      Hidden (revealed by the DM in Play mode)
+    </label>
+  </div>
+  <p class="pan-hint" *ngIf="state.activeTool === 'hidden-area'">
+    Click a drawn square to hide its whole connected room (stops automatically at walls and doors) —
+    it's assigned the next free letter. Click any square in an already-hidden area to un-hide it. Rename
+    or remove areas in the list below.
+  </p>
+
+  <p class="pan-hint" *ngIf="state.activeTool === 'wall'">
+    Click or drag across grid edges to draw a wall (a solid black border), whether or not either side
+    has been drawn on. Click or drag over an existing wall to remove it.
+  </p>
+
+  <div class="shape-group" *ngIf="state.activeTool === 'square'" role="group" aria-label="Shape options">
+    <button
+      *ngFor="let option of shapeOptions"
+      type="button"
+      class="shape-button"
+      [class.active]="state.activeShapeOption === option.value"
+      [title]="option.label"
+      (click)="selectShapeOption(option.value)"
+    >{{ option.icon }}<span class="tool-label">{{ option.label }}</span></button>
+  </div>
+
+  <div class="color-group" *ngIf="state.activeTool === 'square'">
+    <div class="default-colors">
+      <div class="color-swatch-wrapper" *ngFor="let color of state.paletteColors; let i = index; trackBy: trackByIndex">
+        <button
+          type="button"
+          class="color-swatch"
+          [class.active]="state.activeColor === color"
+          [style.backgroundColor]="color"
+          [title]="color + ' (double-click to customize)'"
+          (click)="selectColor(color)"
+          (dblclick)="openPaletteEditor(i)"
+        ></button>
+        <input
+          #paletteInput
+          type="color"
+          class="palette-color-input"
+          [value]="color"
+          (input)="updatePaletteColor(i, $any($event.target).value)"
+        />
+      </div>
+    </div>
+    <button type="button" class="reset-palette-link" (click)="resetPalette()">Reset palette to defaults</button>
+    <input
+      type="color"
+      class="custom-color-picker"
+      [value]="state.activeColor"
+      (input)="selectColor($any($event.target).value)"
+      title="Custom color"
+    />
+  </div>
+
+  <div class="art-group" *ngIf="state.activeTool === 'art'">
+    <input
+      type="text"
+      class="art-search"
+      placeholder="Search assets by name…"
+      [(ngModel)]="artSearch"
+    />
+    <select class="art-category-filter" [(ngModel)]="artCategoryFilter">
+      <option value="">All categories</option>
+      <option *ngFor="let category of artCategories" [value]="category">{{ category }}</option>
+    </select>
+    <ul class="art-asset-list">
+      <li *ngFor="let asset of filteredArtAssets; trackBy: trackByAssetId">
+        <button
+          type="button"
+          class="art-asset-button"
+          [class.active]="state.selectedArtAssetFileName === asset.fileName"
+          [title]="asset.name"
+          (click)="selectArtAsset(asset)"
+        >
+          <img [src]="artThumbPath(asset)" [alt]="asset.name" loading="lazy" />
+          <span class="art-asset-name">{{ asset.name }}</span>
+        </button>
+      </li>
+      <li class="art-asset-empty" *ngIf="filteredArtAssets.length === 0">No assets match your search.</li>
+    </ul>
+  </div>
+
+  <div class="hidden-area-group" *ngIf="state.activeTool === 'hidden-area'">
+    <ul class="hidden-area-list">
+      <li *ngFor="let area of state.hiddenAreas; trackBy: trackByHiddenAreaId" class="hidden-area-row">
+        <span class="hidden-area-letter">{{ area.letter }}</span>
+        <input
+          type="text"
+          class="hidden-area-name-edit"
+          placeholder="Name"
+          [value]="area.name"
+          (change)="renameHiddenArea(area.id, $any($event.target).value)"
+        />
+        <button type="button" class="remove-player-button" title="Remove" (click)="removeHiddenArea(area.id)">✕</button>
+      </li>
+      <li class="art-asset-empty" *ngIf="state.hiddenAreas.length === 0">No hidden areas yet.</li>
+    </ul>
+  </div>
+  </ng-container>
+
+  <div class="play-group" *ngIf="state.mode === 'play'">
+    <p class="pan-hint">
+      Pick a color, then use "Place/Move Party" to click the map and place (or re-place) the shared party
+      icon. Click and drag the party icon or any player icon directly to move it. "Split Player Icon"
+      spawns a new, independently-movable icon near the party.
+    </p>
+
+    <div class="default-colors">
+      <button
+        *ngFor="let color of state.paletteColors; trackBy: trackByIndex"
+        type="button"
+        class="color-swatch"
+        [class.active]="state.playModeColor === color"
+        [style.backgroundColor]="color"
+        [title]="color"
+        (click)="selectPlayModeColor(color)"
+      ></button>
+    </div>
+    <input
+      type="color"
+      class="custom-color-picker"
+      [value]="state.playModeColor"
+      (input)="selectPlayModeColor($any($event.target).value)"
+      title="Custom color"
+    />
+
+    <button
+      type="button"
+      class="tool-button play-action-button"
+      [class.active]="state.armPartyPlacement"
+      (click)="togglePartyPlacement()"
+    >🎯 {{ state.partyIcon ? 'Place/Move Party' : 'Place Party' }}</button>
+
+    <div class="split-player-row">
+      <input
+        type="text"
+        class="player-name-input"
+        placeholder="Name (optional)"
+        [(ngModel)]="newPlayerName"
+      />
+      <button
+        type="button"
+        class="tool-button play-action-button"
+        [disabled]="!state.partyIcon"
+        (click)="splitPlayerIcon()"
+      >➕ Split Player Icon</button>
+    </div>
+
+    <ul class="player-icon-list">
+      <li *ngFor="let player of state.playerIcons; trackBy: trackByPlayerId" class="player-icon-row">
+        <input
+          type="color"
+          class="player-color-input"
+          [value]="player.color"
+          (input)="setPlayerColor(player.id, $any($event.target).value)"
+        />
+        <input
+          type="text"
+          class="player-name-edit"
+          placeholder="Name"
+          [value]="player.name"
+          (change)="setPlayerName(player.id, $any($event.target).value)"
+        />
+        <button type="button" class="remove-player-button" title="Remove" (click)="removePlayer(player.id)">✕</button>
+      </li>
+      <li class="art-asset-empty" *ngIf="state.playerIcons.length === 0">No player icons yet.</li>
+    </ul>
+
+    <ul class="hidden-area-list" *ngIf="state.hiddenAreas.length > 0">
+      <li *ngFor="let area of state.hiddenAreas; trackBy: trackByHiddenAreaId" class="hidden-area-row">
+        <span class="hidden-area-letter">{{ area.letter }}</span>
+        <span class="hidden-area-name-readonly">{{ area.name }}</span>
+        <button
+          type="button"
+          class="tool-button play-action-button reveal-toggle-button"
+          (click)="toggleHiddenAreaRevealed(area.id)"
+        >{{ area.revealed ? '🙉 Hide' : '👁️ Reveal' }}</button>
+      </li>
+    </ul>
+  </div>
+
+  <p class="pan-hint">🖱️ Hold the right mouse button to pan</p>
+
+  <div class="zoom-group">
+    <label for="zoom-slider">Zoom</label>
+    <input
+      id="zoom-slider"
+      type="range"
+      [min]="minZoom"
+      [max]="maxZoom"
+      [step]="0.05"
+      [value]="state.zoom"
+      (input)="selectZoom($any($event.target).value)"
+    />
+    <span class="zoom-value">{{ (state.zoom * 100) | number: '1.0-0' }}%</span>
+  </div>
+</aside>

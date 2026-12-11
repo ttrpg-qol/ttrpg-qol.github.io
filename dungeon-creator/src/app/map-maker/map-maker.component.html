@@ -1,0 +1,28 @@
+<div class="map-maker-header">
+  <a href="../../index.html">← Relic home</a>
+  <input
+    type="text"
+    class="dungeon-name-input"
+    placeholder="Dungeon name"
+    [(ngModel)]="state.dungeonName"
+  />
+  <button class="save-button" (click)="saveToFile()">💾 Save</button>
+  <button class="load-button" (click)="triggerLoad()">📂 Load</button>
+  <input
+    #loadFileInput
+    type="file"
+    accept=".json,application/json"
+    class="hidden-file-input"
+    (change)="onLoadFileSelected($event)"
+  />
+  <button class="mode-toggle" (click)="togglePlayMode()">
+    {{ isPlayMode ? '🛠️ Switch to Design mode' : '▶️ Switch to Play mode' }}
+  </button>
+  <button *ngIf="playerWindowClosed" class="reopen-window" (click)="reopenPlayerWindow()">
+    🔁 Reopen player window
+  </button>
+</div>
+<div class="map-maker-layout">
+  <app-map-maker-sidebar></app-map-maker-sidebar>
+  <app-map-maker-canvas class="map-maker-canvas-wrapper"></app-map-maker-canvas>
+</div>

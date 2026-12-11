@@ -1,0 +1,6 @@
+<div class="player-view-layout">
+  <div class="player-view-banner" *ngIf="!connected">
+    Waiting for Dungeon Master…
+  </div>
+  <app-map-maker-canvas class="map-maker-canvas-wrapper" [isPlayerView]="true"></app-map-maker-canvas>
+</div>

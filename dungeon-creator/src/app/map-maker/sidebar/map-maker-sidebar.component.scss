@@ -1,0 +1,336 @@
+:host {
+  display: block;
+}
+
+.map-maker-sidebar {
+  width: 220px;
+  min-width: 220px;
+  height: 100%;
+  overflow-y: auto;
+  padding: 12px;
+  box-sizing: border-box;
+  background: #f5f5f5;
+  border-right: 1px solid #ddd;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.tool-group,
+.shape-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.tool-button,
+.shape-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  text-align: left;
+
+  &.active {
+    background: #d6e4ff;
+    border-color: #4a7dfc;
+  }
+
+  &:hover {
+    background: #eef3ff;
+  }
+}
+
+.tool-label {
+  font-size: 13px;
+}
+
+.pan-hint {
+  margin: -8px 0 0;
+  font-size: 12px;
+  color: #666;
+}
+
+.color-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.default-colors {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+}
+
+.color-swatch-wrapper {
+  position: relative;
+}
+
+.color-swatch {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 4px;
+  border: 2px solid #ccc;
+  cursor: pointer;
+
+  &.active {
+    border-color: #333;
+    box-shadow: 0 0 0 2px #4a7dfc;
+  }
+}
+
+/* Hidden native color input used only to open the OS color picker when a
+   swatch is double-clicked (see openPaletteEditor()); never shown directly. */
+.palette-color-input {
+  position: absolute;
+  width: 0;
+  height: 0;
+  padding: 0;
+  border: none;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.reset-palette-link {
+  align-self: flex-start;
+  background: none;
+  border: none;
+  padding: 0;
+  color: #4a7dfc;
+  font-size: 12px;
+  cursor: pointer;
+  text-decoration: underline;
+
+  &:hover {
+    color: #2f5fd6;
+  }
+}
+
+.custom-color-picker {
+  width: 100%;
+  height: 32px;
+  cursor: pointer;
+}
+
+.art-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.art-search,
+.art-category-filter {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+
+.art-asset-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 320px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.art-asset-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 6px 8px;
+  border: none;
+  border-bottom: 1px solid #eee;
+  background: transparent;
+  cursor: pointer;
+  text-align: left;
+
+  img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+    flex-shrink: 0;
+  }
+
+  &.active {
+    background: #d6e4ff;
+  }
+
+  &:hover {
+    background: #eef3ff;
+  }
+}
+
+.art-asset-name {
+  font-size: 12px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.art-asset-empty {
+  padding: 12px 8px;
+  font-size: 12px;
+  color: #666;
+  text-align: center;
+}
+
+.zoom-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+
+  input[type='range'] {
+    width: 100%;
+  }
+}
+
+.play-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.play-action-button {
+  justify-content: center;
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+.split-player-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.player-name-input {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+
+.player-icon-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.player-icon-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.player-color-input {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.player-name-edit {
+  flex: 1;
+  min-width: 0;
+  padding: 4px 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 12px;
+  box-sizing: border-box;
+}
+
+.remove-player-button {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 12px;
+
+  &:hover {
+    background: #ffe0e0;
+    border-color: #d9534f;
+  }
+}
+
+// --- Hidden areas (Story 7) -------------------------------------------------
+
+.hidden-area-list {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hidden-area-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.hidden-area-letter {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #7b1fa2;
+  color: #fff;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.hidden-area-name-edit {
+  flex: 1;
+  min-width: 0;
+  padding: 4px 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 12px;
+  box-sizing: border-box;
+}
+
+.hidden-area-name-readonly {
+  flex: 1;
+  min-width: 0;
+  font-size: 12px;
+}
+
+.reveal-toggle-button {
+  flex-shrink: 0;
+  padding: 4px 8px;
+  font-size: 11px;
+}

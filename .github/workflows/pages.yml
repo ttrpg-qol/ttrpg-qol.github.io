@@ -29,6 +29,8 @@ jobs:
           cp pf2e-actions.html pf2e-actions.js pf2e-actions.css pf2e-rules.html pf2e-rules.js _site/
           cp pf2e-conditions.html pf2e-conditions.js pf2e-condition-content.js _site/
           cp -R data _site/data
+          mkdir -p _site/dungeon-creator
+          cp -R dungeon-creator/dist dungeon-creator/assets _site/dungeon-creator/
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
