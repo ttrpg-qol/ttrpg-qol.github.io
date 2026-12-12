@@ -1,5 +1,6 @@
 import { addStatSection as appendStatSection } from "./starfinder-stat-display.js";
 import { resolveGraftAbility } from "./starfinder-grafts.js";
+import { resolveLocalAbilityReference } from "./starfinder-ability-references.js";
 import { stripStatPageFurniture } from "./starfinder-page-furniture.js";
 import { creatureArtwork } from "./starfinder-artwork.js";
 const rowsEl = document.querySelector("#creature-rows");
@@ -325,6 +326,8 @@ function indexAbilityReferenceText() {
 function resolvedAbilityText(ability, creature) {
  const graftText=resolveGraftAbility(ability,creature);
  if(graftText!==ability.text)return graftText;
+ const localText=resolveLocalAbilityReference(ability,creature);
+ if(localText!==ability.text)return localText;
  if(!/\bSee\s+(?:page\s+\d+|above)\b/i.test(ability.text))return ability.text;
  const normalizedName=normalizeReferenceName(ability.name);
  const correctedName=normalizedName==="vesitigal arms"?"vestigial arms":normalizedName;
