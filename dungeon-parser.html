@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dungeon parser — Relic</title>
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="dungeon-parser.css">
+  <script src="pdf.min.js"></script><script type="module" src="dungeon-parser.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar"><a class="brand" href="index.html" aria-label="Relic home"><span class="brand-mark">✳</span><span>relic<span class="brand-period">.</span></span></a><a class="back" href="index.html">← All tools</a></header>
+  <main class="parser">
+    <p class="section-kicker">TOOLS / DUNGEON PARSER</p>
+    <h1>Dungeon <em>parser.</em></h1>
+    <p class="intro-copy">Choose a PDF, then select the pages you want to explore.</p>
+    <section class="upload"><div><h2>Choose your PDF</h2><p>Upload an adventure or other dungeon document to preview its pages.</p></div><label class="button" for="pdf-file">Choose PDF</label><input id="pdf-file" type="file" accept="application/pdf,.pdf"></section>
+    <p id="status" role="status" aria-live="polite"></p>
+    <section id="workspace" hidden aria-label="PDF preview">
+      <div class="range-card"><div class="range-heading"><div><p class="section-kicker">PAGE SELECTION</p><h2 id="filename"></h2></div><span id="range-label"></span></div>
+        <p>Drag the handles to choose a page range. Only selected pages appear in the preview.</p>
+        <div class="range-track"><div class="range-fill"></div><input id="range-start" type="range" min="1" value="1" aria-label="First selected page"><input id="range-end" type="range" min="1" value="1" aria-label="Last selected page"></div>
+        <div class="range-ends"><span>Page 1</span><span id="last-page"></span></div>
+      </div>
+      <div class="preview-heading"><div><p class="section-kicker">DOCUMENT PREVIEW</p><h2>Selected pages</h2></div><div class="preview-controls"><div class="zoom-controls" role="group" aria-label="Page zoom"><button id="zoom-out" type="button" aria-label="Zoom out">−</button><span id="zoom-level" aria-live="polite">100%</span><button id="zoom-in" type="button" aria-label="Zoom in">+</button></div><div class="navigation"><button id="previous" type="button">← Previous</button><span id="page-label"></span><button id="next" type="button">Next →</button></div></div></div>
+      <div class="preview"><canvas id="pdf-preview" role="img" aria-label="Selected PDF page"></canvas></div>
+    </section>
+  </main>
+</body>
+</html>
