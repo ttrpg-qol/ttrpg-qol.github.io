@@ -2,6 +2,7 @@ import { createSourceParts } from './starfinder-statblocks.js';
 import { addStatSection } from './starfinder-stat-display.js';
 
 import { XP, bands, budget, difficulty, crValue } from './encounter-rules.js';
+import { obsidianUri, encounterMarkdown } from './obsidian-export.js';
 const files=['bestiary','interstellar-species','pact-worlds','aeon-throne','attack-of-the-swarm','signal-of-screams','devastation-ark','threefold-conspiracy','dawn-of-flame','drift-hackers','dead-suns','fly-free-or-die','horizons-of-the-vast','drift-crashers','mechageddon','scoured-stars'];
 const $=s=>document.querySelector(s), number=n=>n.toLocaleString('en-US');
 let creatures=[], parts, encounter=[], player=false, focus=0;
@@ -51,11 +52,14 @@ function renderCards(){
 }
 function jump(i){focus=Math.max(0,Math.min(encounter.length-1,i));document.getElementById(`creature-${focus}`)?.scrollIntoView({behavior:'smooth',block:'start'});}
 function render(){renderSummary();renderResults();renderCards();save()}
-function markdown(){const s=state(),xp=total();const lines=[`# Encounter (APL ${s.apl}, ${s.party} players)`,'',`**Difficulty:** ${difficulty(xp,s.apl)}  `,`**Total XP:** ${number(xp)} XP  `,`**Individual XP:** ${number(Math.round(xp/(s.party<=3?3:s.party<=5?4:6)))} XP each`,'','### XP Thresholds',...bands.map((b,i)=>`- **${b}:** ${number(budget(s.apl,i-1))} XP`),'','## Creatures'];for(const e of encounter){const p=parts(e.creature);lines.push('',`### ${e.count}× ${e.creature.name} (CR ${e.creature.cr})`,`**XP:** ${number(XP[e.creature.cr])} each — ${number(XP[e.creature.cr]*e.count)} total`,'',p.core||'Stat block not available.');if(p.abilities?.length)lines.push('','**Special Abilities:**',...p.abilities.map(a=>`- **${a.name}:** ${a.text}`));}return lines.join('\n');}
+function markdown(){return encounterMarkdown(state(), encounter, parts);}
 async function copy(text,success){try{await navigator.clipboard.writeText(text);$('#status').textContent=success}catch{$('#status').textContent='Clipboard unavailable. Please use a secure browser context.'}}
 for(const id of ['search','min','max'])$(`#${id}`).addEventListener('input',renderResults);
 for(const [id,max,def] of [['apl',25,5],['party',12,4]])$(`#${id}`).addEventListener('change',e=>{e.target.value=clamp(e.target.value,1,max,def);render()});
 $('#mode').onclick=()=>{player=!player;document.querySelector('.encounter-page').classList.toggle('player',player);$('#mode').textContent=player?'Builder mode':'Player mode';renderCards()};
-$('#clear').onclick=()=>{encounter=[];render()};$('#share').onclick=()=>{save();copy(location.href,'Encounter link copied.')};$('#export').onclick=()=>copy(markdown(),'Encounter copied as Markdown.');
+$('#clear').onclick=()=>{encounter=[];render()};$('#share').onclick=()=>{save();copy(location.href,'Encounter link copied.')};$('#export').onclick=()=>{if(!encounter.length){$('#status').textContent='Add at least one creature before exporting.';return;}$('#obsidian-open').hidden=true;$('#obsidian-status').textContent='';$('#obsidian-dialog').showModal();};
+$('#obsidian-cancel').onclick=()=>$('#obsidian-dialog').close();
+$('#obsidian-form').addEventListener('input',()=>{$('#obsidian-open').hidden=true;$('#obsidian-status').textContent='';});
+$('#obsidian-form').addEventListener('submit',async e=>{e.preventDefault();const vault=$('#obsidian-vault').value.trim(),file=$('#obsidian-file').value.trim();if(!vault||!file){$('#obsidian-status').textContent='Enter a vault name and note path.';return;}try{await navigator.clipboard.writeText(markdown());$('#obsidian-open').href=obsidianUri(vault,file);$('#obsidian-open').hidden=false;$('#obsidian-status').textContent='Encounter copied. Select Open in Obsidian and allow the browser to open the app. Keep the clipboard unchanged until the note opens.';}catch{$('#obsidian-status').textContent='Clipboard access failed. Allow clipboard access and use a secure browser context (HTTPS or localhost).';}});
 window.addEventListener('keydown',e=>{if(!player||!encounter.length||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();jump(focus+(e.key==='ArrowDown'?1:-1));}});
 try{const responses=await Promise.all([...files.map(f=>fetch(`data/starfinder-${f}.json`)),fetch('data/starfinder-creature-overrides.json'),fetch('data/starfinder-classes.json')]);if(responses.some(r=>!r.ok))throw Error('Data unavailable');const data=await Promise.all(responses.map(r=>r.json()));creatures=data.slice(0,files.length).flat();parts=createSourceParts(data[files.length],data[files.length+1]);restore();render();}catch(error){$('#result-count').textContent='Creature data could not be loaded. Please reload the page.';console.error(error)}
