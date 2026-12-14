@@ -32,6 +32,7 @@ jobs:
           cp world-builder.html world-builder.css world-builder.js _site/
           cp pf2e-conditions.html pf2e-conditions.js pf2e-condition-content.js _site/
           cp -R data _site/data
+          rm _site/data/dnd-bestiary.json
           mkdir -p _site/dungeon-creator
           cp -R dungeon-creator/dist dungeon-creator/assets _site/dungeon-creator/
 

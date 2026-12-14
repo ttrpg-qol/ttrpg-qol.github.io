@@ -38,5 +38,7 @@ export function buildArtAssets(entries: ArtAssetManifestEntry[]): ArtAsset[] {
 
 /** The relative asset path (under src/assets) for a given art asset, using its category as the folder name (assets are organized as one folder per category/author). */
 export function artAssetPath(category: string, fileName: string): string {
-  return `../assets/map-maker/art/${category}/${fileName}`;
+  // Keep the original PNG identifiers used by saved maps while serving WebP artwork.
+  const assetFileName = category === '2minutetabletop' ? fileName.replace(/\.png$/i, '.webp') : fileName;
+  return `../assets/map-maker/art/${category}/${assetFileName}`;
 }

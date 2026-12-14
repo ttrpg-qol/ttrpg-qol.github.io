@@ -826,7 +826,7 @@ describe('MapMakerStateService — art assets', () => {
     const first = service.getArtImage(fileName);
     const second = service.getArtImage(fileName);
     expect(first).toBe(second);
-    expect(first.src).toContain(encodeURI(fileName));
+    expect(first.src).toContain(encodeURI(fileName.replace(/\.png$/i, '.webp')));
   });
 
   it('setSelectedArtAsset sets the pending-placement asset and can be cleared', () => {
