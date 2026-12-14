@@ -77,6 +77,7 @@ function updateSources() {
 }
 async function load() {
  try {
+  if (window.dndBestiaryReady) await window.dndBestiaryReady;
   const data = window.dndBestiaryData;
   if (!data || !Array.isArray(data.monster)) throw Error('Local creature data is missing');
   monsters = [...data.monster, ...(window.dndGreenwoldCreatures || [])];

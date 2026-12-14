@@ -269,6 +269,7 @@ const starfinderFiles = ['bestiary','interstellar-species','pact-worlds','aeon-t
 let starfinderCatalog;
 async function creatureCatalog(system) {
   if (system === 'dnd') {
+    if (window.dndBestiaryReady) await window.dndBestiaryReady;
     if (!window.dndBestiaryData?.monster) throw new Error('D&D bestiary unavailable');
     return window.dndBestiaryData.monster.map(c => ({ id: JSON.stringify([c.name, c.source]), name: c.name, source: c.source, hash: `#${encodeURIComponent(c.name.toLowerCase())}_${encodeURIComponent(c.source.toLowerCase())}` }));
   }
