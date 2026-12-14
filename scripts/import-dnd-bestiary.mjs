@@ -1,0 +1,38 @@
+import {resolve} from 'node:path';
+import {readFile, writeFile} from 'node:fs/promises';
+import {pathToFileURL} from 'node:url';
+const repo = resolve(process.argv[2] || 'tmp/5etools-src');
+const out = resolve(process.argv[3] || 'data/dnd-bestiary.json');
+const datesOut = resolve('dnd-bestiary-dates.js');
+const load = path => import(pathToFileURL(resolve(repo, path)).href);
+process.chdir(repo);
+for (const file of ['js/parser.js','js/utils.js','js/utils-dataloader.js','js/utils-config.js','js/render.js','js/render-dice.js']) await load(file);
+const util = await load('node/util.js');
+util.patchLoadJson();
+const entries = await DataUtil.monster.pLoadAll();
+const versions = entries.flatMap(entry => DataUtil.monster.getVersions(entry));
+const groups = await DataUtil.legendaryGroup.pLoadAll();
+await DataLoader.pCacheAndGetAllSite('legendaryGroupTemplate');
+const groupVersions = groups.flatMap(group => DataUtil.generic.getVersions(group, {impl: DataUtil.legendaryGroup}));
+const creatures = [...entries, ...versions];
+const allGroups = [...groups, ...groupVersions];
+const unresolved = creatures.filter(entry => entry._copy);
+if (unresolved.length) throw new Error(`${unresolved.length} creature copies were not resolved`);
+const keys = new Set(creatures.map(entry => `${entry.name.toLowerCase()}|${entry.source.toLowerCase()}`));
+if (keys.size !== creatures.length) throw new Error('Duplicate creature identities in import');
+const groupKeys = new Set(allGroups.map(group => `${group.name.toLowerCase()}|${group.source.toLowerCase()}`));
+const missingGroups = creatures.filter(entry => entry.legendaryGroup && !groupKeys.has(`${entry.legendaryGroup.name.toLowerCase()}|${entry.legendaryGroup.source.toLowerCase()}`));
+if (missingGroups.length) throw new Error(`Missing legendary groups for: ${missingGroups.map(entry => entry.name).join(', ')}`);
+console.log(`Imported ${entries.length} creatures, ${versions.length} versions, and ${allGroups.length} legendary groups.`);
+const json = JSON.stringify({monster:creatures, legendaryGroup:allGroups});
+await writeFile(out, json);
+await writeFile(out.replace(/\.json$/i, '.js'), `window.dndBestiaryData = ${json};\n`);
+const books = JSON.parse(await readFile(resolve(repo, 'data/books.json'), 'utf8')).book;
+const adventures = JSON.parse(await readFile(resolve(repo, 'data/adventures.json'), 'utf8')).adventure;
+const dates = {...Parser.SOURCE_JSON_TO_DATE};
+for (const item of [...books, ...adventures]) if (item.id && item.published) dates[item.id] = item.published;
+const missingDates = [...new Set(creatures.map(creature => creature.source))].filter(source => !dates[source]);
+if (missingDates.length) throw new Error(`Missing publication dates: ${missingDates.join(', ')}`);
+await writeFile(datesOut, `// Publication dates from 5etools book, adventure, and source metadata.\nwindow.dndBestiarySourceDates = ${JSON.stringify(dates, null, 2)};\n`);
+
+

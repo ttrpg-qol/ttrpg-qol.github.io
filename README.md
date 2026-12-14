@@ -27,3 +27,7 @@ Run the item filtering and summary unit tests with:
 ```sh
 node --test
 ```
+
+The D&D 5e bestiary is available at `/dnd-bestiary.html`. Its creature and legendary group data is stored locally in `data/dnd-bestiary.json`, including inherited records and generated versions. The current import was generated from [5etools source](https://github.com/5etools-mirror-3/5etools-src) commit `01b77a4f43acd1de2822250d1046f1a4d83334ec` using its own data merger. Run the application through the local server (`node server.js`).
+
+To refresh the import, clone the 5etools source repository locally, then run `node scripts/import-dnd-bestiary.mjs path/to/5etools-src` with Node 24 or later. The importer validates copy resolution, unique creature identities, and legendary group references before writing the dataset.
