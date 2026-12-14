@@ -4,7 +4,7 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dungeon parser — Relic</title>
   <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="dungeon-parser.css">
-  <script src="pdf.min.js"></script><script type="module" src="dungeon-parser.js"></script>
+  <script src="pdf.min.js"></script><script defer src="data/dnd-bestiary.js"></script><script type="module" src="dungeon-parser.js"></script>
 </head>
 <body>
   <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
@@ -39,6 +39,7 @@
         <p class="section-kicker">DUNGEON EXTRACTION</p><h2 id="extracted-title">Extracted dungeon</h2>
         <div class="map-actions"><button id="export-dungeon" type="button">Download dungeon</button></div><p>Download your work to keep it between sessions. Open the source PDF before restoring a saved dungeon.</p>
         <label class="name-field" for="dungeon-name">Dungeon name <input id="dungeon-name" type="text" placeholder="Name this dungeon" maxlength="150"></label>
+        <label class="name-field" for="dungeon-system">Game system <select id="dungeon-system"><option value="">Choose a system</option><option value="dnd">D&amp;D 5e</option><option value="starfinder">Starfinder 1E</option></select></label>
         <p>Draw an outline around an area on the map. Then choose “Select linked PDF image” and drag a rectangle around its description in the PDF preview.</p>
         <div class="map-actions"><button id="draw-region" type="button">Draw area</button><button id="cancel-region" type="button" disabled>Cancel area</button><label class="marker-control">Marker color <input id="marker-color" type="color" value="#c4e889"></label><label class="marker-control">Line thickness <input id="marker-width" type="range" min="1" max="12" value="3"><output id="marker-width-value">3</output></label><span id="map-hint" role="status">Select “Draw area” to start linking a location.</span></div>
         <div class="map-scroll"><div class="map-surface"><canvas id="dungeon-image" aria-label="Extracted dungeon map"></canvas><canvas id="map-overlay" aria-label="Draw dungeon area"></canvas></div></div>

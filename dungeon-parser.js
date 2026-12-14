@@ -124,6 +124,12 @@ const textButton = document.querySelector('#text-mode');
 const selectionHint = document.querySelector('#selection-hint');
 const extracted = document.querySelector('#extracted');
 const dungeonName = document.querySelector('#dungeon-name');
+const dungeonSystem = document.querySelector('#dungeon-system');
+let selectedSystem = '';
+dungeonSystem.addEventListener('change', () => {
+  if (regions.some(region => region.creatures?.length) && !window.confirm('Changing the game system removes the creatures from all areas. Continue?')) { dungeonSystem.value = selectedSystem; return; }
+  selectedSystem = dungeonSystem.value; regions.forEach(region => { region.creatures = []; }); renderRegionList();
+});
 const mapCanvas = document.querySelector('#dungeon-image');
 const mapOverlay = document.querySelector('#map-overlay');
 const mapSurface = document.querySelector('.map-surface');
@@ -154,7 +160,7 @@ function canvasPoint(event, canvas) {
   return { x: Math.max(0, Math.min(canvas.width, (event.clientX - rect.left) * canvas.width / rect.width)), y: Math.max(0, Math.min(canvas.height, (event.clientY - rect.top) * canvas.height / rect.height)) };
 }
 function resetExtraction() {
-  setSelectionMode(null); extracted.hidden = true; dungeonName.value = ''; regions = []; pendingPoints = null; targetRegion = null; drawing = false; drawingPoints = []; sourcePages = [];
+  setSelectionMode(null); extracted.hidden = true; dungeonName.value = ''; dungeonSystem.value = selectedSystem = ''; regions = []; pendingPoints = null; targetRegion = null; drawing = false; drawingPoints = []; sourcePages = [];
   textButton.disabled = true; editor.hidden = true; linkedImageData = null; linkedImage.removeAttribute('src'); linkedImage.hidden = true; textSource.textContent = ''; saveLink.disabled = true;
   mapCanvas.width = mapCanvas.height = mapOverlay.width = mapOverlay.height = 0;
   mapOverlay.classList.remove('drawing'); drawButton.setAttribute('aria-pressed', 'false'); cancelButton.disabled = true;
@@ -247,7 +253,7 @@ saveLink.addEventListener('click', () => {
   if ((!pendingPoints && !targetRegion) || !linkedImageData) return;
   const link = { image: linkedImageData, pages: sourcePages.slice() };
   if (targetRegion) targetRegion.links.push(link);
-  else regions.push({ name: '', points: pendingPoints, links: [link] });
+  else regions.push({ name: '', points: pendingPoints, links: [link], creatures: [] });
   renderRegionList(); cancelDrawing();
 });
 function startAdditionalLink(region, index) {
@@ -259,6 +265,74 @@ function startAdditionalLink(region, index) {
   document.querySelector('.preview-heading').scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 function areaLabel(region, index) { return region.name?.trim() ? `Area ${index + 1} — ${region.name.trim()}` : `Area ${index + 1}`; }
+const starfinderFiles = ['bestiary','interstellar-species','pact-worlds','aeon-throne','attack-of-the-swarm','signal-of-screams','devastation-ark','threefold-conspiracy','dawn-of-flame','drift-hackers','dead-suns','fly-free-or-die','horizons-of-the-vast','drift-crashers','mechageddon','scoured-stars'];
+let starfinderCatalog;
+async function creatureCatalog(system) {
+  if (system === 'dnd') {
+    if (!window.dndBestiaryData?.monster) throw new Error('D&D bestiary unavailable');
+    return window.dndBestiaryData.monster.map(c => ({ id: JSON.stringify([c.name, c.source]), name: c.name, source: c.source, hash: `#${encodeURIComponent(c.name.toLowerCase())}_${encodeURIComponent(c.source.toLowerCase())}` }));
+  }
+  if (!starfinderCatalog) starfinderCatalog = Promise.all(starfinderFiles.map(async file => {
+    const response = await fetch(`data/starfinder-${file}.json`);
+    if (!response.ok) throw new Error('Starfinder bestiary unavailable');
+    return response.json();
+  })).then(groups => groups.flat().map((c, index) => ({ id: JSON.stringify([c.name, c.source || '', c.archive || '', c.page || '', c.cr || '']), name: c.name, source: c.source || `Alien Archive ${c.archive || 1}`, index })));
+  try { return await starfinderCatalog; } catch (error) { starfinderCatalog = null; throw error; }
+}
+function renderCreatureBlocks(container, creatures, system) {
+  if (!creatures?.length) return;
+  const heading = document.createElement('h4'); heading.textContent = 'Creatures'; container.append(heading);
+  for (const creature of creatures) {
+    const details = document.createElement('details'); details.className = 'dungeon-creature';
+    const summary = document.createElement('summary'); summary.textContent = `${creature.count} × ${creature.name}`; details.append(summary);
+    details.addEventListener('toggle', async () => {
+      if (!details.open || details.dataset.loaded) return;
+      details.dataset.loaded = 'true';
+      const message = document.createElement('p'); message.textContent = 'Loading stat block…'; details.append(message);
+      try {
+        const match = (await creatureCatalog(system)).find(c => c.id === creature.id);
+        if (!match) { message.textContent = 'This creature is no longer available in the bestiary.'; return; }
+        const frame = document.createElement('iframe'); frame.title = `Stat block for ${creature.name}`; frame.loading = 'lazy';
+        frame.src = system === 'dnd' ? `dnd-bestiary.html?embed=1${match.hash}` : `starfinder.html?embed=1&creature=${match.index}`;
+        message.replaceWith(frame);
+      } catch { message.textContent = 'Could not load the bestiary. Close and reopen to retry.'; delete details.dataset.loaded; }
+    });
+    container.append(details);
+  }
+}
+function renderCreatureEditor(row, region, index) {
+  const section = document.createElement('section'); section.className = 'creature-editor';
+  const label = document.createElement('h4'); label.textContent = 'Area creatures'; section.append(label);
+  region.creatures ||= [];
+  if (!dungeonSystem.value) { const hint = document.createElement('p'); hint.textContent = 'Choose a game system to add creatures.'; section.append(hint); row.append(section); return; }
+  for (const [i, creature] of region.creatures.entries()) {
+    const controls = document.createElement('div'); controls.className = 'creature-controls';
+    const name = document.createElement('span'); name.textContent = creature.name;
+    const countLabel = document.createElement('label'); countLabel.textContent = 'Number ';
+    const count = document.createElement('input'); count.type = 'number'; count.min = '1'; count.step = '1'; count.value = creature.count; count.setAttribute('aria-label', `Number of ${creature.name} in area ${index + 1}`);
+    count.addEventListener('change', () => { const n = Number(count.value); creature.count = Number.isSafeInteger(n) && n > 0 ? n : creature.count; count.value = creature.count; renderRegionList(); });
+    countLabel.append(count); const remove = document.createElement('button'); remove.type = 'button'; remove.textContent = 'Remove creature'; remove.addEventListener('click', () => { region.creatures.splice(i, 1); renderRegionList(); }); controls.append(name, countLabel, remove); section.append(controls);
+  }
+  renderCreatureBlocks(section, region.creatures, dungeonSystem.value);
+  const searchLabel = document.createElement('label'); searchLabel.className = 'creature-search'; searchLabel.textContent = 'Find a creature';
+  const search = document.createElement('input'); search.type = 'search'; search.placeholder = 'Search the selected bestiary'; searchLabel.append(search); section.append(searchLabel);
+  const results = document.createElement('div'); results.className = 'creature-results'; section.append(results);
+  let request = 0;
+  search.addEventListener('input', async () => {
+    const id = ++request, query = search.value.trim().toLocaleLowerCase(); results.replaceChildren(); if (!query) return;
+    results.textContent = 'Searching…';
+    try {
+      const catalog = await creatureCatalog(dungeonSystem.value); if (id !== request || !section.isConnected) return;
+      const matches = catalog.filter(c => c.name.toLocaleLowerCase().includes(query)); results.replaceChildren();
+      if (!matches.length) { results.textContent = 'No creatures found.'; return; }
+      for (const c of matches.slice(0, 30)) {
+        const button = document.createElement('button'); button.type = 'button'; button.textContent = `${c.name} · ${c.source}`; button.addEventListener('click', () => { const existing = region.creatures.find(item => item.id === c.id); if (existing) existing.count++; else region.creatures.push({ id: c.id, name: c.name, count: 1 }); renderRegionList(); }); results.append(button);
+      }
+      if (matches.length > 30) { const hint = document.createElement('p'); hint.textContent = 'Showing first 30 results; refine your search.'; results.append(hint); }
+    } catch { if (id === request) results.textContent = 'Could not load the bestiary.'; }
+  });
+  row.append(section);
+}
 function renderRegionList() {
   regionList.replaceChildren();
   regions.forEach((region, index) => {
@@ -277,6 +351,7 @@ function renderRegionList() {
       removeLink.addEventListener('click', () => { region.links.splice(linkIndex, 1); renderRegionList(); });
       entry.append(label, content, removeLink); row.append(entry);
     });
+    renderCreatureEditor(row, region, index);
     const add = document.createElement('button'); add.type = 'button'; add.textContent = 'Add link'; add.setAttribute('aria-label', `Add link to area ${index + 1}`);
     add.addEventListener('click', () => startAdditionalLink(region, index));
     const remove = document.createElement('button'); remove.type = 'button'; remove.textContent = 'Remove area'; remove.setAttribute('aria-label', `Remove area ${index + 1}`);
@@ -288,7 +363,8 @@ function renderRegionList() {
 
 // Save an editable copy of the extraction without uploading the PDF.
 document.querySelector('#export-dungeon').addEventListener('click', () => {
-  const data = { format: 'relic-dungeon', version: 1, name: dungeonName.value, source: file?.name || '', image: mapCanvas.toDataURL('image/png'), markerStyle: { color: markerColor.value, width: Number(markerWidth.value) }, regions };
+  if (!dungeonSystem.value) { mapHint.textContent = 'Choose a game system before downloading the dungeon.'; dungeonSystem.focus(); return; }
+  const data = { format: 'relic-dungeon', version: 1, system: dungeonSystem.value, name: dungeonName.value, source: file?.name || '', image: mapCanvas.toDataURL('image/png'), markerStyle: { color: markerColor.value, width: Number(markerWidth.value) }, regions };
   const blob = new Blob([JSON.stringify(data)], { type: 'application/json' });
   const url = URL.createObjectURL(blob), link = document.createElement('a');
   link.href = url; link.download = `${(dungeonName.value.trim() || 'dungeon').replace(/[<>:"/\\|?*\x00-\x1f]/g, '_')}.json`; link.click();
@@ -302,7 +378,7 @@ document.querySelector('#import-dungeon').addEventListener('change', async event
     const image = new Image(); image.src = data.image; await image.decode();
     if (!image.width || !image.height) throw new Error('The saved dungeon has no image.');
     if (!extracted.hidden && !window.confirm('Replace the current extracted dungeon with the saved one?')) return;
-    resetExtraction(); dungeonName.value = typeof data.name === 'string' ? data.name : '';
+    resetExtraction(); dungeonName.value = typeof data.name === 'string' ? data.name : ''; dungeonSystem.value = selectedSystem = data.system || '';
     mapCanvas.width = mapOverlay.width = image.width; mapCanvas.height = mapOverlay.height = image.height;
     mapCanvas.getContext('2d').drawImage(image, 0, 0); fitDungeonImage(); regions = restoredRegions; extracted.hidden = false;
     markerColor.value = /^#[0-9a-f]{6}$/i.test(data.markerStyle?.color || '') ? data.markerStyle.color : '#c4e889';
@@ -315,7 +391,10 @@ document.querySelector('#import-dungeon').addEventListener('change', async event
 function readDungeonRegions(data) {
   const validLink = link => link && Array.isArray(link.pages) && (typeof link.text === 'string' || (typeof link.image === 'string' && link.image.startsWith('data:image/png;base64,')));
   if (!data || data.format !== 'relic-dungeon' || data.version !== 1 || typeof data.image !== 'string' || !data.image.startsWith('data:image/png;base64,') || !Array.isArray(data.regions) || data.regions.some(region => !region || !Array.isArray(region.points) || region.points.length < 3 || region.points.some(point => !point || !Number.isFinite(point.x) || !Number.isFinite(point.y)) || (Array.isArray(region.links) ? !region.links.every(validLink) : !validLink(region)))) throw new Error('This is not a valid saved dungeon.');
-  return data.regions.map(region => ({ name: typeof region.name === 'string' ? region.name : '', points: region.points, links: Array.isArray(region.links) ? region.links : [{ ...(region.image ? { image: region.image } : { text: region.text }), pages: region.pages }] }));
+  if (data.system != null && !['dnd', 'starfinder'].includes(data.system)) throw new Error('Unknown dungeon game system.');
+  if (data.regions.some(region => region.creatures != null && (!Array.isArray(region.creatures) || region.creatures.some(c => !c || typeof c.id !== 'string' || typeof c.name !== 'string' || !Number.isSafeInteger(c.count) || c.count < 1)))) throw new Error('Invalid area creatures.');
+  if (!data.system && data.regions.some(region => region.creatures?.length)) throw new Error('Dungeon creatures have no game system.');
+  return data.regions.map(region => ({ creatures: region.creatures || [], name: typeof region.name === 'string' ? region.name : '', points: region.points, links: Array.isArray(region.links) ? region.links : [{ ...(region.image ? { image: region.image } : { text: region.text }), pages: region.pages }] }));
 }
 const browseFile = document.querySelector('#browse-file');
 const browseView = document.querySelector('#browse-view');
@@ -325,6 +404,7 @@ const browseOverlay = document.querySelector('#browse-overlay');
 const browseSurface = document.querySelector('.browse-map-surface');
 const browseAreas = document.querySelector('#browse-areas');
 const browseDetails = document.querySelector('#browse-details');
+let browseSystem = '';
 let browseRegions = [], browseSelected = -1, browseStyle = { color: '#c4e889', width: 3 }, browseLoadId = 0;
 function browsePath(points) {
   const path = new Path2D(); path.moveTo(points[0].x, points[0].y);
@@ -365,7 +445,7 @@ browseFile.addEventListener('change', async () => {
     const image = new Image(); image.src = data.image; await image.decode();
     if (id !== browseLoadId) return;
     if (!image.width || !image.height) throw new Error('The saved dungeon has no image.');
-    browseRegions = restored; browseSelected = -1;
+    browseRegions = restored; browseSystem = data.system || ''; browseSelected = -1;
     browseStyle = { color: /^#[0-9a-f]{6}$/i.test(data.markerStyle?.color || '') ? data.markerStyle.color : '#c4e889', width: Number.isFinite(data.markerStyle?.width) ? Math.min(12, Math.max(1, data.markerStyle.width)) : 3 };
     browseMap.width = browseOverlay.width = image.width; browseMap.height = browseOverlay.height = image.height;
     browseMap.getContext('2d').drawImage(image, 0, 0); browseSurface.style.setProperty('--fit-width', `${69 * image.width / image.height}vh`);

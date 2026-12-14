@@ -1,3 +1,4 @@
+if (/(?:^|[?&])embed=1(?:&|$)/.test(location.search || '')) document.body.classList.add('embedded-bestiary');
 const getSourceLabel = window.dndBestiarySourceLabel;
 
 const $ = selector => document.querySelector(selector);
@@ -10,7 +11,7 @@ const crOf = m => String(typeof m.cr === 'object' ? m.cr.cr ?? 'Unknown' : m.cr 
 const crNumber = m => { const s = crOf(m); if (s.includes('/')) { const [a,b] = s.split('/').map(Number); return a / b; } return s === 'Unknown' ? NaN : Number(s); };
 const urlFor = m => `#${encodeURIComponent(m.name.toLowerCase())}_${encodeURIComponent(m.source.toLowerCase())}`;
 const sourceDates = window.dndBestiarySourceDates || {};
-const editionFor = source => sourceDates[source] ? (sourceDates[source] >= '2024-09-17' ? '2024' : '2014') : null;
+const editionFor = source => source === 'BotG' ? '2014' : sourceDates[source] ? (sourceDates[source] >= '2024-09-17' ? '2024' : '2014') : null;
 let monsters = [], legendaryGroups = new Map(), sort = 'name', direction = 1, limit = 200, edition = 'mix';
 
 // 5etools uses inline tags for references, dice, and emphasis. Render their readable labels.
@@ -78,7 +79,7 @@ async function load() {
  try {
   const data = window.dndBestiaryData;
   if (!data || !Array.isArray(data.monster)) throw Error('Local creature data is missing');
-  monsters = data.monster;
+  monsters = [...data.monster, ...(window.dndGreenwoldCreatures || [])];
   legendaryGroups = new Map((data.legendaryGroup || []).map(group => [`${group.name.toLowerCase()}|${group.source.toLowerCase()}`, group]));
   options('#type',new Set(monsters.map(typeOf))); options('#size',new Set(monsters.flatMap(sizeOf)),x=>sizes[x] || x); updateSources();
   $('#status').textContent='';

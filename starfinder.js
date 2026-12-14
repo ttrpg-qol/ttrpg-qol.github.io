@@ -1,3 +1,4 @@
+if (/(?:^|[?&])embed=1(?:&|$)/.test(location.search || '')) document.body.classList.add('embedded-bestiary');
 import { addStatSection as appendStatSection } from "./starfinder-stat-display.js";
 import { resolveGraftAbility } from "./starfinder-grafts.js";
 import { resolveLocalAbilityReference } from "./starfinder-ability-references.js";

@@ -113,3 +113,13 @@
 
 .area-name { display: grid; gap: 7px; max-width: 500px; margin: 12px 0; color: var(--muted); font-size: 12px; font-weight: 600; }
 .area-name input { width: 100%; padding: 10px; background: #101714; color: var(--text); border: 1px solid #435149; border-radius: 6px; font: inherit; }
+.name-field select,.creature-search input,.creature-controls input { background: #101714; color: var(--text); border: 1px solid #435149; border-radius: 6px; padding: 9px; font: inherit; }
+.creature-editor { margin: 16px 0; }
+.creature-editor h4,.browse-details h4 { margin: 16px 0 8px; }
+.creature-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 8px 0; }
+.creature-controls input { width: 75px; }
+.creature-search { display: grid; gap: 7px; max-width: 500px; margin: 12px 0; font-size: 12px; }
+.creature-results { display: flex; flex-wrap: wrap; gap: 6px; }
+.dungeon-creature { margin: 8px 0; border: 1px solid #435149; border-radius: 6px; }
+.dungeon-creature summary { padding: 10px; cursor: pointer; }
+.dungeon-creature iframe { display: block; width: 100%; height: 75vh; border: 0; background: #101714; }

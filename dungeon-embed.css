@@ -1,0 +1,3 @@
+.embedded-bestiary .topbar, .embedded-bestiary footer, .embedded-bestiary .ambient, .embedded-bestiary .back-to-list { display: none; }
+.embedded-bestiary .creature-detail-page { width: 100%; max-width: none; margin: 0; padding: 0; }
+.embedded-bestiary .creature-detail-card { margin: 0; }
