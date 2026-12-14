@@ -12,7 +12,18 @@
   <main class="parser">
     <p class="section-kicker">TOOLS / DUNGEON PARSER</p>
     <h1>Dungeon <em>parser.</em></h1>
-    <p class="intro-copy">Choose a PDF, then select the pages you want to explore.</p>
+    <p class="intro-copy" id="mode-description">Choose a PDF, then select the pages you want to explore.</p>
+    <div class="mode-switch" role="group" aria-label="Dungeon parser mode"><button type="button" id="parse-mode" aria-pressed="true" aria-controls="parse-panel">Parse</button><button type="button" id="browse-mode" aria-pressed="false" aria-controls="browse-panel">Browse</button></div>
+    <div id="browse-panel" hidden>
+    <section class="browse-launch"><div><h2>Browse a dungeon</h2><p>Open a saved dungeon and select an area to see its linked excerpts.</p></div><label class="button" for="browse-file">Open dungeon JSON</label><input id="browse-file" type="file" accept="application/json,.json"></section>
+    <p id="browse-status" role="status" aria-live="polite"></p>
+    <section id="browse-view" class="browse-view" aria-labelledby="browse-title" hidden>
+      <div class="browse-heading"><div><p class="section-kicker">BROWSE DUNGEON</p><h2 id="browse-title"></h2></div><button id="close-browse" type="button">Close dungeon</button></div>
+      <p>Click an outlined area on the map, or choose an area below.</p>
+      <div class="browse-layout"><div id="browse-map-pane"><div class="browse-map-scroll"><div class="browse-map-surface"><canvas id="browse-map" aria-label="Dungeon map"></canvas><canvas id="browse-overlay" aria-label="Clickable dungeon areas"></canvas></div></div><div id="browse-areas" class="browse-areas" aria-label="Dungeon areas"></div></div><div id="browse-divider" class="browse-divider" role="separator" tabindex="0" aria-label="Resize dungeon and area panels" aria-orientation="vertical" aria-controls="browse-map-pane" aria-valuemin="0" aria-valuemax="100" aria-valuenow="65"></div><aside id="browse-details" class="browse-details" aria-live="polite"><p>Select an area to see its links.</p></aside></div>
+    </section>
+    </div>
+    <div id="parse-panel">
     <section class="upload"><div><h2>Choose your PDF</h2><p>Upload an adventure or other dungeon document to preview its pages.</p></div><label class="button" for="pdf-file">Choose PDF</label><input id="pdf-file" type="file" accept="application/pdf,.pdf"></section>
     <p id="status" role="status" aria-live="polite"></p>
     <section id="workspace" hidden aria-label="PDF preview">
@@ -21,9 +32,21 @@
         <div class="range-track"><div class="range-fill"></div><input id="range-start" type="range" min="1" value="1" aria-label="First selected page"><input id="range-end" type="range" min="1" value="1" aria-label="Last selected page"></div>
         <div class="range-ends"><span>Page 1</span><span id="last-page"></span></div>
       </div>
-      <div class="preview-heading"><div><p class="section-kicker">DOCUMENT PREVIEW</p><h2>Selected pages</h2></div><div class="preview-controls"><div class="zoom-controls" role="group" aria-label="Page zoom"><button id="zoom-out" type="button" aria-label="Zoom out">−</button><span id="zoom-level" aria-live="polite">100%</span><button id="zoom-in" type="button" aria-label="Zoom in">+</button></div><div class="navigation"><button id="previous" type="button">← Previous</button><span id="page-label"></span><button id="next" type="button">Next →</button></div></div></div>
-      <div class="preview"><canvas id="pdf-preview" role="img" aria-label="Selected PDF page"></canvas></div>
+      <div class="preview-heading"><div><p class="section-kicker">DOCUMENT PREVIEW</p><h2>Selected pages</h2></div><div class="preview-controls"><label class="parity-control" for="left-parity">Left page <select id="left-parity"><option value="odd">Odd</option><option value="even">Even</option></select></label><div class="zoom-controls" role="group" aria-label="Page zoom"><button id="zoom-out" type="button" aria-label="Zoom out">−</button><span id="zoom-level" aria-live="polite">100%</span><button id="zoom-in" type="button" aria-label="Zoom in">+</button></div><div class="navigation"><button id="previous" type="button">← Previous</button><span id="page-label"></span><button id="next" type="button">Next →</button></div></div></div>
+      <div class="extraction-toolbar"><button type="button" id="crop-mode">Select dungeon image</button><label class="import-label" for="import-dungeon">Open saved dungeon</label><input id="import-dungeon" type="file" accept="application/json,.json"><button type="button" id="text-mode" disabled>Select linked PDF image</button><span id="selection-hint" role="status">Choose “Select dungeon image”, then drag a rectangle over the map.</span></div>
+      <div class="preview"><div id="preview-surface" class="preview-surface"><canvas id="pdf-preview" role="img" aria-label="Selected PDF pages"></canvas><canvas id="selection-overlay" aria-label="PDF selection" hidden></canvas></div></div>
+      <section id="extracted" class="extracted-card" aria-labelledby="extracted-title" hidden>
+        <p class="section-kicker">DUNGEON EXTRACTION</p><h2 id="extracted-title">Extracted dungeon</h2>
+        <div class="map-actions"><button id="export-dungeon" type="button">Download dungeon</button></div><p>Download your work to keep it between sessions. Open the source PDF before restoring a saved dungeon.</p>
+        <label class="name-field" for="dungeon-name">Dungeon name <input id="dungeon-name" type="text" placeholder="Name this dungeon" maxlength="150"></label>
+        <p>Draw an outline around an area on the map. Then choose “Select linked PDF image” and drag a rectangle around its description in the PDF preview.</p>
+        <div class="map-actions"><button id="draw-region" type="button">Draw area</button><button id="cancel-region" type="button" disabled>Cancel area</button><label class="marker-control">Marker color <input id="marker-color" type="color" value="#c4e889"></label><label class="marker-control">Line thickness <input id="marker-width" type="range" min="1" max="12" value="3"><output id="marker-width-value">3</output></label><span id="map-hint" role="status">Select “Draw area” to start linking a location.</span></div>
+        <div class="map-scroll"><div class="map-surface"><canvas id="dungeon-image" aria-label="Extracted dungeon map"></canvas><canvas id="map-overlay" aria-label="Draw dungeon area"></canvas></div></div>
+        <div id="link-editor" hidden><p>Linked PDF image</p><img id="linked-image" alt="Selected PDF excerpt" hidden><p id="text-source"></p><button id="save-link" type="button" disabled>Save area link</button></div>
+        <h3>Linked areas</h3><div id="region-list"><p class="empty-links">No areas linked yet.</p></div>
+      </section>
     </section>
+    </div>
   </main>
 </body>
 </html>
