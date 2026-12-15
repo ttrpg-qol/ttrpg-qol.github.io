@@ -11,6 +11,7 @@ const sourceNames = {
   AZfyT: "A Zib for your Thoughts",
   BAM: "Boo's Astral Menagerie",
   BGDIA: "Baldur's Gate: Descent Into Avernus",
+  BotG: "Bestiary of the Greenwold",
   BGG: "Bigby Presents: Glory of the Giants",
   BMT: "The Book of Many Things",
   CM: "Candlekeep Mysteries",

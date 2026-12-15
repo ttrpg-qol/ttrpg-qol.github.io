@@ -23,3 +23,9 @@
 .dnd-stat th { background: #ead9b9; }
 .dnd-stat tr:nth-child(even) td { background: #f5e5c9; }
 .dnd-stat .creature-edition { display: inline-block; margin-bottom: 8px; padding: 3px 8px; border: 1px solid #c9a76b; border-radius: 3px; background: #f5e5c9; color: #7a200d; font: 700 10px/1.4 "DM Sans", sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+.creature-tabs { display: flex; gap: 4px; border-bottom: 1px solid #c9a76b; margin-bottom: 20px; }
+.creature-tabs button { border: 0; border-bottom: 3px solid transparent; background: transparent; padding: 10px 16px; color: #665748; font: 700 13px/1.4 "DM Sans", sans-serif; cursor: pointer; }
+.creature-tabs button[aria-selected="true"] { color: #7a200d; border-bottom-color: #922610; }
+.creature-tabs button:focus-visible { outline: 2px solid #7a200d; outline-offset: -2px; }
+.creature-lore p:not(.source-line) { margin: 1em 0; max-width: 70ch; }
+.creature-detail-notes { margin-top: 20px; padding: 14px 16px; border-left: 4px solid #922610; background: #f5dfd4; color: #7a200d; }

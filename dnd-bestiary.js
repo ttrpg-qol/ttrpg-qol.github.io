@@ -54,12 +54,25 @@ function statblock(m) {
   const special = [['Saving Throws',m.save],['Skills',m.skill]].map(([label,v])=>v ? line(label,Object.entries(v).map(([k,x])=>`${k} ${x}`).join(', ')) : '').join('');
   const group = m.legendaryGroup && legendaryGroups.get(`${m.legendaryGroup.name.toLowerCase()}|${m.legendaryGroup.source.toLowerCase()}`);
   const traits = [['Damage Vulnerabilities',m.vulnerable],['Damage Resistances',m.resist],['Damage Immunities',m.immune],['Condition Immunities',m.conditionImmune],['Senses',[...(m.senses || []), ...(m.passive != null ? [`passive Perception ${m.passive}`] : [])]],['Languages',m.languages]].map(([k,v])=>line(k,list(v))).join('');
-  return `<div class="dnd-stat"><span class="creature-edition">${text(editionFor(m.source) || "Unknown")} creature</span><h1>${text(m.name)}</h1><p><em>${text(sizeOf(m).map(x=>sizes[x] || x).join(' or '))} ${text(type || 'creature')}${align ? `, ${text(m.alignmentPrefix || '')}${text(align)}` : ''}</em></p><hr>${line('Armor Class',ac(m.ac))}${line('Hit Points',m.hp ? `${m.hp.average ?? m.hp.special ?? ''}${m.hp.formula ? ` (${m.hp.formula})` : ''}` : '')}${line('Speed',speed(m.speed))}<hr><div class="ability-scores">${scores}</div><hr>${special}${traits}${line('Challenge',crOf(m))}${line('Proficiency Bonus',m.pbNote || (Number.isFinite(crNumber(m)) ? `+${Math.max(2,Math.ceil(crNumber(m)/4)+1)}` : ''))}<hr>${entries(m.trait)}${spells}${section('Actions',m.action,m.actionHeader)}${section('Bonus Actions',m.bonus,m.bonusHeader)}${section('Reactions',m.reaction,m.reactionHeader)}${section('Legendary Actions',m.legendary,m.legendaryHeader)}${section('Mythic Actions',m.mythic,m.mythicHeader)}${section('Variants',m.variant)}${section('Lair Actions',group?.lairActions || m.lairActions)}${section('Regional Effects',group?.regionalEffects || m.regionalEffects)}${section('Mythic Encounter',group?.mythicEncounter)}<p class="source-line">Source: ${text(getSourceLabel(m.source))}${m.page ? `, p. ${text(m.page)}` : ''} · <a href="https://5e.tools/bestiary.html${urlFor(m)}" target="_blank" rel="noopener">View on 5e.tools</a></p></div>`;
+  return `<div class="dnd-stat"><span class="creature-edition">${text(editionFor(m.source) || "Unknown")} creature</span><h1>${text(m.name)}</h1><p><em>${text(sizeOf(m).map(x=>sizes[x] || x).join(' or '))} ${text(type || 'creature')}${align ? `, ${text(m.alignmentPrefix || '')}${text(align)}` : ''}</em></p><hr>${line('Armor Class',ac(m.ac))}${line('Hit Points',m.hp ? `${m.hp.average ?? m.hp.special ?? ''}${m.hp.formula ? ` (${m.hp.formula})` : ''}` : '')}${line('Speed',speed(m.speed))}<hr><div class="ability-scores">${scores}</div><hr>${special}${traits}${line('Challenge',crOf(m))}${line('Proficiency Bonus',m.pbNote || (Number.isFinite(crNumber(m)) ? `+${Math.max(2,Math.ceil(crNumber(m)/4)+1)}` : ''))}<hr>${entries(m.trait)}${spells}${section('Actions',m.action,m.actionHeader)}${section('Bonus Actions',m.bonus,m.bonusHeader)}${section('Reactions',m.reaction,m.reactionHeader)}${section('Legendary Actions',m.legendary,m.legendaryHeader)}${section('Mythic Actions',m.mythic,m.mythicHeader)}${section('Variants',m.variant)}${section('Lair Actions',group?.lairActions || m.lairActions)}${section('Regional Effects',group?.regionalEffects || m.regionalEffects)}${section('Mythic Encounter',group?.mythicEncounter)}${m.detailNotes?.length ? `<aside class="creature-detail-notes">${entries(m.detailNotes)}</aside>` : ''}<p class="source-line">Source: ${text(getSourceLabel(m.source))}${m.page ? `, p. ${text(m.page)}` : ''}${m.source === 'BotG' ? '' : ` · <a href="https://5e.tools/bestiary.html${urlFor(m)}" target="_blank" rel="noopener">View on 5e.tools</a>`}</p></div>`;
+}
+function creatureDetail(m) {
+  if (!m.lore?.length) return statblock(m);
+  return `<div class="creature-tabs" role="tablist" aria-label="Creature information"><button type="button" role="tab" id="stat-tab" aria-controls="stat-panel" aria-selected="true" tabindex="0" data-creature-tab="stat">Stat block</button><button type="button" role="tab" id="lore-tab" aria-controls="lore-panel" aria-selected="false" tabindex="-1" data-creature-tab="lore">Lore</button></div><div id="stat-panel" role="tabpanel" aria-labelledby="stat-tab">${statblock(m)}</div><div id="lore-panel" role="tabpanel" aria-labelledby="lore-tab" hidden><div class="dnd-stat creature-lore"><h1>${text(m.name)}</h1><h2>Lore</h2>${entries(m.lore)}<p class="source-line">Source: ${text(getSourceLabel(m.source))}${m.lorePage ? `, p. ${text(m.lorePage)}` : ''}</p></div></div>`;
+}
+function selectCreatureTab(tab) {
+  const container = $('#statblock');
+  for (const button of container.querySelectorAll('[data-creature-tab]')) {
+    const selected = button === tab;
+    button.setAttribute('aria-selected', String(selected));
+    button.tabIndex = selected ? 0 : -1;
+    container.querySelector(`#${button.getAttribute('aria-controls')}`).hidden = !selected;
+  }
 }
 function render() {
  const hash = location.hash.slice(1); const found = monsters.find(m=>urlFor(m).slice(1).toLowerCase() === hash.toLowerCase());
  $('#bestiary-main').hidden = !!hash; $('#detail').hidden = !hash;
- if (hash) { $('#statblock').innerHTML = found ? statblock(found) : `<p>${monsters.length ? 'Creature not found.' : 'Loading creature sources…'}</p>`; return; }
+ if (hash) { $('#statblock').innerHTML = found ? creatureDetail(found) : `<p>${monsters.length ? 'Creature not found.' : 'Loading creature sources…'}</p>`; return; }
  const query = $('#search').value.trim().toLowerCase(), min = $('#min').value, max = $('#max').value;
  const filtered = monsters.filter(m => (edition === 'mix' || editionFor(m.source) === edition) && m.name.toLowerCase().includes(query) && (!$('#type').value || typeOf(m) === $('#type').value) && (!$('#size').value || sizeOf(m).includes($('#size').value)) && (!$('#source').value || m.source === $('#source').value) && (!min || crNumber(m) >= Number(min)) && (!max || crNumber(m) <= Number(max)));
  filtered.sort((a,b)=>direction*(sort === 'cr' ? ((crNumber(a)||0)-(crNumber(b)||0)) : String(sort === 'type' ? typeOf(a) : a[sort] || '').localeCompare(String(sort === 'type' ? typeOf(b) : b[sort] || ''))) || a.name.localeCompare(b.name));
@@ -67,6 +80,20 @@ function render() {
  $('#rows').innerHTML = filtered.slice(0,limit).map(m=>`<tr><td><a class="creature-name" href="${urlFor(m)}">${text(m.name)}</a></td><td>${text(crOf(m))}</td><td>${text(typeOf(m))}</td><td>${text(m.source)}</td></tr>`).join('');
  $('#more')?.remove(); if (filtered.length > limit) { const b=document.createElement('button'); b.id='more'; b.textContent=`Show more (${(filtered.length-limit).toLocaleString()} remaining)`; b.onclick=()=>{limit+=200;render()}; $('.table-scroll').after(b); }
 }
+$('#statblock').addEventListener('click', event => {
+  const tab = event.target.closest('[data-creature-tab]');
+  if (tab) selectCreatureTab(tab);
+});
+$('#statblock').addEventListener('keydown', event => {
+  const current = event.target.closest('[data-creature-tab]');
+  if (!current || !['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+  const tabs = [...$('#statblock').querySelectorAll('[data-creature-tab]')];
+  const index = tabs.indexOf(current);
+  const next = event.key === 'Home' ? 0 : event.key === 'End' ? tabs.length - 1 : (index + (event.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
+  event.preventDefault();
+  selectCreatureTab(tabs[next]);
+  tabs[next].focus();
+});
 function options(id, values, label = x=>x) { const select = $(id); for (const v of [...values].sort((a,b)=>label(a).localeCompare(label(b)))) { const o=document.createElement('option'); o.value=v; o.textContent=label(v); select.append(o); } }
 function updateSources() {
  const select = $('#source'), selected = select.value;
