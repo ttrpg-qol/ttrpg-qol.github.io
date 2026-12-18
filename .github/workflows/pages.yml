@@ -31,6 +31,7 @@ jobs:
           cp pf2e-actions.html pf2e-actions.js pf2e-actions.css pf2e-rules.html pf2e-rules.js _site/
           cp dungeon-parser.html dungeon-parser.css dungeon-parser.js dungeon-embed.css pdf.min.js pdf.worker.min.js _site/
           cp world-builder.html world-builder.css world-builder.js _site/
+          cp hexcrawl.html hexcrawl.css hexcrawl.js _site/
           cp pf2e-conditions.html pf2e-conditions.js pf2e-condition-content.js _site/
           cp -R data _site/data
           node scripts/compress-pages-bestiary.mjs _site/data
