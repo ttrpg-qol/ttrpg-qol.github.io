@@ -4,7 +4,7 @@ const getSourceLabel = window.dndBestiarySourceLabel;
 const $ = selector => document.querySelector(selector);
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const sizes = {T:'Tiny',S:'Small',M:'Medium',L:'Large',H:'Huge',G:'Gargantuan',V:'Varies'};
-const alignment = {L:'lawful',N:'neutral',C:'chaotic',G:'good',E:'evil',U:'unaligned',A:'any alignment',NX:'any non-lawful alignment',NY:'any non-chaotic alignment'};
+const alignment = {L:'lawful',N:'neutral',C:'chaotic',G:'good',E:'evil',U:'unaligned',A:'any alignment',NX:'any non-lawful alignment',NY:'any non-chaotic alignment',NG:'any non-good alignment'};
 const sizeOf = m => Array.isArray(m.size) ? m.size : m.size ? [m.size] : [];
 const typeOf = m => typeof m.type === 'string' ? m.type : typeof m.type?.type === 'string' ? m.type.type : m.type?.type?.choose?.join(' or ') || 'Unknown';
 const crOf = m => String(typeof m.cr === 'object' ? m.cr.cr ?? 'Unknown' : m.cr ?? 'Unknown');
@@ -29,17 +29,23 @@ function plainMarkup(value) {
   return s.replace(/\{@h\}/g,'Hit: ');
 }
 const text = v => esc(plainMarkup(v));
+function entryText(value) {
+  return String(value).split(/(\{@creature [^{}]+\})/g).map(part => {
+    const match = /^\{@creature ([^|{}]+)\|([^|{}]+)\|([^{}]+)\}$/.exec(part);
+    return match ? `<a href="${esc(urlFor({name:match[1], source:match[2]}))}">${text(match[3])}</a>` : text(part);
+  }).join('');
+}
 function list(v) { return (Array.isArray(v) ? v : [v]).filter(x => x != null).map(x => typeof x === 'object' ? (x.special || x.note || Object.values(x).map(list).join(' ')) : plainMarkup(x)).join(', '); }
 function entries(value) {
   if (value == null) return '';
-  if (typeof value === 'string' || typeof value === 'number') return `<p>${text(value)}</p>`;
+  if (typeof value === 'string' || typeof value === 'number') return `<p>${entryText(value)}</p>`;
   if (Array.isArray(value)) return value.map(entries).join('');
   if (value.type === 'list') return `<ul>${(value.items || []).map(x => `<li>${typeof x === 'string' ? text(x) : entries(x)}</li>`).join('')}</ul>`;
   if (value.type === 'table') return `<table>${value.caption ? `<caption>${text(value.caption)}</caption>` : ''}<thead><tr>${(value.colLabels || []).map(c=>`<th>${text(c)}</th>`).join('')}</tr></thead><tbody>${(value.rows || []).map(row=>`<tr>${row.map(c=>`<td>${text(typeof c === 'object' ? c.entry ?? c.roll?.exact ?? '' : c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
   const heading = value.name ? `<strong><em>${text(value.name)}.</em></strong> ` : '';
   const children = value.entries ?? value.entry ?? value.items;
-  if (typeof children === 'string') return `<p>${heading}${text(children)}</p>`;
-  if (Array.isArray(children) && typeof children[0] === 'string') return `<p>${heading}${text(children[0])}</p>${entries(children.slice(1))}`;
+  if (typeof children === 'string') return `<p>${heading}${entryText(children)}</p>`;
+  if (Array.isArray(children) && typeof children[0] === 'string') return `<p>${heading}${entryText(children[0])}</p>${entries(children.slice(1))}`;
   return `${heading ? `<p>${heading}</p>` : ''}${entries(children)}`;
 }
 function speed(v) { if (!v) return '—'; return Object.entries(v).filter(([k])=>!['canHover','choose'].includes(k)).map(([k,x])=>`${k === 'walk' ? '' : `${k} `}${typeof x === 'object' ? `${x.number ?? ''} ${x.condition ?? ''}` : x} ft.`).join(', ') + (v.canHover ? ' (hover)' : ''); }
@@ -74,7 +80,7 @@ function render() {
  $('#bestiary-main').hidden = !!hash; $('#detail').hidden = !hash;
  if (hash) { $('#statblock').innerHTML = found ? creatureDetail(found) : `<p>${monsters.length ? 'Creature not found.' : 'Loading creature sources…'}</p>`; return; }
  const query = $('#search').value.trim().toLowerCase(), min = $('#min').value, max = $('#max').value;
- const filtered = monsters.filter(m => (edition === 'mix' || editionFor(m.source) === edition) && m.name.toLowerCase().includes(query) && (!$('#type').value || typeOf(m) === $('#type').value) && (!$('#size').value || sizeOf(m).includes($('#size').value)) && (!$('#source').value || m.source === $('#source').value) && (!min || crNumber(m) >= Number(min)) && (!max || crNumber(m) <= Number(max)));
+ const filtered = monsters.filter(m => (edition === 'mix' || editionFor(m.source) === edition) && [m.name, ...(m.aliases || [])].some(name => name.toLowerCase().includes(query)) && (!$('#type').value || typeOf(m) === $('#type').value) && (!$('#size').value || sizeOf(m).includes($('#size').value)) && (!$('#source').value || m.source === $('#source').value) && (!min || crNumber(m) >= Number(min)) && (!max || crNumber(m) <= Number(max)));
  filtered.sort((a,b)=>direction*(sort === 'cr' ? ((crNumber(a)||0)-(crNumber(b)||0)) : String(sort === 'type' ? typeOf(a) : a[sort] || '').localeCompare(String(sort === 'type' ? typeOf(b) : b[sort] || ''))) || a.name.localeCompare(b.name));
  $('#count').textContent = filtered.length.toLocaleString(); $('#empty').hidden = !!filtered.length || !monsters.length;
  $('#rows').innerHTML = filtered.slice(0,limit).map(m=>`<tr><td><a class="creature-name" href="${urlFor(m)}">${text(m.name)}</a></td><td>${text(crOf(m))}</td><td>${text(typeOf(m))}</td><td>${text(m.source)}</td></tr>`).join('');

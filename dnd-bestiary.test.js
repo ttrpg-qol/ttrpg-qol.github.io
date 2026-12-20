@@ -32,7 +32,7 @@ test('classic scripts load the local bestiary without fetch', async () => {
     vm.runInContext(readFileSync(new URL(file, import.meta.url), 'utf8'), context, {filename:file});
   }
   const greenwold = context.window.dndGreenwoldCreatures;
-  assert.equal(greenwold.length, 86);
+  assert.equal(greenwold.length, 245);
   assert.equal(new Set(greenwold.map(m => `${m.name.toLowerCase()}|${m.source.toLowerCase()}`)).size, greenwold.length);
   for (const name of ['Animated Shawl', 'Bewitched Shears', 'Hungry Tapestry', 'Vengeful Taxidermy', 'Annwyn', 'Arbolent']) {
     const creature = greenwold.find(m => m.name === name);
@@ -49,8 +49,39 @@ test('classic scripts load the local bestiary without fetch', async () => {
   assert.match(entry('Barnacle Mound').action.find(a => a.name === 'Bite').entries[0], /piercing damage/);
   assert.match(entry('Birdfolk').lore[0], /adhere to tight-knit communities/);
   assert.match(entry('Aerodom Birdfolk').action.find(a => a.name === 'Talon').entries[0], /^Melee Weapon Attack/);
-  assert.match(entry('Aerodom Birdfolk').trait.find(t => t.name === 'Tempest Summoning').entries[0], /thunderhead \(p\. 142\)/);
+  assert.match(entry('Aerodom Birdfolk').trait.find(t => t.name === 'Tempest Summoning').entries[0], /Thunderhead\|BotG\|thunderhead} \(p\. 142\)/);
   const ability = (creature, section, name) => entry(creature)[section].find(item => item.name.startsWith(name)).entries.join(' ');
+  assert.match(ability('Sea Witch', 'trait', 'Adept Swimmer'), /DC 11 Athletics check/);
+  assert.match(ability('Sea Witch', 'action', 'Call of the Waves'), /2d8 bludgeoning damage/);
+  assert.match(ability('Shroud Spinner Spider', 'action', 'Weave Darkness'), /30-foot-radius sphere/);
+  assert.match(ability('Skydrifter', 'action', 'Tendril'), /DC 18 Constitution saving throw.*repeat the DC 18 saving throw/);
+  assert.match(ability('Skydrifter', 'action', 'Engulf'), /DC 16 Dexterity saving throw/);
+  assert.match(ability('Spore Lynx', 'action', 'Spore Influence'), /stunned until the end of its next turn/);
+  assert.equal(entry('Ungual Ogre').speed.walk, 30);
+  assert.match(ability('Ungual Ogre', 'action', 'Greatclub'), /bludgeoning damage/);
+  assert.match(ability('Ungual Ogre', 'variant', 'Ungual Ogre Clan Traits'), /Ram attack \(\+6 to hit, 2d8 \+ 4 bludgeoning damage\)/);
+  assert.ok(!entry('Mummified Noble').trait.some(item => item.name === 'Avertissement'));
+  assert.match(ability('Mummified Noble', 'bonus', 'Avertissement'), /warning/);
+  assert.match(ability('Overbright Sundew', 'action', 'Digest'), /creature grappled by the sundew/);
+  assert.match(ability('Puca', 'action', 'Multiattack'), /strike action only once/);
+  assert.match(ability('Queen Crab', 'action', 'Claw'), /reach 0 ft\./);
+  assert.ok(entry('Ring the Copper - Merry Trickster').action.some(item => item.name === 'Mirthful Breath (Recharge 5–6)'));
+  assert.match(ability('Aether the Blue - Master of Lore', 'action', 'Multiattack'), /Frightful Presence.*one with his bite and two with his claws/);
+  assert.match(ability('Blackrift Raider', 'action', 'Handaxe'), /slashing damage/);
+  assert.match(ability('Blackrift Raider, Steel Priest', 'action', 'Greataxe'), /slashing damage/);
+  assert.match(entry('Brier-Cursed Unicorn').legendaryHeader.join(' '), /3 legendary actions/);
+  assert.match(ability('Brier-Cursed Unicorn', 'legendary', 'Sickening Aura'), /DC 15 Constitution saving throw/);
+  assert.match(ability('Buccaneer Captain', 'trait', 'Adept Swimmer'), /DC 12 Athletics check/);
+  for (const [creature, action] of [['Feral Warrior', 'Pinning Strike'], ['Peryton King', 'Glare of Vengeance'], ['Harbinger Vulture', 'Frightening Display'], ['Herald of Rot', 'Poisoned Dagger']]) {
+    assert.match(ability(creature, 'action', action), /repeat the saving throw at the end of each of its turns/);
+  }
+  assert.match(ability('Harbinger Vulture', 'action', 'Frightening Display'), /for 1 minute/);
+  assert.match(ability('Herald of Rot', 'action', 'Poisoned Dagger'), /poisoned for 1 minute/);
+  assert.match(ability('Herald of Rot', 'action', 'Sacred Ooze'), /DC 15 Constitution saving throw/);
+  assert.match(ability('Giant Kingfisher', 'trait', 'Swoop'), /beak attack/);
+  assert.match(ability('Lionshark Invader', 'action', 'Bite'), /piercing damage/);
+  assert.match(ability('Lionshark Invader', 'action', 'Churn Water'), /For 1 hour/);
+  assert.match(ability('Living Cesspool', 'action', 'Sticky Pseudopods'), /12 \(2d8 \+ 3\) bludgeoning damage plus 5 \(1d8\) acid damage.*escape DC 15.*up to four targets restrained/);
   assert.match(ability('Caprini', 'bonus', 'Blind'), /may channel the reflective light/);
   assert.match(JSON.stringify(entry('Cryptsteed').detailNotes), /Cryptsteed Riders.*Rough Shod Run/);
   assert.match(ability('Bodden Cyclops', 'action', 'Hypno-Beam'), /a critical fail/);
@@ -101,6 +132,9 @@ test('classic scripts load the local bestiary without fetch', async () => {
     assert.equal(button['aria-pressed'], 'true');
   }
   buttons[0].click();
+  element('#search').value = 'Ravenous Tapestry';
+  vm.runInContext('render()', context);
+  assert.match(element('#rows').innerHTML, /Hungry Tapestry/);
   element('#search').value = 'Greater Anchored Spirit';
   vm.runInContext('render()', context);
   assert.match(element('#rows').innerHTML, /Greater Anchored Spirit/);
@@ -113,6 +147,12 @@ test('classic scripts load the local bestiary without fetch', async () => {
   assert.match(element('#statblock').innerHTML, /An anchored spirit is created when a necromancer/);
   assert.match(element('#statblock').innerHTML, /Bestiary of the Greenwold \(BotG\), p\. 4/);
   assert.doesNotMatch(element('#statblock').innerHTML, /View on 5e\.tools/);
+  context.location.hash = '#aerodom%20birdfolk_botg';
+  vm.runInContext('render()', context);
+  assert.match(element('#statblock').innerHTML, /href="#thunderhead_botg">thunderhead<\/a>/);
+  context.location.hash = '#thunderhead_botg';
+  vm.runInContext('render()', context);
+  assert.match(element('#statblock').innerHTML, /<h1>Thunderhead<\/h1>/);
   context.location.hash = '#anchored%20spirit_botg';
   vm.runInContext('render()', context);
   assert.match(element('#statblock').innerHTML, /An anchored spirit is created when a necromancer/);
@@ -124,15 +164,6 @@ test('classic scripts load the local bestiary without fetch', async () => {
   vm.runInContext('render()', context);
   assert.equal(element('#count').textContent, '0');
 });
-
-
-
-
-
-
-
-
-
 
 
 
