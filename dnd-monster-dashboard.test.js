@@ -1,0 +1,11 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import vm from 'node:vm';
+const script=readFileSync(new URL('./dnd-monster-dashboard.js',import.meta.url),'utf8');
+const splitSource=script.slice(script.indexOf('function split('),script.indexOf('\nconst fmt='));
+const context=vm.createContext({metrics:{hp:{get:m=>m.value}}});
+vm.runInContext(splitSource,context);
+const split=values=>context.split(values.map((value,i)=>({name:String(i),source:'X',value})),'hp');
+test('cutoff ties stay together in the central segment',()=>{const result=split([1,2,2,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]);assert.deepEqual(Array.from(result.low,x=>x.value),[1]);assert.deepEqual(Array.from(result.high,x=>x.value),[16,17,18]);assert.equal(result.central.filter(x=>x.value===2).length,3);});
+test('all equal values remain included',()=>{const result=split(Array(20).fill(10));assert.equal(result.central.length,20);assert.equal(result.low.length+result.high.length,0);});

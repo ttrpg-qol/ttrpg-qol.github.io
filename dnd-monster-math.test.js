@@ -1,0 +1,14 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import vm from 'node:vm';
+const context=vm.createContext({window:{}});
+vm.runInContext(readFileSync(new URL('./dnd-monster-math.js',import.meta.url),'utf8'),context);
+const math=context.window.dndMonsterMath;
+const creatures=JSON.parse(readFileSync(new URL('./data/dnd-bestiary.json',import.meta.url),'utf8')).monster;
+const monster=name=>creatures.find(m=>m.source==='XMM'&&m.name===name);
+const plain=x=>JSON.parse(JSON.stringify(x));
+test('dice calculations account for modifiers',()=>assert.deepEqual(plain(math.dice('2d8 + 4')),{min:6,avg:13,max:20}));
+test('multiattack sums all primary damage components for every attack',()=>assert.deepEqual(plain(math.damage(monster('Adult Red Dragon'))),{min:33,avg:54,max:78}));
+test('multiattack can choose among named attack types',()=>assert.deepEqual(plain(math.damage(monster('Abominable Yeti'))),{min:22,avg:42,max:62}));
+test('unknown multiattack patterns are excluded',()=>assert.equal(math.damage({action:[{name:'Multiattack',entries:['The creature attacks in a special manner.']},{name:'Bite',entries:['{@h} 5 ({@damage 1d6 + 2}) damage.']}]}),null));

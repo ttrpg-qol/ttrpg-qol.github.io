@@ -2,6 +2,11 @@
 // Full source titles follow the 5etools source map. ICC and WoW are archive-specific
 // sources and are labeled by their commonly used titles.
 const sourceNames = {
+  ABH: "Astarion's Book of Hungers",
+  "DrDe-BD": "Dragon Delves: Baker's Doesn't",
+  MisMV2: "Misplaced Monsters: Volume 2",
+  PL: "Project_Lamordia",
+  RWG: "Red Wizards' Gambit",
   AAG: "Astral Adventurer's Guide",
   AI: "Acquisitions Incorporated",
   "AitFR-AVT": "Adventures in the Forgotten Realms: A Verdant Tomb",
