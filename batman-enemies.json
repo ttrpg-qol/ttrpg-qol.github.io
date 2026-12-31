@@ -1,0 +1,147 @@
+[
+  {
+    "name": "Member Of Robin’s Gang",
+    "page": 214,
+    "text": "PL: 1 HP: 8\nIL: 4\nStrength: +1 Constitution: +0\nDexterity: +2* Intelligence: +0\nPerception: +1 Willpower:  +0\nDEF: 12 DD bonus: +1\nInitiative: 13\nMA: +2, DD 1D4 (temporary) RA: +0, DD 0\nCapacities:  30 meters of movement per movement \naction. Can move over vertical, slippery, or  sloped \nsurfaces without incurring a penalty."
+  },
+  {
+    "name": "SWAT Agent",
+    "page": 214,
+    "text": "PL: 2 HP: 21\nIL: 11\nStrength: +0 Constitution: +1\nDexterity: +1 Intelligence: +0\nPerception: +0 Willpower: +0\nDEF: 11, DR 3 DD bonus: 0\nInitiative: 11\nMA: +1, DD 1D6 (temporary) RA: +4, DD 2D8\nCapacities: RA bonus."
+  },
+  {
+    "name": "GCPD Officer",
+    "page": 215,
+    "text": "PL: 1 HP: 8\nIL: 4\nStrength: +1 Constitution: +0\nDexterity: +0 Intelligence: +0\nPerception: +0 Willpower: +1*\nDEF: 10 DD bonus: +1\nInitiative: 10\nMA: +1, DD 1D6 (temporary) RA: +1, DD 1D8\nCapacities:  +2 bonus for actions performed while \nstressed; +5 bonus for all actions related to the GCPD \n(knowledge regarding an institution or agent, obtaining \naid, etc.)"
+  },
+  {
+    "name": "Crazy Inmates",
+    "page": 215,
+    "text": "PL: 1 HP: 6\nIL: 6\nStrength: +0 Constitution: +0\nDexterity: +0 Intelligence: +0\nPerception: +0 Willpower: +1\nDEF: 10 DD bonus: 0\nInitiative: 11\nMA: +1, 1D4 (temporary) + Slowed\nRA: +0, DD 0\nCapacities: IL score × 2. Harassment (inflicts Slowed)."
+  },
+  {
+    "name": "Assassins Of The League",
+    "page": 215,
+    "text": "PL: 2 HP: 17\nIL: 9\nStrength: +1 Constitution: +1\nDexterity: +1* Intelligence: +0\nPerception: +1 Willpower: -1\nDEF: 13, DR 3 DD bonus: +3\nInitiative: 11\nMA: +4, DD 1D6 RA: +1, 1D12\nCapacities: +3 bonus for tests of discretion (Dexterity). \nBonus to DD and for MA. 30 meters of movement per \nmovement action."
+  },
+  {
+    "name": "Bat-Robots",
+    "page": 215,
+    "text": "PL: 3  HP: 20\nIL: 10\nStrength: +5 Constitution: +0\nDexterity: -2 Intelligence: -3\nPerception: +3 Willpower: +0\nDEF: 10, DR 5 DD bonus: +3\nInitiative: 10\nMA: +2, DD 1D8 (temporary) RA: +2, DD 1D6\nCapacities: infrared vision. Invulnerable to gas, poison, \nviruses, etc."
+  },
+  {
+    "name": "Brutes",
+    "page": 216,
+    "text": "PL: 2 HP: 22\nIL: 11\nStrength: +3* Constitution: +2\nDexterity: +1 Intelligence: -1\nPerception: -1 Willpower: -1\nDEF: 11 DD bonus: +3\nInitiative: 11\nMA: +3, DD 1D6 (temporary) RA: +1, DD 1D10\nCapacities:  MA DD may not be temporary. Charge: \nrequires a movement action to be performed (run of at \nleast 5 meters) to benefit from +1D6 to the MA DD."
+  },
+  {
+    "name": "Anonymous Citizens",
+    "page": 216,
+    "text": "PL: 0 HP: 4\nIL: 2\nStrength: -1 Constitution: +0\nDexterity: -1 Intelligence: +1\nPerception: +0 Willpower:  +1\nDEF: 9 DD bonus: -1\nInitiative: 9\nMA: +0, DD 1D4 (temporary) RA: +0, DD 0\nCapacities: none"
+  },
+  {
+    "name": "Prisoners",
+    "page": 216,
+    "text": "PL: 1 HP: 8\nIL: 5\nStrength: +2 Constitution: +1\nDexterity: +0 Intelligence: +0\nPerception: -1 Willpower: -1\nDEF: 10 DD bonus: +2\nInitiative: 10\nMA: +1, DD 1D6 (temporary) RA: +0, DD 0\nCapacities:  +5 bonus for all actions related to the mob \n(knowledge regarding a criminal or gang, getting aid \nor some information, etc.) Outnumber (if the number \nof  adversaries is lower than those rallied by the pris -\noner for combat, the prisoner gains a +2 bonus to their \nMA score)."
+  },
+  {
+    "name": "DEVGRU",
+    "page": 216,
+    "text": "PL: 2 HP: 21\nIL: 11\nStrength: +2 Constitution: +1\nDexterity: -1 Intelligence: +0\nPerception: +0 Willpower: +0*\nDEF: 13, DR 4 DD bonus: +2\nInitiative: 9\nMA: +1, DD 1D4 RA: +2, DD 2D8\nCapacities: night vision and radio contact."
+  },
+  {
+    "name": "Combat Drones",
+    "page": 216,
+    "text": "PL: 1 HP: 8 \nIL: 8\nStrength: -3 Constitution: -3\nDexterity: +3 Intelligence: -\nPerception: +2 Willpower: -\nDEF: 13, DR 1 DD bonus: 0\nInitiative: 13\nMA: +0, DD 0 RA: +2, DD 1D6\nCapacities:  movement through the air (30 meters per \nmovement action). Infrared vision."
+  },
+  {
+    "name": "Bloom’s Gang",
+    "page": 217,
+    "text": "PL: 1 HP: 8\nIL: 8\nStrength: +3 Constitution: +0\nDexterity: -2 Intelligence: -2\nPerception: +1 Willpower: +2\nDEF: 8 DD bonus: +3\nInitiative: 8\nMA: +2, DD 1D8 RA: +0, DD 0\nCapacities:  Strength bonus. Non-temporary MA DD. \nIL score doubled. Terrifying (inflicts Surprise on oppo -\nnents during the first round of combat)."
+  },
+  {
+    "name": "Harley Quinn’s Gang",
+    "page": 217,
+    "text": "PL: 1 HP: 10\nIL: 5\nStrength: +0 Constitution: +0\nDexterity: +2 Intelligence: +0\nPerception: +1 Willpower: +0\nDEF: 12 DD bonus: 0\nInitiative: 12\nMA: +1, DD 1D4 (temporary) RA: +3, DD 2D6\nCapacities: RA bonus."
+  },
+  {
+    "name": "The Joker’s Gang",
+    "page": 217,
+    "text": "PL: 1 HP: 8\nIL: 4\nStrength: +1 Constitution: +0\nDexterity: +0 Intelligence: -1\nPerception: +1 Willpower: +2*\nDEF: 14, DR 2 DD bonus: +1\nInitiative: 10\nMA: +2, DD 1D8 (temporary) RA: +2, DD 1D10\nCapacities: DEF bonus, bonus for attacks and Willpower."
+  },
+  {
+    "name": "The Penguin’s Gang",
+    "page": 217,
+    "text": "PL: 2 HP: 16\nIL: 8\nStrength: +0 Constitution: +1\nDexterity: +0 Intelligence: +1\nPerception: +1* Willpower: +0\nDEF: 10, DR 2 DD bonus: 0\nInitiative: 10\nMA: +0, DD 1D4 (temporary)\nRA: +2, DD 1D6 + Immobilized.\nCapacities: net-thrower."
+  },
+  {
+    "name": "Prof. Pyg’s Gang",
+    "page": 218,
+    "text": "PL: 3 HP: 27\nIL: 14\nStrength: +4 Constitution: +1\nDexterity: +0 Intelligence: -3\nPerception: -2 Willpower: -2\nDEF: 10, DR 3 DD bonus: +4\nInitiative: 10\nMA: +4, DD 1D10 RA: +0, DD 0\nCapacities:  Terrifying (inflicts Surprise on opponents \nduring the first round of combat)."
+  },
+  {
+    "name": "Red Hood’s Gang",
+    "page": 218,
+    "text": "PL: 1 HP: 10\nIL: 5\nStrength: +0 Constitution: +0\nDexterity: +2 Intelligence: +0\nPerception: -1 Willpower: +1*\nDEF: 12 DD bonus: 0\nInitiative: 12\nMA: +0, DD 1D4 (temporary) RA: +2, DD 1D10 +2\nCapacities: bonus to the RA DD."
+  },
+  {
+    "name": "The Riddler’s Gang",
+    "page": 218,
+    "text": "PL: 2 HP: 14\nIL: 7\nStrength: +1 Constitution: +2\nDexterity: +1 Intelligence: +2*\nPerception: +0 Willpower: +0\nDEF: 11, DR 2 DD bonus: +1\nInitiative: 11\nMA: +1, DD 1D6 (temporary) RA: +1, DD 1D8\nCapacities: characteristics bonus."
+  },
+  {
+    "name": "Belle Reve Sanitorium Guards",
+    "page": 218,
+    "text": "PL: 2 HP: 16\nIL: 8\nStrength: +1* Constitution: +0\nDexterity: +0 Intelligence: +0\nPerception: +1 Willpower: +1\nDEF: 10 DD bonus: +1\nInitiative: 10\nMA: +2, DD 1D6 (temporary) RA: +0, DD 1D10\nCapacities:  +5 bonus for actions performed while \nStressed."
+  },
+  {
+    "name": "Guards",
+    "page": 218,
+    "text": "PL: 1 HP: 12\nIL: 6\nStrength: +1 Constitution: +2\nDexterity: -1 Intelligence: +0\nPerception: +1* Willpower: +0\nDEF: 9 DD bonus: +1\nInitiative: 9\nMA: +2, DD 1D6 (temporary) + Stunned \nand Knocked over\nRA: +0, DD 1D10\nCapacities:  +2 bonus for all tests performed while \nstressed. Bonus of +2 for all tests of knowledge about the \nmob (gangs, organizations, individuals, etc.)"
+  },
+  {
+    "name": "Ghost Dragons",
+    "page": 219,
+    "text": "PL: 2 HP: 20\nIL: 10\nStrength: +2 Constitution: +0\nDexterity: +2* Intelligence: +0\nPerception: +1 Willpower: +0\nDEF: 12, DR 2 DD bonus: +2\nInitiative: 16\nMA: +2, DD 1D10+3 RA: +1, DD 1D6\nCapacities:  sword of fire. Initiative bonus. Bonus of +5 \nfor all tests concerning Ghost Dragons (knowledge of, \nobtaining aid, etc.)"
+  },
+  {
+    "name": "Owls",
+    "page": 219,
+    "text": "PL: 2 HP: 18\nIL: 9\nStrength: +0 Constitution: +2*\nDexterity: +2 Intelligence: +1\nPerception: +1 Willpower: +1\nDEF: 12 DD bonus: 0\nInitiative: 12\nMA: +3, DD 1D10 RA: +1, DD 1D8\nCapacities:  regeneration (regains 2 HP per round). \nVulnerability to cold (HP score -2 per degree below \n0°C). Outnumber (if the number of adversaries is lower \nthan those rallied by the Owl for combat, the Owl gains a \n+2 bonus to their MA score)."
+  },
+  {
+    "name": "Man-Bat Ultra Commando",
+    "page": 220,
+    "text": "PL: 3 HP: 24 \nIL: 12\nStrength: +3* Constitution: +2\nDexterity: -3 Intelligence: -2\nPerception: +2 Willpower: +0\nDEF: 7, DR 3 DD bonus: +3\nInitiative: 12\nMA: +3, DD 1D10 RA: +0, DD 0\nCapacities:  Initiative bonus. Movement through the air \n(40 meters per movement action). Terrifying (inflicts \nSurprise on opponents during the first round of combat). \nSonar (vision in total or partial darkness)."
+  },
+  {
+    "name": "Members Of The GCPD Anti-Riot Team",
+    "page": 220,
+    "text": "PL: 1 HP: 11\nIL: 6\nStrength: +1* Constitution: +1\nDexterity: +0 Intelligence: +0\nPerception: +0 Willpower: +0\nDEF: 14, DR 4 DD bonus: +1\nInitiative: 10\nMA: +2, DD 1D6 (temporary)\nRA: +1, DD 1D6 (temporary)\nCapacities: MA bonus. Invulnerable to gas."
+  },
+  {
+    "name": "Hounds",
+    "page": 220,
+    "text": "PL: 0 HP: \nIL: 8\nStrength: +2 Constitution: +3\nDexterity: +2 Intelligence: -\nPerception: +5* Willpower: -\nDEF: 12 DD bonus: +2\nInitiative: 12\nMA: +4, DD 1D6 RA: -\nCapacities:  bonus to MA, characteristics, and IL. 30 \nmeters of movement per movement action. Keen sense \nof smell (act in partial darkness without penalty)."
+  },
+  {
+    "name": "Carnivorous Plants",
+    "page": 220,
+    "text": "PL: 0 HP: 8\nIL: 4\nStrength: +0* Constitution: +2\nDexterity: -3 Intelligence: -\nPerception: -3 Willpower: -\nDEF: 7 DD bonus: 0\nInitiative: 7\nMA: +2, DD 1D6 + Immobilized RA: -\nCapacities:  movement impossible. Inflicts Immobilized \n(test of Strength in opposition to cancel)."
+  },
+  {
+    "name": "Carnivorous Plants Rex",
+    "page": 220,
+    "text": "PL: 2 HP: 18\nIL: 9\nStrength: +4* Constitution: +2\nDexterity: +0 Intelligence: -\nPerception: +1 Willpower: -\nDEF: 10 DD bonus: +4\nInitiative: 10\nMA: +3, DD 1D8 + Paralyzed RA: -\nCapacities:  movement impossible. Inflicts Paralyzed \n(test of Strength in opposition to cancel)."
+  },
+  {
+    "name": "Thugs",
+    "page": 221,
+    "text": "PL: 1 HP: 10\nIL: 5\nStrength: +1 Constitution: +2\nDexterity: +1 Intelligence: -1\nPerception: +1 Willpower: -2\nDEF: 11 DD bonus: +1\nInitiative: 11\nMA: +1, DD 1D6 (temporary) RA: +1, DD 2D6\nCapacities:  +5 bonus for all actions related to the mob \n(knowledge about a thug or gang, obtaining aid or \ninformation, etc.) Bonus of +3 to tests of discretion \n(Dexterity)."
+  },
+  {
+    "name": "Hazmat Thugs",
+    "page": 221,
+    "text": "PL: 2 HP: 13\nIL: 7\nStrength: +0 Constitution: +1\nDexterity: +1 Intelligence: +2\nPerception: -1 Willpower: -1\nDEF: 11 DD bonus: +0\nInitiative: 10\nMA: +0, DD 1D4 (temporary) RA: +2, DD 2D8\nCapacities: Invulnerable to gas."
+  }
+]
