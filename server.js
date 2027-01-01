@@ -164,7 +164,11 @@ createServer(async (request, response) => {
     }
     return;
   }
-  const relativePath = pathname === "/" ? "index.html" : pathname.slice(1);
+  if (pathname === "/strait-navigation") {
+    response.writeHead(308, { Location: "/strait-navigation/" }).end();
+    return;
+  }
+  const relativePath = pathname === "/" ? "index.html" : pathname === "/strait-navigation/" ? "strait-navigation/index.html" : pathname.slice(1);
   const filePath = normalize(join(root, relativePath));
   if (!filePath.startsWith(root)) {
     response.writeHead(403).end("Forbidden");
