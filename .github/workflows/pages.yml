@@ -33,7 +33,8 @@ jobs:
           cp batman-character.html batman-character.js batman-reference.html batman-reference.js batman-enemies.json batman-named.json batman-ways.js batman-traits.js batman-creator-rules.js batman.css _site/
           cp dungeon-parser.html dungeon-parser.css dungeon-parser.js dungeon-embed.css pdf.min.js pdf.worker.min.js _site/
           cp world-builder.html world-builder.css world-builder.js _site/
-          cp hexcrawl.html hexcrawl.css hexcrawl.js _site/
+          cp hexcrawl.html hexcrawl.css hexcrawl.js hexcrawl-grid.js _site/
+          cp -R strait-navigation _site/strait-navigation
           cp pf2e-conditions.html pf2e-conditions.js pf2e-condition-content.js _site/
           cp -R data _site/data
           node scripts/compress-pages-bestiary.mjs _site/data

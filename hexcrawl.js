@@ -1,3 +1,4 @@
+import { hexId, hexCenter, hexPoints, hexMapSize } from './hexcrawl-grid.js';
 const STORAGE = 'relic-hexcrawl-v1';
 const terrains = { Plains: '#728d58', Forest: '#41684d', Hills: '#987f56', Mountains: '#777d78', Swamp: '#5b7462', Desert: '#bd9e61', Water: '#527f91', Tundra: '#92a7a4' };
 const $ = id => document.getElementById(id);
@@ -13,18 +14,17 @@ function validate(data) {
   return { version: 1, name: data.name, columns: data.columns, rows: data.rows, scale: data.scale, hexes };
 }
 try { const stored = localStorage.getItem(STORAGE); if (stored) crawl = validate(JSON.parse(stored)); } catch { $('status').textContent = 'Could not load the saved crawl.'; }
-const hexId = (col, row) => String(col).padStart(2, '0') + String(row).padStart(2, '0');
 const getHex = id => crawl.hexes[id] || { terrain: 'Plains', location: '', notes: '', travel: '' };
 function save() { try { localStorage.setItem(STORAGE, JSON.stringify(crawl)); $('status').textContent = 'Saved in this browser'; } catch { $('status').textContent = 'Could not save in this browser; download your crawl.'; } }
 function draw() {
   const svg = $('map'); svg.replaceChildren();
-  const width = 90 + (crawl.columns - 1) * 67.5, height = 80 + (crawl.rows - 1) * 78 + (crawl.columns > 1 ? 39 : 0);
+  const [width, height] = hexMapSize(crawl.columns, crawl.rows);
   svg.setAttribute('viewBox', `0 0 ${width} ${height}`); svg.setAttribute('width', width); svg.setAttribute('height', height);
   const ns = 'http://www.w3.org/2000/svg';
   for (let c = 1; c <= crawl.columns; c++) for (let r = 1; r <= crawl.rows; r++) {
-    const id = hexId(c, r), hex = getHex(id), x = 45 + (c - 1) * 67.5, y = 40 + (r - 1) * 78 + (c % 2 === 0 ? 39 : 0);
+    const id = hexId(c, r), hex = getHex(id), [x, y] = hexCenter(c, r);
     const group = document.createElementNS(ns, 'g'); group.setAttribute('class', `hex${id === selected ? ' selected' : ''}`); group.setAttribute('tabindex', '0'); group.setAttribute('role', 'button'); group.setAttribute('aria-label', `Hex ${id}, ${hex.terrain}${hex.location ? ', ' + hex.location : ''}`);
-    const polygon = document.createElementNS(ns, 'polygon'); polygon.setAttribute('points', `${x-45},${y} ${x-22.5},${y-39} ${x+22.5},${y-39} ${x+45},${y} ${x+22.5},${y+39} ${x-22.5},${y+39}`); polygon.setAttribute('fill', terrains[hex.terrain]); group.append(polygon);
+    const polygon = document.createElementNS(ns, 'polygon'); polygon.setAttribute('points', `${hexPoints(x, y).map(point => point.join(",")).join(" ")}`); polygon.setAttribute('fill', terrains[hex.terrain]); group.append(polygon);
     const label = document.createElementNS(ns, 'text'); label.setAttribute('x', x); label.setAttribute('y', y + (hex.location ? 0 : 4)); label.textContent = id; group.append(label);
     if (hex.location) { const marker = document.createElementNS(ns, 'text'); marker.setAttribute('x', x); marker.setAttribute('y', y + 19); marker.setAttribute('class', 'marker'); marker.textContent = '✦'; group.append(marker); }
     const select = () => { selected = id; render(); }; group.addEventListener('click', select); group.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); select(); $('terrain').focus(); } }); svg.append(group);
