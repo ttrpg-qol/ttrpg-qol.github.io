@@ -1,5 +1,5 @@
 import {hexCenter,hexPoints,hexMapSize,hexId} from '../hexcrawl-grid.js';
-import {CELLS,SIZE,coord,neighbors,edgeKey,newGame,move,waitTurn,lookout,rest,monsterVisible,addEnemyShip,enemyShipVisible,narrowVisible,canRest,manWheel,readWinds,plotNavigation,rigLines,tackWind,DIFFICULTY_BY_PHASE} from './game.js';
+import {CELLS,SIZE,coord,neighbors,edgeKey,newGame,move,waitTurn,lookout,rest,monsterVisible,addEnemyShip,enemyShipVisible,narrowVisible,canRest,manWheel,readWinds,plotNavigation,rigLines,tackWind,toggleCheckDamage,DIFFICULTY_BY_PHASE} from './game.js';
 
 const $=id=>document.getElementById(id);
 const NS='http://www.w3.org/2000/svg';
@@ -128,8 +128,22 @@ function drawDial() {
   }
   dial.append(label(140,130,phases[game.time],{class:'dial-label'}),label(140,147,`${game.time<4?'DAY':'NIGHT'} · ${game.time+1}/8`,{class:'dial-sub'}),label(140,167,`${DIFFICULTY_BY_PHASE[game.time]}`,{class:'dial-current-dc'}));
 }
+function renderDamage() {
+  for(const toggle of document.querySelectorAll('.damage-toggle')) {
+    const id=toggle.dataset.check, action=$(id), damaged=game.damagedChecks.has(id);
+    const name=action.firstChild.textContent.trim().replace(/(?: check)? successful$/,'');
+    action.classList.toggle('damaged',damaged);
+    if(damaged)action.setAttribute('aria-description','Damaged');
+    else action.removeAttribute('aria-description');
+    toggle.classList.toggle('repair',damaged);
+    toggle.textContent=damaged?'Repair':'Damaged';
+    toggle.setAttribute('aria-label',`${damaged?'Repair':'Damage'} ${name}`);
+    toggle.disabled=game.finished;
+  }
+}
 function render(focusID) {
   renderMap(focusID);drawDial();
+  renderDamage();
   $('discovered').textContent=dmMode?`DM view · ${CELLS.length} visible`:`${game.seen.size} / ${CELLS.length} charted`;
   $('moves').textContent=game.moves;$('rests').textContent=game.rests;$('visited').textContent=game.visited.size;
   $('lookout').disabled=game.finished||game.lookout;$('rest').disabled=!canRest(game);
@@ -232,6 +246,9 @@ $('winds').addEventListener('click',()=>performCheck(readWinds,'Read waves and w
 $('plot').addEventListener('click',()=>performCheck(plotNavigation,'Plotting and navigating successful.'));
 $('rig').addEventListener('click',()=>performCheck(rigLines,'Rigging lines successful.'));
 $('tack').addEventListener('click',()=>performCheck(tackWind,'Tacking the wind successful.'));
+for(const toggle of document.querySelectorAll('.damage-toggle')) {
+  toggle.addEventListener('click',()=>{if(toggleCheckDamage(game,toggle.dataset.check))renderDamage();});
+}
 $('new-level').addEventListener('click',start);
 $('next-level').addEventListener('click',start);
 start();
