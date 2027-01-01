@@ -309,7 +309,7 @@ test('Difficulty labels distinguish sunrise and sunset, daylight and night',()=>
   assert.deepEqual(DIFFICULTY_BY_PHASE,['Hard','Regular','Regular','Hard','Harder','Harder','Harder','Harder']);
 });
 
-test('new levels never announce wind until a successful action, even with sunrise winds scheduled',()=>{
+test('new levels and every successful skill check leave sunrise winds pending until sailing',()=>{
   const rng=random(129);
   let game;
   for(let i=0;i<100;i++) {
@@ -320,10 +320,13 @@ test('new levels never announce wind until a successful action, even with sunris
   assert.ok(game.windSchedule.has(0));
   assert.equal(move(game,null),'not-adjacent');
   assert.deepEqual(game.events,[]);
-  readWinds(game);
-  assert.deepEqual(game.events,[{type:'wind',advantage:'advantage'}]);
-  manWheel(game);
-  assert.equal(game.events.length,1);
+  for(const action of [readWinds,manWheel,plotNavigation,rigLines,lookout,tackWind]) {
+    assert.ok(action(game));assert.deepEqual(game.events,[]);assert.ok(game.windSchedule.has(0));
+  }
+  const next=route(game)[1];
+  move(game,next);
+  assert.deepEqual(game.events.filter(e=>e.type==='wind'),[{type:'wind',advantage:'advantage'}]);
+  assert.ok(!game.windSchedule.has(0));
 });
 
 test('first sailing action defers sunrise winds without losing a second daytime event',()=>{
@@ -331,7 +334,7 @@ test('first sailing action defers sunrise winds without losing a second daytime 
   connect(game,a,b);game.windSchedule=new Set([0,1,6]);
   move(game,b);
   assert.equal(game.events.filter(e=>e.type==='wind').length,1);
-  assert.deepEqual([...game.windSchedule].sort(),[2,6]);
+  assert.deepEqual([...game.windSchedule].sort(),[1,6]);
   move(game,a);
   assert.equal(game.events.filter(e=>e.type==='wind').length,1);
 });
@@ -386,19 +389,33 @@ test('tacking also delays enemy ships, and rest relocates all ships far away',()
   assert.ok(rest(game,()=>.4));assert.notEqual(ship.position,previous);assert.ok(hexDistance(game.position,ship.position)>=5);assert.equal(ship.pursuing,false);
 });
 
-test('waiting advances time, winds and ability durations but does not sail or count toward rest',()=>{
+test('waiting advances time and ability durations but does not trigger wind or count toward rest',()=>{
   const game=scenario(),a=game.position,b=idAt(5,5);
-  connect(game,a,b);game.monster=null;game.windSchedule=new Set([1,4,5]);game.narrow=new Set([a,b]);
+  connect(game,a,b);game.monster=null;game.windSchedule=new Set([1,4]);game.narrow=new Set([a,b]);
   const seen=new Set(game.seen),visited=new Set(game.visited);
   readWinds(game);manWheel(game);
   for(let i=1;i<=5;i++) {
     assert.ok(waitTurn(game));assert.equal(game.time,i);assert.equal(game.ticks,i);assert.equal(game.moves,0);
     assert.equal(game.position,a);assert.deepEqual(game.seen,seen);assert.deepEqual(game.visited,visited);
     assert.equal(canRest(game),false);assert.ok(!game.events.some(e=>e.type.startsWith('narrow')));
-    if([1,4,5].includes(i)) assert.equal(game.events.find(e=>e.type==='wind').advantage,i<=4?'advantage':'disadvantage');
+    assert.ok(!game.events.some(e=>e.type==='wind'));
   }
   move(game,b);assert.equal(game.moves,1);assert.equal(game.ticks,6);assert.ok(game.events.some(e=>e.type==='narrow'));
+  assert.equal(game.events.find(e=>e.type==='wind').advantage,'disadvantage');
   game.finished=true;assert.equal(waitTurn(game),false);assert.equal(game.ticks,6);
+});
+
+test('rest never triggers wind, and a deferred daytime wind does not become a nighttime wind',()=>{
+  const game=scenario(),a=game.position,b=idAt(5,5);
+  connect(game,a,b);game.moves=4;
+  const rng=()=>.5;
+  assert.ok(rest(game,rng));assert.ok(!game.events.some(e=>e.type==='wind'));
+  game.windSchedule=new Set([0]);
+  waitTurn(game);assert.ok(!game.events.some(e=>e.type==='wind'));
+  move(game,b);assert.ok(game.events.some(e=>e.type==='wind'));
+  game.windSchedule=new Set([3]);game.time=2;
+  waitTurn(game);move(game,a);
+  assert.ok(!game.events.some(e=>e.type==='wind'));
 });
 
 test('waiting advances both pursuers, respects tacking, attacks, and respawns at sunrise',()=>{
