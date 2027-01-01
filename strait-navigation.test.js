@@ -1,5 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
+import {waitTurn} from './strait-navigation/game.js';
 import {hexCenter,hexPoints} from './hexcrawl-grid.js';
 import {SIZE,CELLS,coord,idAt,neighbors,edgeKey,generateMaze,validMaze,reachable,visibleWithin,hexDistance,pursuitStep,monsterVisible,addEnemyShip,enemyShipVisible,newGame,move,lookout,rest,narrowVisible,canRest,manWheel,readWinds,generateWindSchedule,plotNavigation,rigLines,tackWind,DIFFICULTY_BY_PHASE,restMonsterCandidates} from './strait-navigation/game.js';
 
@@ -383,4 +384,31 @@ test('tacking also delays enemy ships, and rest relocates all ships far away',()
   move(game,a);assert.equal(ship.position,c);
   game.moves=4;const previous=ship.position;
   assert.ok(rest(game,()=>.4));assert.notEqual(ship.position,previous);assert.ok(hexDistance(game.position,ship.position)>=5);assert.equal(ship.pursuing,false);
+});
+
+test('waiting advances time, winds and ability durations but does not sail or count toward rest',()=>{
+  const game=scenario(),a=game.position,b=idAt(5,5);
+  connect(game,a,b);game.monster=null;game.windSchedule=new Set([1,4,5]);game.narrow=new Set([a,b]);
+  const seen=new Set(game.seen),visited=new Set(game.visited);
+  readWinds(game);manWheel(game);
+  for(let i=1;i<=5;i++) {
+    assert.ok(waitTurn(game));assert.equal(game.time,i);assert.equal(game.ticks,i);assert.equal(game.moves,0);
+    assert.equal(game.position,a);assert.deepEqual(game.seen,seen);assert.deepEqual(game.visited,visited);
+    assert.equal(canRest(game),false);assert.ok(!game.events.some(e=>e.type.startsWith('narrow')));
+    if([1,4,5].includes(i)) assert.equal(game.events.find(e=>e.type==='wind').advantage,i<=4?'advantage':'disadvantage');
+  }
+  move(game,b);assert.equal(game.moves,1);assert.equal(game.ticks,6);assert.ok(game.events.some(e=>e.type==='narrow'));
+  game.finished=true;assert.equal(waitTurn(game),false);assert.equal(game.ticks,6);
+});
+
+test('waiting advances both pursuers, respects tacking, attacks, and respawns at sunrise',()=>{
+  const game=scenario(),a=game.position,b=idAt(5,5),c=idAt(5,6);
+  connect(game,a,b,c);game.monster={position:c,pursuing:false};const ship=addEnemyShip(game);ship.position=c;
+  tackWind(game);waitTurn(game);assert.equal(game.monster.position,c);assert.equal(ship.position,c);
+  waitTurn(game);assert.equal(game.monster.position,b);assert.equal(ship.position,b);
+  waitTurn(game,()=>.1);assert.equal(game.monster,null);assert.equal(ship.position,null);
+  assert.deepEqual(game.events.filter(e=>e.type.includes('attack')),[{type:'attack',target:'ship'},{type:'enemy-ship-attack',target:'ship'}]);
+  game.time=7;waitTurn(game,()=>.2);assert.equal(game.time,0);
+  assert.ok(hexDistance(a,game.monster.position)>=5);assert.ok(hexDistance(a,ship.position)>=5);
+  assert.equal(game.position,a);assert.equal(game.moves,0);
 });

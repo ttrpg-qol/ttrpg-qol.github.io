@@ -192,7 +192,7 @@ function attack(state,rng) {
 function advancePursuer(state,enemy,previousPosition) {
   if(enemy.position===state.position) return true;
   if(hexDistance(previousPosition,enemy.position)<=2 || hexDistance(state.position,enemy.position)<=2) enemy.pursuing=true;
-  if(enemy.pursuing&&state.moves>state.tackUntil) enemy.position=pursuitStep(state.open,enemy.position,state.position);
+  if(enemy.pursuing&&state.ticks>state.tackUntil) enemy.position=pursuitStep(state.open,enemy.position,state.position);
   return enemy.position===state.position;
 }
 function updateMonster(state,previousPosition,newDay,rng) {
@@ -231,7 +231,7 @@ function improveRoll(base,steps) {
   return rolls[Math.min(2,rolls.indexOf(base)+steps)];
 }
 function windEvent(state) {
-  if(state.windSchedule.delete(state.time)) state.events.push({type:'wind',advantage:improveRoll('disadvantage',(state.moves<=state.windsUntil?2:0)+(state.moves<=state.rigUntil?1:0))});
+  if(state.windSchedule.delete(state.time)) state.events.push({type:'wind',advantage:improveRoll('disadvantage',(state.ticks<=state.windsUntil?2:0)+(state.ticks<=state.rigUntil?1:0))});
 }
 export function narrowVisible(state,id,dm=false) {
   return state.narrow.has(id)&&(dm||(state.seen.has(id)&&state.knownNarrow.has(id)));
@@ -244,31 +244,31 @@ export function canRest(state) {
 }
 export function manWheel(state) {
   if(state.finished) return false;
-  state.wheelUntil=state.moves+2;
+  state.wheelUntil=state.ticks+2;
   windEvent(state);
   return true;
 }
 export function readWinds(state) {
   if(state.finished) return false;
-  state.windsUntil=state.moves+4;
+  state.windsUntil=state.ticks+4;
   windEvent(state);
   return true;
 }
 export function plotNavigation(state) {
   if(state.finished) return false;
-  state.plotUntil=state.moves+4;
+  state.plotUntil=state.ticks+4;
   windEvent(state);
   return true;
 }
 export function rigLines(state) {
   if(state.finished) return false;
-  state.rigUntil=state.moves+4;
+  state.rigUntil=state.ticks+4;
   windEvent(state);
   return true;
 }
 export function tackWind(state) {
   if(state.finished) return false;
-  state.tackUntil=state.moves+1;
+  state.tackUntil=state.ticks+1;
   windEvent(state);
   return true;
 }
@@ -280,36 +280,49 @@ function forgetDistant(state) {
 }
 export function newGame(rng=Math.random) {
   const maze=generateMaze(rng);
-  const state={...maze,position:maze.start,visited:new Set([maze.start]),seen:new Set(),time:0,moves:0,rests:0,lookout:false,finished:false,monster:null,lastAttack:null,lastMonsterPosition:null,lastRestMove:0,
+  const state={...maze,position:maze.start,visited:new Set([maze.start]),seen:new Set(),time:0,moves:0,ticks:0,rests:0,lookout:false,finished:false,monster:null,lastAttack:null,lastMonsterPosition:null,lastRestMove:0,
     narrow:new Set(shuffled(CELLS.filter(id=>id!==maze.start),rng).slice(0,CELLS.length*.2)),knownNarrow:new Set(),
     wheelUntil:-1,windsUntil:-1,plotUntil:-1,rigUntil:-1,tackUntil:-1,windSchedule:generateWindSchedule(rng),events:[],enemyShips:[]};
   reveal(state,1);
   spawnMonster(state,rng);
   return state;
 }
-export function move(state,target,rng=Math.random) {
-  if(state.finished || target===null || !neighbors(state.position).includes(target)) return 'not-adjacent';
-  if(!state.open.has(edgeKey(state.position,target))) return 'blocked';
+function beginTick(state) {
   state.events=[];
   // An unplayed sunrise wind must wait for an action. If the first
-  // action is sailing, defer it to an unused daytime slot.
-  if(state.moves===0&&state.windSchedule.delete(0)) {
+  // action advances time, defer it to an unused daytime slot.
+  if(state.ticks===0&&state.windSchedule.delete(0)) {
     state.windSchedule.add([1,2,3].find(phase=>!state.windSchedule.has(phase)));
   }
-  const previousPosition=state.position;
-  state.position=target; state.moves++; state.time=(state.time+1)%8;
-  state.visited.add(target); state.lookout=false; forgetDistant(state); reveal(state,1);
-  discoverNarrow(state,target);
-  if(state.narrow.has(target)) {
-    if(state.moves<=state.wheelUntil) state.events.push({type:'narrow-success'});
-    else state.events.push({type:'narrow',advantage:improveRoll('disadvantage',state.moves<=state.plotUntil?1:0)});
-  }
+  state.ticks++; state.time=(state.time+1)%8;
+}
+function finishTick(state,previousPosition,rng) {
   updateMonster(state,previousPosition,state.time===0,rng);
   updateEnemyShips(state,previousPosition,state.time===0,rng);
   if(state.time===0) state.windSchedule=generateWindSchedule(rng);
   windEvent(state);
+}
+export function move(state,target,rng=Math.random) {
+  if(state.finished || target===null || !neighbors(state.position).includes(target)) return 'not-adjacent';
+  if(!state.open.has(edgeKey(state.position,target))) return 'blocked';
+  beginTick(state);
+  const previousPosition=state.position;
+  state.position=target; state.moves++;
+  state.visited.add(target); state.lookout=false; forgetDistant(state); reveal(state,1);
+  discoverNarrow(state,target);
+  if(state.narrow.has(target)) {
+    if(state.ticks<=state.wheelUntil) state.events.push({type:'narrow-success'});
+    else state.events.push({type:'narrow',advantage:improveRoll('disadvantage',state.ticks<=state.plotUntil?1:0)});
+  }
+  finishTick(state,previousPosition,rng);
   state.finished=target===state.finish;
   return state.finished?'finished':'moved';
+}
+export function waitTurn(state,rng=Math.random) {
+  if(state.finished) return false;
+  beginTick(state);
+  finishTick(state,state.position,rng);
+  return true;
 }
 export function lookout(state) {
   if(state.finished||state.lookout) return false;
