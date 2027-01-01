@@ -242,6 +242,13 @@ function discoverNarrow(state,id) {
 export function canRest(state) {
   return !state.finished&&state.moves-state.lastRestMove>=4;
 }
+export const DAMAGEABLE_CHECKS=['wheel','rig','lookout','winds','plot','tack'];
+export function toggleCheckDamage(state,id) {
+  if(state.finished||!DAMAGEABLE_CHECKS.includes(id)) return false;
+  if(state.damagedChecks.has(id)) state.damagedChecks.delete(id);
+  else state.damagedChecks.add(id);
+  return true;
+}
 export function manWheel(state) {
   if(state.finished) return false;
   state.wheelUntil=state.ticks+2;
@@ -282,7 +289,7 @@ export function newGame(rng=Math.random) {
   const maze=generateMaze(rng);
   const state={...maze,position:maze.start,visited:new Set([maze.start]),seen:new Set(),time:0,moves:0,ticks:0,rests:0,lookout:false,finished:false,monster:null,lastAttack:null,lastMonsterPosition:null,lastRestMove:0,
     narrow:new Set(shuffled(CELLS.filter(id=>id!==maze.start),rng).slice(0,CELLS.length*.2)),knownNarrow:new Set(),
-    wheelUntil:-1,windsUntil:-1,plotUntil:-1,rigUntil:-1,tackUntil:-1,windSchedule:generateWindSchedule(rng),events:[],enemyShips:[]};
+    wheelUntil:-1,windsUntil:-1,plotUntil:-1,rigUntil:-1,tackUntil:-1,windSchedule:generateWindSchedule(rng),events:[],enemyShips:[],damagedChecks:new Set()};
   reveal(state,1);
   spawnMonster(state,rng);
   return state;

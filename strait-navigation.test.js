@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {waitTurn} from './strait-navigation/game.js';
+import {waitTurn,toggleCheckDamage,DAMAGEABLE_CHECKS} from './strait-navigation/game.js';
 import {hexCenter,hexPoints} from './hexcrawl-grid.js';
 import {SIZE,CELLS,coord,idAt,neighbors,edgeKey,generateMaze,validMaze,reachable,visibleWithin,hexDistance,pursuitStep,monsterVisible,addEnemyShip,enemyShipVisible,newGame,move,lookout,rest,narrowVisible,canRest,manWheel,readWinds,generateWindSchedule,plotNavigation,rigLines,tackWind,DIFFICULTY_BY_PHASE,restMonsterCandidates} from './strait-navigation/game.js';
 
@@ -411,4 +411,19 @@ test('waiting advances both pursuers, respects tacking, attacks, and respawns at
   game.time=7;waitTurn(game,()=>.2);assert.equal(game.time,0);
   assert.ok(hexDistance(a,game.monster.position)>=5);assert.ok(hexDistance(a,ship.position)>=5);
   assert.equal(game.position,a);assert.equal(game.moves,0);
+});
+
+test('all six skill damage toggles are independent, reversible, and survive time and rest',()=>{
+  const game=scenario();
+  assert.equal(game.damagedChecks.size,0);
+  for(const id of DAMAGEABLE_CHECKS)assert.ok(toggleCheckDamage(game,id));
+  assert.deepEqual([...game.damagedChecks],DAMAGEABLE_CHECKS);
+  assert.equal(toggleCheckDamage(game,'rest'),false);
+  assert.equal(game.ticks,0);
+  assert.ok(toggleCheckDamage(game,'rig'));assert.ok(!game.damagedChecks.has('rig'));
+  assert.ok(game.damagedChecks.has('wheel'));assert.ok(manWheel(game));
+  waitTurn(game);assert.ok(game.damagedChecks.has('wheel'));
+  game.moves=4;assert.ok(rest(game));assert.ok(game.damagedChecks.has('wheel'));
+  assert.equal(newGame(random(56)).damagedChecks.size,0);
+  game.finished=true;assert.equal(toggleCheckDamage(game,'wheel'),false);
 });
