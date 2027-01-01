@@ -46,6 +46,8 @@
 .strait .primary:hover:not(:disabled){background:#e0f6e8}
 .strait .secondary{background:#223a42;color:#dae9e6;border:1px solid #49656c}
 .strait .secondary:hover:not(:disabled){background:#35535b;border-color:#aecbc9}
+.strait .wait-button{background:#a83e45;color:#fff4ef;border:1px solid #d2696c}
+.strait .wait-button:hover:not(:disabled){background:#c34d53;border-color:#ef9c9b}
 .strait button:disabled{opacity:.48;cursor:default}
 .strait button:focus-visible{outline:2px solid #ffe2a2;outline-offset:3px}
 .strait .lookout-hint{margin-top:10px;font-size:12px;text-align:center}

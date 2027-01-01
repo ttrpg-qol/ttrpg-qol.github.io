@@ -1,5 +1,5 @@
 import {hexCenter,hexPoints,hexMapSize,hexId} from '../hexcrawl-grid.js';
-import {CELLS,SIZE,coord,neighbors,edgeKey,newGame,move,lookout,rest,monsterVisible,addEnemyShip,enemyShipVisible,narrowVisible,canRest,manWheel,readWinds,plotNavigation,rigLines,tackWind,DIFFICULTY_BY_PHASE} from './game.js';
+import {CELLS,SIZE,coord,neighbors,edgeKey,newGame,move,waitTurn,lookout,rest,monsterVisible,addEnemyShip,enemyShipVisible,narrowVisible,canRest,manWheel,readWinds,plotNavigation,rigLines,tackWind,DIFFICULTY_BY_PHASE} from './game.js';
 
 const $=id=>document.getElementById(id);
 const NS='http://www.w3.org/2000/svg';
@@ -134,16 +134,16 @@ function render(focusID) {
   $('moves').textContent=game.moves;$('rests').textContent=game.rests;$('visited').textContent=game.visited.size;
   $('lookout').disabled=game.finished||game.lookout;$('rest').disabled=!canRest(game);
   $('wheel').disabled=game.finished;$('winds').disabled=game.finished;
-  for(const id of ["plot","rig","tack"]) $(id).disabled=game.finished;
+  for(const id of ["plot","rig","tack","wait"]) $(id).disabled=game.finished;
   $('victory').hidden=!game.finished;
   for(const detail of document.querySelectorAll('.dm-detail')) detail.hidden=!dmMode;
   $('rest-detail').textContent=`Reset to sunrise and relocate enemies toward the exit. ${Math.min(4,game.moves-game.lastRestMove)}/4 moves since resting.`;
   $('lookout-detail').textContent=game.lookout?'Lookout active until the next move.':'Reveal water, narrow hexes and the monster within two hexes. Enemy ships need an open passage within range.';
-  $('wheel-detail').textContent=`Automatically navigate narrow waters for two hours. ${Math.max(0,game.wheelUntil-game.moves)} hour(s) remaining.`;
-  $('plot-detail').textContent=`Improve narrow-water rolls by one step for four hours. ${Math.max(0,game.plotUntil-game.moves)} hour(s) remaining.`;
-  $('rig-detail').textContent=`Improve sail rolls by one step for four hours. ${Math.max(0,game.rigUntil-game.moves)} hour(s) remaining.`;
-  $('tack-detail').textContent=`Prevent enemy movement on the next turn. ${game.tackUntil>game.moves?"Active.":"Inactive."}`;
-  $('winds-detail').textContent=`Gain advantage on sail checks for four hours. ${Math.max(0,game.windsUntil-game.moves)} hour(s) remaining.`;
+  $('wheel-detail').textContent=`Automatically navigate narrow waters for two hours. ${Math.max(0,game.wheelUntil-game.ticks)} hour(s) remaining.`;
+  $('plot-detail').textContent=`Improve narrow-water rolls by one step for four hours. ${Math.max(0,game.plotUntil-game.ticks)} hour(s) remaining.`;
+  $('rig-detail').textContent=`Improve sail rolls by one step for four hours. ${Math.max(0,game.rigUntil-game.ticks)} hour(s) remaining.`;
+  $('tack-detail').textContent=`Prevent enemy movement on the next turn. ${game.tackUntil>game.ticks?"Active.":"Inactive."}`;
+  $('winds-detail').textContent=`Gain advantage on sail checks for four hours. ${Math.max(0,game.windsUntil-game.ticks)} hour(s) remaining.`;
 }
 function status(message){$('status').textContent=message;}
 function renderEvents(events=game.events,append=false) {
@@ -226,6 +226,7 @@ function performCheck(action,message) {
 }
 $('lookout').addEventListener('click',()=>performCheck(lookout,'Lookout successful.'));
 $('rest').addEventListener('click',()=>{if(rest(game)){render();renderEvents();status('Rested until sunrise.');}});
+$('wait').addEventListener('click',()=>{if(waitTurn(game)){render();renderEvents();status('Waited for one hour without moving.');}});
 $('wheel').addEventListener('click',()=>performCheck(manWheel,'Manning wheel successful.'));
 $('winds').addEventListener('click',()=>performCheck(readWinds,'Read waves and winds successful.'));
 $('plot').addEventListener('click',()=>performCheck(plotNavigation,'Plotting and navigating successful.'));
